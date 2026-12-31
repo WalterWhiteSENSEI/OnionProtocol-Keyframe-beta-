@@ -1,0 +1,43 @@
+{
+  "session": "b388b45c60ea4904b1d1448430bc6181",
+  "sha256": "2dd2cba86b11bd1e6b54d95dd0eb0dd9ce123293379ef7ade780033492ed2640",
+  "cleanup": true,
+  "profile": "精简",
+  "native_slots": 1,
+  "submeshes": 1,
+  "temporary_slot": 1,
+  "target_slot": 0,
+  "same_name_changed_slots": [
+    0,
+    1
+  ],
+  "same_name_undo_restored_sibling": false,
+  "sibling_uv_before": [
+    [
+      -0.375,
+      0.25
+    ],
+    [
+      0.5,
+      1.25
+    ]
+  ],
+  "sibling_uv_after_undo": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "snapshot_restored": true,
+  "isolated_changed_slots": [
+    0
+  ],
+  "isolated_undo_restored": true,
+  "control_unchanged": true,
+  "native_slots_restored": true,
+  "remaining_records": 0
+}

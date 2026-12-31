@@ -1,0 +1,1569 @@
+{
+  "session": "ef0161a722a84da8a1422f7a1c593f62",
+  "sha256": "7aee2159152ca96d280ca7b186f33c4e38e11ca1ed7bcd8bfaaa9a0b55b6aa88",
+  "cleanup": true,
+  "synced": true,
+  "cases": [
+    {
+      "height": 0.2,
+      "offset": 0,
+      "circles": [
+        {
+          "retract_u": 0.02,
+          "radius_u": 0.06547396411870605,
+          "upper_u": 0.22061525938742982,
+          "lower_u": 0.21799994909521736,
+          "max_length_drift_u": 5.722537760322055e-08,
+          "max_direction_deg": 0.07018775299336917,
+          "max_wrist_gap_u": 5.94276923503096e-05,
+          "restored": true,
+          "summary": {
+            "count": 6,
+            "status": {
+              "circle": 6
+            },
+            "radius_below_tolerance": 0,
+            "possible": 4,
+            "passed": 4,
+            "agreement": 6,
+            "largest_pass_error_u": 4.007000000000316e-05,
+            "smallest_failure_bound_u": 0.03273698205935302,
+            "actual_minus_min_range_u": [
+              -4.811825474876352e-08,
+              4.006999999999528e-05
+            ],
+            "max_prediction_distance_u": 8.013380534186481e-05,
+            "max_command_delta_u": 6.995754410777274e-08,
+            "max_wrist_drift_u": 1.8230000000188373e-07,
+            "max_shoulder_drift_u": 0.0
+          },
+          "trials": [
+            {
+              "angle_deg": 0,
+              "scale": 1,
+              "input_frame": 82431,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -7.879198948626487e-18,
+                "radial_u": 0.0,
+                "radius_u": 0.06547396411870605,
+                "min_u": 7.879198948626487e-18
+              },
+              "observed_90": {
+                "frame": 82521,
+                "error_u": 4.007000000000316e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 9.100000000067388e-08
+              },
+              "comparison": {
+                "command_delta_u": 6.995754410777274e-08,
+                "actual_minus_min_u": 4.006999999999528e-05,
+                "elbow_to_nearest_u": 4.0071627004631906e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 90,
+              "scale": 1,
+              "input_frame": 82431,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -9.35802000126551e-18,
+                "radial_u": 1.3877787807814457e-17,
+                "radius_u": 0.06547396411870605,
+                "min_u": 1.6738146037802662e-17
+              },
+              "observed_90": {
+                "frame": 82611,
+                "error_u": 2.0030339921178153e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.8230000000188373e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.5996581211252012e-08,
+                "actual_minus_min_u": 2.0030339921161415e-05,
+                "elbow_to_nearest_u": 2.0022686874490776e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 180,
+              "scale": 1,
+              "input_frame": 82431,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 7.873158888718322e-18,
+                "radial_u": 0.0,
+                "radius_u": 0.06547396411870605,
+                "min_u": 7.873158888718322e-18
+              },
+              "observed_90": {
+                "frame": 82701,
+                "error_u": 4.0052511235250635e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 5.1900000002519375e-08
+              },
+              "comparison": {
+                "command_delta_u": 3.5349695646970324e-08,
+                "actual_minus_min_u": 4.005251123524276e-05,
+                "elbow_to_nearest_u": 4.004706997150051e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 270,
+              "scale": 1,
+              "input_frame": 82431,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 9.35802000126551e-18,
+                "radial_u": 1.3877787807814457e-17,
+                "radius_u": 0.06547396411870605,
+                "min_u": 1.6738146037802662e-17
+              },
+              "observed_90": {
+                "frame": 82791,
+                "error_u": 2.0030165775598354e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 8.97260274735191e-08
+              },
+              "comparison": {
+                "command_delta_u": 1.59833579843447e-08,
+                "actual_minus_min_u": 2.0030165775581616e-05,
+                "elbow_to_nearest_u": 2.002245541939303e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 0.5,
+              "input_frame": 82431,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -3.9395994743132434e-18,
+                "radial_u": -0.03273698205935303,
+                "radius_u": 0.06547396411870605,
+                "min_u": 0.03273698205935303
+              },
+              "observed_90": {
+                "frame": 82881,
+                "error_u": 0.03273718091754813,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.4320000000025979e-07
+              },
+              "comparison": {
+                "command_delta_u": 3.1833888568632226e-08,
+                "actual_minus_min_u": 1.988581951051227e-07,
+                "elbow_to_nearest_u": 8.013380534186481e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 1.5,
+              "input_frame": 82431,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.184389013902796e-17,
+                "radial_u": 0.03273698205935302,
+                "radius_u": 0.06547396411870605,
+                "min_u": 0.03273698205935302
+              },
+              "observed_90": {
+                "frame": 82971,
+                "error_u": 0.03273693394109827,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.0410000000210529e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.680866587386583e-08,
+                "actual_minus_min_u": -4.811825474876352e-08,
+                "elbow_to_nearest_u": 2.675605738015095e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            }
+          ]
+        },
+        {
+          "retract_u": 0.06,
+          "radius_u": 0.11071879375523433,
+          "upper_u": 0.22061528089192795,
+          "lower_u": 0.2179999313867302,
+          "max_length_drift_u": 8.612964544352231e-08,
+          "max_direction_deg": 0.04147999373108323,
+          "max_wrist_gap_u": 5.938799677287382e-05,
+          "restored": true,
+          "summary": {
+            "count": 6,
+            "status": {
+              "circle": 6
+            },
+            "radius_below_tolerance": 0,
+            "possible": 4,
+            "passed": 4,
+            "agreement": 6,
+            "largest_pass_error_u": 4.008617961342588e-05,
+            "smallest_failure_bound_u": 0.05535939687761722,
+            "actual_minus_min_range_u": [
+              -1.7763420401967212e-07,
+              4.0086179613328194e-05
+            ],
+            "max_prediction_distance_u": 8.015046886660591e-05,
+            "max_command_delta_u": 1.2273158433044229e-07,
+            "max_wrist_drift_u": 1.3485162231517651e-07,
+            "max_shoulder_drift_u": 0.0
+          },
+          "trials": [
+            {
+              "angle_deg": 0,
+              "scale": 1,
+              "input_frame": 83061,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.0275149655344232e-17,
+                "radial_u": 9.71445146547012e-17,
+                "radius_u": 0.11071879375523433,
+                "min_u": 9.768641373260242e-17
+              },
+              "observed_90": {
+                "frame": 83151,
+                "error_u": 4.008617961342588e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 7.946326196859342e-08
+              },
+              "comparison": {
+                "command_delta_u": 6.059237413822729e-08,
+                "actual_minus_min_u": 4.0086179613328194e-05,
+                "elbow_to_nearest_u": 4.008689939877662e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 90,
+              "scale": 1,
+              "input_frame": 83061,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.282069068964109e-17,
+                "radial_u": 0.0,
+                "radius_u": 0.11071879375523433,
+                "min_u": 1.282069068964109e-17
+              },
+              "observed_90": {
+                "frame": 83241,
+                "error_u": 1.9900569893449e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 9.856591704456934e-08
+              },
+              "comparison": {
+                "command_delta_u": 7.743809461612902e-08,
+                "actual_minus_min_u": 1.990056989343618e-05,
+                "elbow_to_nearest_u": 1.9946778563398808e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 180,
+              "scale": 1,
+              "input_frame": 83061,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.0269216082015236e-17,
+                "radial_u": 9.71445146547012e-17,
+                "radius_u": 0.11071879375523433,
+                "min_u": 9.768578978764811e-17
+              },
+              "observed_90": {
+                "frame": 83331,
+                "error_u": 4.006759019157452e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 6.336884094627471e-08
+              },
+              "comparison": {
+                "command_delta_u": 4.625828204385658e-08,
+                "actual_minus_min_u": 4.0067590191476834e-05,
+                "elbow_to_nearest_u": 4.0057913012037053e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 270,
+              "scale": 1,
+              "input_frame": 83061,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.2834243216797159e-17,
+                "radial_u": 1.3877787807814457e-17,
+                "radius_u": 0.11071879375523433,
+                "min_u": 1.8902666303636308e-17
+              },
+              "observed_90": {
+                "frame": 83421,
+                "error_u": 1.9900701897019736e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 7.482038494205512e-08
+              },
+              "comparison": {
+                "command_delta_u": 7.395924976044659e-08,
+                "actual_minus_min_u": 1.9900701897000834e-05,
+                "elbow_to_nearest_u": 1.9946879777746018e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 0.5,
+              "input_frame": 83061,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -4.595473741429364e-18,
+                "radial_u": -0.05535939687761722,
+                "radius_u": 0.11071879375523433,
+                "min_u": 0.05535939687761722
+              },
+              "observed_90": {
+                "frame": 83511,
+                "error_u": 0.05535957046605768,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.3485162231517651e-07
+              },
+              "comparison": {
+                "command_delta_u": 5.8211823907528065e-08,
+                "actual_minus_min_u": 1.7358844046216904e-07,
+                "elbow_to_nearest_u": 8.015046886660591e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 1.5,
+              "input_frame": 83061,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.4818391115768026e-17,
+                "radial_u": 0.055359396877617234,
+                "radius_u": 0.11071879375523433,
+                "min_u": 0.055359396877617234
+              },
+              "observed_90": {
+                "frame": 83601,
+                "error_u": 0.055359219243413214,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 6.539113091912073e-08
+              },
+              "comparison": {
+                "command_delta_u": 1.2273158433044229e-07,
+                "actual_minus_min_u": -1.7763420401967212e-07,
+                "elbow_to_nearest_u": 2.6739129890114726e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "height": 0.2,
+      "offset": 1,
+      "circles": [
+        {
+          "retract_u": 0.02,
+          "radius_u": 0.0661266283484089,
+          "upper_u": 0.22061528560641122,
+          "lower_u": 0.21799998366769632,
+          "max_length_drift_u": 7.387048950313613e-08,
+          "max_direction_deg": 0.05603398552917498,
+          "max_wrist_gap_u": 5.93828916524029e-05,
+          "restored": true,
+          "summary": {
+            "count": 6,
+            "status": {
+              "circle": 6
+            },
+            "radius_below_tolerance": 0,
+            "possible": 4,
+            "passed": 4,
+            "agreement": 6,
+            "largest_pass_error_u": 3.230554349086277e-05,
+            "smallest_failure_bound_u": 0.03306331417420451,
+            "actual_minus_min_range_u": [
+              -1.0737470183819209e-08,
+              3.230554349074953e-05
+            ],
+            "max_prediction_distance_u": 6.461348529353837e-05,
+            "max_command_delta_u": 1.3974428781312208e-07,
+            "max_wrist_drift_u": 1.0999999999761201e-07,
+            "max_shoulder_drift_u": 0.0
+          },
+          "trials": [
+            {
+              "angle_deg": 0,
+              "scale": 1,
+              "input_frame": 83776,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -2.2280354644577116e-17,
+                "radial_u": -1.1102230246251565e-16,
+                "radius_u": 0.0661266283484089,
+                "min_u": 1.1323588586294734e-16
+              },
+              "observed_90": {
+                "frame": 83866,
+                "error_u": 3.230554349086277e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 9.999999998899778e-08
+              },
+              "comparison": {
+                "command_delta_u": 1.3974428781312208e-07,
+                "actual_minus_min_u": 3.230554349074953e-05,
+                "elbow_to_nearest_u": 3.230462991662152e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 90,
+              "scale": 1,
+              "input_frame": 83776,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.0408340855860843e-17,
+                "radial_u": 0.0,
+                "radius_u": 0.0661266283484089,
+                "min_u": 1.0408340855860843e-17
+              },
+              "observed_90": {
+                "frame": 83956,
+                "error_u": 1.0278468388016836e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 9.999999998899778e-08
+              },
+              "comparison": {
+                "command_delta_u": 5.930822862986598e-08,
+                "actual_minus_min_u": 1.0278468388006427e-05,
+                "elbow_to_nearest_u": 1.0232769878189057e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 180,
+              "scale": 1,
+              "input_frame": 83776,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.9786689647860456e-17,
+                "radial_u": -1.1102230246251565e-16,
+                "radius_u": 0.0661266283484089,
+                "min_u": 1.1277173728953126e-16
+              },
+              "observed_90": {
+                "frame": 84046,
+                "error_u": 3.225536867390859e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 6.112487221225143e-08
+              },
+              "comparison": {
+                "command_delta_u": 4.896469854994901e-08,
+                "actual_minus_min_u": 3.225536867379582e-05,
+                "elbow_to_nearest_u": 3.224947034778807e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 270,
+              "scale": 1,
+              "input_frame": 83776,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.214306433183765e-17,
+                "radial_u": 1.3877787807814457e-17,
+                "radius_u": 0.0661266283484089,
+                "min_u": 1.8440363494407353e-17
+              },
+              "observed_90": {
+                "frame": 84136,
+                "error_u": 1.0101694164688825e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 5.625024447061593e-08
+              },
+              "comparison": {
+                "command_delta_u": 6.358670812909137e-08,
+                "actual_minus_min_u": 1.0101694164670385e-05,
+                "elbow_to_nearest_u": 1.0056827565980438e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 0.5,
+              "input_frame": 83776,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.1140177322288558e-17,
+                "radial_u": -0.03306331417420451,
+                "radius_u": 0.0661266283484089,
+                "min_u": 0.03306331417420451
+              },
+              "observed_90": {
+                "frame": 84226,
+                "error_u": 0.033063303436734325,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.0999999999761201e-07
+              },
+              "comparison": {
+                "command_delta_u": 9.71883633898748e-08,
+                "actual_minus_min_u": -1.0737470183819209e-08,
+                "elbow_to_nearest_u": 6.461348529353837e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 1.5,
+              "input_frame": 83776,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.463672932855431e-17,
+                "radial_u": 0.03306331417420451,
+                "radius_u": 0.0661266283484089,
+                "min_u": 0.03306331417420451
+              },
+              "observed_90": {
+                "frame": 84316,
+                "error_u": 0.03306335971291242,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 7.99999999995249e-08
+              },
+              "comparison": {
+                "command_delta_u": 6.094096875819276e-08,
+                "actual_minus_min_u": 4.553870790874326e-08,
+                "elbow_to_nearest_u": 2.1565465253176003e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            }
+          ]
+        },
+        {
+          "retract_u": 0.06,
+          "radius_u": 0.1110689087082736,
+          "upper_u": 0.2206152665603291,
+          "lower_u": 0.21799989729259797,
+          "max_length_drift_u": 9.126656727587168e-08,
+          "max_direction_deg": 0.033328624805793954,
+          "max_wrist_gap_u": 5.949768456840593e-05,
+          "restored": true,
+          "summary": {
+            "count": 6,
+            "status": {
+              "circle": 6
+            },
+            "radius_below_tolerance": 0,
+            "possible": 4,
+            "passed": 4,
+            "agreement": 6,
+            "largest_pass_error_u": 3.231348580702445e-05,
+            "smallest_failure_bound_u": 0.055534454354136724,
+            "actual_minus_min_range_u": [
+              -1.4092739359511386e-07,
+              3.231348580694101e-05
+            ],
+            "max_prediction_distance_u": 6.458965691892861e-05,
+            "max_command_delta_u": 4.5276273953721563e-08,
+            "max_wrist_drift_u": 1.8999999998618077e-07,
+            "max_shoulder_drift_u": 0.0
+          },
+          "trials": [
+            {
+              "angle_deg": 0,
+              "scale": 1,
+              "input_frame": 84406,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -5.421010862427522e-18,
+                "radial_u": -8.326672684688674e-17,
+                "radius_u": 0.1110689087082736,
+                "min_u": 8.344300545021498e-17
+              },
+              "observed_90": {
+                "frame": 84496,
+                "error_u": 3.231348580702445e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.6652101967298388e-07
+              },
+              "comparison": {
+                "command_delta_u": 3.972589574104479e-08,
+                "actual_minus_min_u": 3.231348580694101e-05,
+                "elbow_to_nearest_u": 3.231407382090468e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 90,
+              "scale": 1,
+              "input_frame": 84406,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.734723475976807e-17,
+                "radial_u": 0.0,
+                "radius_u": 0.1110689087082736,
+                "min_u": 1.734723475976807e-17
+              },
+              "observed_90": {
+                "frame": 84586,
+                "error_u": 1.021007879499456e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.535219854027446e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.2112448859223096e-08,
+                "actual_minus_min_u": 1.0210078794977213e-05,
+                "elbow_to_nearest_u": 1.0205440081383324e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 180,
+              "scale": 1,
+              "input_frame": 84406,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 2.927345865710862e-18,
+                "radial_u": -8.326672684688674e-17,
+                "radius_u": 0.1110689087082736,
+                "min_u": 8.331816820844985e-17
+              },
+              "observed_90": {
+                "frame": 84676,
+                "error_u": 3.224470965662488e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 6.325733158548841e-08
+              },
+              "comparison": {
+                "command_delta_u": 1.7466563612558117e-08,
+                "actual_minus_min_u": 3.224470965654156e-05,
+                "elbow_to_nearest_u": 3.223165418580895e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 270,
+              "scale": 1,
+              "input_frame": 84406,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.734723475976807e-17,
+                "radial_u": 0.0,
+                "radius_u": 0.1110689087082736,
+                "min_u": 1.734723475976807e-17
+              },
+              "observed_90": {
+                "frame": 84766,
+                "error_u": 1.0084929250957116e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.8275666880698956e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.1446597097997386e-08,
+                "actual_minus_min_u": 1.0084929250939768e-05,
+                "elbow_to_nearest_u": 1.0078712800358904e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 0.5,
+              "input_frame": 84406,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -8.565197162635485e-18,
+                "radial_u": -0.055534454354136724,
+                "radius_u": 0.1110689087082736,
+                "min_u": 0.055534454354136724
+              },
+              "observed_90": {
+                "frame": 84856,
+                "error_u": 0.05553464662601652,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.8999999998618077e-07
+              },
+              "comparison": {
+                "command_delta_u": 2.7708498831461718e-08,
+                "actual_minus_min_u": 1.9227187979947713e-07,
+                "elbow_to_nearest_u": 6.458965691892861e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 1.5,
+              "input_frame": 84406,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.5829351718288365e-17,
+                "radial_u": 0.055534454354136786,
+                "radius_u": 0.1110689087082736,
+                "min_u": 0.055534454354136786
+              },
+              "observed_90": {
+                "frame": 84946,
+                "error_u": 0.05553431342674319,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.7711295828639053e-07
+              },
+              "comparison": {
+                "command_delta_u": 4.5276273953721563e-08,
+                "actual_minus_min_u": -1.4092739359511386e-07,
+                "elbow_to_nearest_u": 2.1514559618318056e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "height": 0.8,
+      "offset": 0,
+      "circles": [
+        {
+          "retract_u": 0.02,
+          "radius_u": 0.06906463413947914,
+          "upper_u": 0.24490318480003234,
+          "lower_u": 0.24200004690312427,
+          "max_length_drift_u": 8.832114725687568e-08,
+          "max_direction_deg": 0.0738315183303221,
+          "max_wrist_gap_u": 6.602178889586013e-05,
+          "restored": true,
+          "summary": {
+            "count": 6,
+            "status": {
+              "circle": 6
+            },
+            "radius_below_tolerance": 0,
+            "possible": 4,
+            "passed": 4,
+            "agreement": 6,
+            "largest_pass_error_u": 4.444129999999977e-05,
+            "smallest_failure_bound_u": 0.0345323170697395,
+            "actual_minus_min_range_u": [
+              -3.9381058969389926e-08,
+              4.444129999988744e-05
+            ],
+            "max_prediction_distance_u": 8.89695751252231e-05,
+            "max_command_delta_u": 1.7640002515129862e-07,
+            "max_wrist_drift_u": 1.6023261215062742e-07,
+            "max_shoulder_drift_u": 0.0
+          },
+          "trials": [
+            {
+              "angle_deg": 0,
+              "scale": 1,
+              "input_frame": 85121,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.7103042590190533e-17,
+                "radial_u": 1.1102230246251565e-16,
+                "radius_u": 0.06906463413947914,
+                "min_u": 1.1233194429867304e-16
+              },
+              "observed_90": {
+                "frame": 85211,
+                "error_u": 4.444129999999977e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.3674607849881732e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.7640002515129862e-07,
+                "actual_minus_min_u": 4.444129999988744e-05,
+                "elbow_to_nearest_u": 4.444196948295385e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 90,
+              "scale": 1,
+              "input_frame": 85121,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 3.503328269843786e-18,
+                "radial_u": 1.3877787807814457e-17,
+                "radius_u": 0.06906463413947914,
+                "min_u": 1.4313151414171872e-17
+              },
+              "observed_90": {
+                "frame": 85301,
+                "error_u": 2.22903378395016e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.563801777607746e-07
+              },
+              "comparison": {
+                "command_delta_u": 9.816880326244376e-08,
+                "actual_minus_min_u": 2.229033783948729e-05,
+                "elbow_to_nearest_u": 2.223114225888644e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 180,
+              "scale": 1,
+              "input_frame": 85121,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.71090857261766e-17,
+                "radial_u": 1.1102230246251565e-16,
+                "radius_u": 0.06906463413947914,
+                "min_u": 1.1233286455202667e-16
+              },
+              "observed_90": {
+                "frame": 85391,
+                "error_u": 4.442986205346664e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.2205445499781076e-07
+              },
+              "comparison": {
+                "command_delta_u": 5.959734180314568e-08,
+                "actual_minus_min_u": 4.442986205335431e-05,
+                "elbow_to_nearest_u": 4.4425227009905525e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 270,
+              "scale": 1,
+              "input_frame": 85121,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -3.5101045334218206e-18,
+                "radial_u": 0.0,
+                "radius_u": 0.06906463413947914,
+                "min_u": 3.5101045334218206e-18
+              },
+              "observed_90": {
+                "frame": 85481,
+                "error_u": 2.2170191699710948e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.0434577141221855e-07
+              },
+              "comparison": {
+                "command_delta_u": 8.809698439540548e-08,
+                "actual_minus_min_u": 2.2170191699707438e-05,
+                "elbow_to_nearest_u": 2.2111074014814774e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 0.5,
+              "input_frame": 85121,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 8.551521295095266e-18,
+                "radial_u": -0.03453231706973951,
+                "radius_u": 0.06906463413947914,
+                "min_u": 0.03453231706973951
+              },
+              "observed_90": {
+                "frame": 85571,
+                "error_u": 0.03453236954327116,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.464396120750853e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.1908618433068414e-07,
+                "actual_minus_min_u": 5.247353164483659e-08,
+                "elbow_to_nearest_u": 8.89695751252231e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 1.5,
+              "input_frame": 85121,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 2.6765871099158744e-17,
+                "radial_u": 0.0345323170697395,
+                "radius_u": 0.06906463413947914,
+                "min_u": 0.0345323170697395
+              },
+              "observed_90": {
+                "frame": 85661,
+                "error_u": 0.03453227768868053,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.6023261215062742e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.2511400263436087e-07,
+                "actual_minus_min_u": -3.9381058969389926e-08,
+                "elbow_to_nearest_u": 2.9626244559108283e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            }
+          ]
+        },
+        {
+          "retract_u": 0.06,
+          "radius_u": 0.11707871739998268,
+          "upper_u": 0.24490313069627895,
+          "lower_u": 0.24199998912396706,
+          "max_length_drift_u": 9.121405714074271e-08,
+          "max_direction_deg": 0.0435202561131026,
+          "max_wrist_gap_u": 6.602926870929643e-05,
+          "restored": true,
+          "summary": {
+            "count": 6,
+            "status": {
+              "circle": 6
+            },
+            "radius_below_tolerance": 0,
+            "possible": 4,
+            "passed": 4,
+            "agreement": 6,
+            "largest_pass_error_u": 4.4483844198652966e-05,
+            "smallest_failure_bound_u": 0.058539358699991315,
+            "actual_minus_min_range_u": [
+              1.0047519125033766e-07,
+              4.448384419859659e-05
+            ],
+            "max_prediction_distance_u": 8.88933021513214e-05,
+            "max_command_delta_u": 2.2922488657986594e-07,
+            "max_wrist_drift_u": 1.4239466279205738e-07,
+            "max_shoulder_drift_u": 0.0
+          },
+          "trials": [
+            {
+              "angle_deg": 0,
+              "scale": 1,
+              "input_frame": 85751,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -9.864439514412445e-18,
+                "radial_u": 5.551115123125783e-17,
+                "radius_u": 0.11707871739998268,
+                "min_u": 5.638080416199363e-17
+              },
+              "observed_90": {
+                "frame": 85841,
+                "error_u": 4.440911013305721e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.022000000010237e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.36531747413459e-07,
+                "actual_minus_min_u": 4.440911013300083e-05,
+                "elbow_to_nearest_u": 4.440970073461168e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 90,
+              "scale": 1,
+              "input_frame": 85751,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.4907779871675686e-17,
+                "radial_u": 0.0,
+                "radius_u": 0.11707871739998268,
+                "min_u": 1.4907779871675686e-17
+              },
+              "observed_90": {
+                "frame": 85931,
+                "error_u": 2.2180700191816326e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 9.387672766258036e-08
+              },
+              "comparison": {
+                "command_delta_u": 8.205469088677374e-08,
+                "actual_minus_min_u": 2.2180700191801418e-05,
+                "elbow_to_nearest_u": 2.2120601659753213e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 180,
+              "scale": 1,
+              "input_frame": 85751,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 9.856504551741983e-18,
+                "radial_u": 5.551115123125783e-17,
+                "radius_u": 0.11707871739998268,
+                "min_u": 5.637941639462125e-17
+              },
+              "observed_90": {
+                "frame": 86021,
+                "error_u": 4.4483844198652966e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 2.980000000235572e-08
+              },
+              "comparison": {
+                "command_delta_u": 3.074968697587923e-08,
+                "actual_minus_min_u": 4.448384419859659e-05,
+                "elbow_to_nearest_u": 4.447321602915797e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 270,
+              "scale": 1,
+              "input_frame": 85751,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.4921332398831755e-17,
+                "radial_u": 1.3877787807814457e-17,
+                "radius_u": 0.11707871739998268,
+                "min_u": 2.0377417770540745e-17
+              },
+              "observed_90": {
+                "frame": 86111,
+                "error_u": 2.2300525374896728e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.4239466279205738e-07
+              },
+              "comparison": {
+                "command_delta_u": 8.592736366319695e-08,
+                "actual_minus_min_u": 2.230052537487635e-05,
+                "elbow_to_nearest_u": 2.2240104995462696e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 0.5,
+              "input_frame": 85751,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 2.282335585842269e-17,
+                "radial_u": -0.058539358699991315,
+                "radius_u": 0.11707871739998268,
+                "min_u": 0.058539358699991315
+              },
+              "observed_90": {
+                "frame": 86201,
+                "error_u": 0.058539469121394884,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 7.220000000293658e-08
+              },
+              "comparison": {
+                "command_delta_u": 9.378541448923721e-08,
+                "actual_minus_min_u": 1.104214035693718e-07,
+                "elbow_to_nearest_u": 8.88933021513214e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 1.5,
+              "input_frame": 85751,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.3065352775354741e-17,
+                "radial_u": 0.05853935869999141,
+                "radius_u": 0.11707871739998268,
+                "min_u": 0.05853935869999141
+              },
+              "observed_90": {
+                "frame": 86291,
+                "error_u": 0.05853945917518266,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.304000000028338e-07
+              },
+              "comparison": {
+                "command_delta_u": 2.2922488657986594e-07,
+                "actual_minus_min_u": 1.0047519125033766e-07,
+                "elbow_to_nearest_u": 2.9668889632461988e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "height": 0.8,
+      "offset": 1,
+      "circles": [
+        {
+          "retract_u": 0.02,
+          "radius_u": 0.0698302340833207,
+          "upper_u": 0.24490321733686343,
+          "lower_u": 0.24200007651757954,
+          "max_length_drift_u": 9.346027732282103e-08,
+          "max_direction_deg": 0.05877109077678146,
+          "max_wrist_gap_u": 6.598896178908547e-05,
+          "restored": true,
+          "summary": {
+            "count": 6,
+            "status": {
+              "circle": 6
+            },
+            "radius_below_tolerance": 0,
+            "possible": 4,
+            "passed": 4,
+            "agreement": 6,
+            "largest_pass_error_u": 3.584020947329478e-05,
+            "smallest_failure_bound_u": 0.0349151170416604,
+            "actual_minus_min_range_u": [
+              -2.066541129469579e-07,
+              3.584020947317859e-05
+            ],
+            "max_prediction_distance_u": 7.159509458910309e-05,
+            "max_command_delta_u": 1.4613257271536685e-07,
+            "max_wrist_drift_u": 1.913138781744482e-07,
+            "max_shoulder_drift_u": 0.0
+          },
+          "trials": [
+            {
+              "angle_deg": 0,
+              "scale": 1,
+              "input_frame": 86466,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -3.6700243538634325e-17,
+                "radial_u": -9.71445146547012e-17,
+                "radius_u": 0.0698302340833207,
+                "min_u": 1.0384586945705893e-16
+              },
+              "observed_90": {
+                "frame": 86556,
+                "error_u": 3.583938743184587e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.913138781744482e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.4613257271536685e-07,
+                "actual_minus_min_u": 3.583938743174202e-05,
+                "elbow_to_nearest_u": 3.583798687314409e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 90,
+              "scale": 1,
+              "input_frame": 86466,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.5612511283791264e-17,
+                "radial_u": -1.3877787807814457e-17,
+                "radius_u": 0.0698302340833207,
+                "min_u": 2.0888836804026048e-17
+              },
+              "observed_90": {
+                "frame": 86646,
+                "error_u": 1.1311365993714763e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.2218428697784372e-07
+              },
+              "comparison": {
+                "command_delta_u": 4.344785394298013e-08,
+                "actual_minus_min_u": 1.1311365993693874e-05,
+                "elbow_to_nearest_u": 1.1342528054118468e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 180,
+              "scale": 1,
+              "input_frame": 86466,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 3.426078865054194e-17,
+                "radial_u": -1.1102230246251565e-16,
+                "radius_u": 0.0698302340833207,
+                "min_u": 1.1618843868059943e-16
+              },
+              "observed_90": {
+                "frame": 86736,
+                "error_u": 3.584020947329478e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.2026637096368036e-07
+              },
+              "comparison": {
+                "command_delta_u": 3.029336293515958e-08,
+                "actual_minus_min_u": 3.584020947317859e-05,
+                "elbow_to_nearest_u": 3.583920032515523e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 270,
+              "scale": 1,
+              "input_frame": 86466,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.734723475976807e-17,
+                "radial_u": 1.3877787807814457e-17,
+                "radius_u": 0.0698302340833207,
+                "min_u": 2.2215299868541707e-17
+              },
+              "observed_90": {
+                "frame": 86826,
+                "error_u": 1.1195218845508664e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.4534097833918138e-07
+              },
+              "comparison": {
+                "command_delta_u": 3.796612006455408e-08,
+                "actual_minus_min_u": 1.1195218845486448e-05,
+                "elbow_to_nearest_u": 1.1224836163822193e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 0.5,
+              "input_frame": 86466,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.9596954267675493e-17,
+                "radial_u": -0.0349151170416604,
+                "radius_u": 0.0698302340833207,
+                "min_u": 0.0349151170416604
+              },
+              "observed_90": {
+                "frame": 86916,
+                "error_u": 0.034915348461867654,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.34164078591782e-07
+              },
+              "comparison": {
+                "command_delta_u": 7.530436312370903e-09,
+                "actual_minus_min_u": 2.314202072542515e-07,
+                "elbow_to_nearest_u": 7.159509458910309e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 1.5,
+              "input_frame": 86466,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.0842021724855044e-17,
+                "radial_u": 0.03491511704166041,
+                "radius_u": 0.0698302340833207,
+                "min_u": 0.03491511704166041
+              },
+              "observed_90": {
+                "frame": 87006,
+                "error_u": 0.03491491038754746,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.594521871436455e-07
+              },
+              "comparison": {
+                "command_delta_u": 5.961542026789643e-08,
+                "actual_minus_min_u": -2.066541129469579e-07,
+                "elbow_to_nearest_u": 2.3841344209634734e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            }
+          ]
+        },
+        {
+          "retract_u": 0.06,
+          "radius_u": 0.1174934155630249,
+          "upper_u": 0.2449032544520971,
+          "lower_u": 0.24200011676716354,
+          "max_length_drift_u": 1.5930380281581336e-07,
+          "max_direction_deg": 0.03494213481868976,
+          "max_wrist_gap_u": 6.599019572667266e-05,
+          "restored": true,
+          "summary": {
+            "count": 6,
+            "status": {
+              "circle": 6
+            },
+            "radius_below_tolerance": 0,
+            "possible": 4,
+            "passed": 4,
+            "agreement": 6,
+            "largest_pass_error_u": 3.581380292625202e-05,
+            "smallest_failure_bound_u": 0.05874670778151242,
+            "actual_minus_min_range_u": [
+              -9.111941520756339e-08,
+              3.581380292618496e-05
+            ],
+            "max_prediction_distance_u": 7.164565625350994e-05,
+            "max_command_delta_u": 3.762588324986864e-08,
+            "max_wrist_drift_u": 1.2826570094235866e-07,
+            "max_shoulder_drift_u": 0.0
+          },
+          "trials": [
+            {
+              "angle_deg": 0,
+              "scale": 1,
+              "input_frame": 87096,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 3.7621815385247004e-17,
+                "radial_u": 5.551115123125783e-17,
+                "radius_u": 0.1174934155630249,
+                "min_u": 6.705884657449146e-17
+              },
+              "observed_90": {
+                "frame": 87186,
+                "error_u": 3.581380292625202e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.2826570094235866e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.39285166225966e-08,
+                "actual_minus_min_u": 3.581380292618496e-05,
+                "elbow_to_nearest_u": 3.581392316351298e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 90,
+              "scale": 1,
+              "input_frame": 87096,
+              "prediction": {
+                "status": "circle",
+                "axial_u": -1.3877787807814457e-17,
+                "radial_u": -1.3877787807814457e-17,
+                "radius_u": 0.1174934155630249,
+                "min_u": 1.962615573354719e-17
+              },
+              "observed_90": {
+                "frame": 87276,
+                "error_u": 1.1240131727415462e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 9.000000000813912e-08
+              },
+              "comparison": {
+                "command_delta_u": 3.762588324986864e-08,
+                "actual_minus_min_u": 1.1240131727395836e-05,
+                "elbow_to_nearest_u": 1.121124025499124e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 180,
+              "scale": 1,
+              "input_frame": 87096,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.1926223897340549e-17,
+                "radial_u": 8.326672684688674e-17,
+                "radius_u": 0.1174934155630249,
+                "min_u": 8.411648242909083e-17
+              },
+              "observed_90": {
+                "frame": 87366,
+                "error_u": 3.577410191130238e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 1.216552507632354e-07
+              },
+              "comparison": {
+                "command_delta_u": 1.3108127132706938e-08,
+                "actual_minus_min_u": 3.577410191121827e-05,
+                "elbow_to_nearest_u": 3.5767519358337435e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 270,
+              "scale": 1,
+              "input_frame": 87096,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.3877787807814457e-17,
+                "radial_u": -1.3877787807814457e-17,
+                "radius_u": 0.1174934155630249,
+                "min_u": 1.962615573354719e-17
+              },
+              "observed_90": {
+                "frame": 87456,
+                "error_u": 1.124081086930879e-05,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 7.509999999655292e-08
+              },
+              "comparison": {
+                "command_delta_u": 3.521152655871074e-08,
+                "actual_minus_min_u": 1.1240810869289165e-05,
+                "elbow_to_nearest_u": 1.1213614126275625e-05,
+                "geometrically_possible": true,
+                "passed": true
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 0.5,
+              "input_frame": 87096,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 1.8810907692623502e-17,
+                "radial_u": -0.05874670778151242,
+                "radius_u": 0.1174934155630249,
+                "min_u": 0.05874670778151242
+              },
+              "observed_90": {
+                "frame": 87546,
+                "error_u": 0.05874661666209721,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 2.999999999808711e-08
+              },
+              "comparison": {
+                "command_delta_u": 1.7724650564009646e-08,
+                "actual_minus_min_u": -9.111941520756339e-08,
+                "elbow_to_nearest_u": 7.164565625350994e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            },
+            {
+              "angle_deg": 0,
+              "scale": 1.5,
+              "input_frame": 87096,
+              "prediction": {
+                "status": "circle",
+                "axial_u": 2.6020852139652106e-18,
+                "radial_u": 0.05874670778151256,
+                "radius_u": 0.1174934155630249,
+                "min_u": 0.05874670778151256
+              },
+              "observed_90": {
+                "frame": 87636,
+                "error_u": 0.058746864527740104,
+                "guide_solver_error_u": 0.0,
+                "shoulder_drift_u": 0.0,
+                "wrist_drift_u": 7.509999999655292e-08
+              },
+              "comparison": {
+                "command_delta_u": 1.1569013257669773e-08,
+                "actual_minus_min_u": 1.567462275461895e-07,
+                "elbow_to_nearest_u": 2.3893789266855648e-05,
+                "geometrically_possible": false,
+                "passed": false
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "count": 48,
+    "status": {
+      "circle": 48
+    },
+    "radius_below_tolerance": 0,
+    "possible": 32,
+    "passed": 32,
+    "agreement": 48,
+    "largest_pass_error_u": 4.4483844198652966e-05,
+    "smallest_failure_bound_u": 0.03273698205935302,
+    "actual_minus_min_range_u": [
+      -2.066541129469579e-07,
+      4.448384419859659e-05
+    ],
+    "max_prediction_distance_u": 8.89695751252231e-05,
+    "max_command_delta_u": 2.2922488657986594e-07,
+    "max_wrist_drift_u": 1.913138781744482e-07,
+    "max_shoulder_drift_u": 0.0
+  },
+  "samples": 192,
+  "profile": "精简",
+  "plugins": [
+    "com.bepis.bepinex.extendedsave",
+    "com.bepis.bepinex.sideloader",
+    "com.deathweasel.bepinex.materialeditor",
+    "com.deathweasel.bepinex.materialeditor.studio",
+    "com.joan6694.illusionplugins.timeline",
+    "gravydevsupreme.xunity.resourceredirector",
+    "local.kkai.session",
+    "marco.authordata",
+    "marco.kkapi"
+  ]
+}

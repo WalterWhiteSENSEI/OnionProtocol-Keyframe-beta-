@@ -1,0 +1,762 @@
+{
+  "口径": [
+    "DLL 数含依赖。Loading 表示进入加载流程，Unity 程序集记录表示引擎读取 DLL，二者均无法确定某场景启用了哪些功能。",
+    "仅比较各目录现存的 CharaStudio 日志。磁盘配置和哈希取自本次扫描，历史会话的具体配置须另核。",
+    "只读 ME 专目录、Shader 或 Shaders 子目录及文件名含 shader 或 matcap 的 zipmod 清单。候选统计排除其他游戏和日志明确跳过项，未声明游戏的包保留。",
+    "预设仅查七种已知 ShaderSwapper 映射和指定资源。名称命中仅表示清单有声明，贴图使用与最终着色器须读取运行时材质。"
+  ],
+  "原版": {
+    "基础文件SHA256": {
+      "CharaStudio.exe": "8629e3a39831e3be934a621e6bbe6ec3cb23ab26c19fea34c973f2da43d26edb",
+      "CharaStudio_Data/Managed/Assembly-CSharp.dll": "902b9a237337b17a64514bdb0d857b460ece4fb6a57c658375dd32c5fa504c45",
+      "BepInEx/core/BepInEx.dll": "8255b28902886085c578b9e427d3073c97002db85176d2090cdeda90ef14ce70"
+    },
+    "插件目录DLL数": 271,
+    "zipmod数": 11273,
+    "工作室日志": {
+      "文件": "output_log.txt",
+      "SHA256": "1605c1e42b9b8c9a9d81be26fb045cc0cc027e645f141db81b9622ee831ef816",
+      "Unity": "5.6.2f1",
+      "BepInEx": "5.4.23.5",
+      "预告插件数": 233,
+      "Loading记录数": 189,
+      "Chainloader已完成": true,
+      "Sideloader成功数": 10932,
+      "Sideloader扫描包数": 11273,
+      "ME语义元数据冲突行数": 600,
+      "ME部分冲突": {
+        "Cutoff": {
+          "胜出": "Az.Shader.Standard",
+          "差异字段": "MinValue, MaxValue, Category"
+        },
+        "MainTex": {
+          "胜出": "Az.Shader.Standard",
+          "差异字段": "Category"
+        },
+        "Color": {
+          "胜出": "Az.Shader.Standard",
+          "差异字段": "Category"
+        }
+      },
+      "着色器加载失败行数": 31,
+      "失败着色器去重数": 2,
+      "已核失败项": {
+        "HarvexARC/XRay": 28,
+        "Custom/MatCapStockingsFresnel_DoubleNormal_Safe": 3
+      }
+    },
+    "重点插件": [
+      {
+        "DLL": "DisableHipDynamicBones.dll",
+        "SHA256": "f54753ba31f204322f8b3b2508019a4e7dc892cf1fc1afd9287764e10e80df1d",
+        "插件": "DisableHipDynamicBones",
+        "Loading版本": "1.0",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "GraphicsSettings.dll",
+        "SHA256": "479448ed353394a0150d9bcc4bc7855b8369faefa2f85e83fe1db9b3b1ea0732",
+        "插件": "Graphics Settings",
+        "Loading版本": "1.5",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_Fix_DynamicBones.dll",
+        "SHA256": "475d19baa612ce41601d114aac903de59c8f05b7edfa3b40e6d7c981224cd865",
+        "插件": "Dynamic Bones Fix",
+        "Loading版本": "22.2",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_Fix_UnlimitedMapLights.dll",
+        "SHA256": "3e3374f298bc5050dc7fb0d98554afe801c4aa55ce59ee48ca595392337bcf78",
+        "插件": "Unlimited Map Lights",
+        "Loading版本": "22.2",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "ItemLayerEdit.Koikatu.dll",
+        "SHA256": "bcf52291cc2a9b69ce26274ae72a2edc73671190ab66fd1c316514712750c5d8",
+        "插件": "Item Layer Edit",
+        "Loading版本": "1.1.3.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_StudioCharaLightLinkedToCamera.dll",
+        "SHA256": "26c4d1e6417ce9caa3e375fa499d7da40e6d57ee018e90aa0a64214d7daacb70",
+        "插件": "Studio Chara Light Linked To Camera",
+        "Loading版本": "20.8.5.0",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_StudioReflectFKFix.dll",
+        "SHA256": "1ed1e4e2a18c8b0df2649bee2c337d4ea65e6c0777a66ba5c95de91919e8fce7",
+        "插件": "Studio Reflect FK Fix",
+        "Loading版本": "20.8.5.0",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_AdvIKPlugin.dll",
+        "SHA256": "d925cac7258a5436065513424866ba1f24121f480ab691da03d7a57a2b7f90b8",
+        "插件": "AdvIKPlugin",
+        "Loading版本": "1.7.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_AmazingNewBoneLogic.dll",
+        "SHA256": "451a4ef2a5ab1d83139599f241e4fef3ee7fd7d6fe04b8bad8b502e0ba6704ca",
+        "插件": "AmazingNewBoneLogic",
+        "Loading版本": "1.0.7",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "ExtensibleSaveFormat.dll",
+        "SHA256": "6718265948578764c3c8a047d59c003227d2d788d1eca80a8489ef80422c4986",
+        "插件": "Extended Save",
+        "Loading版本": "21.1.4.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "Sideloader.dll",
+        "SHA256": "cbc2489aeca64ed663b615b8b036ceead0c075b43ea231d9653d2a06f687f464",
+        "插件": "Sideloader",
+        "Loading版本": "21.1.4.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_BetterShadowQualitySettings.dll",
+        "SHA256": "3557ee6cf07d23c109a7cda1868f76919f5fc8ad9235d5f46f46b8322ed865ac",
+        "插件": "BetterShadowQualitySettings",
+        "Loading版本": "1.0.0.0",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_ClothColliders.dll",
+        "SHA256": "a9324224f479ab7f9753d8b574842dc47eb1a850ec42a0fa9915420601203412",
+        "插件": "Cloth colliders support",
+        "Loading版本": "1.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_DynamicBoneDistributionEditor.dll",
+        "SHA256": "f809095210f4f98fbc365fa266c176a195b0232e6d1b02572d6564dbe0312f72",
+        "插件": "DynamicBoneDistributionEditor",
+        "Loading版本": "1.5.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_FKHeightAdjustUI.dll",
+        "SHA256": "55e1912b7ac4a43e0b46f90634fa992bef405021f4e030f05b32a2d576c923a5",
+        "插件": "FK Height Adjust UI",
+        "Loading版本": "1.0.3",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_Colliders.dll",
+        "SHA256": "6f807bb08b6c2a3357b2f02d9ceea23f282069bda4299afa5e317128e58875a3",
+        "插件": "Colliders",
+        "Loading版本": "1.3.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_DynamicBoneEditor.dll",
+        "SHA256": "e77f41f90065ef8f46956227a08e7711954f0b41176b300401316ad85640a7ab",
+        "插件": "Dynamic Bone Editor",
+        "Loading版本": "1.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_FKIK.dll",
+        "SHA256": "950bb6ecca82a8688a53bf5936fae6662b4eb8c6f4b70911ba3dbb377c949cff",
+        "插件": "FK and IK",
+        "Loading版本": "1.1.3",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_MaterialEditor.dll",
+        "SHA256": "03a848eb008133c911c3bf8093ca766ff000586cd832aa2994ea46370a2c93f3",
+        "插件": "Material Editor",
+        "Loading版本": "5.0",
+        "Unity程序集记录": true,
+        "Studio入口版本": "5.0"
+      },
+      {
+        "DLL": "KK_ShaderSwapper.dll",
+        "SHA256": "bd736615c2ac1e6f7101693856f542cd75639290e4bc185acecb768d05edb87e",
+        "插件": "Shader Swapper",
+        "Loading版本": "1.8.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_ShalltyUtils.dll",
+        "SHA256": "7cca95ace39e6317b4d63d78c2532d7a57589153e2aa6c5f8d1eb78dc40ebcbf",
+        "插件": "Shallty Utils",
+        "Loading版本": "1.3.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KKABMX.dll",
+        "SHA256": "f3e2d9877b08b2b25187cbc101478ea0d484bcfe4856244050ba3119578e9f68",
+        "插件": "KKABMX (BonemodX)",
+        "Loading版本": "5.4",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KKAPI.dll",
+        "SHA256": "9ec9184210bc244050ce0eeb02cf934f18dd8eeab690255d32ab48c53a1e54fd",
+        "插件": "Modding API",
+        "Loading版本": "1.48.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KKPE.dll",
+        "SHA256": "9592db533fd084ddf3ccf15aca8fabfd8cf79e46096d82a8ab5f9c4b1e4c35f4",
+        "插件": "KKPE",
+        "Loading版本": "2.21.5",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KKUTS_TessFix.dll",
+        "SHA256": "72be2b8c712e849b254df28625042637b8180567dafe005ee6b48349c777697a",
+        "插件": "KKUTS_TessFix",
+        "Loading版本": "1.0.0.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "LightManager.Koikatu.dll",
+        "SHA256": "20ff6c3cba34edcd05a3719b1995ad342c291bfc8b699baaf08a277c3c51e9b4",
+        "插件": "Light Manager",
+        "Loading版本": "1.0.2.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "LightSettings.Koikatu.dll",
+        "SHA256": "dc53863c663bb729a9d31692c89888681b214b7266d487274ae4a1e120e3e758",
+        "插件": "Light Settings",
+        "Loading版本": "1.3.0.11",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "LightToggler.Koikatu.dll",
+        "SHA256": "7e8e4ddf41311a22f8bf4272f947f951c3309196aab2fd354c1a0fed34e156cf",
+        "插件": "Light Toggler",
+        "Loading版本": "1.0.0.9",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "MassShaderEditor.Koikatu.dll",
+        "SHA256": "9d99abaab346c3d117033a576060f624b1b34c0415262ca5862c5046d57a0c69",
+        "插件": "Mass Shader Editor",
+        "Loading版本": "1.5.1.11",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "ModBoneImplantor.dll",
+        "SHA256": "1f809839b3c6e86a42189016729d85e854981fb5307ad5ae261684812099bd77",
+        "插件": "Mod Bone Implantor",
+        "Loading版本": "1.1.2",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "NodesConstraints.dll",
+        "SHA256": "f1cfcb60a30e34ff51e8dca2f8c7abad54c9e14b3be989c4cb9120d757945349",
+        "插件": "NodesConstraints",
+        "Loading版本": "1.6.3",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "PostProcessingEffect.dll",
+        "SHA256": "b0dba812004ab775bb3cb09a00bb43edd9a992f5215e031d8f67118474750d07",
+        "插件": "PostProcessingEffectsV3",
+        "Loading版本": "4.5",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "PostProcessingRuntime.dll",
+        "SHA256": "6411c358144a2e934e5c929bcee32153e0466fb68fd5c6bea2428cabc95a9a43",
+        "插件": "PostProcessingRuntime",
+        "Loading版本": "1.0.0.0",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "ShaderManagementTool.dll",
+        "SHA256": "689d9119c3941bdf1be8a2000ac16103427a909345d17a33a6d91857a0bed1b8",
+        "插件": "ShaderManagementTool",
+        "Loading版本": "3.2.0.0",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "Timeline.dll",
+        "SHA256": "9ffed4302261c96f287396244db6d59797076c66ce605a0da14aa3b0d6666c55",
+        "插件": "Timeline",
+        "Loading版本": "1.5.6",
+        "Unity程序集记录": true
+      }
+    ],
+    "着色器": {
+      "ME专目录包数": 31,
+      "候选检查包数": 45,
+      "其他游戏": 5,
+      "本作候选中日志明确跳过": 2,
+      "含Shader声明的候选包": 38,
+      "Shader声明": 162,
+      "声明的包内资源路径缺失": 0,
+      "候选Shader名称去重数": 160,
+      "重点包": [
+        {
+          "guid": "liquid.shader",
+          "版本": "1.1",
+          "包SHA256": "dd105519026fcde7321b45e5dff3ed21897c124d44395b571b21e3df1ced2da3",
+          "Shader数": 1,
+          "包内对应资源数": 1,
+          "资源示例": [
+            "abdata/chara/shaders/liquid.unity3d"
+          ],
+          "ME日志引用该标识符": true
+        },
+        {
+          "guid": "Az.Shader.Standard",
+          "版本": "5.6.0",
+          "包SHA256": "020113d85359e63ac01775191425316e34fb1a436a21d7467a80ae3160974787",
+          "Shader数": 12,
+          "包内对应资源数": 1,
+          "资源示例": [
+            "abdata/shader/az/standard.unity3d"
+          ],
+          "ME日志引用该标识符": true
+        },
+        {
+          "guid": "Az.Shader.Unlit",
+          "版本": "2.1.0",
+          "包SHA256": "2c4c06b4e7e24fa435257145b980ee26b3db7499ad5e3de071c1afd682481a46",
+          "Shader数": 7,
+          "包内对应资源数": 1,
+          "资源示例": [
+            "abdata/shader/az/unlit.unity3d"
+          ],
+          "ME日志引用该标识符": true
+        },
+        {
+          "guid": "HarvexARC.ShaderPack",
+          "版本": "1.0.0",
+          "包SHA256": "8fabddd15573912c3a7e7855afe1a213ee0b1ee7b9d914308fbbfa17a9cb407e",
+          "Shader数": 2,
+          "包内对应资源数": 2,
+          "资源示例": [
+            "abdata/chara/harvex_shader_gem.unity3d",
+            "abdata/chara/harvex_shader_xray.unity3d"
+          ],
+          "ME日志引用该标识符": true
+        },
+        {
+          "guid": "nashi.IBL",
+          "版本": "1.1",
+          "包SHA256": "2874b93329a27bbc8a3ee732c2cb5647a911fcf4ec2aee19fc808f9cabbcf6e1",
+          "Shader数": 4,
+          "包内对应资源数": 4,
+          "资源示例": [
+            "abdata/chara/iblshader.unity3d",
+            "abdata/chara/iblshader_alpha.unity3d"
+          ],
+          "ME日志引用该标识符": true
+        },
+        {
+          "guid": "KKUSS",
+          "版本": "1.10",
+          "包SHA256": "6a09621645b9b808c8e17b58acd144ae6dfe3421b66c35d8fed7f1ec19583c3d",
+          "Shader数": 4,
+          "包内对应资源数": 4,
+          "资源示例": [
+            "abdata/chara/kkuss.unity3d",
+            "abdata/chara/kkussalpha.unity3d"
+          ],
+          "ME日志引用该标识符": true
+        },
+        {
+          "guid": "KKUTS",
+          "版本": "2.5.1",
+          "包SHA256": "a9f8aa8502f89865e8f4f3ba2e204e52c024977502c58bc93c345b7643b03144",
+          "Shader数": 10,
+          "包内对应资源数": 10,
+          "资源示例": [
+            "abdata/chara/kkuts.unity3d",
+            "abdata/chara/kkutsalpha.unity3d"
+          ],
+          "ME日志引用该标识符": true
+        },
+        {
+          "guid": "xukmi.Shaders.VanillaPlus",
+          "版本": "1.7.2",
+          "包SHA256": "e3ca6f8244166c2dd8b5cfa193ce14ffedaff8fd1871c5844adbe951c7d3dd88",
+          "Shader数": 29,
+          "包内对应资源数": 1,
+          "资源示例": [
+            "abdata/chara/xukmi/shaders/vanillaplus.unity3d"
+          ],
+          "ME日志引用该标识符": true
+        }
+      ]
+    },
+    "相关配置": {
+      "orange.spork.advikplugin.cfg": {
+        "SHA256": "145a7009570fab99a844f8b88e6efe2d26c16f87171eb7f6855b7a3ce799c589",
+        "Studio - Auto Resize on Reload": true,
+        "Studio - Enable Resize on Folder Control": true
+      },
+      "com.deathweasel.bepinex.shaderswapper.cfg": {
+        "SHA256": "20764a78a239616e13bda6cdc8e7a2a180108208075d5b9a97710e6807370bb8",
+        "Auto swap to V+ shaders": false,
+        "Studio-shaders on characters": false,
+        "Normal Shader Mapping": "shader_swapper_plus_normal.xml",
+        "Tess Shader Mapping": "shader_swapper_plus_tess.xml"
+      },
+      "starstorm.lightsettings.cfg": {
+        "SHA256": "03c13af4f7e72fb71e82c49836db80ed89204246ea345096dd9cb6a1b5e177aa",
+        "Enable plugin": true,
+        "Control Map Lights": false
+      },
+      "com.deathweasel.bepinex.materialeditor.cfg": {
+        "SHA256": "caca3aea3bf1db2fc60c2a4cf6744a68f99fe245e7ecfcdb3d29cf0ab3bb7d20",
+        "Renderers Panel Open": true,
+        "Materials Panel Open": true
+      },
+      "org.bepinex.plugins.PostProcessingEffectsV3.cfg": {
+        "SHA256": "57ab498caca2a0976b304ef6ee59d8df8a5b10f60d130afccbce742c6385867e"
+      },
+      "KKABMX.Core.cfg": {
+        "SHA256": "d8ac2756e835e779624060ad1ba3abb0fc2e20acf14136a91a4898646deb1461"
+      },
+      "com.joan6694.illusionplugins.nodesconstraints.cfg": {
+        "SHA256": "fd2e547fd79942e40459def31223e2b9f71972d73ee267e1a752b9ef1026c77f"
+      }
+    },
+    "ShaderSwapper预设": {
+      "shader_swapper_az_standard_gt5_normal+tess.xml": {
+        "SHA256": "39bcb2813883114de394ab489818f6271a60a9cb68c48c6d2f27d3b2d6ab8ce3",
+        "映射数": 21,
+        "目标去重数": 8,
+        "命中候选声明数": 8,
+        "皮肤目标": "Az/StandardSkin",
+        "未命中目标": []
+      },
+      "shader_swapper_az_standard_lt5_normal+tess.xml": {
+        "SHA256": "b692f50717c9aa9f2224ae0a86be263ce9f878ddb1d9e4f249101e2404117b4a",
+        "映射数": 21,
+        "目标去重数": 6,
+        "命中候选声明数": 6,
+        "皮肤目标": "Az/StandardSkin",
+        "未命中目标": []
+      },
+      "shader_swapper_plus_normal.xml": {
+        "SHA256": "c5a29595a0a6b447eb0b89587d06f46c9f2a3b2073f39a73b7db974c7610642b",
+        "映射数": 21,
+        "目标去重数": 10,
+        "命中候选声明数": 10,
+        "皮肤目标": "xukmi/SkinPlus",
+        "未命中目标": []
+      },
+      "shader_swapper_plus_tess.xml": {
+        "SHA256": "52a0bbd6a27cfc4c53699d152de2a4b271f9c40f0b7134652c93b4e9960af474",
+        "映射数": 21,
+        "目标去重数": 10,
+        "命中候选声明数": 10,
+        "皮肤目标": "xukmi/SkinPlusTess",
+        "未命中目标": []
+      },
+      "shader_swapper_uss_normal.xml": {
+        "SHA256": "14d2b93b63e84ac88ca4c645e9cae322597b044da99a40857b48341b2646e8ac",
+        "映射数": 21,
+        "目标去重数": 4,
+        "命中候选声明数": 4,
+        "皮肤目标": "KKUSS",
+        "未命中目标": []
+      },
+      "shader_swapper_uts_normal.xml": {
+        "SHA256": "c1b1fd87342ba3976fb32cbf1659a7f83a2ea64cb3db662fe27eb796c8eb5b1b",
+        "映射数": 21,
+        "目标去重数": 7,
+        "命中候选声明数": 6,
+        "皮肤目标": "KKUTS",
+        "未命中目标": [
+          "KKUTSclothes"
+        ]
+      },
+      "shader_swapper_uts_tess.xml": {
+        "SHA256": "cbacb9706ae72187321878d94f8f281a427bb9508f77ab676b9602950ae7f3d7",
+        "映射数": 21,
+        "目标去重数": 7,
+        "命中候选声明数": 6,
+        "皮肤目标": "KKUTS_Tess",
+        "未命中目标": [
+          "KKUTSclothes_Tess"
+        ]
+      }
+    },
+    "其他预设与资源": {
+      "UserData/custom/ColorPresets.json": "c90dc8960348a8ce4b7d3d8f48655589e25b727528bc8cdccbc9635401e7750c",
+      "UserData/MakerCameraPresets/CameraPresets.json": "74ea656bf82ba4ea0d0a948e77b14c34e21b2356f256dc8781b35a6232f3c03f",
+      "BepInEx/plugins/PostProcessResources.asset": "c109b4d8fb1b1f2eca6bcf16306bb11c7b2705934a61d58e404ad7c1026ddf8b"
+    },
+    "ME目录PNG数": 3
+  },
+  "隔离版": {
+    "基础文件SHA256": {
+      "CharaStudio.exe": "8629e3a39831e3be934a621e6bbe6ec3cb23ab26c19fea34c973f2da43d26edb",
+      "CharaStudio_Data/Managed/Assembly-CSharp.dll": "902b9a237337b17a64514bdb0d857b460ece4fb6a57c658375dd32c5fa504c45",
+      "BepInEx/core/BepInEx.dll": "8255b28902886085c578b9e427d3073c97002db85176d2090cdeda90ef14ce70"
+    },
+    "插件目录DLL数": 10,
+    "zipmod数": 0,
+    "工作室日志": {
+      "文件": "output_log.txt",
+      "SHA256": "9b993d64c83559432d68be780aa42b018303ace0e6c335ae4bb6b71d56cf2f96",
+      "Unity": "5.6.2f1",
+      "BepInEx": "5.4.23.5",
+      "预告插件数": 10,
+      "Loading记录数": 9,
+      "Chainloader已完成": true,
+      "Sideloader成功数": 0,
+      "Sideloader扫描包数": 0,
+      "ME语义元数据冲突行数": 0,
+      "ME部分冲突": {},
+      "着色器加载失败行数": 0,
+      "失败着色器去重数": 0,
+      "已核失败项": {}
+    },
+    "重点插件": [
+      {
+        "DLL": "ExtensibleSaveFormat.dll",
+        "SHA256": "6718265948578764c3c8a047d59c003227d2d788d1eca80a8489ef80422c4986",
+        "插件": "Extended Save",
+        "Loading版本": "21.1.4.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "Sideloader.dll",
+        "SHA256": "cbc2489aeca64ed663b615b8b036ceead0c075b43ea231d9653d2a06f687f464",
+        "插件": "Sideloader",
+        "Loading版本": "21.1.4.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_MaterialEditor.dll",
+        "SHA256": "03a848eb008133c911c3bf8093ca766ff000586cd832aa2994ea46370a2c93f3",
+        "插件": "Material Editor",
+        "Loading版本": "5.0",
+        "Unity程序集记录": true,
+        "Studio入口版本": "5.0"
+      },
+      {
+        "DLL": "KkaiSession.dll",
+        "SHA256": "ab3efbf4abb54bed21e816f6ee893b9bd65cfcd3c66e03096683f33a48a84cdc",
+        "插件": "KKAI isolated Studio session",
+        "Loading版本": "0.1.0",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KKAPI.dll",
+        "SHA256": "9ec9184210bc244050ce0eeb02cf934f18dd8eeab690255d32ab48c53a1e54fd",
+        "插件": "Modding API",
+        "Loading版本": "1.48.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "Timeline.dll",
+        "SHA256": "9ffed4302261c96f287396244db6d59797076c66ce605a0da14aa3b0d6666c55",
+        "插件": "Timeline",
+        "Loading版本": "1.5.6",
+        "Unity程序集记录": true
+      }
+    ],
+    "着色器": {
+      "ME专目录包数": 0,
+      "候选检查包数": 0,
+      "其他游戏": 0,
+      "本作候选中日志明确跳过": 0,
+      "含Shader声明的候选包": 0,
+      "Shader声明": 0,
+      "声明的包内资源路径缺失": 0,
+      "候选Shader名称去重数": 0,
+      "重点包": []
+    },
+    "相关配置": {
+      "com.deathweasel.bepinex.materialeditor.cfg": {
+        "SHA256": "d3ad2c8e87eaed90cd6fe91a6256fe9a7042e3a2342579669167f0c64debe450",
+        "Renderers Panel Open": false,
+        "Materials Panel Open": false
+      }
+    },
+    "ShaderSwapper预设": {},
+    "其他预设与资源": {},
+    "ME目录PNG数": 0
+  },
+  "插件对照版": {
+    "基础文件SHA256": {
+      "CharaStudio.exe": "8629e3a39831e3be934a621e6bbe6ec3cb23ab26c19fea34c973f2da43d26edb",
+      "CharaStudio_Data/Managed/Assembly-CSharp.dll": "902b9a237337b17a64514bdb0d857b460ece4fb6a57c658375dd32c5fa504c45",
+      "BepInEx/core/BepInEx.dll": "8255b28902886085c578b9e427d3073c97002db85176d2090cdeda90ef14ce70"
+    },
+    "插件目录DLL数": 13,
+    "zipmod数": 1,
+    "工作室日志": {
+      "文件": "output_log.txt",
+      "SHA256": "c39ca79cecada58d1ecc0915826184307f94964f557baf2205986a4623fe9f94",
+      "Unity": "5.6.2f1",
+      "BepInEx": "5.4.23.5",
+      "预告插件数": 13,
+      "Loading记录数": 12,
+      "Chainloader已完成": true,
+      "Sideloader成功数": 1,
+      "Sideloader扫描包数": 1,
+      "ME语义元数据冲突行数": 45,
+      "ME部分冲突": {
+        "Cutoff": {
+          "胜出": "Az.Shader.Standard",
+          "差异字段": "MinValue, MaxValue, Category"
+        },
+        "MainTex": {
+          "胜出": "Az.Shader.Standard",
+          "差异字段": "Category"
+        },
+        "Color": {
+          "胜出": "Az.Shader.Standard",
+          "差异字段": "Category"
+        }
+      },
+      "着色器加载失败行数": 0,
+      "失败着色器去重数": 0,
+      "已核失败项": {}
+    },
+    "重点插件": [
+      {
+        "DLL": "KK_AdvIKPlugin.dll",
+        "SHA256": "d925cac7258a5436065513424866ba1f24121f480ab691da03d7a57a2b7f90b8",
+        "插件": "AdvIKPlugin",
+        "Loading版本": "1.7.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "ExtensibleSaveFormat.dll",
+        "SHA256": "6718265948578764c3c8a047d59c003227d2d788d1eca80a8489ef80422c4986",
+        "插件": "Extended Save",
+        "Loading版本": "21.1.4.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "Sideloader.dll",
+        "SHA256": "cbc2489aeca64ed663b615b8b036ceead0c075b43ea231d9653d2a06f687f464",
+        "插件": "Sideloader",
+        "Loading版本": "21.1.4.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_FKIK.dll",
+        "SHA256": "950bb6ecca82a8688a53bf5936fae6662b4eb8c6f4b70911ba3dbb377c949cff",
+        "插件": "FK and IK",
+        "Loading版本": "1.1.3",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KK_MaterialEditor.dll",
+        "SHA256": "03a848eb008133c911c3bf8093ca766ff000586cd832aa2994ea46370a2c93f3",
+        "插件": "Material Editor",
+        "Loading版本": "5.0",
+        "Unity程序集记录": true,
+        "Studio入口版本": "5.0"
+      },
+      {
+        "DLL": "KKABMX.dll",
+        "SHA256": "f3e2d9877b08b2b25187cbc101478ea0d484bcfe4856244050ba3119578e9f68",
+        "插件": "KKABMX (BonemodX)",
+        "Loading版本": "5.4",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KkaiSession.dll",
+        "SHA256": "ab3efbf4abb54bed21e816f6ee893b9bd65cfcd3c66e03096683f33a48a84cdc",
+        "插件": "KKAI isolated Studio session",
+        "Loading版本": "0.1.0",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "KKAPI.dll",
+        "SHA256": "9ec9184210bc244050ce0eeb02cf934f18dd8eeab690255d32ab48c53a1e54fd",
+        "插件": "Modding API",
+        "Loading版本": "1.48.1",
+        "Unity程序集记录": true
+      },
+      {
+        "DLL": "Timeline.dll",
+        "SHA256": "9ffed4302261c96f287396244db6d59797076c66ce605a0da14aa3b0d6666c55",
+        "插件": "Timeline",
+        "Loading版本": "1.5.6",
+        "Unity程序集记录": true
+      }
+    ],
+    "着色器": {
+      "ME专目录包数": 1,
+      "候选检查包数": 1,
+      "其他游戏": 0,
+      "本作候选中日志明确跳过": 0,
+      "含Shader声明的候选包": 1,
+      "Shader声明": 12,
+      "声明的包内资源路径缺失": 0,
+      "候选Shader名称去重数": 12,
+      "重点包": [
+        {
+          "guid": "Az.Shader.Standard",
+          "版本": "5.6.0",
+          "包SHA256": "020113d85359e63ac01775191425316e34fb1a436a21d7467a80ae3160974787",
+          "Shader数": 12,
+          "包内对应资源数": 1,
+          "资源示例": [
+            "abdata/shader/az/standard.unity3d"
+          ],
+          "ME日志引用该标识符": true
+        }
+      ]
+    },
+    "相关配置": {
+      "orange.spork.advikplugin.cfg": {
+        "SHA256": "145a7009570fab99a844f8b88e6efe2d26c16f87171eb7f6855b7a3ce799c589",
+        "Studio - Auto Resize on Reload": true,
+        "Studio - Enable Resize on Folder Control": true
+      },
+      "com.deathweasel.bepinex.materialeditor.cfg": {
+        "SHA256": "d3ad2c8e87eaed90cd6fe91a6256fe9a7042e3a2342579669167f0c64debe450",
+        "Renderers Panel Open": false,
+        "Materials Panel Open": false
+      },
+      "KKABMX.Core.cfg": {
+        "SHA256": "d8ac2756e835e779624060ad1ba3abb0fc2e20acf14136a91a4898646deb1461"
+      }
+    },
+    "ShaderSwapper预设": {},
+    "其他预设与资源": {},
+    "ME目录PNG数": 0
+  },
+  "插件对照版差异": {
+    "相对隔离版新增重点插件": {
+      "KK_AdvIKPlugin.dll": {
+        "与原版文件一致": true,
+        "与原版Loading版本一致": true
+      },
+      "KK_FKIK.dll": {
+        "与原版文件一致": true,
+        "与原版Loading版本一致": true
+      },
+      "KKABMX.dll": {
+        "与原版文件一致": true,
+        "与原版Loading版本一致": true
+      }
+    },
+    "重点包与原版文件一致": {
+      "Az.Shader.Standard": true
+    },
+    "相关配置与原版文件一致": {
+      "orange.spork.advikplugin.cfg": true,
+      "com.deathweasel.bepinex.materialeditor.cfg": false,
+      "KKABMX.Core.cfg": true
+    }
+  }
+}

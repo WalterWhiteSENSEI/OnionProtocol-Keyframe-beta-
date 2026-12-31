@@ -1,0 +1,42 @@
+{
+  "session": "1e9607b9c19d458bb69af55f7545fd82",
+  "sha256": "ad4590c16eadd90d2dd3cda07e9cf4f27c85142d5d9ef2a469bc368e60744f87",
+  "cleanup": true,
+  "profile": "ABMX与FKIK",
+  "preset": "ill_Default_Female",
+  "runs": {
+    "original": {
+      "frames": 61,
+      "max_error_deg": {
+        "target": 0.0006253801187606276,
+        "bone": 0.0006255581111743722,
+        "right": 9.484108353651871e-08,
+        "input": 0.000625450649033287
+      },
+      "rejected": 2,
+      "peer_removed": true,
+      "rolled_back": 2
+    },
+    "reloaded": {
+      "frames": 61,
+      "max_error_deg": {
+        "target": 0.0006253801187606276,
+        "bone": 0.0006255581111743722,
+        "right": 9.484108353651871e-08,
+        "input": 0.000625450649033287
+      },
+      "rejected": 2,
+      "peer_removed": true,
+      "rolled_back": 2
+    }
+  },
+  "preserved": true,
+  "card": {
+    "sha256": "000d58b2c3dbc9f16e3c9dd34e4a3a757e2b7764a16ea5d03e984dd0547aca3e",
+    "bytes": 177611,
+    "frames": [
+      118079,
+      118179
+    ]
+  }
+}

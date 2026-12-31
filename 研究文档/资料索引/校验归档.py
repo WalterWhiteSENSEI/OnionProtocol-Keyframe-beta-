@@ -47,7 +47,8 @@ def verify(all_files, checkout=False):
             raise ValueError("Run --checkout in the KKAI repository")
         errors.extend("Missing tracked file " + p for p in sorted(tracked) if not (root / p).is_file())
         candidates = {p for p in paths if paths[p]["scope"] == "indexed"} - tracked
-        candidates.add("研究文档/资料索引/合并前导航备份.zip")
+        candidates.update(row["path"] for row in changes
+                          if row["path"] not in tracked and row["path"].startswith("临时（已归档）/"))
         ignored = subprocess.check_output(["git", "check-ignore", "--no-index", "--stdin", "-z"],
                                           input=("\0".join(sorted(candidates)) + "\0").encode(), cwd=root)
         omitted = set(ignored.decode().rstrip("\0").split("\0"))

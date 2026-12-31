@@ -1,0 +1,254 @@
+{
+  "session": "3763232d13ef44c68f4daac4641c8975",
+  "sha256": "266b275f281819d02fe4edae38a97d49c567b5d56e85c106dbe197f8e65d857e",
+  "cleanup": true,
+  "main": {
+    "id": 26338,
+    "roi": [
+      553,
+      227,
+      106,
+      96
+    ],
+    "baseline_px": 8372,
+    "stages": {
+      "open": {
+        "frame": 108979,
+        "target": {
+          "depth_u": 6.73000374084543,
+          "min_depth_u": 6.457894037221842,
+          "max_depth_u": 7.00211345215851,
+          "outside_xy": false,
+          "projection_error_px": 4.22715238660014e-05
+        },
+        "block": {
+          "depth_u": 3.7015020209221894,
+          "min_depth_u": 3.4293924306499366,
+          "max_depth_u": 3.973611711258809,
+          "outside_xy": false,
+          "projection_error_px": 0.00011031816969210575
+        },
+        "blue": 8372,
+        "red": 0,
+        "other": 1804,
+        "visible_px": 8372,
+        "covered_px": 0,
+        "unclassified_px": 0,
+        "visible_fraction": 1.0,
+        "covered_fraction": 0.0,
+        "predicted_visible_px": 8255,
+        "predicted_visible_fraction": 1.0,
+        "silhouette_difference_px": 127
+      },
+      "partial": {
+        "frame": 108985,
+        "target": {
+          "depth_u": 6.73000374084543,
+          "min_depth_u": 6.457894037221842,
+          "max_depth_u": 7.00211345215851,
+          "outside_xy": false,
+          "projection_error_px": 4.22715238660014e-05
+        },
+        "block": {
+          "depth_u": 3.701502094770314,
+          "min_depth_u": 3.4293924528488327,
+          "max_depth_u": 3.9736117302245177,
+          "outside_xy": false,
+          "projection_error_px": 8.664011868560697e-05
+        },
+        "blue": 4299,
+        "red": 4992,
+        "other": 885,
+        "visible_px": 4299,
+        "covered_px": 4069,
+        "unclassified_px": 4,
+        "visible_fraction": 0.5134973721930244,
+        "covered_fraction": 0.4860248447204969,
+        "predicted_visible_px": 4240,
+        "predicted_visible_fraction": 0.5136281041792853,
+        "silhouette_difference_px": 67
+      },
+      "blocked": {
+        "frame": 108991,
+        "target": {
+          "depth_u": 6.73000374084543,
+          "min_depth_u": 6.457894037221842,
+          "max_depth_u": 7.00211345215851,
+          "outside_xy": false,
+          "projection_error_px": 4.22715238660014e-05
+        },
+        "block": {
+          "depth_u": 3.7015020192879247,
+          "min_depth_u": 3.4293923735026106,
+          "max_depth_u": 3.9736116508782953,
+          "outside_xy": false,
+          "projection_error_px": 6.000838374455425e-05
+        },
+        "blue": 0,
+        "red": 9852,
+        "other": 324,
+        "visible_px": 0,
+        "covered_px": 8053,
+        "unclassified_px": 319,
+        "visible_fraction": 0.0,
+        "covered_fraction": 0.9618967988533206,
+        "predicted_visible_px": 0,
+        "predicted_visible_fraction": 0.0,
+        "silhouette_difference_px": 0
+      },
+      "reopen": {
+        "frame": 108997,
+        "target": {
+          "depth_u": 6.73000374084543,
+          "min_depth_u": 6.457894037221842,
+          "max_depth_u": 7.00211345215851,
+          "outside_xy": false,
+          "projection_error_px": 4.22715238660014e-05
+        },
+        "block": {
+          "depth_u": 3.7015020209221894,
+          "min_depth_u": 3.4293924306499366,
+          "max_depth_u": 3.973611711258809,
+          "outside_xy": false,
+          "projection_error_px": 0.00011031816969210575
+        },
+        "blue": 8372,
+        "red": 0,
+        "other": 1804,
+        "visible_px": 8372,
+        "covered_px": 0,
+        "unclassified_px": 0,
+        "visible_fraction": 1.0,
+        "covered_fraction": 0.0,
+        "predicted_visible_px": 8255,
+        "predicted_visible_fraction": 1.0,
+        "silhouette_difference_px": 127
+      }
+    }
+  },
+  "control": {
+    "id": -5591354,
+    "roi": [
+      227,
+      117,
+      58,
+      53
+    ],
+    "baseline_px": 2245,
+    "stages": {
+      "open": {
+        "frame": 108979,
+        "target": {
+          "depth_u": 6.751750245873344,
+          "min_depth_u": 6.488696621390924,
+          "max_depth_u": 7.0148038778071395,
+          "outside_xy": false,
+          "projection_error_px": 1.2068861467434125e-05
+        },
+        "block": {
+          "depth_u": 3.7723728032190413,
+          "min_depth_u": 3.509319288578646,
+          "max_depth_u": 4.035426410608734,
+          "outside_xy": false,
+          "projection_error_px": 1.3506171861238081e-05
+        },
+        "blue": 2245,
+        "red": 0,
+        "other": 829,
+        "visible_px": 2245,
+        "covered_px": 0,
+        "unclassified_px": 0,
+        "visible_fraction": 1.0,
+        "covered_fraction": 0.0,
+        "predicted_visible_px": 2228,
+        "predicted_visible_fraction": 1.0,
+        "silhouette_difference_px": 101
+      },
+      "partial": {
+        "frame": 108985,
+        "target": {
+          "depth_u": 6.751750245873344,
+          "min_depth_u": 6.488696621390924,
+          "max_depth_u": 7.0148038778071395,
+          "outside_xy": false,
+          "projection_error_px": 1.2068861467434125e-05
+        },
+        "block": {
+          "depth_u": 3.7330994590735855,
+          "min_depth_u": 3.470045900764632,
+          "max_depth_u": 3.9961530098852704,
+          "outside_xy": false,
+          "projection_error_px": 3.954776253286835e-05
+        },
+        "blue": 1146,
+        "red": 1521,
+        "other": 407,
+        "visible_px": 1146,
+        "covered_px": 1086,
+        "unclassified_px": 13,
+        "visible_fraction": 0.510467706013363,
+        "covered_fraction": 0.48374164810690423,
+        "predicted_visible_px": 1145,
+        "predicted_visible_fraction": 0.5139138240574507,
+        "silhouette_difference_px": 57
+      },
+      "blocked": {
+        "frame": 108991,
+        "target": {
+          "depth_u": 6.751750245873344,
+          "min_depth_u": 6.488696621390924,
+          "max_depth_u": 7.0148038778071395,
+          "outside_xy": false,
+          "projection_error_px": 1.2068861467434125e-05
+        },
+        "block": {
+          "depth_u": 3.713462670686321,
+          "min_depth_u": 3.450409109264741,
+          "max_depth_u": 3.9765162183853793,
+          "outside_xy": false,
+          "projection_error_px": 1.5934478968125012e-05
+        },
+        "blue": 0,
+        "red": 3074,
+        "other": 0,
+        "visible_px": 0,
+        "covered_px": 2245,
+        "unclassified_px": 0,
+        "visible_fraction": 0.0,
+        "covered_fraction": 1.0,
+        "predicted_visible_px": 0,
+        "predicted_visible_fraction": 0.0,
+        "silhouette_difference_px": 0
+      },
+      "reopen": {
+        "frame": 108997,
+        "target": {
+          "depth_u": 6.751750245873344,
+          "min_depth_u": 6.488696621390924,
+          "max_depth_u": 7.0148038778071395,
+          "outside_xy": false,
+          "projection_error_px": 1.2068861467434125e-05
+        },
+        "block": {
+          "depth_u": 3.7723728032190413,
+          "min_depth_u": 3.509319288578646,
+          "max_depth_u": 4.035426410608734,
+          "outside_xy": false,
+          "projection_error_px": 1.3506171861238081e-05
+        },
+        "blue": 2245,
+        "red": 0,
+        "other": 829,
+        "visible_px": 2245,
+        "covered_px": 0,
+        "unclassified_px": 0,
+        "visible_fraction": 1.0,
+        "covered_fraction": 0.0,
+        "predicted_visible_px": 2228,
+        "predicted_visible_fraction": 1.0,
+        "silhouette_difference_px": 101
+      }
+    }
+  },
+  "max_camera_difference": 0.0030296661796613833
+}

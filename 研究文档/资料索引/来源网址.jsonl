@@ -1,9 +1,3 @@
-{"cited_by":"研究文档/参考文献/README.md","line":12,"url":"https://modernrobotics.northwestern.edu/","check":"recorded_locally"}
-{"cited_by":"研究文档/参考文献/README.md","line":12,"url":"https://modernrobotics.northwestern.edu/chapters/chapter3/","check":"recorded_locally"}
-{"cited_by":"研究文档/参考文献/README.md","line":12,"url":"https://hades.mech.northwestern.edu/images/2/25/MR-v2.pdf","check":"recorded_locally"}
-{"cited_by":"研究文档/参考文献/README.md","line":13,"url":"https://math.ucsd.edu/~sbuss/ResearchWeb/ikmethods/iksurvey.pdf","check":"recorded_locally"}
-{"cited_by":"研究文档/参考文献/README.md","line":14,"url":"https://arxiv.org/abs/2210.11795v3","check":"recorded_locally"}
-{"cited_by":"研究文档/参考文献/README.md","line":15,"url":"https://arxiv.org/abs/2309.08480v2","check":"recorded_locally"}
 {"cited_by":"研究文档/数学推导/01 参考系与坐标变换.md","line":59,"url":"https://modernrobotics.northwestern.edu/chapters/chapter3/","check":"recorded_locally"}
 {"cited_by":"研究文档/数学推导/02 旋转表示.md","line":20,"url":"https://modernrobotics.northwestern.edu/chapters/chapter3/","check":"recorded_locally"}
 {"cited_by":"研究文档/数学推导/03 正向运动学.md","line":27,"url":"https://modernrobotics.northwestern.edu/chapters/chapter4/","check":"recorded_locally"}
@@ -22,3 +16,25 @@
 {"cited_by":"研究文档/资料索引/研究总体规划原文.md","line":310,"url":"https://openusd.org/","check":"recorded_locally"}
 {"cited_by":"研究文档/资料索引/研究总体规划原文.md","line":311,"url":"https://www.khronos.org/gltf/","check":"recorded_locally"}
 {"cited_by":"研究文档/资料索引/研究总体规划原文.md","line":312,"url":"https://acescentral.com/","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":15,"url":"https://modernrobotics.northwestern.edu/","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":15,"url":"https://modernrobotics.northwestern.edu/chapters/chapter3/","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":15,"url":"https://hades.mech.northwestern.edu/images/2/25/MR-v2.pdf","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":16,"url":"https://math.ucsd.edu/~sbuss/ResearchWeb/ikmethods/iksurvey.pdf","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":17,"url":"https://arxiv.org/abs/2210.11795v3","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":18,"url":"https://arxiv.org/abs/2309.08480v2","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":19,"url":"https://doi.org/10.3390/app14031022","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":19,"url":"https://mdpi-res.com/d_attachment/applsci/applsci-14-01022/article_deploy/applsci-14-01022.pdf","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":19,"url":"https://creativecommons.org/licenses/by/4.0/","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":20,"url":"https://doi.org/10.3390/buildings15244503","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":20,"url":"https://mdpi-res.com/d_attachment/buildings/buildings-15-04503/article_deploy/buildings-15-04503.pdf","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":20,"url":"https://creativecommons.org/licenses/by/4.0/","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":21,"url":"https://jcgt.org/published/0014/01/02/","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":21,"url":"https://jcgt.org/published/0014/01/02/paper.pdf","check":"recorded_locally"}
+{"cited_by":"研究文档/参考文献/README.md","line":21,"url":"https://creativecommons.org/licenses/by-nd/3.0/","check":"recorded_locally"}
+{"cited_by":"研究文档/实验/灯光与材质/交接.md","line":7,"url":"https://docs.unity3d.com/560/Documentation/ScriptReference/Light-cullingMask.html","check":"recorded_locally"}
+{"cited_by":"研究文档/实验/灯光与材质/交接.md","line":23,"url":"https://github.com/IllusionMods/KK_Plugins/releases/tag/v271","check":"recorded_locally"}
+{"cited_by":"研究文档/实验/灯光与材质/交接.md","line":23,"url":"https://github.com/IllusionMods/KK_Plugins/releases/download/v271/KK_Plugins_2026-09-10.zip","check":"recorded_locally"}
+{"cited_by":"研究文档/实验/灯光与材质/交接.md","line":25,"url":"https://github.com/IllusionMods/KK_Plugins/blob/b82cf9e672e237dda57c95cd56238ef27954b6bf/src/MaterialEditor.Core.Studio/Core.MaterialEditor.SceneController.Edits.Properties.cs#L87-L98","check":"recorded_locally"}
+{"cited_by":"研究文档/实验/灯光与材质/交接.md","line":26,"url":"https://github.com/IllusionMods/KK_Plugins/blob/b82cf9e672e237dda57c95cd56238ef27954b6bf/src/MaterialEditor.Core.Studio/Core.MaterialEditor.SceneController.Edits.TextureShader.cs#L243-L265","check":"recorded_locally"}
+{"cited_by":"研究文档/实验/灯光与材质/交接.md","line":26,"url":"https://github.com/IllusionMods/KK_Plugins/blob/b82cf9e672e237dda57c95cd56238ef27954b6bf/src/MaterialEditor.Core.Studio/Core.MaterialEditor.SceneController.Models.cs#L388","check":"recorded_locally"}
+{"cited_by":"研究文档/实验/灯光与材质/交接.md","line":29,"url":"https://docs.unity3d.com/560/Documentation/ScriptReference/Material.SetTexture.html","check":"recorded_locally"}

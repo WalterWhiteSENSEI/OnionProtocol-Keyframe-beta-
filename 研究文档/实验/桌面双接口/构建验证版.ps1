@@ -13,16 +13,18 @@ if (-not (Test-Path -LiteralPath $go -PathType Leaf)) {
 $env:GOPATH = Join-Path $stage 'gopath'
 $env:GOCACHE = Join-Path $stage 'gocache'
 $env:GOMODCACHE = Join-Path $env:GOPATH 'pkg\mod'
-$env:GOTMPDIR = $stage
-$env:TEMP = $stage
-$env:TMP = $stage
+$scratch = Join-Path $root '临时（已归档）\构建'
+New-Item -ItemType Directory -Force -Path $scratch | Out-Null
+$env:GOTMPDIR = $scratch
+$env:TEMP = $scratch
+$env:TMP = $scratch
 $env:CGO_ENABLED = '0'
 $env:GOWORK = 'off'
 $env:GOTOOLCHAIN = 'local'
 $env:GOENV = 'off'
 $env:GOTELEMETRY = 'off'
 $study = Join-Path (Split-Path $PSScriptRoot) '关键帧调查'
-$overlay = Join-Path $PSScriptRoot 'overlay.json'
+$overlay = Join-Path $scratch 'overlay.json'
 $mod = Join-Path $PSScriptRoot 'kkai.mod'
 # Go 从上游模块根目录解析映射两侧的相对路径。
 $map = [ordered]@{}

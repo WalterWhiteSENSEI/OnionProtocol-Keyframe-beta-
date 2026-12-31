@@ -1,0 +1,42 @@
+{
+  "session": "b7cb83b69c9f4fc9948e8562b8daeef8",
+  "sha256": "49248810a327fbf6399160c4bdaa1d3a6276eca97306e2d85de48a2263018435",
+  "cleanup": true,
+  "profile": "ABMX",
+  "preset": "ill_Default_Female",
+  "runs": {
+    "original": {
+      "frames": 61,
+      "max_error_deg": {
+        "target": 0.0006255255237836196,
+        "bone": 0.0006256568922619307,
+        "right": 9.484108353651871e-08,
+        "input": 0.0006255080208896509
+      },
+      "rejected": 2,
+      "peer_removed": true,
+      "rolled_back": 2
+    },
+    "reloaded": {
+      "frames": 61,
+      "max_error_deg": {
+        "target": 0.0006252146278579601,
+        "bone": 0.0006255761486803003,
+        "right": 9.484108353651871e-08,
+        "input": 0.0006252151717375817
+      },
+      "rejected": 2,
+      "peer_removed": true,
+      "rolled_back": 2
+    }
+  },
+  "preserved": true,
+  "card": {
+    "sha256": "dc6e40024043e41652d50166ed430486e15365e028fe49b5293d78f36b2f0bf6",
+    "bytes": 178811,
+    "frames": [
+      121337,
+      121437
+    ]
+  }
+}

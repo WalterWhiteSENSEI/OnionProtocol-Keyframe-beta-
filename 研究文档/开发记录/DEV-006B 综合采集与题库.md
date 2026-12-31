@@ -14,7 +14,7 @@
 - `研究文档/实验数据/实机采集/历史任务书/04 综合采集补充.md`: 后续实机执行验证集中任务（非启动 EXP-009 的前置条件）。
 - `研究文档/研究脚本/历史登记/登记综合采集.ps1`: 幂等 README 登记。
 
-运行：`$env:PYTHONPATH = (Resolve-Path '研究文档/研究脚本/算法库').Path`，`python 研究文档/研究脚本/核验综合采集.py`。输出 `研究文档/实验数据/复算输出/综合采集/` 与 `研究文档/实验数据/复算输出/实机题库/`。依赖现有 NumPy、SciPy、Matplotlib、Plotly。无需新依赖。
+运行：`$env:PYTHONPATH = (Resolve-Path '研究文档/研究脚本/算法库').Path`，`python 研究文档/研究脚本/核验综合采集.py`。输出 `临时（已归档）/复算输出/综合采集/` 与 `临时（已归档）/复算输出/实机题库/`。依赖现有 NumPy、SciPy、Matplotlib、Plotly。无需新依赖。
 
 ## 实验设计
 
@@ -25,7 +25,7 @@
 在用户明确授权外部模型数据传输后，按 A/B/C 分别运行。`--endpoint` 是完整 POST 请求 URL（由用户选择的服务提供），`--model` 是实际模型标识，`--temperature` 可选，省略时使用服务默认设置。若需要鉴权，在本机环境变量 `KKAI_LLM_API_KEY` 设置密钥，勿写入文件或聊天。可用 `--limit 5` 做接口烟测；正式结果必须全量完成且同设置。示例仅占位，不含可用 URL：
 
 ```powershell
-python 研究文档/研究脚本/运行实机题库.py --arm A --split test --answers 研究文档/实验数据/复算输出/实机题库/回答A.jsonl --endpoint $env:KKAI_LLM_ENDPOINT --model $env:KKAI_LLM_MODEL
+python 研究文档/研究脚本/运行实机题库.py --arm A --split test --answers 临时（已归档）/复算输出/实机题库/回答A.jsonl --endpoint $env:KKAI_LLM_ENDPOINT --model $env:KKAI_LLM_MODEL
 ```
 
 将 `A` 改为 `B`/`C` 及相应文件名。评分也支持 `--score-only` 与外部 `{"id":"...","answer":"..."}` JSONL。自动记录返回模型名、usage（若服务返回）、耗时、缺失及每题类准确率；不自动重试失败请求，续跑需相同配置。外部模型实际能力和费用尚未测试。没有模型准确率结果。

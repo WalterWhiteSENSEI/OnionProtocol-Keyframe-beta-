@@ -1,0 +1,61 @@
+{
+  "session": "fa719126fcb24f8e9d9dc621e7f68aaa",
+  "sha256": "b000197d1bfc2fab5ac6536b7bbef1989927e38a5e56d5334302bb9501cbe9d0",
+  "cleanup": true,
+  "profile": "精简",
+  "asset": "p_koi_stu_con08_00",
+  "resource": [
+    5,
+    24,
+    258
+  ],
+  "submesh_indices": [
+    582,
+    21,
+    6
+  ],
+  "native_materials": [
+    "m_koi_stu_con00_00",
+    "m_koi_stu_con01_00",
+    "m_koi_stu_con00_00"
+  ],
+  "passes": {
+    "native": {
+      "target": 0,
+      "changed": [
+        0,
+        2
+      ],
+      "renamed": false,
+      "copied": false
+    },
+    "slot0": {
+      "target": 0,
+      "changed": [
+        0
+      ],
+      "renamed": true,
+      "copied": false
+    },
+    "slot1": {
+      "target": 1,
+      "changed": [
+        1
+      ],
+      "renamed": false,
+      "copied": false
+    },
+    "slot2": {
+      "target": 2,
+      "changed": [
+        2
+      ],
+      "renamed": true,
+      "copied": false
+    }
+  },
+  "removed_still_bound": true,
+  "original_bindings_restored": true,
+  "control_unchanged": true,
+  "remaining_records": 0
+}

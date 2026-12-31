@@ -1,0 +1,27 @@
+{
+  "session": "994933ebae1344b1bea6dee81eb796c2",
+  "sha256": "2deaf18393c34d16ebac0c906e84e4aff24fa7df4f8ca704958218c7bb40bc30",
+  "cleanup": true,
+  "cards": {
+    "贴图改动.png": {
+      "sha256": "de7c917b7ae257f5db0e797ad313e698253fd8fa22bbc962cb2585dd2cd02514",
+      "bytes": 5206,
+      "frames": [
+        75149,
+        75202
+      ]
+    },
+    "贴图还原.png": {
+      "sha256": "ccaa6f93a8d6a34249e135762194cdb35942c232e0bb2be6f7c01ad4b7be3cd9",
+      "bytes": 4986,
+      "frames": [
+        75218,
+        75271
+      ]
+    }
+  },
+  "removed_still_visible": true,
+  "control_unchanged": true,
+  "restored_after_reload": true,
+  "remaining_records": 0
+}

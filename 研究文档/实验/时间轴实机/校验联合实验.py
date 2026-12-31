@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 import numpy as np
 from scipy.spatial.transform import Rotation
 
-from 校验实播 import angle, check_ik, distance, interpolator, one, project, require
+from 校验实播 import angle, check_ik, distance, guide_rotation, interpolator, one, project, require
 from 校验镜头与层级 import equal, local_matrix
 
 HERE = Path(__file__).resolve().parent
@@ -27,14 +27,85 @@ def stages(rows, name, expected):
     return result
 
 
+def elbow_group(rows, initial):
+    from 复算肘部可达性 import COMMANDS, WAITS, bones, circle, command, summarize, trial
+    from 校验实播 import ANGLE_DEG, POSITION_U, bend_geometry
+
+    circles = events(rows, "elbow_circle")
+    samples = events(rows, "elbow_sample")
+    dims = ("height", "offset")
+    require(len(samples) == 54 and [c["retract"] for c in circles] == [.02, .06]
+            and all(all(r[k] == initial[k] for k in dims) for r in circles + samples), "肘部组别错误")
+    require(len({(r["key"], r["wrist_key"]) for r in samples}) == 1
+            and all(r["bone"] == "cf_j_forearm01_L" and r["key"] != r["wrist_key"] for r in samples),
+            "肘腕绑定异常")
+    cases = []
+    for c in circles:
+        retract = c["retract"]
+        before, base, *points, restore = [r for r in samples if r["retract"] == retract]
+        require([before["stage"], base["stage"], restore["stage"]] == ["before", "base", "restore"]
+                and base["frame"] == c["frame"] == before["frame"] + 45 and len(points) == 24
+                and restore["frame"] == points[-1]["frame"] + 45, "收腕或恢复帧错误")
+        require(all(before[k] == restore[k] for k in ("raw_pos", "raw_wrist", "requested_pos", "wrist_goal"))
+                and before["raw_pos"] == base["raw_pos"], "肘腕输入未恢复")
+        for k in ("guide", "solver", "effector"):
+            require(angle(before[k]["q"], restore[k]["q"]) <= ANGLE_DEG, "肘部旋转未恢复")
+        require(max(distance(a, b) for a, b in zip(bones(before), bones(restore))) <= POSITION_U,
+                "肩肘腕位置未恢复")
+        wrist = np.array(before["left_wrist_guide"])
+        direction = before["left_shoulder"] - wrist
+        goal = wrist + retract * direction / np.linalg.norm(direction)
+        equal(c["initial_wrist"], wrist, "初始腕位")
+        equal(c["goal"], goal, "收腕目标")
+        for r in [before, base, *points, restore]:
+            expected = goal if r["stage"] in ("sample", "base") else wrist
+            for k in ("left_wrist_target", "left_wrist_guide", "wrist_goal"):
+                equal(r[k], expected, k, 1e-6)
+            for k in ("solver", "guide"):
+                equal(r[k]["p"], r["requested_pos"], k, 1e-6)
+        shoulder, elbow, hand = bones(base)
+        upper, lower = distance(shoulder, elbow), distance(elbow, hand)
+        geometry = circle(base)
+        center, axis, radius = geometry
+        equal([c["shoulder"], c["elbow"], c["wrist"]], bones(base), "建圆骨点")
+        equal([c["radius"], c["upper"], c["lower"]], [radius, upper, lower], "半径及骨长")
+        equal([c["axis"], c["center"]], [axis, center], "圆轴与圆心")
+        for k, deg in (("u", 0), ("v", 90)):
+            equal(c[k], (command(geometry, deg, 1) - center) / radius, "圆平面基向量")
+        trials, lengths, directions, wrist_gaps = [], [], [], []
+        for j, (deg, scale) in enumerate(COMMANDS):
+            group = points[4*j:4*j+4]
+            require([r["wait"] for r in group] == WAITS and all(
+                r["scale"] == scale and r["angle_deg"] == deg and r["raw_wrist"] == base["raw_wrist"]
+                and r["raw_pos"] == group[0]["raw_pos"] for r in group), "指令或采样时刻异常")
+            trials.append(trial(dict(angle_deg=deg, scale=scale), base, command(geometry, deg, scale),
+                                group, base["frame"] + 90*j))
+            for r in group:
+                s, e, w = bones(r)
+                lengths.extend([abs(distance(s, e) - upper), abs(distance(w, e) - lower)])
+                metrics = bend_geometry(r)
+                require(metrics["direction_error_deg"] is not None, "肘方向退化")
+                directions.append(metrics["direction_error_deg"])
+                wrist_gaps.append(metrics["wrist_gap_u"])
+        cases.append(dict(retract_u=retract, radius_u=radius, upper_u=upper, lower_u=lower,
+                          max_length_drift_u=max(lengths), max_direction_deg=max(directions),
+                          max_wrist_gap_u=max(wrist_gaps), restored=True, summary=summarize(trials),
+                          trials=trials))
+    return dict(height=initial["height"], offset=initial["offset"], circles=cases)
+
+
 def pose(rows):
-    synced = rows[0]["experiment"] == "骨点同步"
+    elbow = rows[0]["experiment"] == "肘部可达圆"
+    synced = elbow or rows[0]["experiment"] == "骨点同步"
     require(len(events(rows, "sync_ik")) == (4 if synced else 0), "同步次数异常")
     starts = [i for i, r in enumerate(rows) if r["event"] == "initial_pose"]
     require([(rows[i]["height"], rows[i]["offset"]) for i in starts] ==
             [(.2, 0), (.2, 1), (.8, 0), (.8, 1)], "身高或姿态对照缺失")
     reset = one(rows, "event", "initial_reset")
     require(reset["shape"] and reset["inputs"], "人体输入未恢复")
+    if elbow:
+        sys.path.insert(0, str(HERE.parent / "人体控制误差"))
+        require(reset["ik_inputs"] and reset["ik_groups"] and reset["body_only"], "IK 恢复或身体组异常")
     cases = []
     for i, stop in zip(starts, starts[1:] + [len(rows)], strict=True):
         initial = rows[i]
@@ -48,6 +119,9 @@ def pose(rows):
             equal(b["input"], np.multiply(initial["offset"], delta), "初始姿态")
         mode = one(rows[i:stop], "event", "ik_mode")
         require(mode["ik"] and mode["solver"] and not mode["fk"] and all(mode["active"]), "IK 模式错误")
+        if elbow:
+            cases.append(elbow_group(rows[i:stop], initial))
+            continue
         group = events(rows[i:stop], "ik")
         require(len(group) == 36, "采样数异常")
         result = check_ik(group)
@@ -63,6 +137,11 @@ def pose(rows):
                           max_direction_deg=max((r["transverse"]["direction_error_deg"] for r in arms
                                                  if r["transverse"]["direction_error_deg"] is not None), default=None),
                           wrist_start=group[0]["left_wrist"], trials=result))
+    if elbow:
+        from 复算肘部可达性 import summarize
+        trials = [trial for case in cases for c in case["circles"] for trial in c["trials"]]
+        return dict(synced=True, cases=cases, summary=summarize(trials), samples=len(trials)*4,
+                    profile=rows[0].get("profile", "精简"), plugins=rows[1]["plugins"])
     return dict(synced=synced, cases=cases)
 
 
@@ -266,11 +345,198 @@ def joint(rows, path):
                 max_matrix_delta=reload_error, max_follow_component_u=follow)
 
 
+def light_mask(rows):
+    before, after = [one(rows, "event", "scene_" + stage) for stage in ("before", "restore")]
+    for key in ("camera_id", "slots", "current", "keys", "root_keys"):
+        require(before[key] == after[key], "镜头状态变化 " + key)
+    order = "mask_base mask_include mask_restore"
+    meters = stages(rows, "meter", order)
+    lights = stages(rows, "scene_light", order)
+    first = meters[0]
+    bit = 1 << first["layer"]
+    native = first["native_mask"]
+    require(not native & bit, "原始掩码已包含目标")
+    values = []
+    for meter, light, expected in zip(meters, lights, [native, native | bit, native], strict=True):
+        require(meter["frame"] == light["frame"] and meter["mask"] == light["mask"] == expected
+                and meter["target_bit"] == meter["meter_mask"] == bit, "灯与相机的掩码异常")
+        for k in ("renderer", "native_mask", "layer", "target", "shader", "studio_target", "studio_target_id",
+                  "draw_target", "view", "projection", "distance", "angle"):
+            require(meter[k] == first[k], "测光控制变量变化 " + k)
+        for k in ("key", "component", "type", "target", "world", "studio", "unity"):
+            require(light[k] == lights[0][k], "聚光灯参数变化 " + k)
+        require(light["target"] == meter["studio_target"] and light["active"] and light["unity"]["enabled"]
+                and meter["color_space"] == "Linear" and not meter["srgb"] and not meter["patch"]["clipped"],
+                "灯状态或读数异常")
+        values.append(float(rgb(meter["patch"]) @ [.2126, .7152, .0722]))
+    require(values[0] == values[2], "恢复掩码后读数变化")
+    return dict(layer=first["layer"], studio_target=first["studio_target"], masks=[r["mask"] for r in meters],
+                linear_luma_8bit=values, gain=values[1]-values[0], restored=True)
+
+
+def texture_reload(rows, path):
+    states = stages(rows, "texture_restore", "initial changed reloaded removed repaired verified")
+    receipts = stages(rows, "persistence_card", "edited_saved edited_loaded restored_saved restored_loaded")
+    recovery = stages(rows, "persistence_state", "before edited_cleared restored_cleared restore")
+    cards = {}
+    for i, name in enumerate(("贴图改动.png", "贴图还原.png")):
+        saved, loaded = receipts[2*i:2*i+2]
+        require(path.with_name(name).is_file() and saved["frame"] < recovery[i+1]["frame"] < loaded["frame"]
+                and loaded["frame"] == states[2+i*3]["frame"], "缺少清场和原生重载证据")
+        cards[name] = card_audit([saved | {"stage":"saved"}, loaded | {"stage":"loaded"}], path, name)
+    require(all(recovery[0][k] == recovery[-1][k] for k in ("map", "saved_view", "duration", "clock")),
+            "原场景状态未恢复")
+    require(not one(rows, "event", "texture_cleanup")["records"], "ME 记录残留")
+    def signature(texture):
+        return [texture[k] for k in ("size", "left", "right")]
+    base = signature(states[0]["slots"][0]["texture"])
+    instances = []
+    for state in states:
+        target, peer = state["slots"]
+        objs = state["objects"]
+        require(target["instance"] != peer["instance"] and objs[0]["resource"] == objs[1]["resource"]
+                and objs[0]["position"][0] < objs[1]["position"][0]
+                and all(obj["key"] == slot["key"] for obj, slot in zip(objs, state["slots"], strict=True)),
+                "同款道具身份或材质绑定错误")
+        instances.append([obj["instance"] for obj in objs])
+        require(peer["me_texture"] is None and signature(peer["texture"]) == base, "旁观贴图被修改")
+        if state["stage"] in ("changed", "reloaded"):
+            record, = state["records"]
+            require(record["key"] == target["key"] and record["property"] == "MainTex"
+                    and pattern(target["texture"]) and target["texture"] == target["me_texture"], "编辑纹理不符")
+        else:
+            require(not state["records"] and target["me_texture"] is None, "覆盖未撤销")
+            if state["stage"] != "removed":
+                require(target["texture"] == peer["texture"], "原纹理未恢复")
+    require(instances[0] == instances[1] and instances[2] == instances[3] == instances[4]
+            and len({v for pair in instances for v in pair}) == 6, "对象未重建或中途发生变化")
+    return dict(cards=cards, removed_still_visible=pattern(states[3]["slots"][0]["texture"]),
+                control_unchanged=True, restored_after_reload=True, remaining_records=0)
+
+
+def wrist_conflict(rows, path):
+    build = rows[0]
+    preset = one(rows, "event", "preset")
+    scene = one(rows, "event", "scene")
+    rollback = build["study"].startswith("rollback-")
+    expected = {f"{trial}-{preset}": f"ill_Default_{sex}"
+                for trial in ("conflict", "rollback") for preset, sex in (("play", "Female"), ("male", "Male"))}
+    require(expected[build["study"]] == preset["name"] and scene["clock"] == scene["tracks"] == 0,
+            "腕轨冲突预设或初始场景不符")
+    markers = events(rows, "wrist_checkpoint")
+    clashes = events(rows, "wrist_conflict")
+    peers = events(rows, "wrist_peer")
+    registrations = events(rows, "registered")
+    requests = events(rows, "register_request")
+    saved, loaded = events(rows, "persistence_card")
+    clear = one(rows, "event", "wrist_clear")
+    additions = events(rows, "batch_added")
+    undos = events(rows, "batch_rollback")
+    require(len(additions) == len(undos) == (4 if rollback else 0), "批量撤销数量不符")
+    require(len(markers) == 10 and len(clashes) == 4 and len(peers) == 2 and
+            len(requests) == len(registrations) == 3 + len(additions) and clear["tracks"] == clear["objects"] == 0 and
+            markers[4]["frame"] == saved["frame"] < clear["frame"] < loaded["frame"] == markers[5]["frame"] - 5,
+            "冲突次数、轨道注册次数或重载时序不符")
+    require(markers[0]["actor"] == preset["key"] and
+            all(markers[0][k] != markers[5][k] for k in ("actor_instance", "instance")),
+            "原人物或腕部实例未重新绑定")
+    if rollback:
+        step = ["register_request", "registered", "batch_added", "batch_rollback", "wrist_conflict", "wrist_checkpoint"]
+        cycle = ["wrist_checkpoint"] + step * 2 + ["register_request", "registered", "wrist_peer",
+                                                  "wrist_checkpoint", "wrist_checkpoint"]
+        order = ["register_request", "registered"] + cycle * 2
+        tracked_events = set(order)
+        require([row["event"] for row in rows if row["event"] in tracked_events] == order,
+                "新增、回退、重试的事件顺序异常")
+    targets = [markers[0]]
+    for i, peer in enumerate(peers):
+        targets.extend(additions[2*i:2*i+2])
+        targets.append(peer)
+    for i, (request, reg, target) in enumerate(zip(requests, registrations, targets, strict=True)):
+        count = 1 if i == 0 else 2
+        require(request["selected"] and request["guide"] == reg["guide"] == target["guide"] and
+                reg["hash"] == target["hash"] and reg["tracks"] == count and
+                reg["model"] == "guideObjectRot" and reg["owner"] == "Timeline" and
+                reg["frame"] == request["frame"] == target["frame"], "新增轨道的绑定对象异常")
+
+    def check_keys(track, middle):
+        keys = track["keys"]
+        require([k["t"] for k in keys] == [0, .5, 1], "腕轨键时刻异常")
+        for key, z in zip(keys, [0, middle, 0], strict=True):
+            expected_q = Rotation.from_euler("z", z, degrees=True).as_quat()
+            require(key["curve"] == [[0, 0, 0, 0], [1, 1, 0, 0]] and
+                    abs(np.linalg.norm(key["q"]) - 1) < 1e-6 and angle(expected_q, key["q"]) < .001,
+                    "腕轨角度或切线改变")
+
+    runs = {}
+    all_frames = events(rows, "wrist_frame")
+    check_keys(markers[0], 8)
+    for i, mode in enumerate(("original", "reloaded")):
+        group = markers[5*i:5*i+5]
+        first = group[0]
+        peer = peers[i]
+        require([x["stage"] for x in group] == ["before", "active", "muted", "peer_removed", "stopped"] and
+                all(x["mode"] == mode and x["enabled"] and x["bound"] and x["same"] and x["ik"] and
+                    x["owner"] == "Timeline" and x["model"] == "guideObjectRot" and x["bone"] == "cf_j_hand_L" and
+                    x["keys"] == markers[0]["keys"] and x["tracks"] == 1 and x["clock"] == 0 and
+                    not x["playing"] and x["duration"] == scene["duration"] and
+                    distance(x["input"], [0, 0, 0]) < .001 and
+                    all(x[k] == first[k] for k in ("guide", "hash", "actor", "actor_instance", "instance"))
+                    for x in group), "原左腕键、实例或停止状态变化")
+        offset = 1 + i * (3 if rollback else 1)
+        for j, enabled in enumerate((True, False)):
+            clash = clashes[2*i+j]
+            if rollback:
+                added, undo = additions[2*i+j], undos[2*i+j]
+                reg = registrations[offset+j]
+                require(added["bound"] and added["tracks"] == 2 and added["guide"] == peer["guide"] and
+                        added["hash"] == peer["hash"] and reg["actor"] == first["actor"] and
+                        added["frame"] == undo["frame"] == first["frame"],
+                        "批量首轨注册或回退顺序不符")
+                check_keys(added, 0)
+                require(undo["mode"] == mode and undo["enabled"] is enabled and undo["selected"] and
+                        undo["owned"] == undo["tracks"] == 1 and undo["original"] and
+                        undo["clock"] == 0 and undo["duration"] == scene["duration"] and not undo["playing"] and
+                        distance(undo["right_input"], [0, 0, 0]) < .001, "批量冲突后状态未复原")
+            require(clash["mode"] == mode and clash["rejected"] is True and clash["enabled"] is enabled and
+                    clash["guide"] == first["guide"] and clash["tracks"] == 1 and clash["frame"] == first["frame"],
+                    "同目标启用轨或禁用轨未拦截")
+        require(peer["mode"] == mode and peer["guide"] != first["guide"] and peer["hash"] != first["hash"] and
+                peer["frame"] == first["frame"] and peer["tracks"] == 2 and peer["bone"] == "cf_j_hand_R" and
+                registrations[offset + (2 if rollback else 0)]["actor"] == first["actor"], "不同目标的同模型轨道误判")
+        check_keys(peer, 0)
+        frames = [x for x in all_frames if x["mode"] == mode]
+        times = np.array([x["clock"] for x in frames])
+        require(len(frames) >= 15 and all(x["tracks"] == 1 for x in frames) and
+                [x["frame"] for x in frames] == list(range(group[3]["frame"]+1, group[4]["frame"]-9)) and
+                times[0] > 0 and times[-2] < 1 <= times[-1] and np.all(np.diff(times) > 0) and
+                np.max(np.diff(np.r_[0., times])) < .1, "原腕轨未连续覆盖往返两段")
+        u = np.maximum(0, 1 - np.abs(2 * times - 1))
+        expected_rot = Rotation.from_euler("z", (8 * u * u * (3 - 2*u))[:, None], degrees=True)
+        readings = {k: Rotation.from_quat([x[k] for x in frames]) for k in ("target", "bone", "right")}
+        readings["input"] = guide_rotation([x["input"] for x in frames])
+        errors = {}
+        for key, actual in readings.items():
+            delta = actual if key == "right" else expected_rot.inv() * actual
+            errors[key] = float(np.degrees(delta.magnitude()).max())
+        require(max(errors.values()) < .01, "左腕轨道播放偏离或右腕发生联动")
+        runs[mode] = dict(frames=len(frames), max_error_deg=errors, rejected=2, peer_removed=True)
+        if rollback:
+            runs[mode]["rolled_back"] = 2
+    require(sum(run["frames"] for run in runs.values()) == len(all_frames), "腕轨采样未归组")
+    return dict(profile=build["profile"], preset=preset["name"], runs=runs, preserved=True,
+                card=card_audit(events(rows, "persistence_card"), path, "已有腕轨.png"))
+
+
 def audit(path):
     data = path.read_bytes()
     rows = [json.loads(line) for line in data.splitlines()]
     build, start = rows[:2]
     tasks = {"多人物整场景": "rebind", "切镜与光照": "scene", "贴图恢复": "material", "肩腿初值": "body", "骨点同步": "body"}
+    tasks.update({"灯光掩码": "scene", "贴图跨重载": "material"})
+    tasks.update({"肘部可达圆": "body", "着色器受光": "scene"})
+    tasks.update({"骨长交接": "body", "遮挡面积": "scene", "队列重载": "material"})
+    tasks["腕轨冲突"] = "body"
     task = tasks[build["experiment"]]
     require(build["event"] == "build" and start["event"] == "start" and rows[-1]["event"] == "complete" and
             start["assembly"] == build["assembly"] and start["pid"] == build["pid"] and
@@ -280,7 +546,40 @@ def audit(path):
     initial = one(rows, "event", "scene")
     require(final["empty"] and final["selected"] == 0 and all(initial[k] == final[k] for k in
             ("clock", "tracks", "duration", "objects", "playing")), "工作室清理失败")
-    result = joint(rows, path) if task == "rebind" else {"scene": optics, "body": pose, "material": texture_restore}[task](rows)
+    if build["experiment"] == "腕轨冲突":
+        result = wrist_conflict(rows, path)
+    elif build["experiment"] == "骨长交接":
+        sys.path.insert(0, str(HERE.parent / "人体控制误差"))
+        from 校验骨长交接 import bone_study
+        protected = (build.get("study") or "").startswith(("protected-", "rescue-", "auto-", "adapt-", "bilateral-"))
+        if protected or build.get("study") in ("reload-play", "reload-male", "reload-both-play", "reload-both-male"):
+            from 校验骨长交接 import reload_study
+            result = reload_study(rows)
+            card = "骨长与原轨.png" if protected else "非对称起姿.png"
+            require(path.with_name(card).is_file(), f"缺少场景卡 {card}")
+            result["card"] = card_audit(events(rows, "persistence_card"), path, card)
+        else:
+            result = bone_study(rows)
+    elif build["experiment"] == "遮挡面积":
+        sys.path.insert(0, str(HERE.parent / "相机投影"))
+        from 校验遮挡 import occlusion_study
+        result = occlusion_study(rows)
+    elif build["experiment"] == "队列重载":
+        sys.path.insert(0, str(HERE.parent / "灯光与材质"))
+        from 校验队列重载 import queue_study
+        result = queue_study(rows, path)
+    elif build["experiment"] == "着色器受光":
+        sys.path.insert(0, str(HERE.parent / "灯光与材质"))
+        from 校验着色器受光 import shader_study
+        result = shader_study(rows)
+    elif build["experiment"] == "贴图跨重载":
+        result = texture_reload(rows, path)
+    elif build["experiment"] == "灯光掩码":
+        result = light_mask(rows)
+    elif task == "rebind":
+        result = joint(rows, path)
+    else:
+        result = {"scene": optics, "body": pose, "material": texture_restore}[task](rows)
     return dict(session=start["session"], sha256=hashlib.sha256(data).hexdigest(), cleanup=True, **result)
 
 

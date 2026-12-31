@@ -1,0 +1,19 @@
+{
+  "session": "77adcd67c33543258307bdfc708c41af",
+  "sha256": "b11423e277532b5dc3d5a5cfba9831b9f3b6d509abe4469769d7cd70e2d798b6",
+  "cleanup": true,
+  "layer": 10,
+  "studio_target": "All",
+  "masks": [
+    2064,
+    3088,
+    2064
+  ],
+  "linear_luma_8bit": [
+    18.072200000000002,
+    45.072199999999995,
+    18.072200000000002
+  ],
+  "gain": 26.999999999999993,
+  "restored": true
+}

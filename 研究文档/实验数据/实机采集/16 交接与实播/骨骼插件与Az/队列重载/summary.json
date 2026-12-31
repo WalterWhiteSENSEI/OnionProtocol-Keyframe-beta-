@@ -1,0 +1,77 @@
+{
+  "session": "d0a8ec3930c74d7d8c6a94f9d8400c38",
+  "sha256": "303bdeb75e47e0a1677189901384ea9f4de86b86e93e60656fc74bc8749ed12f",
+  "cleanup": true,
+  "profile": "骨骼插件与Az",
+  "requested": "Az/StandardItemCutout",
+  "cards": {
+    "队列切换.png": {
+      "sha256": "44022254b26c48945da2145a5753692bdf036d09493b66bd8ee569a6f3c48c95",
+      "bytes": 5455,
+      "frames": [
+        44895,
+        44948
+      ]
+    },
+    "队列还原.png": {
+      "sha256": "9d1321206938ff9788230fd00ac75436ce211d3193d15c94e9e918d03dff1cc5",
+      "bytes": 5323,
+      "frames": [
+        44980,
+        45033
+      ]
+    }
+  },
+  "render_queues": {
+    "initial": 4907,
+    "existing": 4681,
+    "applied": 2450,
+    "reloaded": 2450,
+    "removed": 3000,
+    "value_only": 4681,
+    "base_restored": 4907,
+    "repaired": 4681,
+    "verified": 4681,
+    "undo_check": 4907
+  },
+  "removed_queue_delta": -1681,
+  "removed_queue_restored": false,
+  "explicit_queue_persisted": true,
+  "control_queue": 4907,
+  "control_unchanged": true,
+  "remaining_records": 0,
+  "existing_override": true,
+  "queue_records": {
+    "existing": {
+      "material": "m_koi_stu_kihon01_02",
+      "shader": null,
+      "original_shader": null,
+      "queue": 4681,
+      "original_queue": 4907
+    },
+    "value_only": {
+      "material": "m_koi_stu_kihon01_02",
+      "shader": null,
+      "original_shader": null,
+      "queue": 4681,
+      "original_queue": 3000
+    },
+    "repaired": {
+      "material": "m_koi_stu_kihon01_02",
+      "shader": null,
+      "original_shader": null,
+      "queue": 4681,
+      "original_queue": 4907
+    },
+    "verified": {
+      "material": "m_koi_stu_kihon01_02",
+      "shader": null,
+      "original_shader": null,
+      "queue": 4681,
+      "original_queue": 4907
+    }
+  },
+  "value_only_record_restored": false,
+  "original_record_persisted": true,
+  "undo_restored": true
+}

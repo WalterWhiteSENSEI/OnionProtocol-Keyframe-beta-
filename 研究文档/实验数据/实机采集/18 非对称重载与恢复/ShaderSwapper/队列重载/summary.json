@@ -1,0 +1,50 @@
+{
+  "session": "417064322ed2447b8a54731af6baf994",
+  "sha256": "d2944a8613ffdc45dba394625d93c92fd3dd37fdfe59d981fe034b9344ae673f",
+  "cleanup": true,
+  "profile": "ShaderSwapper",
+  "original_offset": [
+    0,
+    0
+  ],
+  "original_scale": [
+    1,
+    1
+  ],
+  "existing_offset": [
+    0.125,
+    -0.25
+  ],
+  "existing_scale": [
+    1.5,
+    0.75
+  ],
+  "removed_still_visible": true,
+  "original_id": 65754,
+  "restored_id": 65754,
+  "uv_preserved": true,
+  "independent_undo": true,
+  "control_unchanged": true,
+  "remaining_records": 0,
+  "swapper": {
+    "version": "1.8.1",
+    "auto_replace": false,
+    "native": "Shader Forge/main_item_studio_alpha",
+    "replacement": "xukmi/MainItemStudioAlphaPlus",
+    "render_queues": {
+      "initial": 4907,
+      "existing": 4907,
+      "changed": 4907,
+      "swapped": 4907,
+      "restored": 4907,
+      "removed": 4907,
+      "repaired": 4907,
+      "offset_removed": 4907,
+      "final": 4907
+    },
+    "swap_queue_original": 4907,
+    "texture_preserved": true,
+    "uv_preserved": true,
+    "shader_restored": true
+  }
+}

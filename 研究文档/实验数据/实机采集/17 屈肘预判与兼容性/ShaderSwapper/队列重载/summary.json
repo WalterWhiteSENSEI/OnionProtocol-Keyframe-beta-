@@ -1,0 +1,33 @@
+{
+  "session": "a952a59389774153965765fb5b005ed7",
+  "sha256": "f7ba6f3f4e14d96bd6c15aeae522cc1334068b7de217edc517a2357916033a3d",
+  "cleanup": true,
+  "profile": "ShaderSwapper",
+  "version": "1.8.1",
+  "auto_replace": false,
+  "native": "Shader Forge/main_item_studio_alpha",
+  "replacement": "xukmi/MainItemStudioAlphaPlus",
+  "render_queues": {
+    "initial": 4907,
+    "swapped": 4907,
+    "restored": 4907,
+    "az": 2450,
+    "az_normal": 2450,
+    "az_force": 2450,
+    "reset": 4907,
+    "pending": 4907,
+    "pending_normal": 4907,
+    "pending_force": 4907,
+    "final": 4907
+  },
+  "swap_queue_original": 4907,
+  "az_shader": "Az/StandardItemCutout",
+  "az_mapped": false,
+  "az_force_replaced": false,
+  "record_only_normal_replaced": false,
+  "record_only_force_replaced": true,
+  "float_edits": {},
+  "restored": true,
+  "control_unchanged": true,
+  "remaining_records": 0
+}

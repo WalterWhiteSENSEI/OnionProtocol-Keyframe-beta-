@@ -1,0 +1,64 @@
+{
+  "取消": {
+    "frames": 17,
+    "last_s": 0.283935547,
+    "last_fov_deg": 36.8094521,
+    "max_nlerp_deg": 3.145490584096141e-05,
+    "max_slerp_deg": 0.014273139950736355,
+    "max_fk_u": 1.6010248140993556e-07,
+    "max_pixel_px": 0.00015119969274923927,
+    "max_fov_deg": 3.9540655123460056e-06,
+    "max_eased_line_deviation_u": [
+      0.005344065566983942,
+      0.005342218754132176
+    ],
+    "clean": true,
+    "restored_keys": 5,
+    "rollback_fov_deg": 32,
+    "saved": false,
+    "queue_us": 194416
+  },
+  "重试": {
+    "frames": 60,
+    "last_s": 1,
+    "last_fov_deg": 32,
+    "max_nlerp_deg": 2.7339265524048316e-05,
+    "max_slerp_deg": 0.014275080063410184,
+    "max_fk_u": 1.6771150978552806e-07,
+    "max_pixel_px": 0.00013989971424539254,
+    "max_fov_deg": 7.737995041168233e-06,
+    "max_eased_line_deviation_u": [
+      0.005344125342979751,
+      0.005342268849587283
+    ],
+    "clean": true,
+    "queue_us": 129247,
+    "keys": 15,
+    "changed": 5,
+    "studio_ms": 5233
+  },
+  "ill_Default_Female": {
+    "key": 0,
+    "height": 0.3,
+    "parent_scale": [
+      0.888,
+      0.888,
+      0.888
+    ],
+    "goal_error_u": 2.0593224616535021e-07,
+    "pole_error_deg": 0.00011407998603246305,
+    "offline_other_rotations_error_u": 0.00542957207415025
+  },
+  "ill_Default_Male": {
+    "key": 136,
+    "height": 0.6,
+    "parent_scale": [
+      0.936,
+      0.936,
+      0.936
+    ],
+    "goal_error_u": 1.602535802548635e-07,
+    "pole_error_deg": 1.0530989994480103e-06,
+    "offline_other_rotations_error_u": 0.005723146712914798
+  }
+}

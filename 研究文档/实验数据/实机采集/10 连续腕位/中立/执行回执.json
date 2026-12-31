@@ -1,0 +1,2452 @@
+{
+  "mcp": {
+    "successes": 5,
+    "rejections": 9,
+    "protocol": "2025-11-25",
+    "tools": [
+      "kkai_draft",
+      "kkai_environment",
+      "kkai_execute",
+      "kkai_keys",
+      "kkai_layout",
+      "kkai_objects",
+      "kkai_scene",
+      "kkai_shot",
+      "kkai_tracks"
+    ],
+    "exit": 0,
+    "replayed": {
+      "batch": "desktop-KkaiBatchdcbd511416c64d18a75e1082e93a64aa-retry",
+      "camera": 26338,
+      "cardSHA256": "d92c15f3e03bb3707ac0cdd8fa823c2ee0d26141873710a9d6cf9a7bdce2b415",
+      "clean": true,
+      "draftSHA256": "f161786516367b7edd0d0c8a207fa9205bdd62f6d03f3b713db99c352ba7af7e",
+      "edited": [
+        -0.05699885,
+        1.34292471,
+        0.0338582247
+      ],
+      "errorsU": [
+        2.059322461415952e-07,
+        1.6025358019429187e-07
+      ],
+      "fov": 40,
+      "frames": 61,
+      "id": "retry",
+      "keys": 39,
+      "original": [
+        -0.03599882,
+        1.25492477,
+        -0.02114197
+      ],
+      "peak": 0.5,
+      "pixel": [
+        1291.52344,
+        805.832947,
+        5.09690237
+      ],
+      "reloaded": true,
+      "savedTimelineSHA256": "aa4b860f4c7b4ee938a4f102059c2399bd0deae2b0acfc294015614ee7c361f0",
+      "session": "ca2b69040da54971a8efef2ca148072c",
+      "sourceSHA256": "0cf7830e2d0e2660cdb33b042bef48b7bdcec9d3f9c32d56ffc7bc3fd15c7f70",
+      "studioMs": 8729,
+      "timelineSHA256": "4457cc79d18509d861ab1c41af468e2263e8d15666884f3a076c3ea1d56890af",
+      "wrists": [
+        [
+          -0.05699885,
+          1.34292471,
+          0.0338582247
+        ],
+        [
+          1.13240647,
+          1.41075861,
+          0.0327152461
+        ]
+      ]
+    },
+    "jobs": 2
+  },
+  "scene": {
+    "draftTracks": {
+      "camera": 1,
+      "character": 4
+    },
+    "durationSeconds": 1.25,
+    "environmentComplete": true,
+    "keys": 15,
+    "mode": "offline",
+    "objectTypes": {
+      "Character / 角色": 2
+    },
+    "objects": 2,
+    "sceneVersion": "1.0.4.2",
+    "timelineSHA256": "4457cc79d18509d861ab1c41af468e2263e8d15666884f3a076c3ea1d56890af",
+    "tracks": 5,
+    "tracksPerDomain": {
+      "camera": 1,
+      "character": 4
+    }
+  },
+  "objects": [
+    {
+      "active_fk": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "active_ik": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "children": 0,
+      "dictKey": 136,
+      "enable_fk": true,
+      "enable_ik": false,
+      "kind": 0,
+      "position": [
+        0.5799999833106995,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "treeIndex": 0,
+      "treePath": "136",
+      "type": "Character / 角色",
+      "visible": true
+    },
+    {
+      "active_fk": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "active_ik": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "children": 0,
+      "dictKey": 0,
+      "enable_fk": true,
+      "enable_ik": false,
+      "kind": 0,
+      "position": [
+        -0.5799999833106995,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "treeIndex": 1,
+      "treePath": "0",
+      "type": "Character / 角色",
+      "visible": true
+    }
+  ],
+  "tracks": [
+    {
+      "track": 0,
+      "owner": "Timeline",
+      "model": "guideObjectRot",
+      "treeIndex": 1,
+      "parameters": {
+        "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+        "objectIndex": "0"
+      },
+      "enabled": true,
+      "keys": 3,
+      "domain": "character",
+      "channels": [
+        "valueX",
+        "valueY",
+        "valueZ",
+        "valueW"
+      ]
+    },
+    {
+      "track": 1,
+      "owner": "Timeline",
+      "model": "guideObjectRot",
+      "treeIndex": 1,
+      "parameters": {
+        "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+        "objectIndex": "0"
+      },
+      "enabled": true,
+      "keys": 3,
+      "domain": "character",
+      "channels": [
+        "valueX",
+        "valueY",
+        "valueZ",
+        "valueW"
+      ]
+    },
+    {
+      "track": 2,
+      "owner": "Timeline",
+      "model": "guideObjectRot",
+      "treeIndex": 0,
+      "parameters": {
+        "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+        "objectIndex": "1"
+      },
+      "enabled": true,
+      "keys": 3,
+      "domain": "character",
+      "channels": [
+        "valueX",
+        "valueY",
+        "valueZ",
+        "valueW"
+      ]
+    },
+    {
+      "track": 3,
+      "owner": "Timeline",
+      "model": "guideObjectRot",
+      "treeIndex": 0,
+      "parameters": {
+        "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+        "objectIndex": "1"
+      },
+      "enabled": true,
+      "keys": 3,
+      "domain": "character",
+      "channels": [
+        "valueX",
+        "valueY",
+        "valueZ",
+        "valueW"
+      ]
+    },
+    {
+      "track": 4,
+      "owner": "Timeline",
+      "model": "cameraFOV",
+      "treeIndex": null,
+      "parameters": {},
+      "enabled": true,
+      "keys": 3,
+      "domain": "camera",
+      "channels": [
+        "value"
+      ]
+    }
+  ],
+  "shot": {
+    "worldDelta": [
+      -0.021,
+      0.088,
+      0.055
+    ],
+    "worldPole": [
+      0,
+      -1,
+      0.4
+    ],
+    "fov": 40,
+    "peak": 0.5,
+    "segments": 4
+  },
+  "draft": {
+    "timelineSHA256": "4457cc79d18509d861ab1c41af468e2263e8d15666884f3a076c3ea1d56890af",
+    "draftSHA256": "f161786516367b7edd0d0c8a207fa9205bdd62f6d03f3b713db99c352ba7af7e",
+    "changes": [
+      {
+        "target": {
+          "track": 0,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 0,
+        "time": "0",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "target": {
+          "track": 0,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 1,
+        "time": "0.125",
+        "before": null,
+        "after": [
+          "-7.411536e-06",
+          "-0.031041678",
+          "-0.03788457",
+          "0.99879986"
+        ]
+      },
+      {
+        "target": {
+          "track": 0,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 2,
+        "time": "0.25",
+        "before": null,
+        "after": [
+          "-6.617678e-06",
+          "-0.06500756",
+          "-0.03419555",
+          "0.9972987"
+        ]
+      },
+      {
+        "target": {
+          "track": 0,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 3,
+        "time": "0.375",
+        "before": null,
+        "after": [
+          "-1.2223459e-06",
+          "-0.09049476",
+          "-0.007092534",
+          "0.99587166"
+        ]
+      },
+      {
+        "target": {
+          "track": 0,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 4,
+        "time": "0.5",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "2.294265e-06",
+          "-0.10012066",
+          "0.010641977",
+          "0.9949184"
+        ]
+      },
+      {
+        "target": {
+          "track": 0,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 5,
+        "time": "0.625",
+        "before": null,
+        "after": [
+          "-1.2223459e-06",
+          "-0.09049476",
+          "-0.007092534",
+          "0.99587166"
+        ]
+      },
+      {
+        "target": {
+          "track": 0,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 6,
+        "time": "0.75",
+        "before": null,
+        "after": [
+          "-6.617678e-06",
+          "-0.06500756",
+          "-0.03419555",
+          "0.9972987"
+        ]
+      },
+      {
+        "target": {
+          "track": 0,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 7,
+        "time": "0.875",
+        "before": null,
+        "after": [
+          "-7.411536e-06",
+          "-0.031041678",
+          "-0.03788457",
+          "0.99879986"
+        ]
+      },
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 0,
+        "time": "0",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 1,
+        "time": "0.125",
+        "before": null,
+        "after": [
+          "-2.092579e-06",
+          "0.04282337",
+          "0.1072233",
+          "0.9933123"
+        ]
+      },
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 2,
+        "time": "0.25",
+        "before": null,
+        "after": [
+          "-3.2869427e-06",
+          "0.06664062",
+          "0.16896293",
+          "0.98336697"
+        ]
+      },
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 3,
+        "time": "0.375",
+        "before": null,
+        "after": [
+          "-3.5891242e-06",
+          "0.07256886",
+          "0.18466796",
+          "0.9801181"
+        ]
+      },
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 4,
+        "time": "0.5",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "-3.5221306e-06",
+          "0.071413495",
+          "0.1810486",
+          "0.98087794"
+        ]
+      },
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 5,
+        "time": "0.625",
+        "before": null,
+        "after": [
+          "-3.5891242e-06",
+          "0.07256886",
+          "0.18466796",
+          "0.9801181"
+        ]
+      },
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 6,
+        "time": "0.75",
+        "before": null,
+        "after": [
+          "-3.2869427e-06",
+          "0.06664062",
+          "0.16896293",
+          "0.98336697"
+        ]
+      },
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 7,
+        "time": "0.875",
+        "before": null,
+        "after": [
+          "-2.092579e-06",
+          "0.04282337",
+          "0.1072233",
+          "0.9933123"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 0,
+        "time": "0",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 1,
+        "time": "0.125",
+        "before": null,
+        "after": [
+          "-7.323417e-06",
+          "-0.030043464",
+          "-0.037427925",
+          "0.9988476"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 2,
+        "time": "0.25",
+        "before": null,
+        "after": [
+          "-6.8754016e-06",
+          "-0.06284593",
+          "-0.035480864",
+          "0.99739236"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 3,
+        "time": "0.375",
+        "before": null,
+        "after": [
+          "-2.082034e-06",
+          "-0.0876135",
+          "-0.011422777",
+          "0.99608904"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 4,
+        "time": "0.5",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "1.0683071e-06",
+          "-0.097099744",
+          "0.0044560754",
+          "0.9952647"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 5,
+        "time": "0.625",
+        "before": null,
+        "after": [
+          "-2.082034e-06",
+          "-0.0876135",
+          "-0.011422777",
+          "0.99608904"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 6,
+        "time": "0.75",
+        "before": null,
+        "after": [
+          "-6.8754016e-06",
+          "-0.06284593",
+          "-0.035480864",
+          "0.99739236"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 7,
+        "time": "0.875",
+        "before": null,
+        "after": [
+          "-7.323417e-06",
+          "-0.030043464",
+          "-0.037427925",
+          "0.9988476"
+        ]
+      },
+      {
+        "target": {
+          "track": 3,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 0,
+        "time": "0",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "target": {
+          "track": 3,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 1,
+        "time": "0.125",
+        "before": null,
+        "after": [
+          "-2.0436862e-06",
+          "0.041833155",
+          "0.104709096",
+          "0.99362266"
+        ]
+      },
+      {
+        "target": {
+          "track": 3,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 2,
+        "time": "0.25",
+        "before": null,
+        "after": [
+          "-3.2366224e-06",
+          "0.06565655",
+          "0.16634496",
+          "0.9838793"
+        ]
+      },
+      {
+        "target": {
+          "track": 3,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 3,
+        "time": "0.375",
+        "before": null,
+        "after": [
+          "-3.585676e-06",
+          "0.07248096",
+          "0.18450628",
+          "0.98015505"
+        ]
+      },
+      {
+        "target": {
+          "track": 3,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 4,
+        "time": "0.5",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "-3.5580122e-06",
+          "0.072049566",
+          "0.1829722",
+          "0.9804744"
+        ]
+      },
+      {
+        "target": {
+          "track": 3,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 5,
+        "time": "0.625",
+        "before": null,
+        "after": [
+          "-3.585676e-06",
+          "0.07248096",
+          "0.18450628",
+          "0.98015505"
+        ]
+      },
+      {
+        "target": {
+          "track": 3,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 6,
+        "time": "0.75",
+        "before": null,
+        "after": [
+          "-3.2366224e-06",
+          "0.06565655",
+          "0.16634496",
+          "0.9838793"
+        ]
+      },
+      {
+        "target": {
+          "track": 3,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 7,
+        "time": "0.875",
+        "before": null,
+        "after": [
+          "-2.0436862e-06",
+          "0.041833155",
+          "0.104709096",
+          "0.99362266"
+        ]
+      },
+      {
+        "target": {
+          "track": 4,
+          "owner": "Timeline",
+          "model": "cameraFOV",
+          "treeIndex": null,
+          "parameters": {},
+          "enabled": true,
+          "keys": 3,
+          "domain": "camera",
+          "channels": [
+            "value"
+          ]
+        },
+        "key": 1,
+        "time": "0.5",
+        "before": [
+          "32"
+        ],
+        "after": [
+          "40"
+        ]
+      }
+    ],
+    "request": {
+      "changes": null
+    },
+    "motion": {
+      "worldDelta": [
+        -0.021,
+        0.088,
+        0.055
+      ],
+      "worldPole": [
+        0,
+        -1,
+        0.4
+      ],
+      "fov": 40,
+      "peak": 0.5,
+      "segments": 4
+    }
+  },
+  "embedded": {
+    "executions": [
+      {
+        "batch": "desktop-KkaiBatchdcbd511416c64d18a75e1082e93a64aa-retry",
+        "camera": 26338,
+        "cardSHA256": "d92c15f3e03bb3707ac0cdd8fa823c2ee0d26141873710a9d6cf9a7bdce2b415",
+        "clean": true,
+        "draftSHA256": "f161786516367b7edd0d0c8a207fa9205bdd62f6d03f3b713db99c352ba7af7e",
+        "edited": [
+          -0.05699885,
+          1.34292471,
+          0.0338582247
+        ],
+        "errorsU": [
+          2.059322461415952e-07,
+          1.6025358019429187e-07
+        ],
+        "fov": 40,
+        "frames": 61,
+        "id": "retry",
+        "keys": 39,
+        "original": [
+          -0.03599882,
+          1.25492477,
+          -0.02114197
+        ],
+        "peak": 0.5,
+        "pixel": [
+          1291.52344,
+          805.832947,
+          5.09690237
+        ],
+        "reloaded": true,
+        "savedTimelineSHA256": "aa4b860f4c7b4ee938a4f102059c2399bd0deae2b0acfc294015614ee7c361f0",
+        "session": "ca2b69040da54971a8efef2ca148072c",
+        "sourceSHA256": "0cf7830e2d0e2660cdb33b042bef48b7bdcec9d3f9c32d56ffc7bc3fd15c7f70",
+        "studioMs": 8729,
+        "timelineSHA256": "4457cc79d18509d861ab1c41af468e2263e8d15666884f3a076c3ea1d56890af",
+        "wrists": [
+          [
+            -0.05699885,
+            1.34292471,
+            0.0338582247
+          ],
+          [
+            1.13240647,
+            1.41075861,
+            0.0327152461
+          ]
+        ]
+      }
+    ],
+    "answer": "收到工具回执",
+    "calls": [
+      "kkai_shot",
+      "kkai_execute"
+    ],
+    "drafts": [
+      {
+        "changes": [
+          {
+            "after": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 0,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 0,
+              "treeIndex": 1
+            },
+            "time": "0"
+          },
+          {
+            "after": [
+              "-7.411536e-06",
+              "-0.031041678",
+              "-0.03788457",
+              "0.99879986"
+            ],
+            "before": null,
+            "key": 1,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 0,
+              "treeIndex": 1
+            },
+            "time": "0.125"
+          },
+          {
+            "after": [
+              "-6.617678e-06",
+              "-0.06500756",
+              "-0.03419555",
+              "0.9972987"
+            ],
+            "before": null,
+            "key": 2,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 0,
+              "treeIndex": 1
+            },
+            "time": "0.25"
+          },
+          {
+            "after": [
+              "-1.2223459e-06",
+              "-0.09049476",
+              "-0.007092534",
+              "0.99587166"
+            ],
+            "before": null,
+            "key": 3,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 0,
+              "treeIndex": 1
+            },
+            "time": "0.375"
+          },
+          {
+            "after": [
+              "2.294265e-06",
+              "-0.10012066",
+              "0.010641977",
+              "0.9949184"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 4,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 0,
+              "treeIndex": 1
+            },
+            "time": "0.5"
+          },
+          {
+            "after": [
+              "-1.2223459e-06",
+              "-0.09049476",
+              "-0.007092534",
+              "0.99587166"
+            ],
+            "before": null,
+            "key": 5,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 0,
+              "treeIndex": 1
+            },
+            "time": "0.625"
+          },
+          {
+            "after": [
+              "-6.617678e-06",
+              "-0.06500756",
+              "-0.03419555",
+              "0.9972987"
+            ],
+            "before": null,
+            "key": 6,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 0,
+              "treeIndex": 1
+            },
+            "time": "0.75"
+          },
+          {
+            "after": [
+              "-7.411536e-06",
+              "-0.031041678",
+              "-0.03788457",
+              "0.99879986"
+            ],
+            "before": null,
+            "key": 7,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 0,
+              "treeIndex": 1
+            },
+            "time": "0.875"
+          },
+          {
+            "after": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 0,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 1
+            },
+            "time": "0"
+          },
+          {
+            "after": [
+              "-2.092579e-06",
+              "0.04282337",
+              "0.1072233",
+              "0.9933123"
+            ],
+            "before": null,
+            "key": 1,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 1
+            },
+            "time": "0.125"
+          },
+          {
+            "after": [
+              "-3.2869427e-06",
+              "0.06664062",
+              "0.16896293",
+              "0.98336697"
+            ],
+            "before": null,
+            "key": 2,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 1
+            },
+            "time": "0.25"
+          },
+          {
+            "after": [
+              "-3.5891242e-06",
+              "0.07256886",
+              "0.18466796",
+              "0.9801181"
+            ],
+            "before": null,
+            "key": 3,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 1
+            },
+            "time": "0.375"
+          },
+          {
+            "after": [
+              "-3.5221306e-06",
+              "0.071413495",
+              "0.1810486",
+              "0.98087794"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 4,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 1
+            },
+            "time": "0.5"
+          },
+          {
+            "after": [
+              "-3.5891242e-06",
+              "0.07256886",
+              "0.18466796",
+              "0.9801181"
+            ],
+            "before": null,
+            "key": 5,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 1
+            },
+            "time": "0.625"
+          },
+          {
+            "after": [
+              "-3.2869427e-06",
+              "0.06664062",
+              "0.16896293",
+              "0.98336697"
+            ],
+            "before": null,
+            "key": 6,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 1
+            },
+            "time": "0.75"
+          },
+          {
+            "after": [
+              "-2.092579e-06",
+              "0.04282337",
+              "0.1072233",
+              "0.9933123"
+            ],
+            "before": null,
+            "key": 7,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 1
+            },
+            "time": "0.875"
+          },
+          {
+            "after": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 0,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "1"
+              },
+              "track": 2,
+              "treeIndex": 0
+            },
+            "time": "0"
+          },
+          {
+            "after": [
+              "-7.323417e-06",
+              "-0.030043464",
+              "-0.037427925",
+              "0.9988476"
+            ],
+            "before": null,
+            "key": 1,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "1"
+              },
+              "track": 2,
+              "treeIndex": 0
+            },
+            "time": "0.125"
+          },
+          {
+            "after": [
+              "-6.8754016e-06",
+              "-0.06284593",
+              "-0.035480864",
+              "0.99739236"
+            ],
+            "before": null,
+            "key": 2,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "1"
+              },
+              "track": 2,
+              "treeIndex": 0
+            },
+            "time": "0.25"
+          },
+          {
+            "after": [
+              "-2.082034e-06",
+              "-0.0876135",
+              "-0.011422777",
+              "0.99608904"
+            ],
+            "before": null,
+            "key": 3,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "1"
+              },
+              "track": 2,
+              "treeIndex": 0
+            },
+            "time": "0.375"
+          },
+          {
+            "after": [
+              "1.0683071e-06",
+              "-0.097099744",
+              "0.0044560754",
+              "0.9952647"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 4,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "1"
+              },
+              "track": 2,
+              "treeIndex": 0
+            },
+            "time": "0.5"
+          },
+          {
+            "after": [
+              "-2.082034e-06",
+              "-0.0876135",
+              "-0.011422777",
+              "0.99608904"
+            ],
+            "before": null,
+            "key": 5,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "1"
+              },
+              "track": 2,
+              "treeIndex": 0
+            },
+            "time": "0.625"
+          },
+          {
+            "after": [
+              "-6.8754016e-06",
+              "-0.06284593",
+              "-0.035480864",
+              "0.99739236"
+            ],
+            "before": null,
+            "key": 6,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "1"
+              },
+              "track": 2,
+              "treeIndex": 0
+            },
+            "time": "0.75"
+          },
+          {
+            "after": [
+              "-7.323417e-06",
+              "-0.030043464",
+              "-0.037427925",
+              "0.9988476"
+            ],
+            "before": null,
+            "key": 7,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "1"
+              },
+              "track": 2,
+              "treeIndex": 0
+            },
+            "time": "0.875"
+          },
+          {
+            "after": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 0,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "1"
+              },
+              "track": 3,
+              "treeIndex": 0
+            },
+            "time": "0"
+          },
+          {
+            "after": [
+              "-2.0436862e-06",
+              "0.041833155",
+              "0.104709096",
+              "0.99362266"
+            ],
+            "before": null,
+            "key": 1,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "1"
+              },
+              "track": 3,
+              "treeIndex": 0
+            },
+            "time": "0.125"
+          },
+          {
+            "after": [
+              "-3.2366224e-06",
+              "0.06565655",
+              "0.16634496",
+              "0.9838793"
+            ],
+            "before": null,
+            "key": 2,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "1"
+              },
+              "track": 3,
+              "treeIndex": 0
+            },
+            "time": "0.25"
+          },
+          {
+            "after": [
+              "-3.585676e-06",
+              "0.07248096",
+              "0.18450628",
+              "0.98015505"
+            ],
+            "before": null,
+            "key": 3,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "1"
+              },
+              "track": 3,
+              "treeIndex": 0
+            },
+            "time": "0.375"
+          },
+          {
+            "after": [
+              "-3.5580122e-06",
+              "0.072049566",
+              "0.1829722",
+              "0.9804744"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 4,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "1"
+              },
+              "track": 3,
+              "treeIndex": 0
+            },
+            "time": "0.5"
+          },
+          {
+            "after": [
+              "-3.585676e-06",
+              "0.07248096",
+              "0.18450628",
+              "0.98015505"
+            ],
+            "before": null,
+            "key": 5,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "1"
+              },
+              "track": 3,
+              "treeIndex": 0
+            },
+            "time": "0.625"
+          },
+          {
+            "after": [
+              "-3.2366224e-06",
+              "0.06565655",
+              "0.16634496",
+              "0.9838793"
+            ],
+            "before": null,
+            "key": 6,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "1"
+              },
+              "track": 3,
+              "treeIndex": 0
+            },
+            "time": "0.75"
+          },
+          {
+            "after": [
+              "-2.0436862e-06",
+              "0.041833155",
+              "0.104709096",
+              "0.99362266"
+            ],
+            "before": null,
+            "key": 7,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "1"
+              },
+              "track": 3,
+              "treeIndex": 0
+            },
+            "time": "0.875"
+          },
+          {
+            "after": [
+              "40"
+            ],
+            "before": [
+              "32"
+            ],
+            "key": 1,
+            "target": {
+              "channels": [
+                "value"
+              ],
+              "domain": "camera",
+              "enabled": true,
+              "keys": 3,
+              "model": "cameraFOV",
+              "owner": "Timeline",
+              "parameters": {},
+              "track": 4,
+              "treeIndex": null
+            },
+            "time": "0.5"
+          }
+        ],
+        "draftSHA256": "f161786516367b7edd0d0c8a207fa9205bdd62f6d03f3b713db99c352ba7af7e",
+        "motion": {
+          "fov": 40,
+          "peak": 0.5,
+          "segments": 4,
+          "worldDelta": [
+            -0.021,
+            0.088,
+            0.055
+          ],
+          "worldPole": [
+            0,
+            -1,
+            0.4
+          ]
+        },
+        "request": {
+          "changes": null
+        },
+        "timelineSHA256": "4457cc79d18509d861ab1c41af468e2263e8d15666884f3a076c3ea1d56890af"
+      }
+    ],
+    "layouts": null
+  },
+  "timings": {
+    "draft_us": 207749,
+    "embedded_us": 10164675,
+    "replay_receipt_us": 392552,
+    "cancel": {
+      "published_ns": 1798723651935121000,
+      "probe_start_ns": 1798723652165455800,
+      "queue_us": 230334
+    },
+    "retry": {
+      "published_ns": 1798723657530323600,
+      "probe_start_ns": 1798723657656831000,
+      "queue_us": 126507
+    }
+  }
+}

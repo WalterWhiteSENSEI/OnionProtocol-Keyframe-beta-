@@ -29,16 +29,32 @@ def save(path, data):
         f.write("\n")
 
 
-def prepare(cxx):
+def prepare(cxx, *, pair=None):
     isolated()
     pid = running()
     if not pid or (WORK / "ready").read_text("ascii") != str(pid) or (WORK / "stop").exists():
         raise RuntimeError("请先启动常驻工作室")
-    rows = [json.loads(line) for line in (fixture / "observations.jsonl").read_bytes().splitlines()]
-    assert next(r for r in rows if r["event"] == "persistence_card")["sha256"] == digest(card)
-    chain = next(r["nodes"] for r in rows if r["event"] == "chain")
-    assert [n["name"] for n in chain] == ["cf_j_arm00_R", "cf_j_forearm01_R", "cf_j_hand_R"]
-    upper, lower = [[row[3] for row in n["local"][:3]] for n in chain[1:]]
+    evidence = (pair or fixture) / "observations.jsonl"
+    rows = [json.loads(line) for line in evidence.read_bytes().splitlines()]
+    source = next(r for r in rows if r["event"] == "persistence_card")["sha256"]
+    if pair:
+        rigs = [r for r in rows if r["event"] == "pair_rig" and r["stage"] in ("neutral", "initial")]
+        for rig in rigs:
+            if rig["stage"] == "neutral":
+                rig.pop("initial", None)
+        assert digest(pair / "pair.png") == source and len(rigs) == 2
+        assert rows[-1]["event"] == "complete" and rows[-2]["empty"]
+        assert [r["name"] for r in rows if r["event"] == "pair_preset"] == ["ill_Default_Female", "ill_Default_Male"]
+        calibration = dict(pairSource=source, rigs=rigs)
+        camera, = [r for r in rows if r["event"] == "pair_camera"]
+        if camera["tracks"] == 7:
+            calibration["camera"] = camera
+    else:
+        assert source == digest(card)
+        chain = next(r["nodes"] for r in rows if r["event"] == "chain")
+        assert [n["name"] for n in chain] == ["cf_j_arm00_R", "cf_j_forearm01_R", "cf_j_hand_R"]
+        upper, lower = [[row[3] for row in n["local"][:3]] for n in chain[1:]]
+        calibration = dict(upper=upper, lower=lower)
     identity = "KkaiBatch" + uuid.uuid4().hex
     folder = WORK / identity
     folder.mkdir()
@@ -54,8 +70,10 @@ def prepare(cxx):
         compiler.result()
     files = [*sources, HOST, WORK / ME, WORK / "CharaStudio.exe", WORK / "BepInEx/plugins/Timeline.dll",
              WORK / "CharaStudio_Data/Managed/Assembly-CSharp.dll", folder / "Recorder.cs", probe, cpp,
-             folder / "arm.exe", exe, here / "kkai_studio.go", Path(__file__), fixture / "observations.jsonl"]
-    save(folder / "run.json", dict(pid=pid, assembly=identity, upper=upper, lower=lower,
+             folder / "arm.exe", exe, here / "kkai_studio.go", Path(__file__), evidence]
+    if pair:
+        files.extend([here / "执行双预设.py", here / "kkai_motion.go", here / "kkai_api.go", here / "kkai_draft.go"])
+    save(folder / "run.json", dict(pid=pid, assembly=identity, **calibration,
                                    hashes={p.name: digest(p) for p in files}))
     os.environ["KKAI_STUDIO_RUN"] = str(folder)
     return folder
@@ -66,6 +84,21 @@ def request(name, draft):
 
 
 def embedded(prior):
+    def steps(replies):
+        if not replies:
+            return "kkai_execute", request("copy", prior)
+        if len(replies) == 1:
+            return "kkai_wrist", wrist
+        if len(replies) == 2:
+            return "kkai_execute", request("wrist", json.loads(replies[-1]))
+
+    reply = ask_fixture(card, "实机复查 copy 回执，再用指定腕位求解并执行 wrist", steps)
+    assert reply["calls"] == ["kkai_execute", "kkai_wrist", "kkai_execute"]
+    assert len(reply.get("executions", [])) == 2, reply
+    return reply
+
+
+def ask_fixture(source, prompt, steps):
     # Pass the previous tool result back into the next request, including its exact digests.
     class Model(BaseHTTPRequestHandler):
         def log_message(self, *args):
@@ -76,15 +109,11 @@ def embedded(prior):
             assert len(body["tools"]) == 9 and "Authorization" not in self.headers
             replies = [m["content"] for m in body["messages"] if m["role"] == "tool"]
             msg = dict(role="assistant", content="")
-            if len(replies) == 0:
-                tool, args = "kkai_execute", request("copy", prior)
-            elif len(replies) == 1:
-                tool, args = "kkai_wrist", wrist
-            elif len(replies) == 2:
-                tool, args = "kkai_execute", request("wrist", json.loads(replies[-1]))
-            else:
+            step = steps(replies)
+            if step is None:
                 msg["content"] = "收到工具回执"
-            if not msg["content"]:
+            else:
+                tool, args = step
                 function = dict(name=tool, arguments=json.dumps(args))
                 msg["tool_calls"] = [dict(id=str(len(replies)), type="function", function=function)]
             data = json.dumps(dict(choices=[dict(message=msg)])).encode()
@@ -100,14 +129,11 @@ def embedded(prior):
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
-            result = subprocess.run([exe, "--kkai-ask", card], capture_output=True, env=env, timeout=130,
-                                    input=json.dumps("实机复查 copy 回执，再用指定腕位求解并执行 wrist").encode())
+            result = subprocess.run([exe, "--kkai-ask", source], capture_output=True, env=env, timeout=130,
+                                    input=json.dumps(prompt).encode())
             if result.returncode:
                 raise RuntimeError(result.stderr.decode(errors="replace"))
-            reply = json.loads(result.stdout)
-            assert reply["calls"] == ["kkai_execute", "kkai_wrist", "kkai_execute"]
-            assert len(reply.get("executions", [])) == 2, reply
-            return reply
+            return json.loads(result.stdout)
         finally:
             server.shutdown()
             thread.join()
@@ -121,6 +147,29 @@ def collect(folder, name, dest):
         src = batch / "rebind" / file
         if file != "edited.png" or src.exists():
             shutil.copyfile(src, dest / file)
+
+
+def release_jobs(outputs, folder=None):
+    """回执写完、桌面进程退出后，校对并清理本轮作业。"""
+    isolated()
+    for batch, dest in outputs.items():
+        if (batch.parent != JOBS or batch.resolve() != batch or not batch.with_suffix(".done").is_file()
+                or (batch / "collecting").exists() or (batch / "error.txt").exists()):
+            raise RuntimeError("作业未正常收尾 " + str(batch))
+        for name in ("observations.jsonl", "edited.png", "pair.png"):
+            source = batch / "rebind" / name
+            if source.is_file() and digest(source) != digest(dest / name):
+                raise RuntimeError("归档副本与工作室输出不一致 " + name)
+    if folder is not None:
+        if (folder.parent != WORK or folder.resolve() != folder or not folder.name.startswith("KkaiBatch")
+                or any(not batch.name.startswith("desktop-" + folder.name + "-") for batch in outputs)):
+            raise RuntimeError("桌面批次目录不匹配")
+        if os.environ.get("KKAI_STUDIO_RUN") == str(folder):
+            del os.environ["KKAI_STUDIO_RUN"]
+        shutil.rmtree(folder)
+    for batch in outputs:
+        shutil.rmtree(batch)
+        batch.with_suffix(".done").unlink()
 
 
 def run(out, cxx):
@@ -167,6 +216,9 @@ def run(out, cxx):
         assert len(list(JOBS.glob("desktop-" + folder.name + "-*.done"))) == 3
     assert digest(card) == old["cardSHA256"] and running() == json.loads((folder / "run.json").read_bytes())["pid"]
     save(out / "执行回执.json", dict(mcp=rec, copy=first, receipt=receipt, wrist=wrist, embedded=reply))
+    labels = {"copy": "外部调用", "wrist": "内置调用", "cancel": "中途取消"}
+    release_jobs({JOBS / ("desktop-" + folder.name + "-" + key): out / label
+                  for key, label in labels.items()}, folder)
 
 
 if __name__ == "__main__":

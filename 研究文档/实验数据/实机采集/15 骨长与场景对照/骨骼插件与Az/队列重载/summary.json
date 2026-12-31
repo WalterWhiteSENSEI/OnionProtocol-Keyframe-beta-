@@ -1,0 +1,39 @@
+{
+  "session": "394ce497c370435da2591e9ce66b3898",
+  "sha256": "354b7d9a59475dc33fbb789310e8b9dc4407f9fc1f09a7acc7c24827f71a470b",
+  "cleanup": true,
+  "profile": "骨骼插件与Az",
+  "requested": "Az/StandardItemCutout",
+  "cards": {
+    "队列切换.png": {
+      "sha256": "cd42143095d534206807329712df71a6a93747d7b1fc099e835ccb246a2c50e9",
+      "bytes": 5455,
+      "frames": [
+        22537,
+        22590
+      ]
+    },
+    "队列还原.png": {
+      "sha256": "4304a767f8088c8450af3f1906432ed6431d82bee820e2906f2f37416020e7ed",
+      "bytes": 5323,
+      "frames": [
+        22606,
+        22659
+      ]
+    }
+  },
+  "render_queues": {
+    "initial": 4907,
+    "applied": 2450,
+    "reloaded": 2450,
+    "removed": 3000,
+    "repaired": 4907,
+    "verified": 4907
+  },
+  "removed_queue_delta": -1907,
+  "removed_queue_restored": false,
+  "explicit_queue_persisted": true,
+  "control_queue": 4907,
+  "control_unchanged": true,
+  "remaining_records": 0
+}

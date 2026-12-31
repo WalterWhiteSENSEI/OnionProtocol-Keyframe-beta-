@@ -1,0 +1,466 @@
+{
+  "scope": "双默认预设、右肩肘和右腕。各帧使用本次时钟，09 原卡由 10 中立复用。仅按日志和卡片离线复算。",
+  "limits": {
+    "position_u": 0.002,
+    "rotation_deg": 0.5,
+    "same_data_fk_u": 1e-05,
+    "same_data_rotation_deg": 0.001,
+    "geometry_abs": 1e-06
+  },
+  "binding_rules": [
+    "Timeline objectIndex 按场景对象字典键升序解析，再核对 treeIndex 与完整路径。人物内该路径应唯一。",
+    "会话、实例或 Guide 改变后重新解析运行时句柄。跨卡复用动作前重新核对骨段、肩父级、初始旋转和腕位 FK。",
+    "初始旋转用四元数相对角差，接受 q 与 -q。每条轨的动画缓存要核对时刻、键值和曲线，原卡摘要只能定位输入。"
+  ],
+  "paths": [
+    "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+    "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+    "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R/cf_j_hand_R"
+  ],
+  "loaded_instances": 10,
+  "distinct_guide_triplets": 2,
+  "runs": {
+    "09": {
+      "path": "09 双预设混合轨/重试",
+      "source": "09 双预设混合轨/原卡/pair.png",
+      "source_sha256": "0cf7830e2d0e2660cdb33b042bef48b7bdcec9d3f9c32d56ffc7bc3fd15c7f70",
+      "saved_timeline_sha256": "1bd709b121fa535c3897ffb56fc1dd41303b8fda39b37ef02eb524ae8040d0ce",
+      "pid": 35576,
+      "session": "88f6d1903aac443698c6695473304336",
+      "frames": 60,
+      "actors": [
+        {
+          "dict_key": 0,
+          "object_index": 0,
+          "tree_index": 1,
+          "guide_ids": [
+            16,
+            17,
+            18
+          ],
+          "original_instance": -1457482,
+          "loaded_instance": -1846274,
+          "initial_source": "desktop_frame.original.guides",
+          "initial_deg": 0.0,
+          "sign_flips": 0,
+          "parent_scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "dict_key": 136,
+          "object_index": 1,
+          "tree_index": 0,
+          "guide_ids": [
+            152,
+            153,
+            154
+          ],
+          "original_instance": -1547058,
+          "loaded_instance": -1776434,
+          "initial_source": "desktop_frame.original.guides",
+          "initial_deg": 0.0,
+          "sign_flips": 0,
+          "parent_scale": [
+            0.936,
+            0.936,
+            0.936
+          ]
+        }
+      ]
+    },
+    "10 中立": {
+      "path": "10 连续腕位/中立/重试",
+      "source": "09 双预设混合轨/原卡/pair.png",
+      "source_sha256": "0cf7830e2d0e2660cdb33b042bef48b7bdcec9d3f9c32d56ffc7bc3fd15c7f70",
+      "saved_timeline_sha256": "aa4b860f4c7b4ee938a4f102059c2399bd0deae2b0acfc294015614ee7c361f0",
+      "pid": 35576,
+      "session": "ca2b69040da54971a8efef2ca148072c",
+      "frames": 61,
+      "actors": [
+        {
+          "dict_key": 0,
+          "object_index": 0,
+          "tree_index": 1,
+          "guide_ids": [
+            16,
+            17,
+            18
+          ],
+          "original_instance": -1457482,
+          "loaded_instance": -2864654,
+          "initial_source": "pair_rig.initial",
+          "initial_deg": 0.0,
+          "sign_flips": 0,
+          "parent_scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "dict_key": 136,
+          "object_index": 1,
+          "tree_index": 0,
+          "guide_ids": [
+            152,
+            153,
+            154
+          ],
+          "original_instance": -1547058,
+          "loaded_instance": -2794814,
+          "initial_source": "pair_rig.initial",
+          "initial_deg": 0.0,
+          "sign_flips": 0,
+          "parent_scale": [
+            0.936,
+            0.936,
+            0.936
+          ]
+        }
+      ]
+    },
+    "10 弯肘": {
+      "path": "10 连续腕位/弯肘/重试",
+      "source": "10 连续腕位/弯肘/原卡/pair.png",
+      "source_sha256": "d2f6a91881dc78d50727291fcb0838ca2ec027e2a178a77837983c4c51cfab9f",
+      "saved_timeline_sha256": "169c7ed230716ac92059a692962d2e7486f377c480e0ae891c8d9f3830cfb5c4",
+      "pid": 35576,
+      "session": "cd8686bf674d4bb48954f69b2995f1a8",
+      "frames": 61,
+      "actors": [
+        {
+          "dict_key": 0,
+          "object_index": 0,
+          "tree_index": 1,
+          "guide_ids": [
+            16,
+            17,
+            18
+          ],
+          "original_instance": -2475960,
+          "loaded_instance": -3342782,
+          "initial_source": "pair_rig.initial",
+          "initial_deg": 1.0484182950662573e-05,
+          "sign_flips": 1,
+          "parent_scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "dict_key": 136,
+          "object_index": 1,
+          "tree_index": 0,
+          "guide_ids": [
+            152,
+            153,
+            154
+          ],
+          "original_instance": -2565536,
+          "loaded_instance": -3272942,
+          "initial_source": "pair_rig.initial",
+          "initial_deg": 3.3575523713758996e-06,
+          "sign_flips": 1,
+          "parent_scale": [
+            0.936,
+            0.936,
+            0.936
+          ]
+        }
+      ]
+    },
+    "11 跟随": {
+      "path": "11 镜头跟随/重试",
+      "source": "11 镜头跟随/原卡/pair.png",
+      "source_sha256": "9ca6614344991f55b1144d32bfea9f9ff04d3dfeeaea796ad2b2ddfeccdd7ec1",
+      "saved_timeline_sha256": "49ba70fc135e3882513287e21766458460b35f4b256bc8d6b253487786e863a7",
+      "pid": 35576,
+      "session": "bd61df7cb58e4100be697f758ec138e4",
+      "frames": 60,
+      "actors": [
+        {
+          "dict_key": 0,
+          "object_index": 0,
+          "tree_index": 1,
+          "guide_ids": [
+            16,
+            17,
+            18
+          ],
+          "original_instance": -4450714,
+          "loaded_instance": -4839608,
+          "initial_source": "pair_rig.initial",
+          "initial_deg": 1.0484182950662573e-05,
+          "sign_flips": 1,
+          "parent_scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "dict_key": 136,
+          "object_index": 1,
+          "tree_index": 0,
+          "guide_ids": [
+            152,
+            153,
+            154
+          ],
+          "original_instance": -4540290,
+          "loaded_instance": -4769768,
+          "initial_source": "pair_rig.initial",
+          "initial_deg": 3.3575523713758996e-06,
+          "sign_flips": 1,
+          "parent_scale": [
+            0.936,
+            0.936,
+            0.936
+          ]
+        }
+      ]
+    },
+    "11 固定": {
+      "path": "11 镜头跟随/固定机位",
+      "source": "11 镜头跟随/原卡/pair.png",
+      "source_sha256": "9ca6614344991f55b1144d32bfea9f9ff04d3dfeeaea796ad2b2ddfeccdd7ec1",
+      "saved_timeline_sha256": "fb90dd3c66aae4b1ec1b59be6efdb63cb3837cba42e5e2fa4238e4a7d03db66a",
+      "pid": 35576,
+      "session": "fc0e278cb549413eab8f7a6d16ca29b0",
+      "frames": 60,
+      "actors": [
+        {
+          "dict_key": 0,
+          "object_index": 0,
+          "tree_index": 1,
+          "guide_ids": [
+            16,
+            17,
+            18
+          ],
+          "original_instance": -4450714,
+          "loaded_instance": -5158370,
+          "initial_source": "pair_rig.initial",
+          "initial_deg": 1.0484182950662573e-05,
+          "sign_flips": 1,
+          "parent_scale": [
+            0.888,
+            0.888,
+            0.888
+          ]
+        },
+        {
+          "dict_key": 136,
+          "object_index": 1,
+          "tree_index": 0,
+          "guide_ids": [
+            152,
+            153,
+            154
+          ],
+          "original_instance": -4540290,
+          "loaded_instance": -5088530,
+          "initial_source": "pair_rig.initial",
+          "initial_deg": 3.3575523713758996e-06,
+          "sign_flips": 1,
+          "parent_scale": [
+            0.936,
+            0.936,
+            0.936
+          ]
+        }
+      ]
+    }
+  },
+  "binding_controls": [
+    {
+      "key": 0,
+      "correct": [],
+      "opposite_sign": [],
+      "other_person": [
+        "actor_or_path",
+        "runtime_handle",
+        "geometry",
+        "initial_rotation",
+        "initial_fk"
+      ],
+      "cached_handle": [
+        "runtime_handle"
+      ],
+      "wrong_parent": [
+        "geometry",
+        "initial_fk"
+      ],
+      "wrong_pose": [
+        "initial_rotation",
+        "initial_fk"
+      ],
+      "neutral_to_bent_deg": 11.999999880335062,
+      "neutral_to_bent_u": 0.0024637903254217356
+    },
+    {
+      "key": 136,
+      "correct": [],
+      "opposite_sign": [],
+      "other_person": [
+        "actor_or_path",
+        "runtime_handle",
+        "geometry",
+        "initial_rotation",
+        "initial_fk"
+      ],
+      "cached_handle": [
+        "runtime_handle"
+      ],
+      "wrong_parent": [
+        "geometry",
+        "initial_fk"
+      ],
+      "wrong_pose": [
+        "initial_rotation",
+        "initial_fk"
+      ],
+      "neutral_to_bent_deg": 16.000000772171223,
+      "neutral_to_bent_u": 0.00459999369713689
+    }
+  ],
+  "observed": {
+    "observed_guide_fk": {
+      "samples": 604,
+      "max_u": 1.763385323030125e-07,
+      "rms_u": 7.349506442532439e-08,
+      "over_position": 0,
+      "worst": {
+        "run": "10 中立",
+        "key": 136,
+        "clock_s": 0.447265625
+      }
+    },
+    "saved_timeline_fk": {
+      "samples": 604,
+      "max_u": 3.3006041814869114e-07,
+      "rms_u": 1.5286613969771836e-07,
+      "over_position": 0,
+      "worst": {
+        "run": "10 弯肘",
+        "key": 136,
+        "clock_s": 0.099609375
+      },
+      "max_deg": 4.072965503406769e-05,
+      "over_rotation": 0,
+      "position_pass_rotation_fail": 0,
+      "position_and_rotation_pass": 604
+    },
+    "native_reload": {
+      "samples": 8,
+      "max_u": 2.1595857798969962e-07,
+      "rms_u": 1.4024771353177395e-07,
+      "over_position": 0,
+      "worst": {
+        "run": "10 中立",
+        "key": 0,
+        "clock_s": 0.5
+      },
+      "max_deg": 2.3826374579047198e-05,
+      "over_rotation": 0,
+      "position_pass_rotation_fail": 0,
+      "position_and_rotation_pass": 8
+    }
+  },
+  "cross_card": {
+    "description": "10 弯肘与 11 的四条另存轨逐键相同，取 11 的实播时钟和骨链，用 10 弯肘的轨迹复算。",
+    "rebound_10_motion_on_11": {
+      "samples": 240,
+      "max_u": 3.2979372714362244e-07,
+      "rms_u": 1.6425169583902172e-07,
+      "over_position": 0,
+      "worst": {
+        "run": "11 跟随",
+        "key": 136,
+        "clock_s": 0.767089844
+      },
+      "max_deg": 4.072965503406769e-05,
+      "over_rotation": 0,
+      "position_pass_rotation_fail": 0,
+      "position_and_rotation_pass": 240
+    }
+  },
+  "counterfactual": {
+    "description": "以下均为离线反事实，误差对照同帧实测世界腕位。角差取肩肘较大值，样本数按人物帧计。",
+    "tree_as_dictionary": {
+      "method": "把 XML objectIndex 当成树序，将该位置的旋转轨作用于当前人物。",
+      "samples": 604,
+      "max_u": 0.005722983560329467,
+      "rms_u": 0.0031230140544344803,
+      "over_position": 451,
+      "worst": {
+        "run": "09",
+        "key": 136,
+        "clock_s": 0.499755859
+      },
+      "max_deg": 4.000004249388531,
+      "over_rotation": 452,
+      "position_pass_rotation_fail": 54,
+      "position_and_rotation_pass": 99
+    },
+    "peer_parent": {
+      "samples": 604,
+      "max_u": 1.191355026564323,
+      "rms_u": 1.1909976328127665,
+      "over_position": 604,
+      "worst": {
+        "run": "09",
+        "key": 0,
+        "clock_s": 0.116210938
+      }
+    },
+    "peer_parent_after_origin_alignment": {
+      "method": "沿用实测 Guide，换用另一人物肩父级，再加常量平移使起始腕位对齐。",
+      "samples": 604,
+      "max_u": 0.005723065452305577,
+      "rms_u": 0.0028003881438747507,
+      "over_position": 318,
+      "worst": {
+        "run": "09",
+        "key": 0,
+        "clock_s": 0.499755859
+      }
+    },
+    "stale_initial_pose": {
+      "method": "按关节以 q(t)·q(0)⁻¹ 左乘同人物另一原卡的起姿，中立和弯肘互换。",
+      "samples": 604,
+      "max_u": 0.01665260262193644,
+      "rms_u": 0.008238650592598925,
+      "over_position": 604,
+      "worst": {
+        "run": "10 中立",
+        "key": 136,
+        "clock_s": 0.380859375
+      },
+      "max_deg": 16.00000077217123,
+      "over_rotation": 604,
+      "position_pass_rotation_fail": 0,
+      "position_and_rotation_pass": 0
+    },
+    "stale_09_motion_on_10": {
+      "method": "09 与 10 中立原卡相同，按 10 中立时钟复播 09 已另存的旧肩肘轨。",
+      "samples": 122,
+      "max_u": 0.0053227585479510954,
+      "rms_u": 0.0030448654176778913,
+      "over_position": 70,
+      "worst": {
+        "run": "10 中立",
+        "key": 0,
+        "clock_s": 0.249023438
+      },
+      "max_deg": 9.764013013068856,
+      "over_rotation": 104,
+      "position_pass_rotation_fail": 34,
+      "position_and_rotation_pass": 18
+    }
+  }
+}

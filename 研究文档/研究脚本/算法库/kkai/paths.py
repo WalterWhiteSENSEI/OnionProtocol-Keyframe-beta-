@@ -4,7 +4,7 @@ from pathlib import Path
 
 EXPERIMENTS = Path(__file__).resolve().parents[3] / "实验数据"
 ARCHIVE = EXPERIMENTS / "数据"
-RESULTS = EXPERIMENTS / "复算输出"
+RESULTS = EXPERIMENTS.parents[1] / "临时（已归档）" / "复算输出"
 
 # 旧采集包既有按阶段分目录的版本，也有直接解压到 GameDate 的版本。
 _CAPTURES = {

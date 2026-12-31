@@ -1,0 +1,40 @@
+{
+  "session": "3a6327f7d7344a83a0658ee5fba88a17",
+  "sha256": "9573434450950778b034943c96eac0f771e4206f476b6c173595b68fcc8389ed",
+  "cleanup": true,
+  "profile": "精简",
+  "preset": "ill_Default_Male",
+  "runs": {
+    "original": {
+      "frames": 60,
+      "max_error_deg": {
+        "target": 0.0006253801187606276,
+        "bone": 0.0006262597157929679,
+        "right": 2.38115849566429e-08,
+        "input": 0.0006252594003914357
+      },
+      "rejected": 2,
+      "peer_removed": true
+    },
+    "reloaded": {
+      "frames": 61,
+      "max_error_deg": {
+        "target": 0.0006253600038911901,
+        "bone": 0.0006252856047273733,
+        "right": 2.38115849566429e-08,
+        "input": 0.0006252392855217994
+      },
+      "rejected": 2,
+      "peer_removed": true
+    }
+  },
+  "preserved": true,
+  "card": {
+    "sha256": "5e983b3366086eb97baccc854fab9715eaf87d7ce3d0724ebce16cef25d3a486",
+    "bytes": 209532,
+    "frames": [
+      194581,
+      194681
+    ]
+  }
+}

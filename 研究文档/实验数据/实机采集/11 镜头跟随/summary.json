@@ -1,0 +1,338 @@
+{
+  "取消": {
+    "frames": 13,
+    "anchor_px": [
+      1292.70044,
+      686.1889
+    ],
+    "rect": [
+      0,
+      0,
+      2560,
+      1440
+    ],
+    "observed": {
+      "max_px": 0.07707043856122683,
+      "rms_px": 0.04311079308735965,
+      "worst_s": 0.150390625,
+      "jitter_rms_px": 0.013213268146080547,
+      "depth_u": [
+        6.69822025,
+        6.72213
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "second_observed": {
+      "max_px": 41.18320770263013,
+      "rms_px": 22.566526127519516,
+      "worst_s": 0.217773438,
+      "jitter_rms_px": 0.1841715352344894,
+      "depth_u": [
+        7.14998436,
+        7.173897
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "fixed_prediction": {
+      "max_px": 16.313961634312193,
+      "rms_px": 8.953768631002005,
+      "worst_s": 0.217773438,
+      "jitter_rms_px": 0.07351281731039233,
+      "depth_u": [
+        6.698219964776149,
+        6.722129867172856
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "wrong_person_prediction": {
+      "max_px": 44.01334657931424,
+      "rms_px": 24.122679489084167,
+      "worst_s": 0.217773438,
+      "jitter_rms_px": 0.1953779298208482,
+      "depth_u": [
+        6.698219964776149,
+        6.722129867172855
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "peak_delta_u": [
+      0.011949547248472551,
+      0.0778057927423661,
+      -0.005023925873489537
+    ],
+    "peak_length_u": 0.07887821559146622,
+    "max_nlerp_deg": 3.5614653607208424e-05,
+    "max_fov_deg": 5.432873081190337e-06,
+    "max_fk_u": 1.3682382559071856e-07,
+    "max_timeline_u": 2.596383103957185e-07,
+    "max_pixel_px": 0.00011135455604926988,
+    "max_rotation_deg": 1.0005324149583768e-05,
+    "max_origin_u": 9.829734204078795e-08,
+    "max_translation_u": 1.4262634612673718e-06,
+    "max_axial_u": 7.140602511159118e-07,
+    "max_all_stages_px": 0.07707043856122683,
+    "max_eased_line_deviation_u": [
+      0.00022915991245692202,
+      0.00020622595938874888
+    ],
+    "last_s": 0.217773438,
+    "peak_origin_delta_u": [
+      0.011949581664220001,
+      0.07780551999999985,
+      -0.005023877100000001
+    ],
+    "clean": true,
+    "queue_us": 133090,
+    "restored_keys": 23,
+    "removed": 36,
+    "saved": false
+  },
+  "重试": {
+    "frames": 60,
+    "anchor_px": [
+      1292.70044,
+      686.1889
+    ],
+    "rect": [
+      0,
+      0,
+      2560,
+      1440
+    ],
+    "observed": {
+      "max_px": 0.07879027604989992,
+      "rms_px": 0.036504330875075895,
+      "worst_s": 0.767089844,
+      "jitter_rms_px": 0.007444747931724359,
+      "depth_u": [
+        6.68338156,
+        6.72236252
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "second_observed": {
+      "max_px": 62.600339291848314,
+      "rms_px": 39.24992041027628,
+      "worst_s": 0.383300781,
+      "jitter_rms_px": 0.13212470046551264,
+      "depth_u": [
+        7.13515,
+        7.17413044
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "fixed_prediction": {
+      "max_px": 24.667898091676662,
+      "rms_px": 15.503447508298452,
+      "worst_s": 0.383300781,
+      "jitter_rms_px": 0.052480262813887325,
+      "depth_u": [
+        6.6833812174999645,
+        6.722362083805027
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "wrong_person_prediction": {
+      "max_px": 66.83192303403321,
+      "rms_px": 41.9200821651716,
+      "worst_s": 0.383300781,
+      "jitter_rms_px": 0.14075142438674543,
+      "depth_u": [
+        6.6833812174999645,
+        6.722362083805028
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "peak_delta_u": [
+      0.011949547248472551,
+      0.0778057927423661,
+      -0.005023925873489537
+    ],
+    "peak_length_u": 0.07887821559146622,
+    "max_nlerp_deg": 4.072965503406769e-05,
+    "max_fov_deg": 6.589806318402225e-06,
+    "max_fk_u": 1.7523364536002662e-07,
+    "max_timeline_u": 3.2979372714362244e-07,
+    "max_pixel_px": 0.00013858168670852105,
+    "max_rotation_deg": 1.0005324149583768e-05,
+    "max_origin_u": 9.829734204078795e-08,
+    "max_translation_u": 1.4995402045801948e-06,
+    "max_axial_u": 7.690344637932209e-07,
+    "max_all_stages_px": 0.07879027604989992,
+    "max_eased_line_deviation_u": [
+      0.00023249807020354917,
+      0.00020932754697156384
+    ],
+    "last_s": 1.00048828,
+    "peak_origin_delta_u": [
+      0.011949581664220001,
+      0.07780551999999985,
+      -0.005023877100000001
+    ],
+    "clean": true,
+    "reload": {
+      "max_nlerp_deg": 1.7655571745893254e-05,
+      "max_fov_deg": 1.4857603005680176e-06,
+      "max_fk_u": 8.686894550318386e-08,
+      "max_timeline_u": 1.522902692929664e-07,
+      "max_pixel_px": 0.00010019643387149506,
+      "max_rotation_deg": 1.0005324149583768e-05,
+      "max_origin_u": 3.350561871876234e-09,
+      "max_translation_u": 1.2011159285632026e-06,
+      "max_axial_u": 5.180196981915616e-07
+    },
+    "queue_us": 132573,
+    "keys": 59,
+    "added": 36,
+    "changed": 11,
+    "max_key_error_u": 1.2507301393106605e-07,
+    "max_camera_key_error_u": 4.399847539966851e-08,
+    "peak_s": 0.375,
+    "goal_error_u": [
+      1.32804969821968e-07,
+      1.7349351575624093e-07
+    ],
+    "pole_error_deg": [
+      4.9444226528702375e-06,
+      2.20848119151921e-05
+    ],
+    "studio_ms": 8564
+  },
+  "固定机位": {
+    "frames": 60,
+    "anchor_px": [
+      1292.70044,
+      686.1889
+    ],
+    "rect": [
+      0,
+      0,
+      2560,
+      1440
+    ],
+    "observed": {
+      "max_px": 24.666603205216568,
+      "rms_px": 15.506303131314972,
+      "worst_s": 0.383789063,
+      "jitter_rms_px": 0.052580516987788636,
+      "depth_u": [
+        6.683384,
+        6.72236252
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "second_observed": {
+      "max_px": 61.67588029255052,
+      "rms_px": 38.6856674352651,
+      "worst_s": 0.383789063,
+      "jitter_rms_px": 0.13065636796321814,
+      "depth_u": [
+        7.13515234,
+        7.17413044
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "fixed_prediction": {
+      "max_px": 24.666605771928076,
+      "rms_px": 15.506297959622506,
+      "worst_s": 0.383789063,
+      "jitter_rms_px": 0.05258152834372092,
+      "depth_u": [
+        6.683383776818469,
+        6.722362083805027
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "wrong_person_prediction": {
+      "max_px": 66.82833054108661,
+      "rms_px": 41.92779796273118,
+      "worst_s": 0.383789063,
+      "jitter_rms_px": 0.14119696718464025,
+      "depth_u": [
+        6.68338377681847,
+        6.722362083805028
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "peak_delta_u": [
+      0.011949547248472551,
+      0.0778057927423661,
+      -0.005023925873489537
+    ],
+    "peak_length_u": 0.07887821559146622,
+    "single_peak_prediction": {
+      "max_px": 0.07306973625384433,
+      "rms_px": 0.03346590359633594,
+      "worst_s": 0.767089844,
+      "jitter_rms_px": 0.007212960706172809,
+      "depth_u": [
+        6.68338377681847,
+        6.722362083805027
+      ],
+      "behind": 0,
+      "clipped_depth": 0,
+      "outside_xy": 0
+    },
+    "max_fixed_reprojection_px": 0.00014104399620206733,
+    "max_nlerp_deg": 4.072965503406769e-05,
+    "max_fov_deg": 6.589806318402225e-06,
+    "max_fk_u": 1.5373724487090904e-07,
+    "max_timeline_u": 3.2979372714362244e-07,
+    "max_pixel_px": 0.000144164098183649,
+    "max_rotation_deg": 1.0005324149583768e-05,
+    "max_origin_u": 4.336768764528395e-09,
+    "max_translation_u": 1.2349089033394432e-06,
+    "max_axial_u": 4.2072254389816005e-07,
+    "max_all_stages_px": 24.678781632074195,
+    "max_eased_line_deviation_u": [
+      0.00023249807020354917,
+      0.00020932754697156384
+    ],
+    "last_s": 1,
+    "peak_origin_delta_u": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "clean": true,
+    "reload": {
+      "max_nlerp_deg": 1.7655571745893254e-05,
+      "max_fov_deg": 1.4857603005680176e-06,
+      "max_fk_u": 8.686894550318386e-08,
+      "max_timeline_u": 1.522902692929664e-07,
+      "max_pixel_px": 7.45670976014736e-05,
+      "max_rotation_deg": 1.0005324149583768e-05,
+      "max_origin_u": 4.336768764528395e-09,
+      "max_translation_u": 1.2349089033394432e-06,
+      "max_axial_u": 4.2072254389816005e-07
+    },
+    "keys": 59,
+    "added": 36,
+    "changed": 11,
+    "studio_ms": 8666
+  }
+}

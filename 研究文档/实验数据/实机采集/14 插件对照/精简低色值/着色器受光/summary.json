@@ -1,0 +1,98 @@
+{
+  "session": "3cb1e67810df44cc91d07f9c25613a79",
+  "sha256": "63500322b4bf3b2046f1317adda6d6086a7fe1b8030053deb4ebf7133dd0bf0a",
+  "cleanup": true,
+  "profile": "精简",
+  "dim": true,
+  "requested": "Az/StandardItemCutout",
+  "registered": false,
+  "loaded": false,
+  "supported": null,
+  "bound": false,
+  "missing_reason": "unregistered",
+  "az_names": [],
+  "me_removed": null,
+  "removed_shader_restored": null,
+  "render_queues": {
+    "initial": 4907,
+    "native": 4907,
+    "restored": 4907
+  },
+  "removed_queue_restored": null,
+  "restored": true,
+  "layer": 10,
+  "studio_target": "All",
+  "masks": [
+    2064,
+    3088,
+    2064
+  ],
+  "passes": {
+    "initial": {
+      "shader": "Shader Forge/main_item_studio_alpha",
+      "shader_id": 14864,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "base_color": null,
+      "linear_luma_8bit": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "clipped": [
+        144,
+        144,
+        144
+      ],
+      "gain": null
+    },
+    "native": {
+      "shader": "Shader Forge/main_item_studio_alpha",
+      "shader_id": 14864,
+      "color": [
+        0.179999977,
+        0.179999977,
+        0.179999977,
+        1
+      ],
+      "base_color": null,
+      "linear_luma_8bit": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "clipped": [
+        0,
+        0,
+        0
+      ],
+      "gain": 0.0
+    },
+    "restored": {
+      "shader": "Shader Forge/main_item_studio_alpha",
+      "shader_id": 14864,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "base_color": null,
+      "linear_luma_8bit": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "clipped": [
+        144,
+        144,
+        144
+      ],
+      "gain": null
+    }
+  }
+}

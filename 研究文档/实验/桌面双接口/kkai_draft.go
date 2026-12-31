@@ -33,10 +33,13 @@ type kkChange struct {
 }
 
 type kkDraft struct {
-	Source  string     `json:"timelineSHA256"`
-	Output  string     `json:"draftSHA256"`
-	Changes []kkChange `json:"changes"`
-	Request kkProposal `json:"request"`
+	Source   string     `json:"timelineSHA256"`
+	Output   string     `json:"draftSHA256"`
+	Changes  []kkChange `json:"changes"`
+	Request  kkProposal `json:"request"`
+	Motion   *kkShot    `json:"motion,omitempty"`
+	xml      []byte
+	expected map[kkTrackID][]kkKey
 }
 
 var kkAttribute = regexp.MustCompile(`([^\s=]+)\s*=\s*("[^"]*"|'[^']*')`)

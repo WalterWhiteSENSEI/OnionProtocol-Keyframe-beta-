@@ -1,0 +1,52 @@
+{
+  "session": "76694512b61c482983466241e2aaba85",
+  "sha256": "91a8138936325df344557bfe30c4586b562cdbf97cc79cd578ff49057d2203e7",
+  "cleanup": true,
+  "profile": "精简",
+  "original_offset": [
+    0,
+    0
+  ],
+  "original_scale": [
+    1,
+    1
+  ],
+  "existing_offset": [
+    0.125,
+    -0.25
+  ],
+  "existing_scale": [
+    1.5,
+    0.75
+  ],
+  "removed_still_visible": true,
+  "original_id": 676396,
+  "restored_id": 676396,
+  "uv_preserved": true,
+  "independent_undo": true,
+  "control_unchanged": true,
+  "remaining_records": 0,
+  "cards": {
+    "贴图改动.png": {
+      "sha256": "4b019852e28bcd0d431ab603b52bdd963f5c28c936260feeb93e1f52edc235a2",
+      "bytes": 5216,
+      "frames": [
+        173927,
+        173980
+      ]
+    },
+    "贴图还原.png": {
+      "sha256": "4393e90f8b3fc9b83fe2f443eb16cf9ea78989aadb70516dc81dfc2303362c9b",
+      "bytes": 5154,
+      "frames": [
+        173996,
+        174049
+      ]
+    }
+  },
+  "generations": 3,
+  "source": "reloaded_peer",
+  "source_texture_id": 676396,
+  "restored_after_reload": true,
+  "uv_after_reload": true
+}

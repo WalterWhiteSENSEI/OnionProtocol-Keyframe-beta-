@@ -210,7 +210,7 @@ func TestKKAIStudioReadback(t *testing.T) {
 		return data
 	}
 	var report struct {
-		Copy kkDraft
+		Copy    kkDraft
 		Receipt struct{ Batch, CardSHA256 string }
 	}
 	if err := json.Unmarshal(read("执行回执.json"), &report); err != nil {
@@ -248,5 +248,224 @@ func TestKKAIStudioReadback(t *testing.T) {
 	write("observations.jsonl", bytes.ReplaceAll(log, []byte(report.Receipt.CardSHA256), []byte(kkHash(other))))
 	if _, err := run.readback(ctx, scene, draft, folder); err == nil || !strings.Contains(err.Error(), "第 16 键不符") {
 		t.Fatal("expected a key mismatch", err)
+	}
+}
+
+func TestKKAIPairReadback(t *testing.T) {
+	dir := filepath.Join("..", "..", "..", "研究文档", "实验数据", "实机采集", "09 双预设混合轨")
+	ctx := context.Background()
+	load := func(name, card string) *kkScene {
+		t.Helper()
+		app := &App{}
+		if _, err := app.SceneAnalyze(filepath.Join(dir, name, card)); err != nil {
+			t.Fatal(err)
+		}
+		s, err := newKKScene(ctx, app.scene.result)
+		if err != nil {
+			t.Fatal(err)
+		}
+		return s
+	}
+	source := load("原卡", "pair.png")
+	saved := load("重试", "edited.png")
+	data, err := os.ReadFile(filepath.Join(dir, "执行回执.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	var report struct{ Draft kkDraft }
+	if err = json.Unmarshal(data, &report); err != nil {
+		t.Fatal(err)
+	}
+	draft, _, err := source.draft(ctx, report.Draft.Request)
+	if err != nil || draft.Output != report.Draft.Output {
+		t.Fatal("双人草稿摘要错误", err)
+	}
+	if count, err := source.checkSaved(ctx, saved, draft); err != nil || count != 15 {
+		t.Fatal("五轨另存卡复读失败", count, err)
+	}
+
+	// 保持两条肩轨的路径相同，只交换所绑定的人物。
+	var shoulders []*kkTrack
+	for i := range saved.tracks {
+		track := &saved.tracks[i]
+		if strings.HasSuffix(track.Parameters["guideObjectPath"], "/cf_j_arm00_R") {
+			shoulders = append(shoulders, track)
+		}
+	}
+	if len(shoulders) != 2 {
+		t.Fatal("缺少肩轨")
+	}
+	a, b := shoulders[0], shoulders[1]
+	a.Target, b.Target = b.Target, a.Target
+	if _, err := source.checkSaved(ctx, saved, draft); err == nil {
+		t.Fatal("同路径肩轨错绑未检出")
+	}
+	a.Target, b.Target = b.Target, a.Target
+	for i := range draft.Changes {
+		change := &draft.Changes[i]
+		if change.Track.Model == "cameraFOV" {
+			change.After = []string{"41"}
+			if _, err := source.checkSaved(ctx, saved, draft); err == nil || !strings.Contains(err.Error(), "cameraFOV") {
+				t.Fatal("镜头错键未检出", err)
+			}
+			return
+		}
+	}
+	t.Fatal("缺少全局变焦轨")
+}
+
+func TestKKAIMotionTimesAndCurves(t *testing.T) {
+	keys := []kkKey{
+		{Fields: map[string]string{"time": "0"}},
+		{Fields: map[string]string{"time": "0.5"}},
+		{Fields: map[string]string{"time": "1"}},
+	}
+	// Reconstruct the real curve segments, including the extra key at
+	// 0.5 seconds on the return from a 0.375-second peak.
+	for _, sample := range []struct {
+		name  string
+		peak  float64
+		count int
+	}{{"中立", .5, 39}, {"弯肘", .375, 44}} {
+		app := &App{}
+		card := filepath.Join("..", "..", "..", "研究文档", "实验数据", "实机采集", "10 连续腕位", sample.name, "重试", "edited.png")
+		if _, err := app.SceneAnalyze(card); err != nil {
+			t.Fatal(err)
+		}
+		ctx := context.Background()
+		scene, err := newKKScene(ctx, app.scene.result)
+		if err != nil {
+			t.Fatal(err)
+		}
+		tracks, err := scene.boundTracks(ctx)
+		if err != nil || len(tracks) != 5 || scene.info.Timeline.Keyframes != sample.count {
+			t.Fatal("轨道或键数变化", err)
+		}
+		for id, saved := range tracks {
+			segments := 4
+			if id == kkFOV {
+				segments = 1
+			}
+			times, err := motionTimes(sample.peak, segments, keys)
+			if err != nil || len(times) != len(saved) {
+				t.Fatal("插键后原时刻丢失", id, err)
+			}
+			for i, key := range saved {
+				if key.Fields["time"] != singleText(times[i]) {
+					t.Fatal("时刻不符", id, i)
+				}
+				if i+1 < len(times) && !sameMotionCurve(key.Curves, motionCurve(times[i], times[i+1], sample.peak)) {
+					t.Fatal("原生切线不符", id, i)
+				}
+			}
+		}
+	}
+	if _, err := motionTimes(.500001, 4, keys); err == nil {
+		t.Fatal("未拒绝过近时刻")
+	}
+}
+
+// Rebuild the camera keys without Studio. The two archived executions used
+// the same card and arm/lens curves, with and without position compensation.
+func TestKKAIFollowCamera(t *testing.T) {
+	root := filepath.Join("..", "..", "..", "研究文档", "实验数据", "实机采集", "11 镜头跟随")
+	read := func(name string) []byte {
+		t.Helper()
+		data, err := os.ReadFile(filepath.Join(root, name))
+		if err != nil {
+			t.Fatal(err)
+		}
+		return data
+	}
+	tracks := func(name string) map[kkTrackID][]kkKey {
+		t.Helper()
+		app := &App{}
+		if _, err := app.SceneAnalyze(filepath.Join(root, name)); err != nil {
+			t.Fatal(err)
+		}
+		ctx := context.Background()
+		scene, err := newKKScene(ctx, app.scene.result)
+		if err != nil {
+			t.Fatal(err)
+		}
+		data, err := scene.boundTracks(ctx)
+		if err != nil {
+			t.Fatal(err)
+		}
+		return data
+	}
+	var run kkStudio
+	for _, line := range bytes.Split(bytes.TrimSpace(read("原卡/observations.jsonl")), []byte("\n")) {
+		var row struct{ Event string }
+		if err := json.Unmarshal(line, &row); err != nil {
+			t.Fatal(err)
+		}
+		switch row.Event {
+		case "pair_rig":
+			var rig kkRig
+			if err := json.Unmarshal(line, &rig); err != nil {
+				t.Fatal(err)
+			}
+			run.Rigs = append(run.Rigs, rig)
+		case "pair_camera":
+			if err := json.Unmarshal(line, &run.Camera); err != nil {
+				t.Fatal(err)
+			}
+		}
+	}
+	if len(run.Rigs) != 2 || run.Camera == nil {
+		t.Fatal("缺少镜头或人物基准")
+	}
+	original := tracks("原卡/pair.png")
+	for _, folder := range []string{"重试", "固定机位"} {
+		var report struct{ Shot kkShot }
+		file := "执行回执.json"
+		if folder == "固定机位" {
+			file = filepath.Join(folder, file)
+		}
+		if err := json.Unmarshal(read(file), &report); err != nil {
+			t.Fatal(err)
+		}
+		shot := report.Shot
+		times, err := motionTimes(shot.Peak, shot.Segments, original[kkOrigin][:3])
+		if err != nil {
+			t.Fatal(err)
+		}
+		weights := make([]float64, len(times))
+		for i, v := range times {
+			weights[i], _ = motionWeight(v, shot.Peak)
+		}
+		origins, err := run.followOrigins(shot, weights, original)
+		if err != nil {
+			t.Fatal(err)
+		}
+		saved := tracks(filepath.Join(folder, "edited.png"))
+		if len(saved[kkOrigin]) != len(times)+1 {
+			t.Fatal("平移轨缺键")
+		}
+		for i, xyz := range origins {
+			fields := map[string]string{"time": singleText(times[i])}
+			for j, ch := range kkVector {
+				fields[ch] = singleText(xyz[j])
+			}
+			if !sameSingles(fields, saved[kkOrigin][i].Fields) {
+				t.Fatal(folder, "平移键偏差", i)
+			}
+		}
+		for _, id := range []kkTrackID{kkOrigin, kkRotation} {
+			keys := saved[id]
+			if len(keys) < 4 {
+				t.Fatal("缺少受保护键")
+			}
+			for i, k := range original[id] {
+				if id == kkOrigin && i < 3 {
+					continue
+				}
+				got := keys[len(keys)-len(original[id])+i]
+				if !sameSingles(got.Fields, k.Fields) || !sameMotionCurve(got.Curves, k.Curves) {
+					t.Fatal("受保护轨道变化", id, i)
+				}
+			}
+		}
 	}
 }

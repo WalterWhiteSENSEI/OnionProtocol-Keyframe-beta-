@@ -193,7 +193,7 @@ func (a *App) KKAIAsk(id, prompt string) (KKAIReply, error) {
 					switch name {
 					case "kkai_execute":
 						reply.Executions = append(reply.Executions, encoded)
-					case "kkai_draft", "kkai_wrist":
+					case "kkai_draft", "kkai_wrist", "kkai_shot":
 						reply.Drafts = append(reply.Drafts, encoded)
 					case "kkai_layout":
 						reply.Layouts = append(reply.Layouts, encoded)
@@ -230,7 +230,21 @@ func (a *App) KKAIExportDraft(id, raw string) (string, error) {
 	if err != nil {
 		return "", err
 	}
-	actual, data, err := s.draft(ctx, expected.Request)
+	var actual kkDraft
+	var data []byte
+	if expected.Motion != nil {
+		run, ok := s.studioRun()
+		if !ok || run.PairSource == "" {
+			return "", errors.New("需要原始运动标定会话")
+		}
+		actual, err = run.shot(ctx, s, *expected.Motion)
+		data = actual.xml
+		if err == nil && len(data) == 0 {
+			return "", errors.New("缺少连续动作参数")
+		}
+	} else {
+		actual, data, err = s.draft(ctx, expected.Request)
+	}
 	if err != nil {
 		return "", err
 	}

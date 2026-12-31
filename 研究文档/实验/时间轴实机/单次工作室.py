@@ -12,6 +12,15 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 RUNTIME = ROOT / "OnionProtocol-Keyframe-beta-/.build-44621fb"
+STUDIO_ROOT = ROOT / "临时（已归档）" / "隔离工作室"
+
+
+def installation(name):
+    # Keep active pre-migration sessions reachable until their normal shutdown.
+    previous = RUNTIME / name
+    return previous if previous.is_dir() else STUDIO_ROOT / name
+
+
 FILES = (
     "CharaStudio.exe", "winhttp.dll", "doorstop_config.ini", "CharaStudio_Data",
     "BepInEx/core", "BepInEx/patchers/KK_ExtensibleSaveFormat_Patcher.dll",
@@ -24,22 +33,29 @@ FILES = (
 MARKER = "KKAI isolated Timeline study"
 
 
-def prepare(game, work):
-    if any(work.iterdir()) or work.parent != RUNTIME or work.resolve() != work:
+def prepare(game, work, *, shared_assets=None):
+    if any(work.iterdir()) or work.parent not in (RUNTIME, STUDIO_ROOT) or work.resolve() != work:
         raise ValueError("Expected a new empty directory under the isolated runtime")
     (work / ".kkai-test").write_text(MARKER, encoding="ascii")
     for name in FILES:
         source = game / name
         target = work / name
         target.parent.mkdir(exist_ok=True, parents=True)
-        if source.is_dir():
+        if name == "abdata" and shared_assets is not None:
+            # Only reuse the clean test copy. Never link into the original game.
+            clean = installation(".studio-session")
+            if (shared_assets != clean / "abdata" or shared_assets.resolve() != shared_assets
+                    or (clean / ".kkai-test").read_text("ascii") != MARKER):
+                raise ValueError("Expected isolated base assets")
+            shutil.copytree(shared_assets, target, copy_function=os.link)
+        elif source.is_dir():
             shutil.copytree(source, target)
         else:
             shutil.copy2(source, target)
 
 
 def compile_cs(work, target, sources, *, session=False):
-    if (work.resolve() != work or work.parent != RUNTIME
+    if (work.resolve() != work or work.parent not in (RUNTIME, STUDIO_ROOT)
             or (work / ".kkai-test").read_text(encoding="ascii") != MARKER):
         raise ValueError("Build only in the isolated Studio directory")
     line = subprocess.check_output(["dotnet", "--list-sdks"], text=True).splitlines()[-1]
@@ -141,8 +157,8 @@ def main():
     out = args.output.resolve()
     if out.exists():
         raise FileExistsError(out)
-    RUNTIME.mkdir(parents=True, exist_ok=True)
-    with TemporaryDirectory(prefix=".studio-", dir=RUNTIME) as tmp:
+    STUDIO_ROOT.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(prefix=".studio-", dir=STUDIO_ROOT) as tmp:
         work = Path(tmp)
         prepare(args.game.resolve(), work)
         draft = prepare_draft(work) if args.draft else None

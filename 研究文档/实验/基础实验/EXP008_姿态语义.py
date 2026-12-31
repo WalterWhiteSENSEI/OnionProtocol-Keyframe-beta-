@@ -11,7 +11,7 @@ from plotly.subplots import make_subplots
 from EXP003_正向运动学 import NAMES, PARENTS, forward_kinematics
 from EXP007_空间几何约束 import elbow_circle, gaps
 
-OUT = Path(__file__).resolve().parents[2] / '实验数据/复算输出' / Path(__file__).stem
+OUT = Path(__file__).resolve().parents[3] / '临时（已归档）/复算输出' / Path(__file__).stem
 EPS = 1e-10
 POSITION_TOL = .02  # m, experimental semantic deadband
 CONTACT_TOL = .005  # m, experimental approximate contact

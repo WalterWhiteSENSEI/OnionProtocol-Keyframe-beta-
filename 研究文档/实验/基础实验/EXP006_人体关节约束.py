@@ -10,7 +10,7 @@ import plotly.graph_objects as go
 from scipy.optimize import least_squares
 from scipy.spatial.transform import Rotation
 
-OUT = Path(__file__).resolve().parents[2] / '实验数据/复算输出' / Path(__file__).stem
+OUT = Path(__file__).resolve().parents[3] / '临时（已归档）/复算输出' / Path(__file__).stem
 S = np.array([0.18, 0.0, 0.45])
 L = 0.25
 TOL = 1e-6

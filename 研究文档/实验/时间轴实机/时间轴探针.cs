@@ -83,6 +83,7 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
         Write("start", "unity", Application.unityVersion, "timeline", typeof(Clock).Assembly.GetName().Version.ToString(),
 #if KKAI_SESSION
               "assembly", GetType().Assembly.GetName().Name, "task", task,
+              "utc_ticks", DateTime.UtcNow.Ticks.ToString(CultureInfo.InvariantCulture),
 #endif
               "pid", System.Diagnostics.Process.GetCurrentProcess().Id, "plugins",
               BepInEx.Bootstrap.Chainloader.PluginInfos.Keys.OrderBy(k => k).ToArray());
@@ -172,6 +173,11 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
 #endif
         haveClock = true;
 #if KKAI_SESSION
+        if (task == "rebind" && File.Exists(Path.Combine(directory, "make-pair")))
+        {
+            foreach (var step in MakePair()) yield return step;
+            yield break;
+        }
         if (task == "rebind" && File.Exists(Path.Combine(directory, "draft.xml")))
         {
             foreach (var step in DesktopTrial()) yield return step;
@@ -200,15 +206,32 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
             yield break;
         }
 
-        const string preset = "ill_Default_Female";
+#if KKAI_SESSION
+        protectedStudy = Directory.GetFiles(directory, "protected-*").Concat(Directory.GetFiles(directory, "rescue-*"))
+            .Concat(Directory.GetFiles(directory, "auto-*")).Concat(Directory.GetFiles(directory, "adapt-*"))
+            .Concat(Directory.GetFiles(directory, "bilateral-*"))
+            .Select(Path.GetFileName).SingleOrDefault();
+#endif
+        bool male = File.Exists(Path.Combine(directory, "oblique-male")) ||
+                    File.Exists(Path.Combine(directory, "boundary-male")) ||
+                    File.Exists(Path.Combine(directory, "reload-male")) ||
+                    File.Exists(Path.Combine(directory, "reload-both-male")) ||
+                    File.Exists(Path.Combine(directory, "conflict-male")) ||
+                    File.Exists(Path.Combine(directory, "rollback-male")) ||
+                    File.Exists(Path.Combine(directory, "guard-male"));
+#if KKAI_SESSION
+        if (protectedStudy != null) male = protectedStudy.EndsWith("-male", StringComparison.Ordinal);
+#endif
+        string preset = male ? "ill_Default_Male" : "ill_Default_Female";
+        string bundle = male ? "custom/presets_m_00.unity3d" : "custom/presets_f_00.unity3d";
         var file = new ChaFileControl();
-        string card = Path.Combine(directory, "UserData/chara/female/kkai_probe.png");
+        string card = Path.Combine(directory, male ? "UserData/chara/male/kkai_probe.png" : "UserData/chara/female/kkai_probe.png");
         Directory.CreateDirectory(Path.GetDirectoryName(card));
-        if (!file.LoadFromAssetBundle("custom/presets_f_00.unity3d", preset, false, true) ||
+        if (!file.LoadFromAssetBundle(bundle, preset, false, true) ||
             File.Exists(card) || !file.SaveCharaFile(card, 1, false))
             throw new InvalidOperationException("Cannot prepare the built-in default preset");
-        Write("preset", "name", preset);
-        actor = AddObjectFemale.Add(card);
+        actor = male ? (OCIChar)AddObjectMale.Add(card) : AddObjectFemale.Add(card);
+        Write("preset", "name", preset, "bundle", bundle, "key", actor.objectInfo.dicKey);
         App.Instance.treeNodeCtrl.SelectSingle(actor.treeNodeObject, true);
         for (int i = 0; i < 45; ++i) yield return null;
         EnableBody();
@@ -344,9 +367,18 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
         return models.Single(m => m.owner == "Timeline" && m.id == "guideObjectRot");
     }
 
+    sealed class RotationConflict : InvalidOperationException
+    {
+        public RotationConflict() : base("Target already has a Timeline rotation track") {}
+    }
+
     Timeline.Interpolable Register(GuideObject target)
     {
         var model = RotationModel();
+        // A muted track still owns its target. Reject duplicates before calling Timeline.
+        if (registry.Values.Any(track => track.owner == model.owner && track.id == model.id &&
+            ReferenceEquals(track.oci, actor) && ReferenceEquals(track.parameter, target)))
+            throw new RotationConflict();
         Write("register_request", "guide", target.dicKey, "selected", GuideObjectManager.Instance.selectObject == target);
         if (GuideObjectManager.Instance.selectObject != target || Clock.isPlaying || registry.Count != owned.Count)
             throw new InvalidOperationException("Selection or scene changed before registration");
@@ -354,7 +386,13 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
             .Invoke(clock, new object[] { model });
         if (added == null || added.oci != actor || !ReferenceEquals(added.parameter, target) || !added.enabled ||
             registry.Count != owned.Count + 1 || registry[added.GetHashCode()] != added)
-            throw new InvalidOperationException("Timeline bound to the wrong target");
+        {
+            if (added != null && registry.Count == owned.Count + 1 && !owned.Contains(added) &&
+                registry.ContainsKey(added.GetHashCode()) && ReferenceEquals(registry[added.GetHashCode()], added))
+                typeof(Clock).GetMethod("RemoveInterpolable", Private).Invoke(clock, new object[] { added });
+            throw new InvalidOperationException("Timeline failed to bind guide " + target.dicKey +
+                (added == null ? " (no track)" : " (actor or guide mismatch)"));
+        }
         owned.Add(added);
         Write("registered", "owner", added.owner, "model", added.id, "hash", added.GetHashCode(),
               "tracks", registry.Count, "actor", added.oci.objectInfo.dicKey, "guide", target.dicKey);
@@ -507,18 +545,26 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
 
     void RestoreTrack()
     {
-        if (Clock.isPlaying) Clock.Pause();
-        foreach (var track in owned)
-        {
-            Timeline.Interpolable current;
-            if (registry.TryGetValue(track.GetHashCode(), out current) && ReferenceEquals(current, track))
-                typeof(Clock).GetMethod("RemoveInterpolable", Private).Invoke(clock, new object[] { track });
-        }
-        owned.Clear();
-        Duration.SetValue(clock, duration);
-        Clock.Seek(startTime);
+        RestoreTimeline();
         if (haveShoulder) shoulder.changeAmount.rot = initial;
         if (elbow) elbow.changeAmount.rot = elbowInitial;
+    }
+
+    void RemoveOwnedTrack(Timeline.Interpolable track)
+    {
+        Timeline.Interpolable current;
+        if (registry.TryGetValue(track.GetHashCode(), out current) && ReferenceEquals(current, track))
+            typeof(Clock).GetMethod("RemoveInterpolable", Private).Invoke(clock, new object[] { track });
+    }
+
+    void RestoreTimeline(Timeline.Interpolable keep = null)
+    {
+        if (Clock.isPlaying) Clock.Pause();
+        foreach (var track in owned)
+            if (!ReferenceEquals(keep, track)) RemoveOwnedTrack(track);
+        owned.RemoveAll(track => !ReferenceEquals(keep, track));
+        Duration.SetValue(clock, duration);
+        Clock.Seek(startTime);
     }
 
     void Cleanup()

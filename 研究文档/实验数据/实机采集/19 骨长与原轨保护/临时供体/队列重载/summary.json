@@ -1,0 +1,105 @@
+{
+  "session": "fcaced6dc5fd4f59b21c568da8315577",
+  "sha256": "341d0ebb2e0dcf5f953a57d8b567ff743ab2882289de4095e7260f2ae5f11fea",
+  "cleanup": true,
+  "profile": "精简",
+  "original_offset": [
+    0,
+    0
+  ],
+  "original_scale": [
+    1,
+    1
+  ],
+  "existing_offset": [
+    0.125,
+    -0.25
+  ],
+  "existing_scale": [
+    1.5,
+    0.75
+  ],
+  "removed_still_visible": true,
+  "original_id": 676396,
+  "restored_id": 676396,
+  "uv_preserved": true,
+  "independent_undo": true,
+  "control_unchanged": true,
+  "remaining_records": 0,
+  "cards": {
+    "贴图改动.png": {
+      "sha256": "ed08e8c4089fae1934f03869e0fb08a5d912688b0fcecb5c87f52cd212124fc3",
+      "bytes": 5216,
+      "frames": [
+        175563,
+        175616
+      ]
+    },
+    "贴图还原.png": {
+      "sha256": "1fff68266bb9d3535df006563776920a51cbd4142fd4fc7ce0692b75b87c9da3",
+      "bytes": 5154,
+      "frames": [
+        175656,
+        175709
+      ]
+    }
+  },
+  "generations": 3,
+  "source_texture_id": 676396,
+  "restored_after_reload": true,
+  "uv_after_reload": true,
+  "source": "temporary_donor",
+  "donor_deleted": true,
+  "rendered_rgb_sum": {
+    "initial": [
+      261120,
+      261120,
+      261120
+    ],
+    "existing": [
+      261120,
+      261120,
+      261120
+    ],
+    "changed": [
+      0,
+      0,
+      261120
+    ],
+    "reloaded": [
+      0,
+      0,
+      261120
+    ],
+    "removed": [
+      0,
+      0,
+      261120
+    ],
+    "borrowed": [
+      261120,
+      261120,
+      261120
+    ],
+    "repaired": [
+      261120,
+      261120,
+      261120
+    ],
+    "verified": [
+      261120,
+      261120,
+      261120
+    ],
+    "offset_removed": [
+      261120,
+      261120,
+      261120
+    ],
+    "final": [
+      261120,
+      261120,
+      261120
+    ]
+  }
+}

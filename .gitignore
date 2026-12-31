@@ -15,18 +15,11 @@ dist/
 # 文献全文、逐页语料与本地历史包
 /研究文档/参考文献/**/*.pdf
 /研究文档/参考文献/**/*.jsonl
-/研究文档/资料索引/合并前导航备份.zip
-/研究文档/实验数据/实机采集/**/*.zip
-/研究文档/实验数据/实机采集/**/.staging/**
-!/研究文档/实验数据/实机采集/04 综合采集/.staging/integrate_supplement.py
-!/研究文档/实验数据/实机采集/04 综合采集/.staging/verify_config.py
-!/研究文档/实验数据/实机采集/05 运动桥接/.staging/playback-fragment.cs
 
 # 隔离工作室、旧会话和开发机设置
 /.vscode/
 .studio-*/
-/研究文档/实验数据/复算输出/
-/研究文档/实验/桌面双接口/overlay.json
 
 # 本机 Go 工具链、运行副本及构建缓存
 /OnionProtocol-Keyframe-beta-/.build-*/
+/临时（已归档）/

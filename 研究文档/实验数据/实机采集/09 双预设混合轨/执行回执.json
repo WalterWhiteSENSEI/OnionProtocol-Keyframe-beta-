@@ -1,0 +1,744 @@
+{
+  "mcp": {
+    "successes": 5,
+    "rejections": 7,
+    "protocol": "2025-11-25",
+    "tools": [
+      "kkai_draft",
+      "kkai_environment",
+      "kkai_execute",
+      "kkai_keys",
+      "kkai_layout",
+      "kkai_objects",
+      "kkai_scene",
+      "kkai_shot",
+      "kkai_tracks"
+    ],
+    "exit": 0
+  },
+  "scene": {
+    "draftTracks": {
+      "camera": 1,
+      "character": 4
+    },
+    "durationSeconds": 1.25,
+    "environmentComplete": true,
+    "keys": 15,
+    "mode": "offline",
+    "objectTypes": {
+      "Character / 角色": 2
+    },
+    "objects": 2,
+    "sceneVersion": "1.0.4.2",
+    "timelineSHA256": "4457cc79d18509d861ab1c41af468e2263e8d15666884f3a076c3ea1d56890af",
+    "tracks": 5,
+    "tracksPerDomain": {
+      "camera": 1,
+      "character": 4
+    }
+  },
+  "objects": [
+    {
+      "active_fk": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "active_ik": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "children": 0,
+      "dictKey": 136,
+      "enable_fk": true,
+      "enable_ik": false,
+      "kind": 0,
+      "position": [
+        0.5799999833106995,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "treeIndex": 0,
+      "treePath": "136",
+      "type": "Character / 角色",
+      "visible": true
+    },
+    {
+      "active_fk": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "active_ik": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "children": 0,
+      "dictKey": 0,
+      "enable_fk": true,
+      "enable_ik": false,
+      "kind": 0,
+      "position": [
+        -0.5799999833106995,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "treeIndex": 1,
+      "treePath": "0",
+      "type": "Character / 角色",
+      "visible": true
+    }
+  ],
+  "tracks": [
+    {
+      "track": 0,
+      "owner": "Timeline",
+      "model": "guideObjectRot",
+      "treeIndex": 1,
+      "parameters": {
+        "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+        "objectIndex": "0"
+      },
+      "enabled": true,
+      "keys": 3,
+      "domain": "character",
+      "channels": [
+        "valueX",
+        "valueY",
+        "valueZ",
+        "valueW"
+      ]
+    },
+    {
+      "track": 1,
+      "owner": "Timeline",
+      "model": "guideObjectRot",
+      "treeIndex": 1,
+      "parameters": {
+        "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+        "objectIndex": "0"
+      },
+      "enabled": true,
+      "keys": 3,
+      "domain": "character",
+      "channels": [
+        "valueX",
+        "valueY",
+        "valueZ",
+        "valueW"
+      ]
+    },
+    {
+      "track": 2,
+      "owner": "Timeline",
+      "model": "guideObjectRot",
+      "treeIndex": 0,
+      "parameters": {
+        "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+        "objectIndex": "1"
+      },
+      "enabled": true,
+      "keys": 3,
+      "domain": "character",
+      "channels": [
+        "valueX",
+        "valueY",
+        "valueZ",
+        "valueW"
+      ]
+    },
+    {
+      "track": 3,
+      "owner": "Timeline",
+      "model": "guideObjectRot",
+      "treeIndex": 0,
+      "parameters": {
+        "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+        "objectIndex": "1"
+      },
+      "enabled": true,
+      "keys": 3,
+      "domain": "character",
+      "channels": [
+        "valueX",
+        "valueY",
+        "valueZ",
+        "valueW"
+      ]
+    },
+    {
+      "track": 4,
+      "owner": "Timeline",
+      "model": "cameraFOV",
+      "treeIndex": null,
+      "parameters": {},
+      "enabled": true,
+      "keys": 3,
+      "domain": "camera",
+      "channels": [
+        "value"
+      ]
+    }
+  ],
+  "shot": {
+    "worldDelta": [
+      -0.021,
+      0.088,
+      0.055
+    ],
+    "worldPole": [
+      0,
+      -1,
+      0.4
+    ],
+    "fov": 40
+  },
+  "draft": {
+    "timelineSHA256": "4457cc79d18509d861ab1c41af468e2263e8d15666884f3a076c3ea1d56890af",
+    "draftSHA256": "eca7e2c2db4896236af822cb07517e1fadb06a031b81ce4f5851f9a87509766e",
+    "changes": [
+      {
+        "target": {
+          "track": 0,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 1,
+        "time": "0.5",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "2.294265e-06",
+          "-0.10012066",
+          "0.010641977",
+          "0.9949184"
+        ]
+      },
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 1,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 1,
+        "time": "0.5",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "-3.5221306e-06",
+          "0.071413495",
+          "0.1810486",
+          "0.98087794"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 1,
+        "time": "0.5",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "1.0683071e-06",
+          "-0.097099744",
+          "0.0044560754",
+          "0.9952647"
+        ]
+      },
+      {
+        "target": {
+          "track": 3,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 0,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "1"
+          },
+          "enabled": true,
+          "keys": 3,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 1,
+        "time": "0.5",
+        "before": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "after": [
+          "-3.5580122e-06",
+          "0.072049566",
+          "0.1829722",
+          "0.9804744"
+        ]
+      },
+      {
+        "target": {
+          "track": 4,
+          "owner": "Timeline",
+          "model": "cameraFOV",
+          "treeIndex": null,
+          "parameters": {},
+          "enabled": true,
+          "keys": 3,
+          "domain": "camera",
+          "channels": [
+            "value"
+          ]
+        },
+        "key": 1,
+        "time": "0.5",
+        "before": [
+          "32"
+        ],
+        "after": [
+          "40"
+        ]
+      }
+    ],
+    "request": {
+      "changes": [
+        {
+          "track": 0,
+          "key": 1,
+          "values": [
+            2.294264895476586e-06,
+            -0.1001206657685134,
+            0.010641977279473374,
+            0.9949183889145827
+          ]
+        },
+        {
+          "track": 1,
+          "key": 1,
+          "values": [
+            -3.522130546371331e-06,
+            0.0714134909737574,
+            0.18104860420294147,
+            0.9808779313506356
+          ]
+        },
+        {
+          "track": 2,
+          "key": 1,
+          "values": [
+            1.0683071069013612e-06,
+            -0.09709974375853225,
+            0.004456075502581192,
+            0.9952646799480033
+          ]
+        },
+        {
+          "track": 3,
+          "key": 1,
+          "values": [
+            -3.558012243655245e-06,
+            0.07204956226739774,
+            0.18297219077519092,
+            0.9804743943455861
+          ]
+        },
+        {
+          "track": 4,
+          "key": 1,
+          "values": [
+            40
+          ]
+        }
+      ]
+    }
+  },
+  "embedded": {
+    "executions": [
+      {
+        "batch": "desktop-KkaiBatchdeaa66531e524bc68acdafa8f5b47cd9-retry",
+        "camera": 26338,
+        "cardSHA256": "35c050156800980c3f8e2c41af3b1e6f609a64f7acdea2f67e1ed910722f22b1",
+        "clean": true,
+        "draftSHA256": "eca7e2c2db4896236af822cb07517e1fadb06a031b81ce4f5851f9a87509766e",
+        "edited": [
+          -0.05699885,
+          1.34292471,
+          0.0338582247
+        ],
+        "errorsU": [
+          2.059322461415952e-07,
+          1.6025358019429187e-07
+        ],
+        "fov": 40,
+        "frames": 60,
+        "id": "retry",
+        "keys": 15,
+        "original": [
+          -0.03599882,
+          1.25492477,
+          -0.02114197
+        ],
+        "pixel": [
+          1291.52344,
+          805.832947,
+          5.09690237
+        ],
+        "savedTimelineSHA256": "1bd709b121fa535c3897ffb56fc1dd41303b8fda39b37ef02eb524ae8040d0ce",
+        "session": "88f6d1903aac443698c6695473304336",
+        "sourceSHA256": "0cf7830e2d0e2660cdb33b042bef48b7bdcec9d3f9c32d56ffc7bc3fd15c7f70",
+        "studioMs": 5233,
+        "timelineSHA256": "4457cc79d18509d861ab1c41af468e2263e8d15666884f3a076c3ea1d56890af",
+        "wrists": [
+          [
+            -0.05699885,
+            1.34292471,
+            0.0338582247
+          ],
+          [
+            1.13240647,
+            1.41075861,
+            0.0327152461
+          ]
+        ]
+      }
+    ],
+    "answer": "收到工具回执",
+    "calls": [
+      "kkai_shot",
+      "kkai_execute"
+    ],
+    "drafts": [
+      {
+        "changes": [
+          {
+            "after": [
+              "2.294265e-06",
+              "-0.10012066",
+              "0.010641977",
+              "0.9949184"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 1,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 0,
+              "treeIndex": 1
+            },
+            "time": "0.5"
+          },
+          {
+            "after": [
+              "-3.5221306e-06",
+              "0.071413495",
+              "0.1810486",
+              "0.98087794"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 1,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 1
+            },
+            "time": "0.5"
+          },
+          {
+            "after": [
+              "1.0683071e-06",
+              "-0.097099744",
+              "0.0044560754",
+              "0.9952647"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 1,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "1"
+              },
+              "track": 2,
+              "treeIndex": 0
+            },
+            "time": "0.5"
+          },
+          {
+            "after": [
+              "-3.5580122e-06",
+              "0.072049566",
+              "0.1829722",
+              "0.9804744"
+            ],
+            "before": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "key": 1,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 3,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "1"
+              },
+              "track": 3,
+              "treeIndex": 0
+            },
+            "time": "0.5"
+          },
+          {
+            "after": [
+              "40"
+            ],
+            "before": [
+              "32"
+            ],
+            "key": 1,
+            "target": {
+              "channels": [
+                "value"
+              ],
+              "domain": "camera",
+              "enabled": true,
+              "keys": 3,
+              "model": "cameraFOV",
+              "owner": "Timeline",
+              "parameters": {},
+              "track": 4,
+              "treeIndex": null
+            },
+            "time": "0.5"
+          }
+        ],
+        "draftSHA256": "eca7e2c2db4896236af822cb07517e1fadb06a031b81ce4f5851f9a87509766e",
+        "request": {
+          "changes": [
+            {
+              "key": 1,
+              "track": 0,
+              "values": [
+                2.294264895476586e-06,
+                -0.1001206657685134,
+                0.010641977279473374,
+                0.9949183889145827
+              ]
+            },
+            {
+              "key": 1,
+              "track": 1,
+              "values": [
+                -3.522130546371331e-06,
+                0.0714134909737574,
+                0.18104860420294147,
+                0.9808779313506356
+              ]
+            },
+            {
+              "key": 1,
+              "track": 2,
+              "values": [
+                1.0683071069013612e-06,
+                -0.09709974375853225,
+                0.004456075502581192,
+                0.9952646799480033
+              ]
+            },
+            {
+              "key": 1,
+              "track": 3,
+              "values": [
+                -3.558012243655245e-06,
+                0.07204956226739774,
+                0.18297219077519092,
+                0.9804743943455861
+              ]
+            },
+            {
+              "key": 1,
+              "track": 4,
+              "values": [
+                40
+              ]
+            }
+          ]
+        },
+        "timelineSHA256": "4457cc79d18509d861ab1c41af468e2263e8d15666884f3a076c3ea1d56890af"
+      }
+    ],
+    "layouts": null
+  },
+  "timings": {
+    "draft_us": 206362,
+    "embedded_us": 6729231,
+    "replay_receipt_us": 556223,
+    "cancel": {
+      "published_ns": 1798721921161846300,
+      "probe_start_ns": 1798721921356263100,
+      "queue_us": 194416
+    },
+    "retry": {
+      "published_ns": 1798721926582072400,
+      "probe_start_ns": 1798721926711320200,
+      "queue_us": 129247
+    }
+  }
+}

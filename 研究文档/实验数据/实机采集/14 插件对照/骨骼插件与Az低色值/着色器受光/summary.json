@@ -1,0 +1,140 @@
+{
+  "session": "23af7cad3cd342029b1f92cf34487f9b",
+  "sha256": "ce947431bb947070127bc5ee1bc63049d494f586a14300252a745754ceafbadc",
+  "cleanup": true,
+  "profile": "骨骼插件与Az",
+  "dim": true,
+  "requested": "Az/StandardItemCutout",
+  "registered": true,
+  "loaded": true,
+  "supported": true,
+  "bound": true,
+  "missing_reason": null,
+  "az_names": [
+    "Az/StandardClothAlpha",
+    "Az/StandardClothCutout",
+    "Az/StandardExtraStyle",
+    "Az/StandardEye",
+    "Az/StandardEyeW",
+    "Az/StandardHair",
+    "Az/StandardItemAlpha",
+    "Az/StandardItemCutout",
+    "Az/StandardLiteAlpha",
+    "Az/StandardLiteCutout",
+    "Az/StandardSkin",
+    "Az/StandardSubpart"
+  ],
+  "me_removed": true,
+  "removed_shader_restored": true,
+  "render_queues": {
+    "initial": 4907,
+    "native": 4907,
+    "applied": 2450,
+    "removed": 3000,
+    "restored": 4907
+  },
+  "removed_queue_restored": false,
+  "restored": true,
+  "layer": 10,
+  "studio_target": "All",
+  "masks": [
+    2064,
+    3088,
+    2064
+  ],
+  "passes": {
+    "initial": {
+      "shader": "Shader Forge/main_item_studio_alpha",
+      "shader_id": 14864,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "base_color": null,
+      "linear_luma_8bit": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "clipped": [
+        144,
+        144,
+        144
+      ],
+      "gain": null
+    },
+    "native": {
+      "shader": "Shader Forge/main_item_studio_alpha",
+      "shader_id": 14864,
+      "color": [
+        0.179999977,
+        0.179999977,
+        0.179999977,
+        1
+      ],
+      "base_color": null,
+      "linear_luma_8bit": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "clipped": [
+        0,
+        0,
+        0
+      ],
+      "gain": 0.0
+    },
+    "az": {
+      "shader": "Az/StandardItemCutout",
+      "shader_id": 19884,
+      "color": [
+        0.179999977,
+        0.179999977,
+        0.179999977,
+        1
+      ],
+      "base_color": [
+        0.179999977,
+        0.179999977,
+        0.179999977,
+        1
+      ],
+      "linear_luma_8bit": [
+        5.0,
+        56.0,
+        5.0
+      ],
+      "clipped": [
+        0,
+        0,
+        0
+      ],
+      "gain": 51.0
+    },
+    "restored": {
+      "shader": "Shader Forge/main_item_studio_alpha",
+      "shader_id": 14864,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "base_color": null,
+      "linear_luma_8bit": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "clipped": [
+        144,
+        144,
+        144
+      ],
+      "gain": null
+    }
+  }
+}

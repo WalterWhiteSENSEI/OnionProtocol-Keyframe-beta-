@@ -1,0 +1,29 @@
+{
+  "session": "021f6bf22adb47c1b680d60d2701d4c0",
+  "sha256": "03c886809d7b913daca6235e3d860ad2eecacfcd5d692764f871391bd757a8cd",
+  "cleanup": true,
+  "profile": "精简",
+  "original_offset": [
+    0,
+    0
+  ],
+  "original_scale": [
+    1,
+    1
+  ],
+  "existing_offset": [
+    0.125,
+    -0.25
+  ],
+  "existing_scale": [
+    1.5,
+    0.75
+  ],
+  "removed_still_visible": true,
+  "original_id": 676396,
+  "restored_id": 676396,
+  "uv_preserved": true,
+  "independent_undo": true,
+  "control_unchanged": true,
+  "remaining_records": 0
+}

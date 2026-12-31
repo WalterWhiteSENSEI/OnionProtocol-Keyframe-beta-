@@ -8,7 +8,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import plotly.graph_objects as go
 
-OUT = Path(__file__).resolve().parents[2] / '实验数据/复算输出' / Path(__file__).stem
+OUT = Path(__file__).resolve().parents[3] / '临时（已归档）/复算输出' / Path(__file__).stem
 TOL = 1e-6
 MAX_ITER = 500
 DAMPING = 0.05

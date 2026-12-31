@@ -1,0 +1,365 @@
+{
+  "mode": "offline",
+  "solver_sha256": "50e3bc3a3ac908afc90eaf9a633510c669cc08f4ed078439bb1c9e44eb091db0",
+  "source_sha256": "07cf64183cbd3cc931b11ea0d18553360b9d12f246be5917c4f7925a561a3a17",
+  "training_points": 513,
+  "validation_points": 4096,
+  "trials": [
+    {
+      "method": "uniform",
+      "curve": "ease",
+      "arm_keys_per_track": 3,
+      "total_keys": 15,
+      "outward_seconds": [
+        0.0,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.005344139003084266,
+        0.0053422658808994425
+      ]
+    },
+    {
+      "method": "uniform",
+      "curve": "ease",
+      "arm_keys_per_track": 5,
+      "total_keys": 23,
+      "outward_seconds": [
+        0.0,
+        0.25,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.002647860896883154,
+        0.0026460792860563908
+      ]
+    },
+    {
+      "method": "adaptive",
+      "curve": "ease",
+      "arm_keys_per_track": 5,
+      "total_keys": 23,
+      "outward_seconds": [
+        0.0,
+        0.25,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.002647860896883154,
+        0.0026460792860563908
+      ]
+    },
+    {
+      "method": "uniform",
+      "curve": "ease",
+      "arm_keys_per_track": 9,
+      "total_keys": 39,
+      "outward_seconds": [
+        0.0,
+        0.125,
+        0.25,
+        0.375,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.0008213916391288875,
+        0.0008213216734724042
+      ]
+    },
+    {
+      "method": "adaptive",
+      "curve": "ease",
+      "arm_keys_per_track": 9,
+      "total_keys": 39,
+      "outward_seconds": [
+        0.0,
+        0.1103515625,
+        0.1630859375,
+        0.25,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.0008126072774079876,
+        0.0007816500488949922
+      ]
+    },
+    {
+      "method": "uniform",
+      "curve": "ease",
+      "arm_keys_per_track": 17,
+      "total_keys": 71,
+      "outward_seconds": [
+        0.0,
+        0.0625,
+        0.125,
+        0.1875,
+        0.25,
+        0.3125,
+        0.375,
+        0.4375,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.00022580937837486672,
+        0.00022581401684424552
+      ]
+    },
+    {
+      "method": "adaptive",
+      "curve": "ease",
+      "arm_keys_per_track": 17,
+      "total_keys": 71,
+      "outward_seconds": [
+        0.0,
+        0.052734375,
+        0.076171875,
+        0.1103515625,
+        0.1630859375,
+        0.2080078125,
+        0.25,
+        0.3369140625,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.00021605336690488442,
+        0.0002098595503022776
+      ]
+    },
+    {
+      "method": "uniform",
+      "curve": "ease",
+      "arm_keys_per_track": 33,
+      "total_keys": 135,
+      "outward_seconds": [
+        0.0,
+        0.03125,
+        0.0625,
+        0.09375,
+        0.125,
+        0.15625,
+        0.1875,
+        0.21875,
+        0.25,
+        0.28125,
+        0.3125,
+        0.34375,
+        0.375,
+        0.40625,
+        0.4375,
+        0.46875,
+        0.5
+      ],
+      "max_deviation_u": [
+        5.905623388045857e-05,
+        5.905840807615094e-05
+      ]
+    },
+    {
+      "method": "adaptive",
+      "curve": "ease",
+      "arm_keys_per_track": 33,
+      "total_keys": 135,
+      "outward_seconds": [
+        0.0,
+        0.0263671875,
+        0.037109375,
+        0.052734375,
+        0.076171875,
+        0.0947265625,
+        0.1103515625,
+        0.138671875,
+        0.1630859375,
+        0.1865234375,
+        0.2080078125,
+        0.2294921875,
+        0.25,
+        0.2919921875,
+        0.3369140625,
+        0.3896484375,
+        0.5
+      ],
+      "max_deviation_u": [
+        5.6354949755486994e-05,
+        5.4937492123526716e-05
+      ]
+    },
+    {
+      "method": "uniform",
+      "curve": "linear",
+      "arm_keys_per_track": 3,
+      "total_keys": 15,
+      "outward_seconds": [
+        0.0,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.01078270231495841,
+        0.010770595691250467
+      ]
+    },
+    {
+      "method": "uniform",
+      "curve": "linear",
+      "arm_keys_per_track": 5,
+      "total_keys": 23,
+      "outward_seconds": [
+        0.0,
+        0.25,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.010406677880756107,
+        0.010390553877997727
+      ]
+    },
+    {
+      "method": "adaptive",
+      "curve": "linear",
+      "arm_keys_per_track": 5,
+      "total_keys": 23,
+      "outward_seconds": [
+        0.0,
+        0.1123046875,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.013216073224269414,
+        0.013205938915494498
+      ]
+    },
+    {
+      "method": "uniform",
+      "curve": "linear",
+      "arm_keys_per_track": 9,
+      "total_keys": 39,
+      "outward_seconds": [
+        0.0,
+        0.125,
+        0.25,
+        0.375,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.0037364738052047025,
+        0.0037352734817769507
+      ]
+    },
+    {
+      "method": "adaptive",
+      "curve": "linear",
+      "arm_keys_per_track": 9,
+      "total_keys": 39,
+      "outward_seconds": [
+        0.0,
+        0.1123046875,
+        0.3740234375,
+        0.4404296875,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.003086394312938632,
+        0.003084662276980909
+      ]
+    },
+    {
+      "method": "uniform",
+      "curve": "linear",
+      "arm_keys_per_track": 17,
+      "total_keys": 71,
+      "outward_seconds": [
+        0.0,
+        0.0625,
+        0.125,
+        0.1875,
+        0.25,
+        0.3125,
+        0.375,
+        0.4375,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.0010865277802866123,
+        0.001086483283744311
+      ]
+    },
+    {
+      "method": "adaptive",
+      "curve": "linear",
+      "arm_keys_per_track": 17,
+      "total_keys": 71,
+      "outward_seconds": [
+        0.0,
+        0.0537109375,
+        0.1123046875,
+        0.1943359375,
+        0.3076171875,
+        0.3740234375,
+        0.4404296875,
+        0.470703125,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.0008860803836447771,
+        0.0008833219653206639
+      ]
+    },
+    {
+      "method": "uniform",
+      "curve": "linear",
+      "arm_keys_per_track": 33,
+      "total_keys": 135,
+      "outward_seconds": [
+        0.0,
+        0.03125,
+        0.0625,
+        0.09375,
+        0.125,
+        0.15625,
+        0.1875,
+        0.21875,
+        0.25,
+        0.28125,
+        0.3125,
+        0.34375,
+        0.375,
+        0.40625,
+        0.4375,
+        0.46875,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.00029084858916498846,
+        0.0002908944562066759
+      ]
+    },
+    {
+      "method": "adaptive",
+      "curve": "linear",
+      "arm_keys_per_track": 33,
+      "total_keys": 135,
+      "outward_seconds": [
+        0.0,
+        0.0263671875,
+        0.0537109375,
+        0.08203125,
+        0.1123046875,
+        0.1513671875,
+        0.1943359375,
+        0.25,
+        0.3076171875,
+        0.3427734375,
+        0.3740234375,
+        0.408203125,
+        0.4404296875,
+        0.4560546875,
+        0.470703125,
+        0.4853515625,
+        0.5
+      ],
+      "max_deviation_u": [
+        0.0002388335447907576,
+        0.00023818471592736303
+      ]
+    }
+  ]
+}
