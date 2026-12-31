@@ -1,0 +1,68 @@
+{
+  "questions_per_arm": 2000,
+  "pose_splits": {
+    "train": 120,
+    "dev": 40,
+    "test": 40
+  },
+  "question_splits": {
+    "dev": 400,
+    "train": 1200,
+    "test": 400
+  },
+  "independent_local_family_components": 100,
+  "category_answer_counts": {
+    "bilateral_relation": {
+      "different": 104,
+      "same": 96
+    },
+    "distance": {
+      "right": 46,
+      "approximately_aligned": 109,
+      "left": 45
+    },
+    "edit_root": {
+      "yes": 31,
+      "no": 69
+    },
+    "edit_world": {
+      "yes": 51,
+      "no": 49
+    },
+    "frame_agreement": {
+      "same": 194,
+      "different": 6
+    },
+    "left_knee_angle": {
+      "no": 95,
+      "yes": 105
+    },
+    "right_elbow_angle": {
+      "yes": 108,
+      "no": 92
+    },
+    "root_right_y": {
+      "front": 63,
+      "behind": 64,
+      "approximately_aligned": 73
+    },
+    "root_y": {
+      "approximately_aligned": 83,
+      "behind": 50,
+      "front": 67
+    },
+    "world_right_y": {
+      "front": 61,
+      "behind": 66,
+      "approximately_aligned": 73
+    },
+    "world_z": {
+      "above": 65,
+      "approximately_aligned": 74,
+      "below": 61
+    }
+  },
+  "scope": "same character; not cross-character",
+  "llm_invoked": false,
+  "semantic_arm": "direct labels for elementary questions; component labels only for frame_agreement and bilateral_relation; report separately"
+}

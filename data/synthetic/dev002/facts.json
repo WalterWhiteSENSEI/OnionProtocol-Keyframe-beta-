@@ -1,0 +1,64 @@
+[
+  {
+    "snapshot_id": "demo",
+    "attribute": "relative_position",
+    "subject": "right_wrist",
+    "reference": "right_shoulder",
+    "frame": "pelvis",
+    "value": [
+      0.07924682452694515,
+      0.29575317547305485,
+      0.3061862178478972
+    ],
+    "unit": "m",
+    "labels": [
+      "right",
+      "front",
+      "above"
+    ],
+    "threshold": 0.02,
+    "axis_labels_are_frame_relative": true
+  },
+  {
+    "snapshot_id": "demo",
+    "attribute": "unsigned_geometric_flexion",
+    "subject": "right_elbow",
+    "reference": [
+      "right_shoulder",
+      "right_wrist"
+    ],
+    "frame": "world",
+    "value": 1.0471975511965979,
+    "unit": "rad"
+  },
+  {
+    "snapshot_id": "demo",
+    "attribute": "anatomical_direction",
+    "subject": "right_wrist",
+    "reference": null,
+    "frame": "pelvis",
+    "value": [
+      -0.24999999999999986,
+      -0.9330127018922193,
+      0.25881904510252096
+    ],
+    "unit": "unit_vector",
+    "direction_anatomical": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "snapshot_id": "demo",
+    "attribute": "proxy_gap",
+    "subject": "forearm",
+    "reference": "hand",
+    "frame": "world",
+    "value": 0.5979905445047258,
+    "unit": "m",
+    "label": "separated",
+    "threshold": 0.005,
+    "configured_pair": true
+  }
+]

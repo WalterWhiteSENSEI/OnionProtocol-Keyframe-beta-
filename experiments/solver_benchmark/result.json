@@ -1,0 +1,272 @@
+{
+  "fixture": "GameDate/motion_bridge_master/generated/game_motion.json",
+  "cpu_model": "Intel Core i7-14650HX",
+  "platform": "Windows x64",
+  "compiler": "MinGW-w64 GCC 6.2.0 x86_64-w64-mingw32",
+  "compile_flags": "-std=c++14 -O3 -ffp-contract=off -shared -static",
+  "timing": "Wall clock. 10 timed batches for FK and 5 timed runs per solver variant after warmup. Times exclude loading, compilation and independent full-rig checks. SciPy optimizer in all four runs.",
+  "main_run": {
+    "cpu": 4,
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "nodes": 994,
+    "chain": 15,
+    "controls": 54,
+    "active": 6,
+    "samples": 101,
+    "max_matrix_diff": 1.7763568394002505e-15,
+    "fk": {
+      "python_full": {
+        "median_ms": 55.5785,
+        "runs_ms": [
+          59.1157,
+          56.262,
+          54.6442,
+          56.3686,
+          60.8611,
+          54.9486,
+          55.5839,
+          54.988,
+          55.573,
+          55.3966
+        ]
+      },
+      "cpp_full": {
+        "median_ms": 3.9636,
+        "runs_ms": [
+          3.841,
+          3.7116,
+          3.7951,
+          8.0761,
+          4.4344,
+          3.694,
+          3.7883,
+          4.0863,
+          4.3789,
+          4.9948
+        ]
+      }
+    },
+    "solve": {
+      "python_full": {
+        "median_ms": 5546.87,
+        "runs_ms": [
+          5350.7589,
+          5499.6295,
+          5546.87,
+          5846.7491,
+          5609.969
+        ]
+      },
+      "cpp_full": {
+        "median_ms": 2076.2948,
+        "runs_ms": [
+          1937.8218,
+          2076.2948,
+          2037.6536,
+          2163.3843,
+          2241.79
+        ]
+      },
+      "python_chain": {
+        "median_ms": 643.4118,
+        "runs_ms": [
+          607.6362,
+          643.4118,
+          623.7715,
+          718.9314,
+          694.0283
+        ]
+      },
+      "cpp_chain": {
+        "median_ms": 449.4386,
+        "runs_ms": [
+          449.4386,
+          443.2143,
+          432.3383,
+          590.306,
+          479.5583
+        ]
+      }
+    },
+    "checks": {
+      "python_full": {
+        "keys": 13,
+        "pose_calls": 6021,
+        "max_wrist_error_u": 0.0013676786747655323,
+        "max_angle_delta_vs_saved_deg": 0,
+        "max_delta_channel": "fk:144:0.x",
+        "max_delta_time_s": 0
+      },
+      "cpp_full": {
+        "keys": 13,
+        "pose_calls": 5915,
+        "max_wrist_error_u": 0.0013673369986058838,
+        "max_angle_delta_vs_saved_deg": 1.4045165567648217,
+        "max_delta_channel": "fk:160:16.y",
+        "max_delta_time_s": 0.6000000000000001
+      },
+      "python_chain": {
+        "keys": 13,
+        "pose_calls": 6021,
+        "max_wrist_error_u": 0.0013676786747655323,
+        "max_angle_delta_vs_saved_deg": 0,
+        "max_delta_channel": "fk:144:0.x",
+        "max_delta_time_s": 0
+      },
+      "cpp_chain": {
+        "keys": 13,
+        "pose_calls": 5915,
+        "max_wrist_error_u": 0.0013673369986058838,
+        "max_angle_delta_vs_saved_deg": 1.4045165567648217,
+        "max_delta_channel": "fk:160:16.y",
+        "max_delta_time_s": 0.6000000000000001
+      }
+    }
+  },
+  "cross_check": {
+    "vs": "Saved motion vs cpp_chain solution, resampled with NativeGuideMotion and evaluated with the original full GameRig at the same 101 times. Tuples contain peak value, time_s and (for angular distance) controller id.",
+    "shoulder_elbow": [
+      "fk:159:15",
+      "fk:160:16"
+    ],
+    "max_angle_delta": 1.4045165567648217,
+    "solution_deltas": {
+      "right_elbow_u": [
+        0.0029791978191982733,
+        0.6000000000000001
+      ],
+      "right_wrist_u": [
+        3.985078170249224e-05,
+        0.65
+      ],
+      "geodesic_deg": [
+        1.5025450043139503,
+        0.6000000000000001,
+        "fk:160:16"
+      ]
+    }
+  },
+  "pilot": {
+    "note": "Earlier run without thread affinity or pose-call instrumentation. Timing varied substantially. Kept for comparison only.",
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "nodes": 994,
+    "chain": 15,
+    "controls": 54,
+    "active": 6,
+    "samples": 101,
+    "max_matrix_diff": 1.7763568394002505e-15,
+    "fk": {
+      "python_full": {
+        "median_ms": 52.0871,
+        "runs_ms": [
+          51.6436,
+          52.1713,
+          51.1993,
+          51.882,
+          51.8835,
+          52.4983,
+          52.491,
+          52.0823,
+          53.0739,
+          52.0918
+        ]
+      },
+      "cpp_full": {
+        "median_ms": 3.6415,
+        "runs_ms": [
+          3.7118,
+          3.5513,
+          3.6293,
+          3.8744,
+          3.7478,
+          3.502,
+          3.6537,
+          3.6284,
+          3.5878,
+          4.0088
+        ]
+      }
+    },
+    "solve": {
+      "python_full": {
+        "median_ms": 5784.7175,
+        "runs_ms": [
+          4885.7874,
+          4952.4553,
+          5784.7175,
+          12602.7625,
+          12488.978
+        ]
+      },
+      "cpp_full": {
+        "median_ms": 5210.2025,
+        "runs_ms": [
+          1752.2537,
+          1932.0093,
+          5517.3071,
+          5406.3334,
+          5210.2025
+        ]
+      },
+      "python_chain": {
+        "median_ms": 1541.3768,
+        "runs_ms": [
+          536.5698,
+          581.7245,
+          1642.42,
+          1541.3768,
+          1615.3045
+        ]
+      },
+      "cpp_chain": {
+        "median_ms": 458.5914,
+        "runs_ms": [
+          375.2804,
+          392.3802,
+          458.5914,
+          1175.2767,
+          1106.3983
+        ]
+      }
+    },
+    "checks": {
+      "python_full": {
+        "keys": 13,
+        "max_wrist_error_u": 0.0013676786747655323,
+        "max_angle_delta_vs_saved_deg": 0
+      },
+      "cpp_full": {
+        "keys": 13,
+        "max_wrist_error_u": 0.0013673369986058838,
+        "max_angle_delta_vs_saved_deg": 1.4045165567648217
+      },
+      "python_chain": {
+        "keys": 13,
+        "max_wrist_error_u": 0.0013676786747655323,
+        "max_angle_delta_vs_saved_deg": 0
+      },
+      "cpp_chain": {
+        "keys": 13,
+        "max_wrist_error_u": 0.0013673369986058838,
+        "max_angle_delta_vs_saved_deg": 1.4045165567648217
+      }
+    }
+  },
+  "sha256": {
+    "experiments/solver_benchmark/compare.py": "17262f5191dcc6c8512d2f14968b4a17e3c66a278c3f7be1a720fcb51af25155",
+    "experiments/solver_benchmark/fk.cpp": "4060500472768654f122fd9b186d692c8f4bca9dd36a922645daf8aafec34560",
+    "GameDate/motion_bridge_master/generated/game_motion.json": "ad87598aa21cba1d9f07afac6c03199b4058aa30d26679db16aa2e05f6a395cb",
+    "src/python/kkai/motion_model.py": "f8c495600f8d152391e7dced129a2d64875561ff29a7e46fb18316edc1f5c6f7",
+    "src/python/kkai/motion_solver.py": "1d78559cebabd22ce7737ccedf6eb206c3d1fa8406199ddfd78315c20b97916b",
+    "src/python/kkai/motion_timeline.py": "da2c29112a46c8be9895583a295e5f846b6ca62081fb68566e7a5362d3356c5f",
+    "src/python/kkai/timeline_native.py": "7738d595e3c5128141368185a043177416754b8ec1609978207ce7091ea13e73",
+    "src/python/kkai/game_master.py": "e31ace10399234b0d9c7984dad522a13e5a52952c097fa722f7470d63c224a84",
+    "GameDate/motion_bridge_master/capture/manifest.json": "56ba1eaddc1bacdfd914f4406579a43a7cff90192ec12061b22329f97111c026"
+  },
+  "rig_frame": "motion_baseline",
+  "command": "python -B experiments/solver_benchmark/compare.py --cxx 'D:/FPGA/Xilinx/Vivado/2020.2/tps/win64/msys64/mingw64/bin/g++.exe' --cpu 4 --repeats 5"
+}

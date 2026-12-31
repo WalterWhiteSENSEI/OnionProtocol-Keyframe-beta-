@@ -1,0 +1,3 @@
+[Debug  :IllusionFixes] Starting full garbage collection
+Non platform assembly: D:\Code\KKAI\GameDate\motion_bridge_master\.staging\KkaiMotionBridgeBody.dll (this message is harmless)
+[Debug  :IllusionFixes] Starting full garbage collection

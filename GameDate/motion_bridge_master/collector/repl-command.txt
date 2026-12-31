@@ -1,0 +1,1 @@
+runCoroutine((System.Collections.IEnumerator)System.Reflection.Assembly.LoadFrom(@"D:\Code\KKAI\GameDate\motion_bridge_master\.staging\KkaiMotionBridgeBody.dll").GetType("KkaiCalibrationCapture").GetMethod("RunMotionBridge").Invoke(null,new object[]{@"D:\Code\KKAI\GameDate\motion_bridge_master"}))

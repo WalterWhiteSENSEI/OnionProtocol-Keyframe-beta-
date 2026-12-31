@@ -1,0 +1,16 @@
+--- a/internal/desktop/scene_objects.go
++++ b/internal/desktop/scene_objects.go
+@@ -178,11 +178,9 @@
+ 	for _, scope := range []struct{ label, field string }{{"骨骼", "bones"}, {"IK", "ik_targets"}} {
+ 		values := map[string]any{}
+ 		for n := r.countEntries(scope.label, 200000); n > 0; n-- {
+-			// V2 evaluates the right-hand side before the subscript in
+-			// bones[str(stream.i32(...))] = _read_bone_info(stream).
+-			bone := r.bone()
++			// Studio.OICharInfo writes the dictionary key before each bone or IK record.
+ 			key := strconv.Itoa(int(r.integer()))
+-			values[key] = bone
++			values[key] = r.bone()
+ 		}
+ 		fields[scope.field] = values
+ 	}

@@ -1,0 +1,721 @@
+{
+  "reload": {
+    "session": "63925361f14440b78bce84998032188f",
+    "observations_sha256": "0935a4504278a3570cca9728e21b857f3c9aa52dd1cb57ef1fdc19190e53a316",
+    "events": 355,
+    "single_xml": {
+      "sha256": "373b652077b0e653bda75cf4655aa91e0672f3276759e8b0e6fde7e68f80f566",
+      "root": {
+        "GUID": "",
+        "animationGroup": "0",
+        "animationCategory": "0",
+        "animationNo": "0"
+      }
+    },
+    "scene_xml": {
+      "sha256": "b6c86b480fe73958351a250f1898fd8eba529ba3c86d881303977002d7b57b34",
+      "root": {
+        "duration": "1.25",
+        "blockLength": "10",
+        "divisions": "10",
+        "timeScale": "1"
+      }
+    },
+    "collisions": {
+      "key_counts": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "retained_times": [
+        0.5,
+        0.50001
+      ],
+      "native_shoulder_keys": 2,
+      "native_elbow_keys": 33,
+      "guard_preserved_original": null
+    },
+    "pole_error_deg": 3.5470000462202574e-06,
+    "exchange_us": 827,
+    "passes": {
+      "direct": {
+        "actor": 0,
+        "guides": [
+          16,
+          17
+        ],
+        "seek": {
+          "count": 33,
+          "max": {
+            "angle_deg": 2.731754192570733e-05,
+            "fk_u": 1.322709263664953e-07,
+            "elbow_fk_u": 8.571527444006509e-08,
+            "goal_u": 2.698421974263306e-07
+          },
+          "peak_frame": 377,
+          "peak_clock": 0.84375
+        },
+        "play": {
+          "count": 61,
+          "max": {
+            "angle_deg": 5.473104218290205e-05,
+            "fk_u": 2.883781428285015e-07,
+            "elbow_fk_u": 1.7893121652290797e-07,
+            "goal_u": 0.00027387459644597303
+          },
+          "peak_frame": 384,
+          "peak_clock": 0.0170969963
+        },
+        "wraps": 0,
+        "first_frame": 384,
+        "last_frame": 444,
+        "clock_max_error_s": 2.399999994295854e-07,
+        "wrist_restored_u": 0.0,
+        "elbow_restored_deg": 0.0,
+        "keys_per_track": 33
+      },
+      "single": {
+        "actor": 136,
+        "guides": [
+          152,
+          153
+        ],
+        "seek": {
+          "count": 33,
+          "max": {
+            "angle_deg": 2.731754192570733e-05,
+            "fk_u": 1.3872782279747462e-07,
+            "elbow_fk_u": 1.1428491643156078e-07,
+            "goal_u": 2.7922011713284715e-07
+          },
+          "peak_frame": 565,
+          "peak_clock": 0.46875
+        },
+        "play": {
+          "count": 61,
+          "max": {
+            "angle_deg": 5.021265669119138e-05,
+            "fk_u": 3.624052607773997e-07,
+            "elbow_fk_u": 2.1787015996565094e-07,
+            "goal_u": 0.00027008593591603124
+          },
+          "peak_frame": 584,
+          "peak_clock": 0.0168075562
+        },
+        "wraps": 0,
+        "first_frame": 584,
+        "last_frame": 644,
+        "clock_max_error_s": 4.80999999608045e-07,
+        "wrist_restored_u": 0.0,
+        "elbow_restored_deg": 0.0,
+        "keys_per_track": 33
+      },
+      "scene": {
+        "actor": 0,
+        "guides": [
+          16,
+          17
+        ],
+        "seek": {
+          "count": 33,
+          "max": {
+            "angle_deg": 2.731754192570733e-05,
+            "fk_u": 1.322709263664953e-07,
+            "elbow_fk_u": 8.571527444006509e-08,
+            "goal_u": 2.698421974263306e-07
+          },
+          "peak_frame": 708,
+          "peak_clock": 0.84375
+        },
+        "play": {
+          "count": 61,
+          "max": {
+            "angle_deg": 5.190205701181496e-05,
+            "fk_u": 3.183725646864916e-07,
+            "elbow_fk_u": 1.769731532992799e-07,
+            "goal_u": 0.00026645573671601217
+          },
+          "peak_frame": 715,
+          "peak_clock": 0.0165548325
+        },
+        "wraps": 0,
+        "first_frame": 715,
+        "last_frame": 775,
+        "clock_max_error_s": 5.599999974847947e-08,
+        "wrist_restored_u": 0.0,
+        "elbow_restored_deg": 0.0,
+        "keys_per_track": 33
+      }
+    },
+    "cleanup": true,
+    "formats": [
+      {
+        "rect": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "points": 13,
+        "max": {
+          "error_px": 0.00014252546908699934,
+          "error_viewport": 9.996500224912129e-08,
+          "error_screen_depth_u": 7.763724676479455e-07,
+          "error_viewport_depth_u": 7.763724676479455e-07
+        },
+        "behind_depth_u": -4.312725,
+        "behind_inside_xy": true
+      },
+      {
+        "rect": [
+          320,
+          0,
+          1920,
+          1440
+        ],
+        "points": 13,
+        "max": {
+          "error_px": 0.0001440003182125549,
+          "error_viewport": 1.0840078338793291e-07,
+          "error_screen_depth_u": 7.763724676479455e-07,
+          "error_viewport_depth_u": 7.763724676479455e-07
+        },
+        "behind_depth_u": -4.312725,
+        "behind_inside_xy": true
+      },
+      {
+        "rect": [
+          560,
+          0,
+          1440,
+          1440
+        ],
+        "points": 13,
+        "max": {
+          "error_px": 0.00014161349109438308,
+          "error_viewport": 1.0063143885224764e-07,
+          "error_screen_depth_u": 7.763724676479455e-07,
+          "error_viewport_depth_u": 7.763724676479455e-07
+        },
+        "behind_depth_u": -4.312725,
+        "behind_inside_xy": true
+      },
+      {
+        "rect": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "points": 13,
+        "max": {
+          "error_px": 0.00014252546908699934,
+          "error_viewport": 9.996500224912129e-08,
+          "error_screen_depth_u": 7.763724676479455e-07,
+          "error_viewport_depth_u": 7.763724676479455e-07
+        },
+        "behind_depth_u": -4.312725,
+        "behind_inside_xy": true
+      }
+    ],
+    "bends": {
+      "bend_20": {
+        "shortening_u": 0.02,
+        "samples": [
+          {
+            "sign": 0,
+            "frame": 959,
+            "guide_radius_u": 0.005192641165274046,
+            "elbow_radius_u": 0.06625350744623419,
+            "direction_error_deg": 0.3118671156456097,
+            "wrist_gap_u": 6.020464559018773e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.061871700184457167,
+            "position_met": false
+          },
+          {
+            "sign": -1,
+            "frame": 1049,
+            "guide_radius_u": 0.012129930187897157,
+            "elbow_radius_u": 0.06625348993053432,
+            "direction_error_deg": 0.029826055798077112,
+            "wrist_gap_u": 6.028285238017494e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.056454809482466894,
+            "position_met": false
+          },
+          {
+            "sign": 1,
+            "frame": 1139,
+            "guide_radius_u": 0.009113088414078435,
+            "elbow_radius_u": 0.06625334908473018,
+            "direction_error_deg": 0.2529517951736785,
+            "wrist_gap_u": 6.0156543702570445e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.057274066847402855,
+            "position_met": false
+          }
+        ],
+        "restored": true
+      },
+      "bend_60": {
+        "shortening_u": 0.06,
+        "samples": [
+          {
+            "sign": 0,
+            "frame": 1319,
+            "guide_radius_u": 0.005194557838905008,
+            "elbow_radius_u": 0.11189377192625018,
+            "direction_error_deg": 0.31170975024435715,
+            "wrist_gap_u": 6.031467172951797e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.11079308688815485,
+            "position_met": false
+          },
+          {
+            "sign": -1,
+            "frame": 1409,
+            "guide_radius_u": 0.012132408499619487,
+            "elbow_radius_u": 0.11189379916346309,
+            "direction_error_deg": 0.0297867538998266,
+            "wrist_gap_u": 6.0346122764345837e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.10602809388987616,
+            "position_met": false
+          },
+          {
+            "sign": 1,
+            "frame": 1499,
+            "guide_radius_u": 0.009112053064787996,
+            "elbow_radius_u": 0.11189366069557005,
+            "direction_error_deg": 0.2532165338531254,
+            "wrist_gap_u": 6.024164685571683e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.10549380765310651,
+            "position_met": false
+          }
+        ],
+        "restored": true
+      }
+    }
+  },
+  "card": {
+    "session": "9681b80a5c194590a16a9c9fbd02679a",
+    "observations_sha256": "10a57948e3b146767b567b0740a526abb1051b19699fbdc1cb6c879f6e83d15c",
+    "events": 459,
+    "single_xml": {
+      "sha256": "373b652077b0e653bda75cf4655aa91e0672f3276759e8b0e6fde7e68f80f566",
+      "root": {
+        "GUID": "",
+        "animationGroup": "0",
+        "animationCategory": "0",
+        "animationNo": "0"
+      }
+    },
+    "scene_xml": {
+      "sha256": "b6c86b480fe73958351a250f1898fd8eba529ba3c86d881303977002d7b57b34",
+      "root": {
+        "duration": "1.25",
+        "blockLength": "10",
+        "divisions": "10",
+        "timeScale": "1"
+      }
+    },
+    "collisions": {
+      "key_counts": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "retained_times": [
+        0.5,
+        0.50001
+      ],
+      "native_shoulder_keys": 2,
+      "native_elbow_keys": 33,
+      "guard_preserved_original": true
+    },
+    "pole_error_deg": 3.5470000462202574e-06,
+    "exchange_us": 733,
+    "passes": {
+      "direct": {
+        "actor": 0,
+        "guides": [
+          16,
+          17
+        ],
+        "seek": {
+          "count": 33,
+          "max": {
+            "angle_deg": 2.731754192570733e-05,
+            "fk_u": 1.322709263664953e-07,
+            "elbow_fk_u": 8.571527444006509e-08,
+            "goal_u": 2.698421974263306e-07
+          },
+          "peak_frame": 379,
+          "peak_clock": 0.84375
+        },
+        "play": {
+          "count": 61,
+          "max": {
+            "angle_deg": 5.165812088668531e-05,
+            "fk_u": 2.6435854951210585e-07,
+            "elbow_fk_u": 2.2375015050576654e-07,
+            "goal_u": 0.0002643547276261598
+          },
+          "peak_frame": 386,
+          "peak_clock": 0.01639986
+        },
+        "wraps": 0,
+        "first_frame": 386,
+        "last_frame": 446,
+        "clock_max_error_s": 2.1200000011045717e-07,
+        "wrist_restored_u": 0.0,
+        "elbow_restored_deg": 0.0,
+        "keys_per_track": 33
+      },
+      "single": {
+        "actor": 136,
+        "guides": [
+          152,
+          153
+        ],
+        "seek": {
+          "count": 33,
+          "max": {
+            "angle_deg": 2.731754192570733e-05,
+            "fk_u": 1.3872782279747462e-07,
+            "elbow_fk_u": 1.1428491643156078e-07,
+            "goal_u": 2.7922011713284715e-07
+          },
+          "peak_frame": 567,
+          "peak_clock": 0.46875
+        },
+        "play": {
+          "count": 61,
+          "max": {
+            "angle_deg": 5.593715060643092e-05,
+            "fk_u": 3.9460482805315644e-07,
+            "elbow_fk_u": 1.7493703551905535e-07,
+            "goal_u": 0.00025954391647889076
+          },
+          "peak_frame": 616,
+          "peak_clock": 0.5153408
+        },
+        "wraps": 0,
+        "first_frame": 586,
+        "last_frame": 646,
+        "clock_max_error_s": 5.000000005139782e-07,
+        "wrist_restored_u": 0.0,
+        "elbow_restored_deg": 0.0,
+        "keys_per_track": 33
+      },
+      "scene": {
+        "actor": 0,
+        "guides": [
+          16,
+          17
+        ],
+        "seek": {
+          "count": 33,
+          "max": {
+            "angle_deg": 2.731754192570733e-05,
+            "fk_u": 1.322709263664953e-07,
+            "elbow_fk_u": 8.571527444006509e-08,
+            "goal_u": 2.698421974263306e-07
+          },
+          "peak_frame": 710,
+          "peak_clock": 0.84375
+        },
+        "play": {
+          "count": 61,
+          "max": {
+            "angle_deg": 5.246718966458353e-05,
+            "fk_u": 3.6376175652288804e-07,
+            "elbow_fk_u": 1.8458609766634345e-07,
+            "goal_u": 0.00027276302639997355
+          },
+          "peak_frame": 717,
+          "peak_clock": 0.016998291
+        },
+        "wraps": 0,
+        "first_frame": 717,
+        "last_frame": 777,
+        "clock_max_error_s": 4.000000011217253e-07,
+        "wrist_restored_u": 0.0,
+        "elbow_restored_deg": 0.0,
+        "keys_per_track": 33
+      },
+      "card": {
+        "actor": 0,
+        "guides": [
+          16,
+          17
+        ],
+        "seek": {
+          "count": 33,
+          "max": {
+            "angle_deg": 2.731754192570733e-05,
+            "fk_u": 1.322709263664953e-07,
+            "elbow_fk_u": 8.571527444006509e-08,
+            "goal_u": 2.698421974263306e-07
+          },
+          "peak_frame": 897,
+          "peak_clock": 0.84375
+        },
+        "play": {
+          "count": 60,
+          "max": {
+            "angle_deg": 5.4460424181690475e-05,
+            "fk_u": 2.75371874389846e-07,
+            "elbow_fk_u": 1.839780475896581e-07,
+            "goal_u": 0.00027406720615009435
+          },
+          "peak_frame": 904,
+          "peak_clock": 0.01709938
+        },
+        "wraps": 0,
+        "first_frame": 904,
+        "last_frame": 963,
+        "clock_max_error_s": 9.58000001993753e-07,
+        "wrist_restored_u": 0.0,
+        "elbow_restored_deg": 0.0,
+        "keys_per_track": 33
+      }
+    },
+    "cleanup": true,
+    "card": {
+      "sha256": "fd0fa0d0ee42a612c64367443b66e317fdb398520587422aafd2506d1b2fb798",
+      "actors": [
+        0,
+        136
+      ],
+      "timeline_sha256": "8c1ea5bf7497b0b9d9b6aeb7116887ab9e5aca8b290904b50712b75cc811e10a",
+      "initial_max_deg": 1.8283387558286318e-06,
+      "bytes": 370499
+    },
+    "formats": [
+      {
+        "rect": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "points": 13,
+        "max": {
+          "error_px": 0.00014252546908699934,
+          "error_viewport": 9.996500224912129e-08,
+          "error_screen_depth_u": 7.763724676479455e-07,
+          "error_viewport_depth_u": 7.763724676479455e-07
+        },
+        "behind_depth_u": -4.312725,
+        "behind_inside_xy": true
+      },
+      {
+        "rect": [
+          320,
+          0,
+          1920,
+          1440
+        ],
+        "points": 13,
+        "max": {
+          "error_px": 0.0001440003182125549,
+          "error_viewport": 1.0840078338793291e-07,
+          "error_screen_depth_u": 7.763724676479455e-07,
+          "error_viewport_depth_u": 7.763724676479455e-07
+        },
+        "behind_depth_u": -4.312725,
+        "behind_inside_xy": true
+      },
+      {
+        "rect": [
+          560,
+          0,
+          1440,
+          1440
+        ],
+        "points": 13,
+        "max": {
+          "error_px": 0.00014161349109438308,
+          "error_viewport": 1.0063143885224764e-07,
+          "error_screen_depth_u": 7.763724676479455e-07,
+          "error_viewport_depth_u": 7.763724676479455e-07
+        },
+        "behind_depth_u": -4.312725,
+        "behind_inside_xy": true
+      },
+      {
+        "rect": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "points": 13,
+        "max": {
+          "error_px": 0.00014252546908699934,
+          "error_viewport": 9.996500224912129e-08,
+          "error_screen_depth_u": 7.763724676479455e-07,
+          "error_viewport_depth_u": 7.763724676479455e-07
+        },
+        "behind_depth_u": -4.312725,
+        "behind_inside_xy": true
+      }
+    ],
+    "bends": {
+      "bend_20": {
+        "shortening_u": 0.02,
+        "samples": [
+          {
+            "sign": 0,
+            "frame": 1147,
+            "guide_radius_u": 0.005192641165274046,
+            "elbow_radius_u": 0.06625350744623419,
+            "direction_error_deg": 0.3118671156456097,
+            "wrist_gap_u": 6.020464559018773e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.061871700184457167,
+            "position_met": false
+          },
+          {
+            "sign": -1,
+            "frame": 1237,
+            "guide_radius_u": 0.012129930187897157,
+            "elbow_radius_u": 0.06625348993053432,
+            "direction_error_deg": 0.029826055798077112,
+            "wrist_gap_u": 6.028285238017494e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.056454809482466894,
+            "position_met": false
+          },
+          {
+            "sign": 1,
+            "frame": 1327,
+            "guide_radius_u": 0.009113088414078435,
+            "elbow_radius_u": 0.06625334908473018,
+            "direction_error_deg": 0.2529517951736785,
+            "wrist_gap_u": 6.0156543702570445e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.057274066847402855,
+            "position_met": false
+          }
+        ],
+        "restored": true
+      },
+      "bend_60": {
+        "shortening_u": 0.06,
+        "samples": [
+          {
+            "sign": 0,
+            "frame": 1507,
+            "guide_radius_u": 0.005194557838905008,
+            "elbow_radius_u": 0.11189377192625018,
+            "direction_error_deg": 0.31170975024435715,
+            "wrist_gap_u": 6.031467172951797e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.11079308688815485,
+            "position_met": false
+          },
+          {
+            "sign": -1,
+            "frame": 1597,
+            "guide_radius_u": 0.012132408499619487,
+            "elbow_radius_u": 0.11189379916346309,
+            "direction_error_deg": 0.0297867538998266,
+            "wrist_gap_u": 6.0346122764345837e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.10602809388987616,
+            "position_met": false
+          },
+          {
+            "sign": 1,
+            "frame": 1687,
+            "guide_radius_u": 0.009112053064787996,
+            "elbow_radius_u": 0.11189366069557005,
+            "direction_error_deg": 0.2532165338531254,
+            "wrist_gap_u": 6.024164685571683e-05,
+            "wrist_guide_gap_u": 0.0,
+            "effector_gap_u": 0.10549380765310651,
+            "position_met": false
+          }
+        ],
+        "restored": true
+      }
+    }
+  },
+  "draft": {
+    "session": "a2e62928b40f401ba231245d8c085e75",
+    "observations_sha256": "0db757d4ab703ca7636ea32028d474209bbac5455dd5dbff15d6d1f74159795f",
+    "events": 108,
+    "source_card": "fd0fa0d0ee42a612c64367443b66e317fdb398520587422aafd2506d1b2fb798",
+    "draft_sha256": "daedf8f9cc3c74f1ebe1f71183b397e3d6ad4a2131c83169d33b8521db5abf54",
+    "edited_card": "62add39898b09ede305eb472372213dc464b7f2834d41d71658331f2f639bded",
+    "readback": {
+      "draftTracks": {
+        "character": 2
+      },
+      "durationSeconds": 1.25,
+      "environmentComplete": true,
+      "keys": 66,
+      "mode": "offline",
+      "objectTypes": {
+        "Character / \u89d2\u8272": 2
+      },
+      "objects": 2,
+      "sceneVersion": "1.0.4.2",
+      "timelineSHA256": "e364afcd567931bf7e4a9f6b5e5ca5496f9552e25c6c51ca425f48a61b933c33",
+      "tracks": 2,
+      "tracksPerDomain": {
+        "character": 2
+      }
+    },
+    "desktop_exit": 0,
+    "edited_keys": [
+      [
+        0,
+        16
+      ],
+      [
+        1,
+        16
+      ]
+    ],
+    "hold_displacement_u": 0.0,
+    "motion": {
+      "seek": {
+        "count": 33,
+        "max": {
+          "angle_deg": 2.731754192570733e-05,
+          "fk_u": 1.322709263664953e-07,
+          "elbow_fk_u": 8.571527444006509e-08,
+          "goal_u": 0.0010409991321532616
+        },
+        "peak_frame": 392,
+        "peak_clock": 0.5
+      },
+      "play": {
+        "count": 61,
+        "max": {
+          "angle_deg": 5.004700074915901e-05,
+          "fk_u": 3.8429960338553865e-07,
+          "elbow_fk_u": 1.8896471771388083e-07,
+          "goal_u": 0.0010406864234540191
+        },
+        "peak_frame": 439,
+        "peak_clock": 0.500540733
+      },
+      "wraps": 0,
+      "first_frame": 410,
+      "last_frame": 470,
+      "clock_max_error_s": 6.000000007944095e-07,
+      "wrist_restored_u": 0.0,
+      "elbow_restored_deg": 0.0,
+      "keys_per_track": 33
+    },
+    "cleanup": true
+  }
+}

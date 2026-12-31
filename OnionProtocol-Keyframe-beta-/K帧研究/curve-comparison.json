@@ -1,0 +1,100 @@
+[
+  {
+    "track": 48,
+    "joint": "cf_j_shoulder_R",
+    "model": "boneRot",
+    "keys": 211,
+    "samples": 20790,
+    "unit": "deg",
+    "max_error_if_curve_ignored": 8.638024065265927,
+    "at_second": 48.01352119445801,
+    "key_interval": [
+      47.91069412231445,
+      48.11634826660156
+    ]
+  },
+  {
+    "track": 52,
+    "joint": "cf_t_hand_R(work)",
+    "model": "guideObjectPos",
+    "keys": 55,
+    "samples": 5346,
+    "unit": "raw_position",
+    "max_error_if_curve_ignored": 0.10680178640190087,
+    "at_second": 19.489126205444336,
+    "key_interval": [
+      19.164710998535156,
+      19.813541412353516
+    ]
+  },
+  {
+    "track": 53,
+    "joint": "cf_t_hand_R(work)",
+    "model": "guideObjectRot",
+    "keys": 54,
+    "samples": 5247,
+    "unit": "deg",
+    "max_error_if_curve_ignored": 26.342263190250954,
+    "at_second": 19.22721576690674,
+    "key_interval": [
+      18.64089012145996,
+      19.813541412353516
+    ]
+  },
+  {
+    "track": 54,
+    "joint": "cf_t_elbo_R(work)",
+    "model": "guideObjectPos",
+    "keys": 103,
+    "samples": 10098,
+    "unit": "raw_position",
+    "max_error_if_curve_ignored": 0.04784458939896807,
+    "at_second": 19.110172271728516,
+    "key_interval": [
+      18.406803131103516,
+      19.813541412353516
+    ]
+  },
+  {
+    "track": 55,
+    "joint": "cf_t_shoulder_R(work)",
+    "model": "guideObjectPos",
+    "keys": 88,
+    "samples": 8613,
+    "unit": "raw_position",
+    "max_error_if_curve_ignored": 0.12342020796236505,
+    "at_second": 83.0965805053711,
+    "key_interval": [
+      82.82804870605469,
+      83.3651123046875
+    ]
+  },
+  {
+    "track": 57,
+    "joint": "cf_j_neck",
+    "model": "guideObjectRot",
+    "keys": 64,
+    "samples": 6237,
+    "unit": "deg",
+    "max_error_if_curve_ignored": 16.175461021793407,
+    "at_second": 40.864336013793945,
+    "key_interval": [
+      40.15091323852539,
+      41.5777587890625
+    ]
+  },
+  {
+    "track": 58,
+    "joint": "cf_j_head",
+    "model": "guideObjectRot",
+    "keys": 83,
+    "samples": 8118,
+    "unit": "deg",
+    "max_error_if_curve_ignored": 17.425148018656508,
+    "at_second": 48.11498260498047,
+    "key_interval": [
+      48.063175201416016,
+      48.16679000854492
+    ]
+  }
+]

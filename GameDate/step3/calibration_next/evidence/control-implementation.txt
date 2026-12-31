@@ -1,0 +1,191 @@
+Assembly-CSharp.dll SHA256 902B9A237337B17A64514BDB0D857B460ECE4FB6A57C658375DD32C5FA504C45
+UnityEngine.dll SHA256 771CCA9499B7EB451A6715AD3F6B08486821E85A3824022CB725D68CE3B8BC03
+
+System.Void Studio.FKCtrl::LateUpdate()
+Implementation attributes: IL
+IL_0000: ldc.i4.0
+IL_0001: stloc.0
+IL_0002: br IL_001c
+IL_0007: ldarg.0
+IL_0008: ldfld System.Collections.Generic.List`1<Studio.FKCtrl/TargetInfo> Studio.FKCtrl::listBones
+IL_000d: ldloc.0
+IL_000e: callvirt !0 System.Collections.Generic.List`1<Studio.FKCtrl/TargetInfo>::get_Item(System.Int32)
+IL_0013: callvirt System.Void Studio.FKCtrl/TargetInfo::Update()
+IL_0018: ldloc.0
+IL_0019: ldc.i4.1
+IL_001a: add
+IL_001b: stloc.0
+IL_001c: ldloc.0
+IL_001d: ldarg.0
+IL_001e: call System.Int32 Studio.FKCtrl::get_count()
+IL_0023: blt IL_0007
+IL_0028: ret
+
+System.Void Studio.FKCtrl/TargetInfo::Update()
+Implementation attributes: IL
+IL_0000: ldarg.0
+IL_0001: call System.Boolean Studio.FKCtrl/TargetInfo::get_enable()
+IL_0006: brfalse IL_0026
+IL_000b: ldarg.0
+IL_000c: call UnityEngine.Transform Studio.FKCtrl/TargetInfo::get_transform()
+IL_0011: ldarg.0
+IL_0012: ldfld Studio.ChangeAmount Studio.FKCtrl/TargetInfo::changeAmount
+IL_0017: callvirt UnityEngine.Vector3 Studio.ChangeAmount::get_rot()
+IL_001c: call UnityEngine.Quaternion UnityEngine.Quaternion::Euler(UnityEngine.Vector3)
+IL_0021: callvirt System.Void UnityEngine.Transform::set_localRotation(UnityEngine.Quaternion)
+IL_0026: ret
+
+System.Void Studio.GuideObject::CalcPosition()
+Implementation attributes: IL
+IL_0000: ldarg.0
+IL_0001: ldfld System.Boolean[] Studio.GuideObject::m_Enables
+IL_0006: ldc.i4.0
+IL_0007: ldelem.u1
+IL_0008: brtrue IL_000e
+IL_000d: ret
+IL_000e: ldarg.0
+IL_000f: ldfld UnityEngine.Transform Studio.GuideObject::transformTarget
+IL_0014: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_0019: brfalse IL_0075
+IL_001e: ldarg.0
+IL_001f: ldfld UnityEngine.Transform Studio.GuideObject::parent
+IL_0024: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_0029: brfalse IL_005f
+IL_002e: ldarg.0
+IL_002f: ldfld System.Boolean Studio.GuideObject::nonconnect
+IL_0034: brfalse IL_005f
+IL_0039: ldarg.0
+IL_003a: ldfld UnityEngine.Transform Studio.GuideObject::transformTarget
+IL_003f: ldarg.0
+IL_0040: ldfld UnityEngine.Transform Studio.GuideObject::parent
+IL_0045: ldarg.0
+IL_0046: call Studio.ChangeAmount Studio.GuideObject::get_changeAmount()
+IL_004b: callvirt UnityEngine.Vector3 Studio.ChangeAmount::get_pos()
+IL_0050: callvirt UnityEngine.Vector3 UnityEngine.Transform::TransformPoint(UnityEngine.Vector3)
+IL_0055: callvirt System.Void UnityEngine.Transform::set_position(UnityEngine.Vector3)
+IL_005a: br IL_0075
+IL_005f: ldarg.0
+IL_0060: ldfld UnityEngine.Transform Studio.GuideObject::transformTarget
+IL_0065: ldarg.0
+IL_0066: call Studio.ChangeAmount Studio.GuideObject::get_changeAmount()
+IL_006b: callvirt UnityEngine.Vector3 Studio.ChangeAmount::get_pos()
+IL_0070: callvirt System.Void UnityEngine.Transform::set_localPosition(UnityEngine.Vector3)
+IL_0075: ret
+
+System.Void Studio.GuideObject::CalcRotation()
+Implementation attributes: IL
+IL_0000: ldarg.0
+IL_0001: ldfld System.Boolean[] Studio.GuideObject::m_Enables
+IL_0006: ldc.i4.1
+IL_0007: ldelem.u1
+IL_0008: brtrue IL_000e
+IL_000d: ret
+IL_000e: ldarg.0
+IL_000f: ldfld UnityEngine.Transform Studio.GuideObject::transformTarget
+IL_0014: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_0019: brfalse IL_0084
+IL_001e: ldarg.0
+IL_001f: ldfld UnityEngine.Transform Studio.GuideObject::parent
+IL_0024: call System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)
+IL_0029: brfalse IL_0069
+IL_002e: ldarg.0
+IL_002f: ldfld System.Boolean Studio.GuideObject::nonconnect
+IL_0034: brfalse IL_0069
+IL_0039: ldarg.0
+IL_003a: ldfld UnityEngine.Transform Studio.GuideObject::transformTarget
+IL_003f: ldarg.0
+IL_0040: ldfld UnityEngine.Transform Studio.GuideObject::parent
+IL_0045: callvirt UnityEngine.Quaternion UnityEngine.Transform::get_rotation()
+IL_004a: ldarg.0
+IL_004b: call Studio.ChangeAmount Studio.GuideObject::get_changeAmount()
+IL_0050: callvirt UnityEngine.Vector3 Studio.ChangeAmount::get_rot()
+IL_0055: call UnityEngine.Quaternion UnityEngine.Quaternion::Euler(UnityEngine.Vector3)
+IL_005a: call UnityEngine.Quaternion UnityEngine.Quaternion::op_Multiply(UnityEngine.Quaternion,UnityEngine.Quaternion)
+IL_005f: callvirt System.Void UnityEngine.Transform::set_rotation(UnityEngine.Quaternion)
+IL_0064: br IL_0084
+IL_0069: ldarg.0
+IL_006a: ldfld UnityEngine.Transform Studio.GuideObject::transformTarget
+IL_006f: ldarg.0
+IL_0070: call Studio.ChangeAmount Studio.GuideObject::get_changeAmount()
+IL_0075: callvirt UnityEngine.Vector3 Studio.ChangeAmount::get_rot()
+IL_007a: call UnityEngine.Quaternion UnityEngine.Quaternion::Euler(UnityEngine.Vector3)
+IL_007f: callvirt System.Void UnityEngine.Transform::set_localRotation(UnityEngine.Quaternion)
+IL_0084: ret
+
+System.Void Studio.ChangeAmount::set_pos(UnityEngine.Vector3)
+Implementation attributes: IL
+IL_0000: ldarg.0
+IL_0001: ldflda UnityEngine.Vector3 Studio.ChangeAmount::m_Pos
+IL_0006: ldarg.1
+IL_0007: call System.Boolean Studio.Utility::SetStruct<UnityEngine.Vector3>(T&,T)
+IL_000c: brfalse IL_003d
+IL_0011: ldarg.0
+IL_0012: ldfld System.Action Studio.ChangeAmount::onChangePos
+IL_0017: brfalse IL_003d
+IL_001c: ldarg.0
+IL_001d: ldfld System.Action Studio.ChangeAmount::onChangePos
+IL_0022: callvirt System.Void System.Action::Invoke()
+IL_0027: ldarg.0
+IL_0028: ldfld System.Action Studio.ChangeAmount::onChangePosAfter
+IL_002d: brfalse IL_003d
+IL_0032: ldarg.0
+IL_0033: ldfld System.Action Studio.ChangeAmount::onChangePosAfter
+IL_0038: callvirt System.Void System.Action::Invoke()
+IL_003d: ret
+
+System.Void Studio.ChangeAmount::set_rot(UnityEngine.Vector3)
+Implementation attributes: IL
+IL_0000: ldarg.0
+IL_0001: ldflda UnityEngine.Vector3 Studio.ChangeAmount::m_Rot
+IL_0006: ldarg.1
+IL_0007: call System.Boolean Studio.Utility::SetStruct<UnityEngine.Vector3>(T&,T)
+IL_000c: brfalse IL_0027
+IL_0011: ldarg.0
+IL_0012: ldfld System.Action Studio.ChangeAmount::onChangeRot
+IL_0017: brfalse IL_0027
+IL_001c: ldarg.0
+IL_001d: ldfld System.Action Studio.ChangeAmount::onChangeRot
+IL_0022: callvirt System.Void System.Action::Invoke()
+IL_0027: ret
+
+UnityEngine.Quaternion UnityEngine.Quaternion::Euler(System.Single,System.Single,System.Single)
+Implementation attributes: IL
+IL_0000: nop
+IL_0001: ldarg.0
+IL_0002: ldarg.1
+IL_0003: ldarg.2
+IL_0004: newobj System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)
+IL_0009: ldc.r4 0.017453292
+IL_000e: call UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(UnityEngine.Vector3,System.Single)
+IL_0013: call UnityEngine.Quaternion UnityEngine.Quaternion::Internal_FromEulerRad(UnityEngine.Vector3)
+IL_0018: stloc.0
+IL_0019: br IL_001e
+IL_001e: ldloc.0
+IL_001f: ret
+
+UnityEngine.Quaternion UnityEngine.Quaternion::Euler(UnityEngine.Vector3)
+Implementation attributes: IL
+IL_0000: nop
+IL_0001: ldarg.0
+IL_0002: ldc.r4 0.017453292
+IL_0007: call UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(UnityEngine.Vector3,System.Single)
+IL_000c: call UnityEngine.Quaternion UnityEngine.Quaternion::Internal_FromEulerRad(UnityEngine.Vector3)
+IL_0011: stloc.0
+IL_0012: br IL_0017
+IL_0017: ldloc.0
+IL_0018: ret
+
+UnityEngine.Quaternion UnityEngine.Quaternion::Internal_FromEulerRad(UnityEngine.Vector3)
+Implementation attributes: IL
+IL_0000: nop
+IL_0001: ldarga.s euler
+IL_0003: ldloca.s V_0
+IL_0005: call System.Void UnityEngine.Quaternion::INTERNAL_CALL_Internal_FromEulerRad(UnityEngine.Vector3&,UnityEngine.Quaternion&)
+IL_000a: ldloc.0
+IL_000b: stloc.1
+IL_000c: br IL_0011
+IL_0011: ldloc.1
+IL_0012: ret
+
+System.Void UnityEngine.Quaternion::INTERNAL_CALL_Internal_FromEulerRad(UnityEngine.Vector3&,UnityEngine.Quaternion&)
+Implementation attributes: InternalCall

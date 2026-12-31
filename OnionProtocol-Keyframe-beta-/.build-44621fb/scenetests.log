@@ -1,0 +1,44 @@
+=== RUN   TestModCardDependenciesMatchV2SceneRules
+--- PASS: TestModCardDependenciesMatchV2SceneRules (0.01s)
+=== RUN   TestModCardDependenciesStreamLargeScene
+--- PASS: TestModCardDependenciesStreamLargeScene (0.07s)
+=== RUN   TestCompletionSceneSkipsOversizedTexture
+--- PASS: TestCompletionSceneSkipsOversizedTexture (0.00s)
+=== RUN   TestCompletionSceneAcrossWindows
+--- PASS: TestCompletionSceneAcrossWindows (0.01s)
+=== RUN   TestCompletionSceneBoundsAndCancellation
+--- PASS: TestCompletionSceneBoundsAndCancellation (0.00s)
+=== RUN   TestCompletionSceneCacheRechecksChangedCard
+--- PASS: TestCompletionSceneCacheRechecksChangedCard (0.03s)
+=== RUN   TestSceneDigest
+--- PASS: TestSceneDigest (0.00s)
+=== RUN   TestSceneCacheAdmissionAndStop
+--- PASS: TestSceneCacheAdmissionAndStop (0.00s)
+=== RUN   TestSceneCacheRechecksSource
+--- PASS: TestSceneCacheRechecksSource (0.00s)
+=== RUN   TestUnityStream
+--- PASS: TestUnityStream (0.00s)
+=== RUN   TestSceneAnalyzeExportAndExtract
+--- PASS: TestSceneAnalyzeExportAndExtract (0.01s)
+=== RUN   TestSceneTimelineErrorsRemainInReport
+--- PASS: TestSceneTimelineErrorsRemainInReport (0.00s)
+=== RUN   TestSceneObjectLabelsByDictionaryKey
+--- PASS: TestSceneObjectLabelsByDictionaryKey (0.00s)
+=== RUN   TestSceneTimelineExportBeyondPreview
+--- PASS: TestSceneTimelineExportBeyondPreview (0.26s)
+=== RUN   TestSceneTrackBindingsAndSelection
+--- PASS: TestSceneTrackBindingsAndSelection (0.00s)
+=== RUN   TestSceneWorkbenchPreviewsAndSelectedExtraction
+--- PASS: TestSceneWorkbenchPreviewsAndSelectedExtraction (0.01s)
+=== RUN   TestSceneExtractNumberedCoverAndPaddedPortrait
+--- PASS: TestSceneExtractNumberedCoverAndPaddedPortrait (0.01s)
+=== RUN   TestSceneV2FixtureExtraction
+    scene_analysis_test.go:413: provide V2 scene card samples for cross-version extraction verification
+--- SKIP: TestSceneV2FixtureExtraction (0.00s)
+=== RUN   TestSceneV2ReportAndJSON
+    scene_analysis_test.go:456: provide V2 scene report and JSON references
+--- SKIP: TestSceneV2ReportAndJSON (0.00s)
+=== RUN   TestShareSceneStructuralTimelineAndAutomaticPlayback
+--- PASS: TestShareSceneStructuralTimelineAndAutomaticPlayback (0.00s)
+PASS
+ok  	onionprotocol-desktop/internal/desktop	0.459s

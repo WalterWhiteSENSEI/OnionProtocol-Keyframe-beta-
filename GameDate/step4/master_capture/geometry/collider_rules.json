@@ -1,0 +1,17 @@
+{
+  "current_evidence": "geometry/probe_results.json",
+  "prior_geometry": {
+    "game_date_path": "step3/calibration_next/evidence/geometry_probe.json",
+    "sha256": "4a03c54de336cb07a5492e735d9220be0b61b7b899b9751d8a79f645e8e48b73"
+  },
+  "measurement": "Collider.Raycast along three world axes and collider bounds after a fixed update. DynamicBoneCollider.Collide in both bounds.",
+  "axis_enum": {
+    "0": "X",
+    "2": "Z"
+  },
+  "geometry_is_skin_surface": null,
+  "actual_self_collision": null,
+  "metres_per_unit": null,
+  "j694_runtime_association": null,
+  "universal_shear_rule": null
+}

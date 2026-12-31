@@ -1,0 +1,1324 @@
+[Public, BeforeFieldInit] SuperScrollView.ClickEventListener
+  [Private] System.Action`1<UnityEngine.GameObject> SuperScrollView.ClickEventListener::mClickedHandler
+  [Private] System.Action`1<UnityEngine.GameObject> SuperScrollView.ClickEventListener::mDoubleClickedHandler
+  [Private] System.Action`1<UnityEngine.GameObject> SuperScrollView.ClickEventListener::mOnPointerDownHandler
+  [Private] System.Action`1<UnityEngine.GameObject> SuperScrollView.ClickEventListener::mOnPointerUpHandler
+  [Private] System.Boolean SuperScrollView.ClickEventListener::mIsPressed
+  [Public, Static, HideBySig] SuperScrollView.ClickEventListener SuperScrollView.ClickEventListener::Get(UnityEngine.GameObject)
+  [Public, HideBySig, SpecialName] System.Boolean SuperScrollView.ClickEventListener::get_IsPressd()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void SuperScrollView.ClickEventListener::OnPointerClick(UnityEngine.EventSystems.PointerEventData)
+  [Public, HideBySig] System.Void SuperScrollView.ClickEventListener::SetClickEventHandler(System.Action`1<UnityEngine.GameObject>)
+  [Public, HideBySig] System.Void SuperScrollView.ClickEventListener::SetDoubleClickEventHandler(System.Action`1<UnityEngine.GameObject>)
+  [Public, HideBySig] System.Void SuperScrollView.ClickEventListener::SetPointerDownHandler(System.Action`1<UnityEngine.GameObject>)
+  [Public, HideBySig] System.Void SuperScrollView.ClickEventListener::SetPointerUpHandler(System.Action`1<UnityEngine.GameObject>)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void SuperScrollView.ClickEventListener::OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void SuperScrollView.ClickEventListener::OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void SuperScrollView.ClickEventListener::.ctor()
+[Public, BeforeFieldInit] SuperScrollView.ItemSizeGroup
+  [Public] System.Single[] SuperScrollView.ItemSizeGroup::mItemSizeArray
+  [Public] System.Single[] SuperScrollView.ItemSizeGroup::mItemStartPosArray
+  [Public] System.Int32 SuperScrollView.ItemSizeGroup::mItemCount
+  [Private] System.Int32 SuperScrollView.ItemSizeGroup::mDirtyBeginIndex
+  [Public] System.Single SuperScrollView.ItemSizeGroup::mGroupSize
+  [Public] System.Single SuperScrollView.ItemSizeGroup::mGroupStartPos
+  [Public] System.Single SuperScrollView.ItemSizeGroup::mGroupEndPos
+  [Public] System.Int32 SuperScrollView.ItemSizeGroup::mGroupIndex
+  [Private] System.Single SuperScrollView.ItemSizeGroup::mItemDefaultSize
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void SuperScrollView.ItemSizeGroup::.ctor(System.Int32,System.Single)
+  [Public, HideBySig] System.Void SuperScrollView.ItemSizeGroup::Init()
+  [Public, HideBySig] System.Single SuperScrollView.ItemSizeGroup::GetItemStartPos(System.Int32)
+  [Public, HideBySig, SpecialName] System.Boolean SuperScrollView.ItemSizeGroup::get_IsDirty()
+  [Public, HideBySig] System.Single SuperScrollView.ItemSizeGroup::SetItemSize(System.Int32,System.Single)
+  [Public, HideBySig] System.Void SuperScrollView.ItemSizeGroup::SetItemCount(System.Int32)
+  [Public, HideBySig] System.Void SuperScrollView.ItemSizeGroup::RecalcGroupSize()
+  [Public, HideBySig] System.Int32 SuperScrollView.ItemSizeGroup::GetItemIndexByPos(System.Single)
+  [Public, HideBySig] System.Void SuperScrollView.ItemSizeGroup::UpdateAllItemStartPos()
+[Public, BeforeFieldInit] SuperScrollView.ItemPosMgr
+  [Public, Static, Literal, HasDefault] System.Int32 SuperScrollView.ItemPosMgr::mItemMaxCountPerGroup
+  [Private] System.Collections.Generic.List`1<SuperScrollView.ItemSizeGroup> SuperScrollView.ItemPosMgr::mItemSizeGroupList
+  [Private] System.Int32 SuperScrollView.ItemPosMgr::mDirtyBeginIndex
+  [Public] System.Single SuperScrollView.ItemPosMgr::mTotalSize
+  [Public] System.Single SuperScrollView.ItemPosMgr::mItemDefaultSize
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void SuperScrollView.ItemPosMgr::.ctor(System.Single)
+  [Public, HideBySig] System.Void SuperScrollView.ItemPosMgr::SetItemMaxCount(System.Int32)
+  [Public, HideBySig] System.Void SuperScrollView.ItemPosMgr::SetItemSize(System.Int32,System.Single)
+  [Public, HideBySig] System.Single SuperScrollView.ItemPosMgr::GetItemPos(System.Int32)
+  [Public, HideBySig] System.Void SuperScrollView.ItemPosMgr::GetItemIndexAndPosAtGivenPos(System.Single,System.Int32&,System.Single&)
+  [Public, HideBySig] System.Void SuperScrollView.ItemPosMgr::Update(System.Boolean)
+[Public, Sealed] SuperScrollView.ItemCornerEnum
+  [Public, SpecialName, RTSpecialName] System.Int32 SuperScrollView.ItemCornerEnum::value__
+  [Public, Static, Literal, HasDefault] SuperScrollView.ItemCornerEnum SuperScrollView.ItemCornerEnum::LeftBottom
+  [Public, Static, Literal, HasDefault] SuperScrollView.ItemCornerEnum SuperScrollView.ItemCornerEnum::LeftTop
+  [Public, Static, Literal, HasDefault] SuperScrollView.ItemCornerEnum SuperScrollView.ItemCornerEnum::RightTop
+  [Public, Static, Literal, HasDefault] SuperScrollView.ItemCornerEnum SuperScrollView.ItemCornerEnum::RightBottom
+[Public, Sealed] SuperScrollView.ListItemArrangeType
+  [Public, SpecialName, RTSpecialName] System.Int32 SuperScrollView.ListItemArrangeType::value__
+  [Public, Static, Literal, HasDefault] SuperScrollView.ListItemArrangeType SuperScrollView.ListItemArrangeType::TopToBottom
+  [Public, Static, Literal, HasDefault] SuperScrollView.ListItemArrangeType SuperScrollView.ListItemArrangeType::BottomToTop
+  [Public, Static, Literal, HasDefault] SuperScrollView.ListItemArrangeType SuperScrollView.ListItemArrangeType::LeftToRight
+  [Public, Static, Literal, HasDefault] SuperScrollView.ListItemArrangeType SuperScrollView.ListItemArrangeType::RightToLeft
+[Public, BeforeFieldInit] SuperScrollView.ItemPool
+  [Private] UnityEngine.GameObject SuperScrollView.ItemPool::mPrefabObj
+  [Private] System.String SuperScrollView.ItemPool::mPrefabName
+  [Private] System.Int32 SuperScrollView.ItemPool::mInitCreateCount
+  [Private] System.Single SuperScrollView.ItemPool::mPadding
+  [Private] System.Single SuperScrollView.ItemPool::mStartPosOffset
+  [Private] System.Collections.Generic.List`1<SuperScrollView.LoopListViewItem2> SuperScrollView.ItemPool::mTmpPooledItemList
+  [Private] System.Collections.Generic.List`1<SuperScrollView.LoopListViewItem2> SuperScrollView.ItemPool::mPooledItemList
+  [Private, Static] System.Int32 SuperScrollView.ItemPool::mCurItemIdCount
+  [Private] UnityEngine.RectTransform SuperScrollView.ItemPool::mItemParent
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void SuperScrollView.ItemPool::.ctor()
+  [Public, HideBySig] System.Void SuperScrollView.ItemPool::Init(UnityEngine.GameObject,System.Single,System.Single,System.Int32,UnityEngine.RectTransform)
+  [Public, HideBySig] SuperScrollView.LoopListViewItem2 SuperScrollView.ItemPool::GetItem()
+  [Public, HideBySig] System.Void SuperScrollView.ItemPool::DestroyAllItem()
+  [Public, HideBySig] SuperScrollView.LoopListViewItem2 SuperScrollView.ItemPool::CreateItem()
+  [Private, HideBySig] System.Void SuperScrollView.ItemPool::RecycleItemReal(SuperScrollView.LoopListViewItem2)
+  [Public, HideBySig] System.Void SuperScrollView.ItemPool::RecycleItem(SuperScrollView.LoopListViewItem2)
+  [Public, HideBySig] System.Void SuperScrollView.ItemPool::ClearTmpRecycledItem()
+[Public, Serializable, BeforeFieldInit] SuperScrollView.ItemPrefabConfData
+  [Public] UnityEngine.GameObject SuperScrollView.ItemPrefabConfData::mItemPrefab
+  [Public] System.Single SuperScrollView.ItemPrefabConfData::mPadding
+  [Public] System.Int32 SuperScrollView.ItemPrefabConfData::mInitCreateCount
+  [Public] System.Single SuperScrollView.ItemPrefabConfData::mStartPosOffset
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void SuperScrollView.ItemPrefabConfData::.ctor()
+[Public, BeforeFieldInit] SuperScrollView.LoopListViewInitParam
+  [Public] System.Single SuperScrollView.LoopListViewInitParam::mDistanceForRecycle0
+  [Public] System.Single SuperScrollView.LoopListViewInitParam::mDistanceForNew0
+  [Public] System.Single SuperScrollView.LoopListViewInitParam::mDistanceForRecycle1
+  [Public] System.Single SuperScrollView.LoopListViewInitParam::mDistanceForNew1
+  [Public] System.Single SuperScrollView.LoopListViewInitParam::mSmoothDumpRate
+  [Public] System.Single SuperScrollView.LoopListViewInitParam::mSnapFinishThreshold
+  [Public] System.Single SuperScrollView.LoopListViewInitParam::mSnapVecThreshold
+  [Public] System.Single SuperScrollView.LoopListViewInitParam::mItemDefaultWithPaddingSize
+  [Public, Static, HideBySig] SuperScrollView.LoopListViewInitParam SuperScrollView.LoopListViewInitParam::CopyDefaultInitParam()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void SuperScrollView.LoopListViewInitParam::.ctor()
+[Public, Sealed] SuperScrollView.SnapStatus
+  [Public, SpecialName, RTSpecialName] System.Int32 SuperScrollView.SnapStatus::value__
+  [Public, Static, Literal, HasDefault] SuperScrollView.SnapStatus SuperScrollView.SnapStatus::NoTargetSet
+  [Public, Static, Literal, HasDefault] SuperScrollView.SnapStatus SuperScrollView.SnapStatus::TargetHasSet
+  [Public, Static, Literal, HasDefault] SuperScrollView.SnapStatus SuperScrollView.SnapStatus::SnapMoving
+  [Public, Static, Literal, HasDefault] SuperScrollView.SnapStatus SuperScrollView.SnapStatus::SnapMoveFinish
+[Public, BeforeFieldInit] SuperScrollView.LoopListView2
+  [Private] System.Collections.Generic.Dictionary`2<System.String,SuperScrollView.ItemPool> SuperScrollView.LoopListView2::mItemPoolDict
+  [Public] System.Collections.Generic.List`1<SuperScrollView.ItemPool> SuperScrollView.LoopListView2::mItemPoolList
+  [Public] System.Collections.Generic.List`1<SuperScrollView.ItemPrefabConfData> SuperScrollView.LoopListView2::mItemPrefabDataList
+  [Private] SuperScrollView.ListItemArrangeType SuperScrollView.LoopListView2::mArrangeType
+  [Private] System.Collections.Generic.List`1<SuperScrollView.LoopListViewItem2> SuperScrollView.LoopListView2::mItemList
+  [Private] UnityEngine.RectTransform SuperScrollView.LoopListView2::mContainerTrans
+  [Private] UnityEngine.UI.ScrollRect SuperScrollView.LoopListView2::mScrollRect
+  [Private] UnityEngine.RectTransform SuperScrollView.LoopListView2::mScrollRectTransform
+  [Private] UnityEngine.RectTransform SuperScrollView.LoopListView2::mViewPortRectTransform
+  [Private] System.Single SuperScrollView.LoopListView2::mItemDefaultWithPaddingSize
+  [Private] System.Int32 SuperScrollView.LoopListView2::mItemTotalCount
+  [Private] System.Boolean SuperScrollView.LoopListView2::mIsVertList
+  [Private] System.Func`3<SuperScrollView.LoopListView2,System.Int32,SuperScrollView.LoopListViewItem2> SuperScrollView.LoopListView2::mOnGetItemByIndex
+  [Private] UnityEngine.Vector3[] SuperScrollView.LoopListView2::mItemWorldCorners
+  [Private] UnityEngine.Vector3[] SuperScrollView.LoopListView2::mViewPortRectLocalCorners
+  [Private] System.Int32 SuperScrollView.LoopListView2::mCurReadyMinItemIndex
+  [Private] System.Int32 SuperScrollView.LoopListView2::mCurReadyMaxItemIndex
+  [Private] System.Boolean SuperScrollView.LoopListView2::mNeedCheckNextMinItem
+  [Private] System.Boolean SuperScrollView.LoopListView2::mNeedCheckNextMaxItem
+  [Private] SuperScrollView.ItemPosMgr SuperScrollView.LoopListView2::mItemPosMgr
+  [Private] System.Single SuperScrollView.LoopListView2::mDistanceForRecycle0
+  [Private] System.Single SuperScrollView.LoopListView2::mDistanceForNew0
+  [Private] System.Single SuperScrollView.LoopListView2::mDistanceForRecycle1
+  [Private] System.Single SuperScrollView.LoopListView2::mDistanceForNew1
+  [Private] System.Boolean SuperScrollView.LoopListView2::mSupportScrollBar
+  [Private] System.Boolean SuperScrollView.LoopListView2::mIsDraging
+  [Private] UnityEngine.EventSystems.PointerEventData SuperScrollView.LoopListView2::mPointerEventData
+  [Public] System.Action SuperScrollView.LoopListView2::mOnBeginDragAction
+  [Public] System.Action SuperScrollView.LoopListView2::mOnDragingAction
+  [Public] System.Action SuperScrollView.LoopListView2::mOnEndDragAction
+  [Private] System.Int32 SuperScrollView.LoopListView2::mLastItemIndex
+  [Private] System.Single SuperScrollView.LoopListView2::mLastItemPadding
+  [Private] System.Single SuperScrollView.LoopListView2::mSmoothDumpVel
+  [Private] System.Single SuperScrollView.LoopListView2::mSmoothDumpRate
+  [Private] System.Single SuperScrollView.LoopListView2::mSnapFinishThreshold
+  [Private] System.Single SuperScrollView.LoopListView2::mSnapVecThreshold
+  [Private] System.Boolean SuperScrollView.LoopListView2::mItemSnapEnable
+  [Private] UnityEngine.Vector3 SuperScrollView.LoopListView2::mLastFrameContainerPos
+  [Public] System.Action`2<SuperScrollView.LoopListView2,SuperScrollView.LoopListViewItem2> SuperScrollView.LoopListView2::mOnSnapItemFinished
+  [Public] System.Action`2<SuperScrollView.LoopListView2,SuperScrollView.LoopListViewItem2> SuperScrollView.LoopListView2::mOnSnapNearestChanged
+  [Private] System.Int32 SuperScrollView.LoopListView2::mCurSnapNearestItemIndex
+  [Private] UnityEngine.Vector2 SuperScrollView.LoopListView2::mAdjustedVec
+  [Private] System.Boolean SuperScrollView.LoopListView2::mNeedAdjustVec
+  [Private] System.Int32 SuperScrollView.LoopListView2::mLeftSnapUpdateExtraCount
+  [Private] UnityEngine.Vector2 SuperScrollView.LoopListView2::mViewPortSnapPivot
+  [Private] UnityEngine.Vector2 SuperScrollView.LoopListView2::mItemSnapPivot
+  [Private] SuperScrollView.ClickEventListener SuperScrollView.LoopListView2::mScrollBarClickEventListener
+  [Private] SuperScrollView.LoopListView2/SnapData SuperScrollView.LoopListView2::mCurSnapData
+  [Private] UnityEngine.Vector3 SuperScrollView.LoopListView2::mLastSnapCheckPos
+  [Private] System.Boolean SuperScrollView.LoopListView2::mListViewInited
+  [Private] System.Int32 SuperScrollView.LoopListView2::mListUpdateCheckFrameCount
+  [Public, HideBySig, SpecialName] SuperScrollView.ListItemArrangeType SuperScrollView.LoopListView2::get_ArrangeType()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListView2::set_ArrangeType(SuperScrollView.ListItemArrangeType)
+  [Public, HideBySig, SpecialName] System.Boolean SuperScrollView.LoopListView2::get_IsVertList()
+  [Public, HideBySig, SpecialName] System.Int32 SuperScrollView.LoopListView2::get_ItemTotalCount()
+  [Public, HideBySig, SpecialName] UnityEngine.RectTransform SuperScrollView.LoopListView2::get_ContainerTrans()
+  [Public, HideBySig, SpecialName] UnityEngine.UI.ScrollRect SuperScrollView.LoopListView2::get_ScrollRect()
+  [Public, HideBySig, SpecialName] System.Boolean SuperScrollView.LoopListView2::get_IsDraging()
+  [Public, HideBySig, SpecialName] System.Boolean SuperScrollView.LoopListView2::get_ItemSnapEnable()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListView2::set_ItemSnapEnable(System.Boolean)
+  [Public, HideBySig, SpecialName] System.Boolean SuperScrollView.LoopListView2::get_SupportScrollBar()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListView2::set_SupportScrollBar(System.Boolean)
+  [Public, HideBySig] SuperScrollView.ItemPrefabConfData SuperScrollView.LoopListView2::GetItemPrefabConfData(System.String)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::OnItemPrefabChanged(System.String)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::InitListView(System.Int32,System.Func`3<SuperScrollView.LoopListView2,System.Int32,SuperScrollView.LoopListViewItem2>,SuperScrollView.LoopListViewInitParam)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::SetScrollbarListener()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::OnPointerDownInScrollBar(UnityEngine.GameObject)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::OnPointerUpInScrollBar(UnityEngine.GameObject)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::ResetListView()
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::SetListItemCount(System.Int32,System.Boolean)
+  [Public, HideBySig] SuperScrollView.LoopListViewItem2 SuperScrollView.LoopListView2::GetShownItemByItemIndex(System.Int32)
+  [Public, HideBySig, SpecialName] System.Int32 SuperScrollView.LoopListView2::get_ShownItemCount()
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListView2::get_ViewPortSize()
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListView2::get_ViewPortWidth()
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListView2::get_ViewPortHeight()
+  [Public, HideBySig] SuperScrollView.LoopListViewItem2 SuperScrollView.LoopListView2::GetShownItemByIndex(System.Int32)
+  [Public, HideBySig] SuperScrollView.LoopListViewItem2 SuperScrollView.LoopListView2::GetShownItemByIndexWithoutCheck(System.Int32)
+  [Public, HideBySig] System.Int32 SuperScrollView.LoopListView2::GetIndexInShownItemList(SuperScrollView.LoopListViewItem2)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::DoActionForEachShownItem(System.Action`2<SuperScrollView.LoopListViewItem2,System.Object>,System.Object)
+  [Public, HideBySig] SuperScrollView.LoopListViewItem2 SuperScrollView.LoopListView2::NewListViewItem(System.String)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::OnItemSizeChanged(System.Int32)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::RefreshItemByItemIndex(System.Int32)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::FinishSnapImmediately()
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::MovePanelToItemIndex(System.Int32,System.Single)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::RefreshAllShownItem()
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::RefreshAllShownItemWithFirstIndex(System.Int32)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::RefreshAllShownItemWithFirstIndexAndPos(System.Int32,UnityEngine.Vector3)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::RecycleItemTmp(SuperScrollView.LoopListViewItem2)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::ClearAllTmpRecycledItem()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::RecycleAllItem()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::AdjustContainerPivot(UnityEngine.RectTransform)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::AdjustPivot(UnityEngine.RectTransform)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::AdjustContainerAnchor(UnityEngine.RectTransform)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::AdjustAnchor(UnityEngine.RectTransform)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::InitItemPool()
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.Void SuperScrollView.LoopListView2::OnBeginDrag(UnityEngine.EventSystems.PointerEventData)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.Void SuperScrollView.LoopListView2::OnEndDrag(UnityEngine.EventSystems.PointerEventData)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.Void SuperScrollView.LoopListView2::OnDrag(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::CacheDragPointerEventData(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] SuperScrollView.LoopListViewItem2 SuperScrollView.LoopListView2::GetNewItemByIndex(System.Int32)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::SetItemSize(System.Int32,System.Single,System.Single)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::GetPlusItemIndexAndPosAtGivenPos(System.Single,System.Int32&,System.Single&)
+  [Private, HideBySig] System.Single SuperScrollView.LoopListView2::GetItemPos(System.Int32)
+  [Public, HideBySig] UnityEngine.Vector3 SuperScrollView.LoopListView2::GetItemCornerPosInViewPort(SuperScrollView.LoopListViewItem2,SuperScrollView.ItemCornerEnum)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::AdjustPanelPos()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::Update()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::UpdateSnapMove(System.Boolean)
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::UpdateAllShownItemSnapData()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::UpdateSnapVertical(System.Boolean)
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::UpdateCurSnapData()
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::ClearSnapData()
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::SetSnapTargetItemIndex(System.Int32)
+  [Public, HideBySig, SpecialName] System.Int32 SuperScrollView.LoopListView2::get_CurSnapNearestItemIndex()
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::ForceSnapUpdateCheck()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::UpdateSnapHorizontal(System.Boolean)
+  [Private, HideBySig] System.Boolean SuperScrollView.LoopListView2::CanSnap()
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2::UpdateListView(System.Single,System.Single,System.Single,System.Single)
+  [Private, HideBySig] System.Boolean SuperScrollView.LoopListView2::UpdateForVertList(System.Single,System.Single,System.Single,System.Single)
+  [Private, HideBySig] System.Boolean SuperScrollView.LoopListView2::UpdateForHorizontalList(System.Single,System.Single,System.Single,System.Single)
+  [Private, HideBySig] System.Single SuperScrollView.LoopListView2::GetContentPanelSize()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::CheckIfNeedUpdataItemPos()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::UpdateAllShownItemsPos()
+  [Private, HideBySig] System.Void SuperScrollView.LoopListView2::UpdateContentSize()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void SuperScrollView.LoopListView2::.ctor()
+[NestedPrivate, BeforeFieldInit] SuperScrollView.LoopListView2/SnapData
+  [Public] SuperScrollView.SnapStatus SuperScrollView.LoopListView2/SnapData::mSnapStatus
+  [Public] System.Int32 SuperScrollView.LoopListView2/SnapData::mSnapTargetIndex
+  [Public] System.Single SuperScrollView.LoopListView2/SnapData::mTargetSnapVal
+  [Public] System.Single SuperScrollView.LoopListView2/SnapData::mCurSnapVal
+  [Public] System.Boolean SuperScrollView.LoopListView2/SnapData::mIsForceSnapTo
+  [Public, HideBySig] System.Void SuperScrollView.LoopListView2/SnapData::Clear()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void SuperScrollView.LoopListView2/SnapData::.ctor()
+[Public, BeforeFieldInit] SuperScrollView.LoopListViewItem2
+  [Private] System.Int32 SuperScrollView.LoopListViewItem2::mItemIndex
+  [Private] System.Int32 SuperScrollView.LoopListViewItem2::mItemId
+  [Private] SuperScrollView.LoopListView2 SuperScrollView.LoopListViewItem2::mParentListView
+  [Private] System.Boolean SuperScrollView.LoopListViewItem2::mIsInitHandlerCalled
+  [Private] System.String SuperScrollView.LoopListViewItem2::mItemPrefabName
+  [Private] UnityEngine.RectTransform SuperScrollView.LoopListViewItem2::mCachedRectTransform
+  [Private] System.Single SuperScrollView.LoopListViewItem2::mPadding
+  [Private] System.Single SuperScrollView.LoopListViewItem2::mDistanceWithViewPortSnapCenter
+  [Private] System.Int32 SuperScrollView.LoopListViewItem2::mItemCreatedCheckFrameCount
+  [Private] System.Single SuperScrollView.LoopListViewItem2::mStartPosOffset
+  [Private] System.Object SuperScrollView.LoopListViewItem2::mUserObjectData
+  [Private] System.Int32 SuperScrollView.LoopListViewItem2::mUserIntData1
+  [Private] System.Int32 SuperScrollView.LoopListViewItem2::mUserIntData2
+  [Private] System.String SuperScrollView.LoopListViewItem2::mUserStringData1
+  [Private] System.String SuperScrollView.LoopListViewItem2::mUserStringData2
+  [Public, HideBySig, SpecialName] System.Object SuperScrollView.LoopListViewItem2::get_UserObjectData()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_UserObjectData(System.Object)
+  [Public, HideBySig, SpecialName] System.Int32 SuperScrollView.LoopListViewItem2::get_UserIntData1()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_UserIntData1(System.Int32)
+  [Public, HideBySig, SpecialName] System.Int32 SuperScrollView.LoopListViewItem2::get_UserIntData2()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_UserIntData2(System.Int32)
+  [Public, HideBySig, SpecialName] System.String SuperScrollView.LoopListViewItem2::get_UserStringData1()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_UserStringData1(System.String)
+  [Public, HideBySig, SpecialName] System.String SuperScrollView.LoopListViewItem2::get_UserStringData2()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_UserStringData2(System.String)
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListViewItem2::get_DistanceWithViewPortSnapCenter()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_DistanceWithViewPortSnapCenter(System.Single)
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListViewItem2::get_StartPosOffset()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_StartPosOffset(System.Single)
+  [Public, HideBySig, SpecialName] System.Int32 SuperScrollView.LoopListViewItem2::get_ItemCreatedCheckFrameCount()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_ItemCreatedCheckFrameCount(System.Int32)
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListViewItem2::get_Padding()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_Padding(System.Single)
+  [Public, HideBySig, SpecialName] UnityEngine.RectTransform SuperScrollView.LoopListViewItem2::get_CachedRectTransform()
+  [Public, HideBySig, SpecialName] System.String SuperScrollView.LoopListViewItem2::get_ItemPrefabName()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_ItemPrefabName(System.String)
+  [Public, HideBySig, SpecialName] System.Int32 SuperScrollView.LoopListViewItem2::get_ItemIndex()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_ItemIndex(System.Int32)
+  [Public, HideBySig, SpecialName] System.Int32 SuperScrollView.LoopListViewItem2::get_ItemId()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_ItemId(System.Int32)
+  [Public, HideBySig, SpecialName] System.Boolean SuperScrollView.LoopListViewItem2::get_IsInitHandlerCalled()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_IsInitHandlerCalled(System.Boolean)
+  [Public, HideBySig, SpecialName] SuperScrollView.LoopListView2 SuperScrollView.LoopListViewItem2::get_ParentListView()
+  [Public, HideBySig, SpecialName] System.Void SuperScrollView.LoopListViewItem2::set_ParentListView(SuperScrollView.LoopListView2)
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListViewItem2::get_TopY()
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListViewItem2::get_BottomY()
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListViewItem2::get_LeftX()
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListViewItem2::get_RightX()
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListViewItem2::get_ItemSize()
+  [Public, HideBySig, SpecialName] System.Single SuperScrollView.LoopListViewItem2::get_ItemSizeWithPadding()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void SuperScrollView.LoopListViewItem2::.ctor()
+[Public, BeforeFieldInit] UILib.ConfirmationDialog
+  [Private] System.Action`1<System.Boolean> UILib.ConfirmationDialog::_currentCallback
+  [Private] UnityEngine.UI.Text UILib.ConfirmationDialog::_text
+  [Public, Static, HideBySig] System.Action`2<System.Action`1<System.Boolean>,System.String> UILib.ConfirmationDialog::SpawnUI()
+  [Private, HideBySig] System.Void UILib.ConfirmationDialog::Awake()
+  [Public, HideBySig] System.Void UILib.ConfirmationDialog::DisplayDialog(System.Action`1<System.Boolean>,System.String)
+  [Private, HideBySig] System.Void UILib.ConfirmationDialog::NoPressed()
+  [Private, HideBySig] System.Void UILib.ConfirmationDialog::YesPressed()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.ConfirmationDialog::.ctor()
+[Abstract, Sealed, BeforeFieldInit] UILib.Extensions
+  [Assembly, Static, HideBySig] System.Void UILib.Extensions::ExecuteDelayed(UnityEngine.MonoBehaviour,System.Action,System.Int32)
+  [Private, Static, HideBySig] System.Collections.IEnumerator UILib.Extensions::ExecuteDelayed_Routine(System.Action,System.Int32)
+[Public, BeforeFieldInit] UILib.MovableWindow
+  [Private] UnityEngine.RectTransform UILib.MovableWindow::_rectTransform
+  [Private, InitOnly] UnityEngine.Vector3[] UILib.MovableWindow::_draggableZoneCorners
+  [Private, InitOnly] UnityEngine.Vector3[] UILib.MovableWindow::_limitCorners
+  [Private] UnityEngine.Vector2 UILib.MovableWindow::_cachedDragPosition
+  [Private] UnityEngine.Vector2 UILib.MovableWindow::_cachedMousePosition
+  [Private] System.Boolean UILib.MovableWindow::_pointerDownCalled
+  [Public] UnityEngine.RectTransform UILib.MovableWindow::toDrag
+  [Public] UnityEngine.RectTransform UILib.MovableWindow::limit
+  [Public, Virtual, HideBySig] System.Void UILib.MovableWindow::Awake()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.MovableWindow::OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.MovableWindow::OnDrag(UnityEngine.EventSystems.PointerEventData)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.MovableWindow::OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void UILib.MovableWindow::Limit()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.MovableWindow::.ctor()
+[Public, BeforeFieldInit] UILib.OneTimeContentSizeFitter
+  [Public, Virtual, HideBySig] System.Void UILib.OneTimeContentSizeFitter::OnEnable()
+  [Public, Virtual, HideBySig] System.Void UILib.OneTimeContentSizeFitter::OnDisable()
+  [Public, HideBySig] System.Void UILib.OneTimeContentSizeFitter::UpdateLayout()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.OneTimeContentSizeFitter::.ctor()
+  [Private, HideBySig] System.Void UILib.OneTimeContentSizeFitter::<OnEnable>b__0_0()
+[Public, BeforeFieldInit] UILib.OneTimeHorizontalLayoutGroup
+  [Public, Virtual, HideBySig] System.Void UILib.OneTimeHorizontalLayoutGroup::OnEnable()
+  [Public, Virtual, HideBySig] System.Void UILib.OneTimeHorizontalLayoutGroup::OnDisable()
+  [Public, HideBySig] System.Void UILib.OneTimeHorizontalLayoutGroup::UpdateLayout()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.OneTimeHorizontalLayoutGroup::.ctor()
+  [Private, HideBySig] System.Void UILib.OneTimeHorizontalLayoutGroup::<OnEnable>b__0_0()
+[Public, BeforeFieldInit] UILib.OneTimeVerticalLayoutGroup
+  [Public, Virtual, HideBySig] System.Void UILib.OneTimeVerticalLayoutGroup::OnEnable()
+  [Public, Virtual, HideBySig] System.Void UILib.OneTimeVerticalLayoutGroup::OnDisable()
+  [Public, HideBySig] System.Void UILib.OneTimeVerticalLayoutGroup::UpdateLayout()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.OneTimeVerticalLayoutGroup::.ctor()
+  [Private, HideBySig] System.Void UILib.OneTimeVerticalLayoutGroup::<OnEnable>b__0_0()
+[Abstract, Sealed, BeforeFieldInit] UILib.Resource
+  [Private, Static] System.Byte[] UILib.Resource::_DefaultResources
+  [Public, Static, HideBySig, SpecialName] System.Byte[] UILib.Resource::get_DefaultResources()
+  [Public, Static, HideBySig] System.Byte[] UILib.Resource::LoadEmbeddedResource(System.String)
+  [Public, Static, HideBySig] System.Byte[] UILib.Resource::ReadFully(System.IO.Stream)
+[Public, Abstract, Sealed, BeforeFieldInit] UILib.UIUtility
+  [Public, Static, Literal, HasDefault] UnityEngine.RenderMode UILib.UIUtility::canvasRenderMode
+  [Public, Static, Literal, HasDefault] System.Boolean UILib.UIUtility::canvasPixelPerfect
+  [Public, Static, Literal, HasDefault] UnityEngine.UI.CanvasScaler/ScaleMode UILib.UIUtility::canvasScalerUiScaleMode
+  [Public, Static, Literal, HasDefault] System.Single UILib.UIUtility::canvasScalerReferencePixelsPerUnit
+  [Public, Static, Literal, HasDefault] System.Boolean UILib.UIUtility::graphicRaycasterIgnoreReversedGraphics
+  [Public, Static, Literal, HasDefault] UnityEngine.UI.GraphicRaycaster/BlockingObjects UILib.UIUtility::graphicRaycasterBlockingObjects
+  [Public, Static] UnityEngine.Sprite UILib.UIUtility::checkMark
+  [Public, Static] UnityEngine.Sprite UILib.UIUtility::backgroundSprite
+  [Public, Static] UnityEngine.Sprite UILib.UIUtility::standardSprite
+  [Public, Static] UnityEngine.Sprite UILib.UIUtility::inputFieldBackground
+  [Public, Static] UnityEngine.Sprite UILib.UIUtility::knob
+  [Public, Static] UnityEngine.Sprite UILib.UIUtility::dropdownArrow
+  [Public, Static] UnityEngine.Sprite UILib.UIUtility::mask
+  [Public, Static, InitOnly] UnityEngine.Color UILib.UIUtility::whiteColor
+  [Public, Static, InitOnly] UnityEngine.Color UILib.UIUtility::grayColor
+  [Public, Static, InitOnly] UnityEngine.Color UILib.UIUtility::lightGrayColor
+  [Public, Static, InitOnly] UnityEngine.Color UILib.UIUtility::greenColor
+  [Public, Static, InitOnly] UnityEngine.Color UILib.UIUtility::lightGreenColor
+  [Public, Static, InitOnly] UnityEngine.Color UILib.UIUtility::purpleColor
+  [Public, Static, InitOnly] UnityEngine.Color UILib.UIUtility::transparentGrayColor
+  [Public, Static] UnityEngine.Font UILib.UIUtility::defaultFont
+  [Public, Static] System.Int32 UILib.UIUtility::defaultFontSize
+  [Public, Static] UnityEngine.UI.DefaultControls/Resources UILib.UIUtility::resources
+  [Private, Static] System.Boolean UILib.UIUtility::_resourcesLoaded
+  [Private, Static] System.Action`2<System.Action`1<System.Boolean>,System.String> UILib.UIUtility::_displayConfirmationDialog
+  [Private, Static] UnityEngine.RectTransform UILib.UIUtility::_contextMenuRoot
+  [Private, Static, InitOnly] System.Collections.Generic.List`1<UILib.ContextMenu.ContextMenuUIElement> UILib.UIUtility::_displayedContextMenuElements
+  [Private, Static, InitOnly] System.Collections.Generic.List`1<UnityEngine.RectTransform> UILib.UIUtility::_displayedContextMenuGroups
+  [Public, Static, HideBySig] System.Void UILib.UIUtility::Init()
+  [Public, Static, HideBySig] UnityEngine.Canvas UILib.UIUtility::CreateNewUISystem(System.String)
+  [Public, Static, HideBySig] System.Void UILib.UIUtility::SetCustomFont(System.String)
+  [Public, Static, HideBySig] UnityEngine.RectTransform UILib.UIUtility::CreateNewUIObject(System.String,UnityEngine.Transform)
+  [Public, Static, HideBySig] UnityEngine.UI.InputField UILib.UIUtility::CreateInputField(System.String,UnityEngine.Transform,System.String)
+  [Public, Static, HideBySig] UnityEngine.UI.Button UILib.UIUtility::CreateButton(System.String,UnityEngine.Transform,System.String)
+  [Public, Static, HideBySig] UnityEngine.UI.Image UILib.UIUtility::CreateImage(System.String,UnityEngine.Transform,UnityEngine.Sprite)
+  [Public, Static, HideBySig] UnityEngine.UI.Text UILib.UIUtility::CreateText(System.String,UnityEngine.Transform,System.String)
+  [Public, Static, HideBySig] UnityEngine.UI.Toggle UILib.UIUtility::CreateToggle(System.String,UnityEngine.Transform,System.String)
+  [Public, Static, HideBySig] UnityEngine.UI.Dropdown UILib.UIUtility::CreateDropdown(System.String,UnityEngine.Transform,System.String)
+  [Public, Static, HideBySig] UnityEngine.UI.RawImage UILib.UIUtility::CreateRawImage(System.String,UnityEngine.Transform,UnityEngine.Texture)
+  [Public, Static, HideBySig] UnityEngine.UI.Scrollbar UILib.UIUtility::CreateScrollbar(System.String,UnityEngine.Transform)
+  [Public, Static, HideBySig] UnityEngine.UI.ScrollRect UILib.UIUtility::CreateScrollView(System.String,UnityEngine.Transform)
+  [Public, Static, HideBySig] UnityEngine.UI.Slider UILib.UIUtility::CreateSlider(System.String,UnityEngine.Transform)
+  [Public, Static, HideBySig] UnityEngine.UI.Image UILib.UIUtility::CreatePanel(System.String,UnityEngine.Transform)
+  [Public, Static, HideBySig] System.Void UILib.UIUtility::DisplayConfirmationDialog(System.Action`1<System.Boolean>,System.String)
+  [Public, Static, HideBySig] UnityEngine.UI.Outline UILib.UIUtility::AddOutlineToObject(UnityEngine.Transform)
+  [Public, Static, HideBySig] UnityEngine.UI.Outline UILib.UIUtility::AddOutlineToObject(UnityEngine.Transform,UnityEngine.Color)
+  [Public, Static, HideBySig] UnityEngine.UI.Outline UILib.UIUtility::AddOutlineToObject(UnityEngine.Transform,UnityEngine.Vector2)
+  [Public, Static, HideBySig] UnityEngine.UI.Outline UILib.UIUtility::AddOutlineToObject(UnityEngine.Transform,UnityEngine.Color,UnityEngine.Vector2)
+  [Public, Static, HideBySig] UnityEngine.UI.Toggle UILib.UIUtility::AddCheckboxToObject(UnityEngine.Transform)
+  [Public, Static, HideBySig] UnityEngine.UI.Image UILib.UIUtility::AddImageToObject(UnityEngine.Transform,UnityEngine.Sprite)
+  [Public, Static, HideBySig] UILib.MovableWindow UILib.UIUtility::MakeObjectDraggable(UnityEngine.RectTransform,UnityEngine.RectTransform,UnityEngine.RectTransform)
+  [Public, Static, HideBySig] System.Void UILib.UIUtility::ShowContextMenu(UnityEngine.Canvas,UnityEngine.Vector2,System.Collections.Generic.List`1<UILib.ContextMenu.AContextMenuElement>,System.Single)
+  [Public, Static, HideBySig] System.Boolean UILib.UIUtility::IsContextMenuDisplayed()
+  [Public, Static, HideBySig] System.Boolean UILib.UIUtility::WasClickInContextMenu()
+  [Public, Static, HideBySig] System.Void UILib.UIUtility::HideContextMenu()
+  [Private, Static, HideBySig] UnityEngine.RectTransform UILib.UIUtility::CreateContextMenuGroup(System.String)
+  [Private, Static, HideBySig] UILib.ContextMenu.ContextMenuUIElement UILib.UIUtility::GetContextMenuUIElement(System.Int32)
+  [Private, Static, HideBySig] UnityEngine.RectTransform UILib.UIUtility::ConstuctContextMenuElement()
+  [Private, Static, HideBySig] UnityEngine.RectTransform UILib.UIUtility::GetContextMenuGroup(System.Int32)
+  [Private, Static, HideBySig] UnityEngine.RectTransform UILib.UIUtility::HandleLeafElement(UILib.ContextMenu.LeafElement,System.Int32&)
+  [Private, Static, HideBySig] UnityEngine.RectTransform UILib.UIUtility::HandleGroupElement(UILib.ContextMenu.GroupElement,System.Int32&,System.Int32&,System.Single)
+  [Private, Static, HideBySig] System.String UILib.UIUtility::GetPathFrom(UnityEngine.Transform,System.String,System.Boolean)
+  [Private, Static, HideBySig, SpecialName, RTSpecialName] System.Void UILib.UIUtility::.cctor()
+[Public, Abstract, Sealed, BeforeFieldInit] UILib.UIExtensions
+  [Private, Static, InitOnly] UnityEngine.UI.Slider/SliderEvent UILib.UIExtensions::_emptySliderEvent
+  [Private, Static, InitOnly] UnityEngine.UI.Toggle/ToggleEvent UILib.UIExtensions::_emptyToggleEvent
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.RectTransform,UnityEngine.Vector2)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.RectTransform,UnityEngine.Vector2,UnityEngine.Vector2)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.RectTransform,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.RectTransform,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.RectTransform,UnityEngine.RectTransform)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.RectTransform,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.Transform,UnityEngine.Transform)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.Transform,UnityEngine.Vector2)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.Transform,UnityEngine.Vector2,UnityEngine.Vector2)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.Transform,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.Transform,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2,UnityEngine.Vector2)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetRect(UnityEngine.Transform,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)
+  [Public, Static, HideBySig] UnityEngine.UI.Button UILib.UIExtensions::LinkButtonTo(UnityEngine.Transform,System.String,UnityEngine.Events.UnityAction)
+  [Public, Static, HideBySig] UnityEngine.UI.Dropdown UILib.UIExtensions::LinkDropdownTo(UnityEngine.Transform,System.String,UnityEngine.Events.UnityAction`1<System.Int32>)
+  [Public, Static, HideBySig] UnityEngine.UI.InputField UILib.UIExtensions::LinkInputFieldTo(UnityEngine.Transform,System.String,UnityEngine.Events.UnityAction`1<System.String>,UnityEngine.Events.UnityAction`1<System.String>)
+  [Public, Static, HideBySig] UnityEngine.UI.ScrollRect UILib.UIExtensions::LinkScrollViewTo(UnityEngine.Transform,System.String,UnityEngine.Events.UnityAction`1<UnityEngine.Vector2>)
+  [Public, Static, HideBySig] UnityEngine.UI.Scrollbar UILib.UIExtensions::LinkScrollbarTo(UnityEngine.Transform,System.String,UnityEngine.Events.UnityAction`1<System.Single>)
+  [Public, Static, HideBySig] UnityEngine.UI.Slider UILib.UIExtensions::LinkSliderTo(UnityEngine.Transform,System.String,UnityEngine.Events.UnityAction`1<System.Single>)
+  [Public, Static, HideBySig] UnityEngine.UI.Toggle UILib.UIExtensions::LinkToggleTo(UnityEngine.Transform,System.String,UnityEngine.Events.UnityAction`1<System.Boolean>)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetValueNoCallback(UnityEngine.UI.Slider,System.Single)
+  [Public, Static, HideBySig] System.Void UILib.UIExtensions::SetIsOnNoCallback(UnityEngine.UI.Toggle,System.Boolean)
+  [Private, Static, HideBySig, SpecialName, RTSpecialName] System.Void UILib.UIExtensions::.cctor()
+[Public, BeforeFieldInit] UILib.EventHandlers.DragHandler
+  [Public] System.Action`1<UnityEngine.EventSystems.PointerEventData> UILib.EventHandlers.DragHandler::onBeginDrag
+  [Public] System.Action`1<UnityEngine.EventSystems.PointerEventData> UILib.EventHandlers.DragHandler::onInitializePotentialDrag
+  [Public] System.Action`1<UnityEngine.EventSystems.PointerEventData> UILib.EventHandlers.DragHandler::onDrag
+  [Public] System.Action`1<UnityEngine.EventSystems.PointerEventData> UILib.EventHandlers.DragHandler::onEndDrag
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.EventHandlers.DragHandler::OnBeginDrag(UnityEngine.EventSystems.PointerEventData)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.EventHandlers.DragHandler::OnInitializePotentialDrag(UnityEngine.EventSystems.PointerEventData)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.EventHandlers.DragHandler::OnDrag(UnityEngine.EventSystems.PointerEventData)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.EventHandlers.DragHandler::OnEndDrag(UnityEngine.EventSystems.PointerEventData)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.EventHandlers.DragHandler::.ctor()
+[Public, BeforeFieldInit] UILib.EventHandlers.PointerDownHandler
+  [Public] System.Action`1<UnityEngine.EventSystems.PointerEventData> UILib.EventHandlers.PointerDownHandler::onPointerDown
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.EventHandlers.PointerDownHandler::OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.EventHandlers.PointerDownHandler::.ctor()
+[Public, BeforeFieldInit] UILib.EventHandlers.PointerEnterHandler
+  [Public] System.Action`1<UnityEngine.EventSystems.PointerEventData> UILib.EventHandlers.PointerEnterHandler::onPointerEnter
+  [Public] System.Action`1<UnityEngine.EventSystems.PointerEventData> UILib.EventHandlers.PointerEnterHandler::onPointerExit
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.EventHandlers.PointerEnterHandler::OnPointerEnter(UnityEngine.EventSystems.PointerEventData)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.EventHandlers.PointerEnterHandler::OnPointerExit(UnityEngine.EventSystems.PointerEventData)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.EventHandlers.PointerEnterHandler::.ctor()
+[Public, BeforeFieldInit] UILib.EventHandlers.ScrollHandler
+  [Public] System.Action`1<UnityEngine.EventSystems.PointerEventData> UILib.EventHandlers.ScrollHandler::onScroll
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void UILib.EventHandlers.ScrollHandler::OnScroll(UnityEngine.EventSystems.PointerEventData)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.EventHandlers.ScrollHandler::.ctor()
+[Public, Abstract, BeforeFieldInit] UILib.ContextMenu.AContextMenuElement
+  [Public] UnityEngine.Sprite UILib.ContextMenu.AContextMenuElement::icon
+  [Public] UnityEngine.Color UILib.ContextMenu.AContextMenuElement::iconColor
+  [Public] System.String UILib.ContextMenu.AContextMenuElement::text
+  [Family, HideBySig, SpecialName, RTSpecialName] System.Void UILib.ContextMenu.AContextMenuElement::.ctor()
+[BeforeFieldInit] UILib.ContextMenu.ContextMenuUIElement
+  [Public] UnityEngine.RectTransform UILib.ContextMenu.ContextMenuUIElement::rectTransform
+  [Public] UnityEngine.UI.Button UILib.ContextMenu.ContextMenuUIElement::button
+  [Public] UnityEngine.UI.Image UILib.ContextMenu.ContextMenuUIElement::icon
+  [Public] UnityEngine.UI.Text UILib.ContextMenu.ContextMenuUIElement::text
+  [Public] UnityEngine.UI.RawImage UILib.ContextMenu.ContextMenuUIElement::childIcon
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.ContextMenu.ContextMenuUIElement::.ctor()
+[Public, BeforeFieldInit] UILib.ContextMenu.GroupElement
+  [Public] System.Collections.Generic.List`1<UILib.ContextMenu.AContextMenuElement> UILib.ContextMenu.GroupElement::elements
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.ContextMenu.GroupElement::.ctor()
+[Public, BeforeFieldInit] UILib.ContextMenu.LeafElement
+  [Public] System.Object UILib.ContextMenu.LeafElement::parameter
+  [Public] System.Action`1<System.Object> UILib.ContextMenu.LeafElement::onClick
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void UILib.ContextMenu.LeafElement::.ctor()
+[Public, Abstract, Sealed] KKAPI.Utilities.TranslationHelper
+  [Private, Static, InitOnly] System.Func`2<System.String,System.String> KKAPI.Utilities.TranslationHelper::_tryTranslateCallback
+  [Private, Static, InitOnly] System.Boolean KKAPI.Utilities.TranslationHelper::<AutoTranslatorInstalled>k__BackingField
+  [Public, Static, HideBySig, SpecialName] System.Boolean KKAPI.Utilities.TranslationHelper::get_AutoTranslatorInstalled()
+  [Private, Static, HideBySig, SpecialName, RTSpecialName] System.Void KKAPI.Utilities.TranslationHelper::.cctor()
+  [Public, Static, HideBySig] System.Boolean KKAPI.Utilities.TranslationHelper::TryTranslate(System.String,System.String&)
+[Public, SequentialLayout, Sealed, BeforeFieldInit] ToolBox.EditablePair`1
+  [Private] T ToolBox.EditablePair`1::_originalValue
+  [Private] System.Boolean ToolBox.EditablePair`1::_hasValue
+  [Public] T ToolBox.EditablePair`1::currentValue
+  [Public, HideBySig, SpecialName] T ToolBox.EditablePair`1::get_originalValue()
+  [Public, HideBySig, SpecialName] System.Void ToolBox.EditablePair`1::set_originalValue(T)
+  [Public, HideBySig, SpecialName] System.Boolean ToolBox.EditablePair`1::get_hasValue()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.EditablePair`1::.ctor(T,T)
+  [Public, HideBySig] System.Void ToolBox.EditablePair`1::Reset()
+[Public, SequentialLayout, Sealed, BeforeFieldInit] ToolBox.EditablePair`2
+  [Private] TOriginal ToolBox.EditablePair`2::_originalValue
+  [Private] System.Boolean ToolBox.EditablePair`2::_hasValue
+  [Public] T ToolBox.EditablePair`2::currentValue
+  [Public, HideBySig, SpecialName] TOriginal ToolBox.EditablePair`2::get_originalValue()
+  [Public, HideBySig, SpecialName] System.Void ToolBox.EditablePair`2::set_originalValue(TOriginal)
+  [Public, HideBySig, SpecialName] System.Boolean ToolBox.EditablePair`2::get_hasValue()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.EditablePair`2::.ctor(T,TOriginal)
+  [Public, HideBySig] System.Void ToolBox.EditablePair`2::Reset()
+[Public, BeforeFieldInit] ToolBox.GenericConfig
+  [Private, InitOnly] System.String ToolBox.GenericConfig::_name
+  [Private, InitOnly] BepInEx.Configuration.ConfigFile ToolBox.GenericConfig::_configFile
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.GenericConfig::.ctor(System.String,ToolBox.GenericPlugin)
+  [Private, HideBySig] BepInEx.Configuration.ConfigEntry`1<T> ToolBox.GenericConfig::GetOrAddEntry(System.String,T,System.String)
+  [Private, HideBySig] BepInEx.Configuration.ConfigEntry`1<T> ToolBox.GenericConfig::GetEntry(System.String)
+  [Public, HideBySig] System.String ToolBox.GenericConfig::AddString(System.String,System.String,System.Boolean,System.String)
+  [Public, HideBySig] System.Void ToolBox.GenericConfig::SetString(System.String,System.String)
+  [Public, HideBySig] System.Int32 ToolBox.GenericConfig::AddInt(System.String,System.Int32,System.Boolean,System.String)
+  [Public, HideBySig] System.Void ToolBox.GenericConfig::SetInt(System.String,System.Int32)
+  [Public, HideBySig] System.Boolean ToolBox.GenericConfig::AddBool(System.String,System.Boolean,System.Boolean,System.String)
+  [Public, HideBySig] System.Void ToolBox.GenericConfig::SetBool(System.String,System.Boolean)
+  [Public, HideBySig] System.Single ToolBox.GenericConfig::AddFloat(System.String,System.Single,System.Boolean,System.String)
+  [Public, HideBySig] System.Void ToolBox.GenericConfig::SetFloat(System.String,System.Single)
+  [Public, HideBySig] System.Void ToolBox.GenericConfig::Save()
+[Public, Abstract, BeforeFieldInit] ToolBox.GenericPlugin
+  [Private] ToolBox.Binary ToolBox.GenericPlugin::<binary>k__BackingField
+  [Private] System.Int32 ToolBox.GenericPlugin::<level>k__BackingField
+  [Public, HideBySig, SpecialName] ToolBox.Binary ToolBox.GenericPlugin::get_binary()
+  [Private, HideBySig, SpecialName] System.Void ToolBox.GenericPlugin::set_binary(ToolBox.Binary)
+  [Public, HideBySig, SpecialName] System.Int32 ToolBox.GenericPlugin::get_level()
+  [Private, HideBySig, SpecialName] System.Void ToolBox.GenericPlugin::set_level(System.Int32)
+  [Family, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.GenericPlugin::Awake()
+  [Family, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.GenericPlugin::OnDestroy()
+  [Family, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.GenericPlugin::LevelLoaded(System.Int32)
+  [Family, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.GenericPlugin::LevelLoaded(UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+  [Family, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.GenericPlugin::Update()
+  [Family, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.GenericPlugin::LateUpdate()
+  [Family, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.GenericPlugin::FixedUpdate()
+  [Family, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.GenericPlugin::OnGUI()
+  [Family, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.GenericPlugin::.ctor()
+[Public, Sealed] ToolBox.Binary
+  [Public, SpecialName, RTSpecialName] System.Int32 ToolBox.Binary::value__
+  [Public, Static, Literal, HasDefault] ToolBox.Binary ToolBox.Binary::Game
+  [Public, Static, Literal, HasDefault] ToolBox.Binary ToolBox.Binary::Studio
+[BeforeFieldInit] ToolBox.TimelineCompatibility
+  [Private, Static] System.Func`1<System.Single> ToolBox.TimelineCompatibility::_getPlaybackTime
+  [Private, Static] System.Func`1<System.Single> ToolBox.TimelineCompatibility::_getDuration
+  [Private, Static] System.Func`1<System.Boolean> ToolBox.TimelineCompatibility::_getIsPlaying
+  [Private, Static] System.Action ToolBox.TimelineCompatibility::_play
+  [Private, Static] System.Action ToolBox.TimelineCompatibility::_stop
+  [Private, Static] System.Reflection.MethodInfo ToolBox.TimelineCompatibility::_addInterpolableModelStatic
+  [Private, Static] System.Reflection.MethodInfo ToolBox.TimelineCompatibility::_addInterpolableModelDynamic
+  [Private, Static] System.Action ToolBox.TimelineCompatibility::_refreshInterpolablesList
+  [Private, Static] System.Reflection.MethodInfo ToolBox.TimelineCompatibility::_estimateRealDuration
+  [Private, Static] System.Type ToolBox.TimelineCompatibility::_interpolableDelegate
+  [Public, Static, HideBySig] System.Boolean ToolBox.TimelineCompatibility::Init()
+  [Public, Static, HideBySig] System.Single ToolBox.TimelineCompatibility::GetPlaybackTime()
+  [Public, Static, HideBySig] System.Single ToolBox.TimelineCompatibility::GetDuration()
+  [Public, Static, HideBySig] System.Boolean ToolBox.TimelineCompatibility::GetIsPlaying()
+  [Public, Static, HideBySig] System.Void ToolBox.TimelineCompatibility::Play()
+  [Public, Static, HideBySig] System.Void ToolBox.TimelineCompatibility::Stop()
+  [Public, Static, HideBySig] System.Void ToolBox.TimelineCompatibility::AddInterpolableModelStatic(System.String,System.String,System.Object,System.String,ToolBox.Extensions.Action`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single>,ToolBox.Extensions.Action`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single>,System.Func`2<Studio.ObjectCtrlInfo,System.Boolean>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Object>,System.Func`3<System.Object,System.Xml.XmlNode,System.Object>,System.Action`3<System.Object,System.Xml.XmlTextWriter,System.Object>,System.Func`3<Studio.ObjectCtrlInfo,System.Xml.XmlNode,System.Object>,System.Action`3<Studio.ObjectCtrlInfo,System.Xml.XmlTextWriter,System.Object>,System.Func`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Boolean>,System.Boolean,System.Func`4<System.String,Studio.ObjectCtrlInfo,System.Object,System.String>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Boolean>)
+  [Public, Static, HideBySig] System.Void ToolBox.TimelineCompatibility::AddInterpolableModelDynamic(System.String,System.String,System.String,ToolBox.Extensions.Action`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single>,ToolBox.Extensions.Action`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single>,System.Func`2<Studio.ObjectCtrlInfo,System.Boolean>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Object>,System.Func`3<System.Object,System.Xml.XmlNode,System.Object>,System.Action`3<System.Object,System.Xml.XmlTextWriter,System.Object>,System.Func`2<Studio.ObjectCtrlInfo,System.Object>,System.Func`3<Studio.ObjectCtrlInfo,System.Xml.XmlNode,System.Object>,System.Action`3<Studio.ObjectCtrlInfo,System.Xml.XmlTextWriter,System.Object>,System.Func`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Boolean>,System.Boolean,System.Func`4<System.String,Studio.ObjectCtrlInfo,System.Object,System.String>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Boolean>)
+  [Public, Static, HideBySig] System.Single ToolBox.TimelineCompatibility::EstimateRealDuration()
+  [Public, Static, HideBySig] System.Void ToolBox.TimelineCompatibility::RefreshInterpolablesList()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.TimelineCompatibility::.ctor()
+[Public, BeforeFieldInit] ToolBox.TranslationDictionary`1
+  [Private, InitOnly] System.Collections.Generic.Dictionary`2<T,System.String> ToolBox.TranslationDictionary`1::_strings
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.TranslationDictionary`1::.ctor(System.String)
+  [Public, HideBySig] System.String ToolBox.TranslationDictionary`1::GetString(T)
+[Public, BeforeFieldInit] ToolBox.WeakReference`1
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.WeakReference`1::.ctor(T)
+  [Public, HideBySig, SpecialName] T ToolBox.WeakReference`1::get_Target()
+[Public, BeforeFieldInit] ToolBox.HashedWeakReference`1
+  [Private, InitOnly] System.Int32 ToolBox.HashedWeakReference`1::_hashCode
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.HashedWeakReference`1::.ctor(T)
+  [Public, Virtual, HideBySig] System.Int32 ToolBox.HashedWeakReference`1::GetHashCode()
+  [Public, Virtual, HideBySig] System.Boolean ToolBox.HashedWeakReference`1::Equals(System.Object)
+[Public, BeforeFieldInit] ToolBox.WeakKeyDictionary`2
+  [Private] System.Collections.Generic.Dictionary`2<ToolBox.HashedWeakReference`1<TKey>,TValue> ToolBox.WeakKeyDictionary`2::_dictionary
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Collections.Generic.IEnumerator`1<System.Collections.Generic.KeyValuePair`2<TKey,TValue>> ToolBox.WeakKeyDictionary`2::GetEnumerator()
+  [Public, HideBySig] System.Void ToolBox.WeakKeyDictionary`2::Remove(System.Object)
+  [Public, HideBySig, SpecialName] System.Object ToolBox.WeakKeyDictionary`2::get_Item(System.Object)
+  [Public, HideBySig, SpecialName] System.Void ToolBox.WeakKeyDictionary`2::set_Item(System.Object,System.Object)
+  [Private, Final, Virtual, HideBySig, VtableLayoutMask] System.Collections.IEnumerator ToolBox.WeakKeyDictionary`2::System.Collections.IEnumerable.GetEnumerator()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.WeakKeyDictionary`2::Add(System.Collections.Generic.KeyValuePair`2<TKey,TValue>)
+  [Public, HideBySig] System.Boolean ToolBox.WeakKeyDictionary`2::Contains(System.Object)
+  [Public, HideBySig] System.Void ToolBox.WeakKeyDictionary`2::Add(System.Object,System.Object)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.WeakKeyDictionary`2::Clear()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Boolean ToolBox.WeakKeyDictionary`2::Contains(System.Collections.Generic.KeyValuePair`2<TKey,TValue>)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.WeakKeyDictionary`2::CopyTo(System.Collections.Generic.KeyValuePair`2<TKey,TValue>[],System.Int32)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Boolean ToolBox.WeakKeyDictionary`2::Remove(System.Collections.Generic.KeyValuePair`2<TKey,TValue>)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Int32 ToolBox.WeakKeyDictionary`2::get_Count()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Boolean ToolBox.WeakKeyDictionary`2::get_IsReadOnly()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Boolean ToolBox.WeakKeyDictionary`2::ContainsKey(TKey)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.WeakKeyDictionary`2::Add(TKey,TValue)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Boolean ToolBox.WeakKeyDictionary`2::Remove(TKey)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Boolean ToolBox.WeakKeyDictionary`2::TryGetValue(TKey,TValue&)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] TValue ToolBox.WeakKeyDictionary`2::get_Item(TKey)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Void ToolBox.WeakKeyDictionary`2::set_Item(TKey,TValue)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Collections.Generic.ICollection`1<TKey> ToolBox.WeakKeyDictionary`2::get_Keys()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Collections.Generic.ICollection`1<TValue> ToolBox.WeakKeyDictionary`2::get_Values()
+  [Public, HideBySig] System.Void ToolBox.WeakKeyDictionary`2::Purge()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.WeakKeyDictionary`2::.ctor()
+[NestedPublic, BeforeFieldInit] ToolBox.WeakKeyDictionary`2/Enumerator
+  [Private, InitOnly] System.Collections.Generic.IEnumerator`1<System.Collections.Generic.KeyValuePair`2<ToolBox.HashedWeakReference`1<TKey>,TValue>> ToolBox.WeakKeyDictionary`2/Enumerator::_enumerator
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.WeakKeyDictionary`2/Enumerator::.ctor(ToolBox.WeakKeyDictionary`2<TKey,TValue>)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.WeakKeyDictionary`2/Enumerator::Dispose()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Boolean ToolBox.WeakKeyDictionary`2/Enumerator::MoveNext()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.WeakKeyDictionary`2/Enumerator::Reset()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Collections.Generic.KeyValuePair`2<TKey,TValue> ToolBox.WeakKeyDictionary`2/Enumerator::get_Current()
+  [Private, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Object ToolBox.WeakKeyDictionary`2/Enumerator::System.Collections.IEnumerator.get_Current()
+[Abstract, Sealed, BeforeFieldInit] ToolBox.Extensions.HarmonyExtensions
+  [Public, Static, HideBySig] HarmonyLib.Harmony ToolBox.Extensions.HarmonyExtensions::CreateInstance(System.String)
+  [Public, Static, HideBySig] System.Collections.Generic.IEnumerable`1<HarmonyLib.CodeInstruction> ToolBox.Extensions.HarmonyExtensions::ReplaceCodePattern(System.Collections.Generic.IEnumerable`1<HarmonyLib.CodeInstruction>,System.Collections.Generic.IList`1<ToolBox.Extensions.HarmonyExtensions/Replacement>)
+  [Private, Static, HideBySig] System.Boolean ToolBox.Extensions.HarmonyExtensions::CompareCodeInstructions(HarmonyLib.CodeInstruction,HarmonyLib.CodeInstruction)
+[NestedPublic, BeforeFieldInit] ToolBox.Extensions.HarmonyExtensions/Replacement
+  [Public] HarmonyLib.CodeInstruction[] ToolBox.Extensions.HarmonyExtensions/Replacement::pattern
+  [Public] HarmonyLib.CodeInstruction[] ToolBox.Extensions.HarmonyExtensions/Replacement::replacer
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.HarmonyExtensions/Replacement::.ctor()
+[Abstract, Sealed, BeforeFieldInit] ToolBox.Extensions.IMGUIExtensions
+  [Private, Static, InitOnly] UnityEngine.GUIStyle ToolBox.Extensions.IMGUIExtensions::_customBoxStyle
+  [Private, Static, InitOnly] UnityEngine.Color ToolBox.Extensions.IMGUIExtensions::_backgroundColor
+  [Private, Static, InitOnly] UnityEngine.Texture2D ToolBox.Extensions.IMGUIExtensions::_simpleTexture
+  [Private, Static] UnityEngine.Canvas ToolBox.Extensions.IMGUIExtensions::_canvas
+  [Private, Static] System.Collections.Generic.SortedList`2<System.Int32,System.String> ToolBox.Extensions.IMGUIExtensions::_layerNames
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::SetGlobalFontSize(System.Int32)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::ResetFontSize()
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::DrawBackground(UnityEngine.Rect)
+  [Public, Static, HideBySig] UnityEngine.RectTransform ToolBox.Extensions.IMGUIExtensions::CreateUGUIPanelForIMGUI(System.Boolean)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::FitRectTransformToRect(UnityEngine.RectTransform,UnityEngine.Rect)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::FloatValue(System.String,System.Single,System.Single,System.Single,System.String,System.Action`1<System.Single>)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::FloatValue(System.String,System.Single,System.String,System.Action`1<System.Single>)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::IntValue(System.String,System.Int32,System.Int32,System.Int32,System.String,System.Action`1<System.Int32>)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::IntValue(System.String,System.Int32,System.String,System.Action`1<System.Int32>)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::ColorValue(System.String,UnityEngine.Color,UnityEngine.Color,System.Action`1<UnityEngine.Color>,System.Boolean,System.Boolean,System.Boolean)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::ColorValue(System.String,UnityEngine.Color,UnityEngine.Color,System.String,System.Action`1<UnityEngine.Color>,System.Boolean,System.Boolean,System.Boolean)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::ColorValue(System.String,UnityEngine.Color,System.Action`1<UnityEngine.Color>,System.Boolean,System.Boolean,System.Boolean)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::LayerMaskValue(System.String,System.Int32,System.Int32,System.Action`1<System.Int32>)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions::LayerMaskValue(System.String,System.Int32,System.Collections.Generic.SortedList`2<System.Int32,System.String>,System.Int32,System.Action`1<System.Int32>)
+  [Private, Static, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.IMGUIExtensions::.cctor()
+[NestedPrivate, BeforeFieldInit] ToolBox.Extensions.IMGUIExtensions/DisableCameraControlOnClick
+  [Private] System.Boolean ToolBox.Extensions.IMGUIExtensions/DisableCameraControlOnClick::_cameraControlEnabled
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.Extensions.IMGUIExtensions/DisableCameraControlOnClick::OnPointerDown(UnityEngine.EventSystems.PointerEventData)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.Extensions.IMGUIExtensions/DisableCameraControlOnClick::OnPointerUp(UnityEngine.EventSystems.PointerEventData)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.Extensions.IMGUIExtensions/DisableCameraControlOnClick::OnEndDrag(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions/DisableCameraControlOnClick::SetCameraControlEnabled(System.Boolean)
+  [Private, HideBySig] System.Boolean ToolBox.Extensions.IMGUIExtensions/DisableCameraControlOnClick::NoCtrlCondition()
+  [Public, Virtual, HideBySig] System.Void ToolBox.Extensions.IMGUIExtensions/DisableCameraControlOnClick::OnDisable()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.IMGUIExtensions/DisableCameraControlOnClick::.ctor()
+[Abstract, Sealed, BeforeFieldInit] ToolBox.Extensions.MonoBehaviourExtensions
+  [Private, Static, InitOnly] System.Collections.Generic.LinkedList`1<System.Action> ToolBox.Extensions.MonoBehaviourExtensions::_queuedActions
+  [Private, Static] UnityEngine.Coroutine ToolBox.Extensions.MonoBehaviourExtensions::_queueingCoroutine
+  [Public, Static, HideBySig] UnityEngine.Coroutine ToolBox.Extensions.MonoBehaviourExtensions::ExecuteDelayed(UnityEngine.MonoBehaviour,System.Action,System.Int32)
+  [Public, Static, HideBySig] UnityEngine.Coroutine ToolBox.Extensions.MonoBehaviourExtensions::ExecuteDelayed2(UnityEngine.MonoBehaviour,System.Action,System.Int32)
+  [Private, Static, HideBySig] System.Collections.IEnumerator ToolBox.Extensions.MonoBehaviourExtensions::ExecuteDelayed_Routine(System.Action,System.Int32)
+  [Public, Static, HideBySig] UnityEngine.Coroutine ToolBox.Extensions.MonoBehaviourExtensions::ExecuteDelayed(UnityEngine.MonoBehaviour,System.Action,System.Single,System.Boolean)
+  [Private, Static, HideBySig] System.Collections.IEnumerator ToolBox.Extensions.MonoBehaviourExtensions::ExecuteDelayed_Routine(System.Action,System.Single,System.Boolean)
+  [Public, Static, HideBySig] UnityEngine.Coroutine ToolBox.Extensions.MonoBehaviourExtensions::ExecuteDelayedFixed(UnityEngine.MonoBehaviour,System.Action,System.Int32)
+  [Private, Static, HideBySig] System.Collections.IEnumerator ToolBox.Extensions.MonoBehaviourExtensions::ExecuteDelayedFixed_Routine(System.Action,System.Int32)
+  [Public, Static, HideBySig] UnityEngine.Coroutine ToolBox.Extensions.MonoBehaviourExtensions::ExecuteDelayed(UnityEngine.MonoBehaviour,System.Func`1<System.Boolean>,System.Action)
+  [Private, Static, HideBySig] System.Collections.IEnumerator ToolBox.Extensions.MonoBehaviourExtensions::ExecuteDelayed_Routine(System.Func`1<System.Boolean>,System.Action)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.MonoBehaviourExtensions::QueueAction(UnityEngine.MonoBehaviour,System.Action)
+  [Private, Static, HideBySig] System.Collections.IEnumerator ToolBox.Extensions.MonoBehaviourExtensions::QueueAction_Routine()
+  [Private, Static, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.MonoBehaviourExtensions::.cctor()
+[Abstract, Sealed, BeforeFieldInit] ToolBox.Extensions.ReflectionExtensions
+  [Private, Static, InitOnly] System.Collections.Generic.Dictionary`2<ToolBox.Extensions.ReflectionExtensions/MemberKey,System.Reflection.FieldInfo> ToolBox.Extensions.ReflectionExtensions::_fieldCache
+  [Private, Static, InitOnly] System.Collections.Generic.Dictionary`2<ToolBox.Extensions.ReflectionExtensions/MemberKey,System.Reflection.PropertyInfo> ToolBox.Extensions.ReflectionExtensions::_propertyCache
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.ReflectionExtensions::SetPrivateExplicit(T,System.String,System.Object)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.ReflectionExtensions::SetPrivate(System.Object,System.String,System.Object)
+  [Public, Static, HideBySig] System.Object ToolBox.Extensions.ReflectionExtensions::GetPrivateExplicit(T,System.String)
+  [Public, Static, HideBySig] System.Object ToolBox.Extensions.ReflectionExtensions::GetPrivate(System.Object,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.ReflectionExtensions::SetPrivateProperty(System.Object,System.String,System.Object)
+  [Public, Static, HideBySig] System.Object ToolBox.Extensions.ReflectionExtensions::GetPrivateProperty(System.Object,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.ReflectionExtensions::SetPrivate(System.Type,System.String,System.Object)
+  [Public, Static, HideBySig] System.Object ToolBox.Extensions.ReflectionExtensions::GetPrivate(System.Type,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.ReflectionExtensions::SetPrivateProperty(System.Type,System.String,System.Object)
+  [Public, Static, HideBySig] System.Object ToolBox.Extensions.ReflectionExtensions::GetPrivateProperty(System.Type,System.String)
+  [Public, Static, HideBySig] System.Object ToolBox.Extensions.ReflectionExtensions::CallPrivate(System.Object,System.String,System.Object[])
+  [Public, Static, HideBySig] System.Object ToolBox.Extensions.ReflectionExtensions::CallPrivate(System.Type,System.String,System.Object[])
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.ReflectionExtensions::LoadWith(T,T)
+  [Public, Static, HideBySig] System.Reflection.MethodInfo ToolBox.Extensions.ReflectionExtensions::GetCoroutineMethod(System.Type,System.String)
+  [Public, Static, HideBySig] System.Byte[] ToolBox.Extensions.ReflectionExtensions::GetResource(System.Reflection.Assembly,System.String)
+  [Private, Static, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.ReflectionExtensions::.cctor()
+[NestedPrivate, SequentialLayout, Sealed, BeforeFieldInit] ToolBox.Extensions.ReflectionExtensions/MemberKey
+  [Public, InitOnly] System.Type ToolBox.Extensions.ReflectionExtensions/MemberKey::type
+  [Public, InitOnly] System.String ToolBox.Extensions.ReflectionExtensions/MemberKey::name
+  [Private, InitOnly] System.Int32 ToolBox.Extensions.ReflectionExtensions/MemberKey::_hashCode
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.ReflectionExtensions/MemberKey::.ctor(System.Type,System.String)
+  [Public, Virtual, HideBySig] System.Int32 ToolBox.Extensions.ReflectionExtensions/MemberKey::GetHashCode()
+[Abstract, Sealed, BeforeFieldInit] ToolBox.Extensions.TransformExtensions
+  [Public, Static, HideBySig] System.String ToolBox.Extensions.TransformExtensions::GetPathFrom(UnityEngine.Transform,UnityEngine.Transform,System.Boolean)
+  [Public, Static, HideBySig] System.Boolean ToolBox.Extensions.TransformExtensions::IsChildOf(UnityEngine.Transform,System.String)
+  [Public, Static, HideBySig] System.String ToolBox.Extensions.TransformExtensions::GetPathFrom(UnityEngine.Transform,System.String,System.Boolean)
+  [Public, Static, HideBySig] System.Collections.Generic.List`1<System.Int32> ToolBox.Extensions.TransformExtensions::GetListPathFrom(UnityEngine.Transform,UnityEngine.Transform)
+  [Public, Static, HideBySig] UnityEngine.Transform ToolBox.Extensions.TransformExtensions::Find(UnityEngine.Transform,System.Collections.Generic.List`1<System.Int32>)
+  [Public, Static, HideBySig] UnityEngine.Transform ToolBox.Extensions.TransformExtensions::FindDescendant(UnityEngine.Transform,System.String)
+  [Public, Static, HideBySig] UnityEngine.Transform ToolBox.Extensions.TransformExtensions::GetFirstLeaf(UnityEngine.Transform)
+  [Public, Static, HideBySig] UnityEngine.Transform ToolBox.Extensions.TransformExtensions::GetDeepestLeaf(UnityEngine.Transform)
+  [Private, Static, HideBySig] UnityEngine.Transform ToolBox.Extensions.TransformExtensions::GetDeepestLeaf(UnityEngine.Transform,System.Int32,System.Int32&)
+  [Public, Static, HideBySig] System.Collections.Generic.IEnumerable`1<UnityEngine.Transform> ToolBox.Extensions.TransformExtensions::Children(UnityEngine.Transform)
+[Abstract, Sealed, BeforeFieldInit] ToolBox.Extensions.VariousExtensions
+  [Private, Static] System.Reflection.MethodInfo ToolBox.Extensions.VariousExtensions::_initTransforms
+  [Private, Static] System.Reflection.MethodInfo ToolBox.Extensions.VariousExtensions::_setupParticles
+  [Private, Static, InitOnly] System.Char[] ToolBox.Extensions.VariousExtensions::_b64
+  [Private, Static, InitOnly] System.Collections.Generic.Dictionary`2<System.Char,System.Byte> ToolBox.Extensions.VariousExtensions::_revB64
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.VariousExtensions::Resize(System.Collections.Generic.List`1<T>,System.Int32)
+  [Public, Static, HideBySig] System.Int32 ToolBox.Extensions.VariousExtensions::IndexOf(T[],T)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.VariousExtensions::AddRange(System.Collections.Generic.IDictionary`2<T,T2>,System.Collections.Generic.IDictionary`2<T,T2>)
+  [Public, Static, HideBySig] System.Boolean ToolBox.Extensions.VariousExtensions::IsVisible(Studio.TreeNodeObject)
+  [Public, Static, HideBySig] System.Int32 ToolBox.Extensions.VariousExtensions::LastIndexOf(System.Byte[],System.Byte[])
+  [Public, Static, HideBySig] UnityEngine.Color ToolBox.Extensions.VariousExtensions::GetContrastingColor(UnityEngine.Color)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.VariousExtensions::InitTransforms(DynamicBone)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.VariousExtensions::SetupParticles(DynamicBone)
+  [Public, Static, HideBySig] System.String ToolBox.Extensions.VariousExtensions::RemoveInvalidChars(System.String)
+  [Public, Static, HideBySig] System.String ToolBox.Extensions.VariousExtensions::RelativePath(System.String,System.String)
+  [Public, Static, HideBySig] System.String ToolBox.Extensions.VariousExtensions::ToBase64(System.Byte[])
+  [Public, Static, HideBySig] System.Byte[] ToolBox.Extensions.VariousExtensions::FromBase64(System.String)
+  [Public, Static, HideBySig] System.Boolean ToolBox.Extensions.VariousExtensions::IsReadable(UnityEngine.Texture2D)
+  [Public, Static, HideBySig] System.Collections.Generic.IEnumerable`1<TSource> ToolBox.Extensions.VariousExtensions::Map(System.Collections.Generic.IEnumerable`1<TSource>,System.Func`2<TSource,System.Collections.Generic.IEnumerable`1<TSource>>)
+  [Private, Static, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.VariousExtensions::.cctor()
+[Public, Sealed] ToolBox.Extensions.Action`5
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.Action`5::.ctor(System.Object,System.IntPtr)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.Extensions.Action`5::Invoke(T1,T2,T3,T4,T5)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.IAsyncResult ToolBox.Extensions.Action`5::BeginInvoke(T1,T2,T3,T4,T5,System.AsyncCallback,System.Object)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.Extensions.Action`5::EndInvoke(System.IAsyncResult)
+[Public, Sealed] ToolBox.Extensions.Action`6
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.Action`6::.ctor(System.Object,System.IntPtr)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.Extensions.Action`6::Invoke(T1,T2,T3,T4,T5,T6)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.IAsyncResult ToolBox.Extensions.Action`6::BeginInvoke(T1,T2,T3,T4,T5,T6,System.AsyncCallback,System.Object)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.Void ToolBox.Extensions.Action`6::EndInvoke(System.IAsyncResult)
+[Public, BeforeFieldInit] ToolBox.Extensions.HashedPair`2
+  [Public, InitOnly] T ToolBox.Extensions.HashedPair`2::key
+  [Public, InitOnly] T2 ToolBox.Extensions.HashedPair`2::value
+  [Private, InitOnly] System.Int32 ToolBox.Extensions.HashedPair`2::_hashCode
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.HashedPair`2::.ctor(T,T2)
+  [Public, Virtual, HideBySig] System.Int32 ToolBox.Extensions.HashedPair`2::GetHashCode()
+  [Public, Virtual, HideBySig] System.String ToolBox.Extensions.HashedPair`2::ToString()
+[Public, BeforeFieldInit] ToolBox.Extensions.LambdaComparer`1
+  [Private, InitOnly] System.Func`3<T,T,System.Boolean> ToolBox.Extensions.LambdaComparer`1::_compareFunc
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.LambdaComparer`1::.ctor(System.Func`3<T,T,System.Boolean>)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Boolean ToolBox.Extensions.LambdaComparer`1::Equals(T,T)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask] System.Int32 ToolBox.Extensions.LambdaComparer`1::GetHashCode(T)
+[Public, BeforeFieldInit] ToolBox.Extensions.SimpleBytePool
+  [Private, InitOnly] System.Collections.Generic.Stack`1<System.Byte[]> ToolBox.Extensions.SimpleBytePool::_pool
+  [Private, InitOnly] System.Int32 ToolBox.Extensions.SimpleBytePool::_bufferSize
+  [Private, InitOnly] System.Object ToolBox.Extensions.SimpleBytePool::_lock
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void ToolBox.Extensions.SimpleBytePool::.ctor(System.Int32,System.Int32)
+  [Public, HideBySig] System.Byte[] ToolBox.Extensions.SimpleBytePool::Rent()
+  [Public, HideBySig] System.Void ToolBox.Extensions.SimpleBytePool::Return(System.Byte[])
+  [Public, HideBySig] System.Void ToolBox.Extensions.SimpleBytePool::CleanupPool()
+[Public, SequentialLayout, Sealed, BeforeFieldInit] ToolBox.Extensions.SimpleFrameData
+  [Public] System.Int64 ToolBox.Extensions.SimpleFrameData::index
+  [Public] System.Byte[] ToolBox.Extensions.SimpleFrameData::data
+[Abstract, Sealed, BeforeFieldInit] ToolBox.Extensions.XmlExtensions
+  [Public, Static, HideBySig] System.Xml.XmlNode ToolBox.Extensions.XmlExtensions::FindChildNode(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Int32 ToolBox.Extensions.XmlExtensions::ReadInt(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.XmlExtensions::WriteValue(System.Xml.XmlTextWriter,System.String,System.Int32)
+  [Public, Static, HideBySig] System.Byte ToolBox.Extensions.XmlExtensions::ReadByte(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.XmlExtensions::WriteValue(System.Xml.XmlTextWriter,System.String,System.Byte)
+  [Public, Static, HideBySig] System.Boolean ToolBox.Extensions.XmlExtensions::ReadBool(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.XmlExtensions::WriteValue(System.Xml.XmlTextWriter,System.String,System.Boolean)
+  [Public, Static, HideBySig] System.Single ToolBox.Extensions.XmlExtensions::ReadFloat(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.XmlExtensions::WriteValue(System.Xml.XmlTextWriter,System.String,System.Single)
+  [Public, Static, HideBySig] UnityEngine.Vector2 ToolBox.Extensions.XmlExtensions::ReadVector2(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.XmlExtensions::WriteValue(System.Xml.XmlTextWriter,System.String,UnityEngine.Vector2)
+  [Public, Static, HideBySig] UnityEngine.Vector3 ToolBox.Extensions.XmlExtensions::ReadVector3(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.XmlExtensions::WriteValue(System.Xml.XmlTextWriter,System.String,UnityEngine.Vector3)
+  [Public, Static, HideBySig] UnityEngine.Vector4 ToolBox.Extensions.XmlExtensions::ReadVector4(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.XmlExtensions::WriteValue(System.Xml.XmlTextWriter,System.String,UnityEngine.Vector4)
+  [Public, Static, HideBySig] UnityEngine.Quaternion ToolBox.Extensions.XmlExtensions::ReadQuaternion(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.XmlExtensions::WriteValue(System.Xml.XmlTextWriter,System.String,UnityEngine.Quaternion)
+  [Public, Static, HideBySig] UnityEngine.Color ToolBox.Extensions.XmlExtensions::ReadColor(System.Xml.XmlNode,System.String)
+  [Public, Static, HideBySig] System.Void ToolBox.Extensions.XmlExtensions::WriteValue(System.Xml.XmlTextWriter,System.String,UnityEngine.Color)
+  [Public, Static, HideBySig] System.String ToolBox.Extensions.XmlExtensions::XmlEscape(System.String)
+  [Public, Static, HideBySig] System.String ToolBox.Extensions.XmlExtensions::XmlUnescape(System.String)
+[Public, Abstract, Sealed, BeforeFieldInit] Timeline.BuiltInInterpolables
+  [Public, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::Populate()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::Global()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::EnabledDisabled()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::TranslateRotationScale()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::Animation()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::CharacterClothingStates()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::InterpolateClothes(Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single)
+  [Private, Static, HideBySig] System.Object Timeline.BuiltInInterpolables::GetClothesValue(Studio.ObjectCtrlInfo,System.Object)
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::CharacterJuice()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::InterpolateJuice(Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single)
+  [Private, Static, HideBySig] System.Object Timeline.BuiltInInterpolables::GetJuiceValue(Studio.ObjectCtrlInfo,System.Object)
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::CharacterStateMisc()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::CharacterNeck()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::CharacterEyesMouthHands()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::Item()
+  [Private, Static, HideBySig] System.Void Timeline.BuiltInInterpolables::Light()
+[Public, BeforeFieldInit] Timeline.Interpolable
+  [Private, InitOnly] System.Int32 Timeline.Interpolable::_hashCode
+  [Public, InitOnly] Studio.ObjectCtrlInfo Timeline.Interpolable::oci
+  [Public, InitOnly] System.Collections.Generic.SortedList`2<System.Single,Timeline.Keyframe> Timeline.Interpolable::keyframes
+  [Public] System.Boolean Timeline.Interpolable::enabled
+  [Public] UnityEngine.Color Timeline.Interpolable::color
+  [Public] System.String Timeline.Interpolable::alias
+  [Public, Virtual, HideBySig, SpecialName] System.String Timeline.Interpolable::get_name()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Interpolable::.ctor(Studio.ObjectCtrlInfo,Timeline.InterpolableModel)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Interpolable::.ctor(Studio.ObjectCtrlInfo,System.Object,Timeline.InterpolableModel)
+  [Public, HideBySig] System.Boolean Timeline.Interpolable::InterpolateBefore(System.Object,System.Object,System.Single)
+  [Public, HideBySig] System.Boolean Timeline.Interpolable::InterpolateAfter(System.Object,System.Object,System.Single)
+  [Public, HideBySig] System.Object Timeline.Interpolable::ReadValueFromXml(System.Xml.XmlNode)
+  [Public, HideBySig] System.Void Timeline.Interpolable::WriteValueToXml(System.Xml.XmlTextWriter,System.Object)
+  [Public, HideBySig] System.Object Timeline.Interpolable::GetValue()
+  [Private, HideBySig] System.Boolean Timeline.Interpolable::CheckIntegrity(System.Object,System.Object)
+  [Public, HideBySig] System.Boolean Timeline.Interpolable::ShouldShow()
+  [Public, HideBySig] System.Int32 Timeline.Interpolable::GetBaseHashCode()
+  [Public, Virtual, HideBySig] System.Int32 Timeline.Interpolable::GetHashCode()
+  [Public, Virtual, HideBySig] System.String Timeline.Interpolable::ToString()
+[Public, Sealed] Timeline.InterpolableDelegate
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.InterpolableDelegate::.ctor(System.Object,System.IntPtr)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.Void Timeline.InterpolableDelegate::Invoke(Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.IAsyncResult Timeline.InterpolableDelegate::BeginInvoke(Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single,System.AsyncCallback,System.Object)
+  [Public, Virtual, HideBySig, VtableLayoutMask] System.Void Timeline.InterpolableDelegate::EndInvoke(System.IAsyncResult)
+[Public, BeforeFieldInit] Timeline.InterpolableModel
+  [Private, InitOnly] System.Int32 Timeline.InterpolableModel::_hashCode
+  [Public, InitOnly] System.String Timeline.InterpolableModel::owner
+  [Public, InitOnly] System.String Timeline.InterpolableModel::id
+  [Public, InitOnly] System.Object Timeline.InterpolableModel::parameter
+  [Family, InitOnly] System.String Timeline.InterpolableModel::_name
+  [Family, InitOnly] Timeline.InterpolableDelegate Timeline.InterpolableModel::_interpolateBefore
+  [Family, InitOnly] Timeline.InterpolableDelegate Timeline.InterpolableModel::_interpolateAfter
+  [Private, InitOnly] System.Func`2<Studio.ObjectCtrlInfo,System.Boolean> Timeline.InterpolableModel::_isCompatibleWithTarget
+  [Assembly, InitOnly] System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Object> Timeline.InterpolableModel::_getValue
+  [Family, InitOnly] System.Func`3<System.Object,System.Xml.XmlNode,System.Object> Timeline.InterpolableModel::_readValueFromXml
+  [Family, InitOnly] System.Action`3<System.Object,System.Xml.XmlTextWriter,System.Object> Timeline.InterpolableModel::_writeValueToXml
+  [Family, InitOnly] System.Func`2<Studio.ObjectCtrlInfo,System.Object> Timeline.InterpolableModel::_getParameter
+  [Public, InitOnly] System.Func`3<Studio.ObjectCtrlInfo,System.Xml.XmlNode,System.Object> Timeline.InterpolableModel::readParameterFromXml
+  [Public, InitOnly] System.Action`3<Studio.ObjectCtrlInfo,System.Xml.XmlTextWriter,System.Object> Timeline.InterpolableModel::writeParameterToXml
+  [Family, InitOnly] System.Func`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Boolean> Timeline.InterpolableModel::_checkIntegrity
+  [Public, InitOnly] System.Boolean Timeline.InterpolableModel::useOciInHash
+  [Assembly, InitOnly] System.Func`4<System.String,Studio.ObjectCtrlInfo,System.Object,System.String> Timeline.InterpolableModel::_getFinalName
+  [Family, InitOnly] System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Boolean> Timeline.InterpolableModel::_shouldShow
+  [Public, InitOnly] System.Boolean Timeline.InterpolableModel::canInterpolateBefore
+  [Public, InitOnly] System.Boolean Timeline.InterpolableModel::canInterpolateAfter
+  [Public, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.String Timeline.InterpolableModel::get_name()
+  [Assembly, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.InterpolableModel::.ctor(System.String,System.String,System.Object,System.String,Timeline.InterpolableDelegate,Timeline.InterpolableDelegate,System.Func`2<Studio.ObjectCtrlInfo,System.Boolean>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Object>,System.Func`3<System.Object,System.Xml.XmlNode,System.Object>,System.Action`3<System.Object,System.Xml.XmlTextWriter,System.Object>,System.Func`2<Studio.ObjectCtrlInfo,System.Object>,System.Func`3<Studio.ObjectCtrlInfo,System.Xml.XmlNode,System.Object>,System.Action`3<Studio.ObjectCtrlInfo,System.Xml.XmlTextWriter,System.Object>,System.Func`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Boolean>,System.Boolean,System.Func`4<System.String,Studio.ObjectCtrlInfo,System.Object,System.String>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Boolean>)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.InterpolableModel::.ctor(System.String,System.String,System.Object,System.String,Timeline.InterpolableDelegate,Timeline.InterpolableDelegate,System.Func`2<Studio.ObjectCtrlInfo,System.Boolean>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Object>,System.Func`3<System.Object,System.Xml.XmlNode,System.Object>,System.Action`3<System.Object,System.Xml.XmlTextWriter,System.Object>,System.Func`3<Studio.ObjectCtrlInfo,System.Xml.XmlNode,System.Object>,System.Action`3<Studio.ObjectCtrlInfo,System.Xml.XmlTextWriter,System.Object>,System.Func`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Boolean>,System.Boolean,System.Func`4<System.String,Studio.ObjectCtrlInfo,System.Object,System.String>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Boolean>)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.InterpolableModel::.ctor(System.String,System.String,System.String,Timeline.InterpolableDelegate,Timeline.InterpolableDelegate,System.Func`2<Studio.ObjectCtrlInfo,System.Boolean>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Object>,System.Func`3<System.Object,System.Xml.XmlNode,System.Object>,System.Action`3<System.Object,System.Xml.XmlTextWriter,System.Object>,System.Func`2<Studio.ObjectCtrlInfo,System.Object>,System.Func`3<Studio.ObjectCtrlInfo,System.Xml.XmlNode,System.Object>,System.Action`3<Studio.ObjectCtrlInfo,System.Xml.XmlTextWriter,System.Object>,System.Func`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Boolean>,System.Boolean,System.Func`4<System.String,Studio.ObjectCtrlInfo,System.Object,System.String>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Boolean>)
+  [Family, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.InterpolableModel::.ctor(Timeline.InterpolableModel)
+  [Family, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.InterpolableModel::.ctor(System.Object,Timeline.InterpolableModel)
+  [Assembly, HideBySig] System.Object Timeline.InterpolableModel::GetParameter(Studio.ObjectCtrlInfo)
+  [Public, HideBySig] System.Boolean Timeline.InterpolableModel::IsCompatibleWithTarget(Studio.ObjectCtrlInfo)
+  [Public, Virtual, HideBySig] System.Int32 Timeline.InterpolableModel::GetHashCode()
+  [Public, Virtual, HideBySig] System.String Timeline.InterpolableModel::ToString()
+[Public, BeforeFieldInit] Timeline.Keyframe
+  [Public] System.Object Timeline.Keyframe::value
+  [Public, InitOnly] Timeline.Interpolable Timeline.Keyframe::parent
+  [Public] UnityEngine.AnimationCurve Timeline.Keyframe::curve
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Keyframe::.ctor(System.Object,Timeline.Interpolable,UnityEngine.AnimationCurve)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Keyframe::.ctor(Timeline.Keyframe)
+[Public, BeforeFieldInit] Timeline.Timeline
+  [Public, Static, Literal, HasDefault] System.String Timeline.Timeline::Name
+  [Public, Static, Literal, HasDefault] System.String Timeline.Timeline::Version
+  [Public, Static, Literal, HasDefault] System.String Timeline.Timeline::GUID
+  [Assembly, Static, Literal, HasDefault] System.String Timeline.Timeline::_ownerId
+  [Private, Static, Literal, HasDefault] System.Int32 Timeline.Timeline::_saveVersion
+  [Private, Static, Literal, HasDefault] System.String Timeline.Timeline::_extSaveKey
+  [Assembly, Static] BepInEx.Logging.ManualLogSource Timeline.Timeline::Logger
+  [Assembly, Static] Timeline.Timeline Timeline.Timeline::_self
+  [Private, Static] System.String Timeline.Timeline::_assemblyLocation
+  [Private, Static] System.String Timeline.Timeline::_singleFilesFolder
+  [Private, Static] System.Boolean Timeline.Timeline::_refreshInterpolablesListScheduled
+  [Private] System.Boolean Timeline.Timeline::_loaded
+  [Private, Static] Timeline.TimelineButton Timeline.Timeline::_toolbarButton
+  [Private] System.Int32 Timeline.Timeline::_totalActiveExpressions
+  [Private] System.Int32 Timeline.Timeline::_currentExpressionIndex
+  [Private, InitOnly] System.Collections.Generic.HashSet`1<ExpressionBone> Timeline.Timeline::_allExpressions
+  [Assembly] System.Collections.Generic.List`1<Timeline.InterpolableModel> Timeline.Timeline::_interpolableModelsList
+  [Assembly] System.Collections.Generic.Dictionary`2<System.String,System.Collections.Generic.List`1<Timeline.InterpolableModel>> Timeline.Timeline::_interpolableModelsDictionary
+  [Private, InitOnly] System.Collections.Generic.Dictionary`2<System.String,System.Int32> Timeline.Timeline::_hardCodedOwnerOrder
+  [Assembly] System.Collections.Generic.Dictionary`2<UnityEngine.Transform,Studio.GuideObject> Timeline.Timeline::_allGuideObjects
+  [Assembly] System.Collections.Generic.HashSet`1<Studio.GuideObject> Timeline.Timeline::_selectedGuideObjects
+  [Private, InitOnly] System.Collections.Generic.List`1<Timeline.Interpolable> Timeline.Timeline::_toDelete
+  [Private, InitOnly] System.Collections.Generic.Dictionary`2<System.Int32,Timeline.Interpolable> Timeline.Timeline::_interpolables
+  [Private, InitOnly] Timeline.Tree`2<Timeline.Interpolable,Timeline.Timeline/InterpolableGroup> Timeline.Timeline::_interpolablesTree
+  [Private, Static, Literal, HasDefault] System.Single Timeline.Timeline::_baseGridWidth
+  [Private, Static, Literal, HasDefault] System.Int32 Timeline.Timeline::_interpolableMaxHeight
+  [Private, Static, Literal, HasDefault] System.Int32 Timeline.Timeline::_interpolableMinHeight
+  [Private] System.Int32 Timeline.Timeline::interpolableHeight
+  [Private, Static, Literal, HasDefault] System.Single Timeline.Timeline::_curveGridCellSizePercent
+  [Private] UnityEngine.Canvas Timeline.Timeline::_ui
+  [Private] UnityEngine.Sprite Timeline.Timeline::_linkSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_colorSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_renameSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_newFolderSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_addSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_addToFolderSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_chevronUpSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_chevronDownSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_deleteSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_checkboxSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_checkboxCompositeSprite
+  [Private] UnityEngine.Sprite Timeline.Timeline::_selectAllSprite
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_timelineWindow
+  [Private] UnityEngine.GameObject Timeline.Timeline::_helpPanel
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_cursor
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_grid
+  [Private] UnityEngine.UI.RawImage Timeline.Timeline::_gridImage
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_gridTop
+  [Private] System.Boolean Timeline.Timeline::_isDraggingCursor
+  [Private] UnityEngine.UI.ScrollRect Timeline.Timeline::_verticalScrollView
+  [Private] UnityEngine.UI.ScrollRect Timeline.Timeline::_horizontalScrollView
+  [Private] UnityEngine.UI.Toggle Timeline.Timeline::_allToggle
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_interpolablesSearchField
+  [Private] System.Text.RegularExpressions.Regex Timeline.Timeline::_interpolablesSearchRegex
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_frameRateInputField
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_timeInputField
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_durationInputField
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_blockLengthInputField
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_divisionsInputField
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_speedInputField
+  [Private] UnityEngine.GameObject Timeline.Timeline::_singleFilePrefab
+  [Private] UnityEngine.GameObject Timeline.Timeline::_singleFilesPanel
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_singleFilesContainer
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_singleFileNameField
+  [Private, InitOnly] System.Collections.Generic.List`1<Timeline.Timeline/SingleFileDisplay> Timeline.Timeline::_displayedSingleFiles
+  [Private] System.Single Timeline.Timeline::_zoomLevel
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_textsContainer
+  [Private, InitOnly] System.Collections.Generic.List`1<UnityEngine.UI.Text> Timeline.Timeline::_timeTexts
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_resizeHandle
+  [Private] UnityEngine.GameObject Timeline.Timeline::_keyframeWindow
+  [Private] UnityEngine.UI.Text Timeline.Timeline::_keyframeInterpolableNameText
+  [Private] UnityEngine.UI.Button Timeline.Timeline::_keyframeSelectPrevButton
+  [Private] UnityEngine.UI.Button Timeline.Timeline::_keyframeSelectNextButton
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_keyframeTimeTextField
+  [Private] UnityEngine.UI.Button Timeline.Timeline::_keyframeUseCurrentTimeButton
+  [Private] UnityEngine.UI.Text Timeline.Timeline::_keyframeValueText
+  [Private] UnityEngine.UI.Button Timeline.Timeline::_keyframeUseCurrentValueButton
+  [Private] UnityEngine.UI.Text Timeline.Timeline::_keyframeDeleteButtonText
+  [Private] UnityEngine.GameObject Timeline.Timeline::_headerPrefab
+  [Private, InitOnly] System.Collections.Generic.List`1<Timeline.Timeline/HeaderDisplay> Timeline.Timeline::_displayedOwnerHeader
+  [Private] UnityEngine.GameObject Timeline.Timeline::_interpolablePrefab
+  [Private] UnityEngine.GameObject Timeline.Timeline::_interpolableModelPrefab
+  [Private, InitOnly] System.Collections.Generic.List`1<Timeline.Timeline/InterpolableDisplay> Timeline.Timeline::_displayedInterpolables
+  [Private, InitOnly] System.Collections.Generic.List`1<Timeline.Timeline/InterpolableModelDisplay> Timeline.Timeline::_displayedInterpolableModels
+  [Private, InitOnly] System.Collections.Generic.List`1<System.Single> Timeline.Timeline::_gridHeights
+  [Private, InitOnly] System.Collections.Generic.List`1<UnityEngine.UI.RawImage> Timeline.Timeline::_interpolableSeparators
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_keyframesContainer
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_miscContainer
+  [Private] UnityEngine.GameObject Timeline.Timeline::_keyframePrefab
+  [Private, InitOnly] System.Collections.Generic.List`1<Timeline.Timeline/KeyframeDisplay> Timeline.Timeline::_displayedKeyframes
+  [Private] UnityEngine.Material Timeline.Timeline::_keyframesBackgroundMaterial
+  [Private] UnityEngine.UI.Text Timeline.Timeline::_tooltip
+  [Private] UnityEngine.GameObject Timeline.Timeline::_curveKeyframePrefab
+  [Private] UnityEngine.UI.RawImage Timeline.Timeline::_curveContainer
+  [Private, InitOnly] UnityEngine.Texture2D Timeline.Timeline::_curveTexture
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_curveTimeInputField
+  [Private] UnityEngine.UI.Slider Timeline.Timeline::_curveTimeSlider
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_curveValueInputField
+  [Private] UnityEngine.UI.Slider Timeline.Timeline::_curveValueSlider
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_curveInTangentInputField
+  [Private] UnityEngine.UI.Slider Timeline.Timeline::_curveInTangentSlider
+  [Private] UnityEngine.UI.InputField Timeline.Timeline::_curveOutTangentInputField
+  [Private] UnityEngine.UI.Slider Timeline.Timeline::_curveOutTangentSlider
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_cursor2
+  [Private, InitOnly] System.Collections.Generic.List`1<Timeline.Timeline/CurveKeyframeDisplay> Timeline.Timeline::_displayedCurveKeyframes
+  [Private, InitOnly] UnityEngine.AnimationCurve Timeline.Timeline::_linePreset
+  [Private, InitOnly] UnityEngine.AnimationCurve Timeline.Timeline::_topPreset
+  [Private, InitOnly] UnityEngine.AnimationCurve Timeline.Timeline::_bottomPreset
+  [Private, InitOnly] UnityEngine.AnimationCurve Timeline.Timeline::_hermitePreset
+  [Private, InitOnly] UnityEngine.AnimationCurve Timeline.Timeline::_stairsPreset
+  [Private] System.Boolean Timeline.Timeline::_isPlaying
+  [Private] System.Single Timeline.Timeline::_startTime
+  [Private] System.Single Timeline.Timeline::_playbackTime
+  [Private] System.Single Timeline.Timeline::_duration
+  [Private] System.Single Timeline.Timeline::_blockLength
+  [Private] System.Int32 Timeline.Timeline::_divisions
+  [Private] System.Int32 Timeline.Timeline::_desiredFrameRate
+  [Private, InitOnly] System.Collections.Generic.List`1<Timeline.Interpolable> Timeline.Timeline::_selectedInterpolables
+  [Private, InitOnly] System.Collections.Generic.List`1<System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>> Timeline.Timeline::_selectedKeyframes
+  [Private, InitOnly] System.Collections.Generic.List`1<System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>> Timeline.Timeline::_copiedKeyframes
+  [Private, InitOnly] System.Collections.Generic.List`1<System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>> Timeline.Timeline::_cutKeyframes
+  [Private, InitOnly] System.Collections.Generic.Dictionary`2<Timeline.Timeline/KeyframeDisplay,System.Single> Timeline.Timeline::_selectedKeyframesXOffset
+  [Private] System.Double Timeline.Timeline::_keyframeSelectionSize
+  [Private] System.Int32 Timeline.Timeline::_selectedKeyframeCurvePointIndex
+  [Private] Studio.ObjectCtrlInfo Timeline.Timeline::_selectedOCI
+  [Private] Studio.GuideObject Timeline.Timeline::_selectedGuideObject
+  [Private, InitOnly] UnityEngine.AnimationCurve Timeline.Timeline::_copiedKeyframeCurve
+  [Private] System.Boolean Timeline.Timeline::_isAreaSelecting
+  [Private] UnityEngine.Vector2 Timeline.Timeline::_areaSelectFirstPoint
+  [Private] UnityEngine.RectTransform Timeline.Timeline::_selectionArea
+  [Private, Static] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::<ConfigMainWindowShortcut>k__BackingField
+  [Private, Static] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::<ConfigPlayPauseShortcut>k__BackingField
+  [Private, Static] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::<ConfigKeyframeCopyShortcut>k__BackingField
+  [Private, Static] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::<ConfigKeyframeCutShortcut>k__BackingField
+  [Private, Static] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::<ConfigKeyframePasteShortcut>k__BackingField
+  [Private, Static] BepInEx.Configuration.ConfigEntry`1<Timeline.Timeline/Autoplay> Timeline.Timeline::<ConfigAutoplay>k__BackingField
+  [Public, Static, HideBySig, SpecialName] System.Single Timeline.Timeline::get_playbackTime()
+  [Public, Static, HideBySig, SpecialName] System.Single Timeline.Timeline::get_duration()
+  [Public, Static, HideBySig, SpecialName] System.Boolean Timeline.Timeline::get_isPlaying()
+  [Public, Static, HideBySig, SpecialName] System.Void Timeline.Timeline::set_isPlaying(System.Boolean)
+  [Assembly, Static, HideBySig, SpecialName] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::get_ConfigMainWindowShortcut()
+  [Private, Static, HideBySig, SpecialName] System.Void Timeline.Timeline::set_ConfigMainWindowShortcut(BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut>)
+  [Assembly, Static, HideBySig, SpecialName] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::get_ConfigPlayPauseShortcut()
+  [Private, Static, HideBySig, SpecialName] System.Void Timeline.Timeline::set_ConfigPlayPauseShortcut(BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut>)
+  [Assembly, Static, HideBySig, SpecialName] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::get_ConfigKeyframeCopyShortcut()
+  [Private, Static, HideBySig, SpecialName] System.Void Timeline.Timeline::set_ConfigKeyframeCopyShortcut(BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut>)
+  [Assembly, Static, HideBySig, SpecialName] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::get_ConfigKeyframeCutShortcut()
+  [Private, Static, HideBySig, SpecialName] System.Void Timeline.Timeline::set_ConfigKeyframeCutShortcut(BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut>)
+  [Assembly, Static, HideBySig, SpecialName] BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut> Timeline.Timeline::get_ConfigKeyframePasteShortcut()
+  [Private, Static, HideBySig, SpecialName] System.Void Timeline.Timeline::set_ConfigKeyframePasteShortcut(BepInEx.Configuration.ConfigEntry`1<BepInEx.Configuration.KeyboardShortcut>)
+  [Assembly, Static, HideBySig, SpecialName] BepInEx.Configuration.ConfigEntry`1<Timeline.Timeline/Autoplay> Timeline.Timeline::get_ConfigAutoplay()
+  [Private, Static, HideBySig, SpecialName] System.Void Timeline.Timeline::set_ConfigAutoplay(BepInEx.Configuration.ConfigEntry`1<Timeline.Timeline/Autoplay>)
+  [Family, Virtual, HideBySig] System.Void Timeline.Timeline::Awake()
+  [Family, Virtual, HideBySig] System.Void Timeline.Timeline::LevelLoaded(UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+  [Family, Virtual, HideBySig] System.Void Timeline.Timeline::Update()
+  [Private, HideBySig] System.Void Timeline.Timeline::ToggleUiVisible()
+  [Private, HideBySig] System.Void Timeline.Timeline::PostLateUpdate()
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::Play()
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::Pause()
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::Stop()
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::PreviousFrame()
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::NextFrame()
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::Seek(System.Single)
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::AddInterpolableModel(Timeline.InterpolableModel)
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::AddInterpolableModelStatic(System.String,System.String,System.Object,System.String,Timeline.InterpolableDelegate,Timeline.InterpolableDelegate,System.Func`2<Studio.ObjectCtrlInfo,System.Boolean>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Object>,System.Func`3<System.Object,System.Xml.XmlNode,System.Object>,System.Action`3<System.Object,System.Xml.XmlTextWriter,System.Object>,System.Func`3<Studio.ObjectCtrlInfo,System.Xml.XmlNode,System.Object>,System.Action`3<Studio.ObjectCtrlInfo,System.Xml.XmlTextWriter,System.Object>,System.Func`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Boolean>,System.Boolean,System.Func`4<System.String,Studio.ObjectCtrlInfo,System.Object,System.String>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Boolean>)
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::AddInterpolableModelDynamic(System.String,System.String,System.String,Timeline.InterpolableDelegate,Timeline.InterpolableDelegate,System.Func`2<Studio.ObjectCtrlInfo,System.Boolean>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Object>,System.Func`3<System.Object,System.Xml.XmlNode,System.Object>,System.Action`3<System.Object,System.Xml.XmlTextWriter,System.Object>,System.Func`2<Studio.ObjectCtrlInfo,System.Object>,System.Func`3<Studio.ObjectCtrlInfo,System.Xml.XmlNode,System.Object>,System.Action`3<Studio.ObjectCtrlInfo,System.Xml.XmlTextWriter,System.Object>,System.Func`5<Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Boolean>,System.Boolean,System.Func`4<System.String,Studio.ObjectCtrlInfo,System.Object,System.String>,System.Func`3<Studio.ObjectCtrlInfo,System.Object,System.Boolean>)
+  [Public, Static, HideBySig] System.Void Timeline.Timeline::RefreshInterpolablesList()
+  [Public, Static, HideBySig] System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>> Timeline.Timeline::GetSelectedKeyframes()
+  [Public, Static, HideBySig] System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>> Timeline.Timeline::GetAllKeyframes(System.Boolean)
+  [Public, Static, HideBySig] System.Collections.Generic.IEnumerable`1<Timeline.Interpolable> Timeline.Timeline::GetAllInterpolables(System.Boolean)
+  [Public, Static, HideBySig, SpecialName] System.Boolean Timeline.Timeline::get_InterfaceVisible()
+  [Public, Static, HideBySig, SpecialName] System.Void Timeline.Timeline::set_InterfaceVisible(System.Boolean)
+  [Public, Static, HideBySig] System.Single Timeline.Timeline::EstimateRealDuration()
+  [Public, Static, HideBySig, SpecialName] UnityEngine.RectTransform Timeline.Timeline::get_MainWindowRectTransform()
+  [Private, HideBySig] Timeline.Interpolable Timeline.Timeline::AddInterpolable(Timeline.InterpolableModel)
+  [Private, HideBySig] System.Void Timeline.Timeline::RemoveInterpolable(Timeline.Interpolable)
+  [Private, HideBySig] System.Void Timeline.Timeline::RemoveInterpolables(System.Collections.Generic.IEnumerable`1<Timeline.Interpolable>)
+  [Private, HideBySig] System.Void Timeline.Timeline::Init()
+  [Private, HideBySig] System.Void Timeline.Timeline::ScrollKeyframes(UnityEngine.Vector2)
+  [Private, HideBySig] System.Void Timeline.Timeline::InterpolateBefore()
+  [Private, HideBySig] System.Void Timeline.Timeline::InterpolateAfter()
+  [Private, HideBySig] System.Void Timeline.Timeline::Interpolate(System.Boolean)
+  [Private, HideBySig] System.Single Timeline.Timeline::ParseTime(System.String)
+  [Private, Static, HideBySig] System.Single Timeline.Timeline::IntegrateTimescaleReciprocal(UnityEngine.AnimationCurve,System.Single,System.Single,System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCursor()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateDesiredFrameRate(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdatePlaybackTime(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateDuration(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateBlockLength(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateDivisions(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateSpeed(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::ZoomOut()
+  [Private, HideBySig] System.Void Timeline.Timeline::ZoomIn()
+  [Private, HideBySig] System.Void Timeline.Timeline::ToggleHelp()
+  [Private, HideBySig] System.Void Timeline.Timeline::InterpolablesSearch(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateFilterRegex(System.String)
+  [Private, Static, HideBySig] System.Boolean Timeline.Timeline::NextPermutation(System.Int32[])
+  [Private, HideBySig] System.Boolean Timeline.Timeline::IsFilterInterpolationMatch(Timeline.InterpolableModel)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateInterpolablesView()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateInterpolablesViewTree(System.Collections.Generic.List`1<Timeline.INode>,System.Boolean,System.Int32&,System.Int32&,System.Single&,System.Int32)
+  [Private, HideBySig] System.Boolean Timeline.Timeline::ShouldShowInterpolable(Timeline.Interpolable,System.Boolean)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateInterpolableColor(Timeline.Timeline/InterpolableDisplay,UnityEngine.Color)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateSeparators()
+  [Private, HideBySig] Timeline.Timeline/InterpolableDisplay Timeline.Timeline::GetInterpolableDisplay(System.Int32)
+  [Private, HideBySig] Timeline.Timeline/InterpolableModelDisplay Timeline.Timeline::GetInterpolableModelDisplay(System.Int32)
+  [Private, HideBySig] Timeline.Timeline/HeaderDisplay Timeline.Timeline::GetHeaderDisplay(System.Int32,System.Boolean)
+  [Private, HideBySig] System.Collections.Generic.List`1<UILib.ContextMenu.AContextMenuElement> Timeline.Timeline::GetInterpolablesTreeGroups(System.Collections.Generic.ICollection`1<Timeline.INode>)
+  [Private, HideBySig] System.Collections.Generic.List`1<UILib.ContextMenu.AContextMenuElement> Timeline.Timeline::RecurseInterpolablesTreeGroups(System.Collections.Generic.List`1<Timeline.INode>,System.Collections.Generic.ICollection`1<Timeline.INode>,System.Collections.Generic.ICollection`1<Timeline.IGroupNode>,System.Boolean)
+  [Private, HideBySig] System.Void Timeline.Timeline::HighlightInterpolable(Timeline.Interpolable,System.Boolean)
+  [Private, HideBySig] System.Collections.IEnumerator Timeline.Timeline::HighlightInterpolable_Routine(Timeline.Timeline/InterpolableDisplay,Timeline.Interpolable)
+  [Private, HideBySig] System.Void Timeline.Timeline::PotentiallyBeginAreaSelect(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::BeginAreaSelect(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateAreaSelect(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::EndAreaSelect(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::SelectAddInterpolable(Timeline.Interpolable[])
+  [Private, HideBySig] System.Void Timeline.Timeline::SelectInterpolable(Timeline.Interpolable[])
+  [Private, HideBySig] System.Void Timeline.Timeline::ClearSelectedInterpolables()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateInterpolableSelection()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateGrid()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateKeyframesTree(System.Collections.Generic.List`1<Timeline.INode>,System.Boolean,System.Int32&,System.Int32&)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateGridMaterial()
+  [Private, HideBySig] System.Void Timeline.Timeline::SelectAddKeyframes(System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>[])
+  [Private, HideBySig] System.Void Timeline.Timeline::SelectAddKeyframes(System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>>)
+  [Private, HideBySig] System.Void Timeline.Timeline::SelectKeyframes(System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>[])
+  [Private, HideBySig] System.Void Timeline.Timeline::SelectKeyframes(System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>>)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateKeyframeSelection()
+  [Private, HideBySig] System.Void Timeline.Timeline::ScaleKeyframeSelection(System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::OnKeyframeContainerMouseDown(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::AddKeyframe(Timeline.Interpolable,System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::CopyKeyframes()
+  [Private, HideBySig] System.Void Timeline.Timeline::CutKeyframes()
+  [Private, HideBySig] System.Void Timeline.Timeline::PasteKeyframes()
+  [Private, Static, HideBySig] Timeline.Keyframe Timeline.Timeline::FindOccupant(Timeline.Interpolable,System.Single,Timeline.Keyframe)
+  [Private, HideBySig] System.Boolean Timeline.Timeline::TryMoveKeyframe(Timeline.Keyframe,System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::OnGridTopMouse(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::OnResizeWindow(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::SeekPlaybackTime(System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::ToggleSingleFilesPanel()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateSingleFilesPanel()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateSingleFileSelection()
+  [Private, HideBySig] System.Void Timeline.Timeline::LoadSingleFile()
+  [Private, HideBySig] System.Void Timeline.Timeline::SaveSingleFile()
+  [Private, HideBySig] System.Void Timeline.Timeline::DeleteSingleFile()
+  [Private, HideBySig] System.Void Timeline.Timeline::OpenKeyframeWindow()
+  [Private, HideBySig] System.Void Timeline.Timeline::CloseKeyframeWindow()
+  [Private, HideBySig] System.Void Timeline.Timeline::SelectPreviousKeyframe()
+  [Private, HideBySig] System.Void Timeline.Timeline::SelectNextKeyframe()
+  [Private, HideBySig] System.Void Timeline.Timeline::UseCurrentTime()
+  [Private, HideBySig] System.Void Timeline.Timeline::DragAtCurrentTime()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateSelectedKeyframeTime(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UseCurrentValue()
+  [Private, HideBySig] System.Void Timeline.Timeline::OnCurveMouseDown(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointTime(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointTime(System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointTime()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointValue(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointValue(System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointValue()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointInTangent(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointInTangent(System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointInTangent()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointOutTangent(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointOutTangent(System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurvePointOutTangent()
+  [Private, HideBySig] System.Void Timeline.Timeline::CopyKeyframeCurve()
+  [Private, HideBySig] System.Void Timeline.Timeline::PasteKeyframeCurve()
+  [Private, HideBySig] System.Void Timeline.Timeline::InvertKeyframeCurve()
+  [Private, HideBySig] System.Void Timeline.Timeline::ApplyKeyframeCurvePreset(UnityEngine.AnimationCurve)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCursor2()
+  [Private, HideBySig] System.Void Timeline.Timeline::DeleteSelectedKeyframes()
+  [Private, HideBySig] System.Void Timeline.Timeline::DeleteKeyframes(System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>[])
+  [Private, HideBySig] System.Void Timeline.Timeline::DeleteKeyframes(System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.Single,Timeline.Keyframe>>,System.Boolean)
+  [Private, HideBySig] System.Void Timeline.Timeline::SaveKeyframeTime(System.Single)
+  [Private, HideBySig] System.Void Timeline.Timeline::SaveKeyframeCurve()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateKeyframeWindow(System.Boolean)
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateKeyframeTimeTextField()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateKeyframeValueText()
+  [Private, HideBySig] System.Void Timeline.Timeline::UpdateCurve()
+  [Private, HideBySig] System.Boolean Timeline.Timeline::CompareCurves(UnityEngine.AnimationCurve,UnityEngine.AnimationCurve)
+  [Private, HideBySig] System.Void Timeline.Timeline::OnSceneLoad(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::OnSceneImport(System.String)
+  [Private, Static, HideBySig] System.Xml.XmlNode Timeline.Timeline::GetSceneInfo()
+  [Private, HideBySig] System.Void Timeline.Timeline::OnSceneSave(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::SceneLoad(System.String,System.Xml.XmlNode)
+  [Private, HideBySig] System.Void Timeline.Timeline::SceneImport(System.String,System.Xml.XmlNode)
+  [Private, HideBySig] System.Void Timeline.Timeline::SceneWrite(System.String,System.Xml.XmlTextWriter)
+  [Private, HideBySig] System.Void Timeline.Timeline::SceneLoad(System.Xml.XmlNode,System.Collections.Generic.List`1<System.Collections.Generic.KeyValuePair`2<System.Int32,Studio.ObjectCtrlInfo>>)
+  [Private, HideBySig] System.Void Timeline.Timeline::LoadSingle(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::SaveSingle(System.String)
+  [Private, HideBySig] System.Void Timeline.Timeline::ReadInterpolableTree(System.Xml.XmlNode,System.Collections.Generic.List`1<System.Collections.Generic.KeyValuePair`2<System.Int32,Studio.ObjectCtrlInfo>>,Studio.ObjectCtrlInfo,Timeline.GroupNode`1<Timeline.Timeline/InterpolableGroup>)
+  [Private, HideBySig] System.Void Timeline.Timeline::WriteInterpolableTree(Timeline.INode,System.Xml.XmlTextWriter,System.Collections.Generic.List`1<System.Collections.Generic.KeyValuePair`2<System.Int32,Studio.ObjectCtrlInfo>>,System.Func`2<Timeline.LeafNode`1<Timeline.Interpolable>,System.Boolean>)
+  [Private, HideBySig] System.Void Timeline.Timeline::ReadInterpolable(System.Xml.XmlNode,System.Collections.Generic.List`1<System.Collections.Generic.KeyValuePair`2<System.Int32,Studio.ObjectCtrlInfo>>,Studio.ObjectCtrlInfo,Timeline.GroupNode`1<Timeline.Timeline/InterpolableGroup>)
+  [Private, HideBySig] System.Void Timeline.Timeline::WriteInterpolable(Timeline.Interpolable,System.Xml.XmlTextWriter,System.Collections.Generic.List`1<System.Collections.Generic.KeyValuePair`2<System.Int32,Studio.ObjectCtrlInfo>>)
+  [Private, HideBySig] System.Void Timeline.Timeline::OnDuplicate(Studio.ObjectCtrlInfo,Studio.ObjectCtrlInfo)
+  [Private, Static, HideBySig] System.Void Timeline.Timeline::OnGuideClick()
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline::.ctor()
+  [Private, HideBySig] System.Void Timeline.Timeline::<ToggleUiVisible>b__172_0()
+  [Private, HideBySig] System.Void Timeline.Timeline::<ToggleUiVisible>b__172_1()
+  [Private, HideBySig] System.Int32 Timeline.Timeline::<UpdateInterpolablesView>b__217_0(System.Collections.Generic.KeyValuePair`2<System.String,System.Collections.Generic.List`1<Timeline.InterpolableModel>>)
+  [Private, HideBySig] System.Void Timeline.Timeline::<UpdateGrid>b__237_0()
+  [Private, HideBySig] System.Void Timeline.Timeline::<UpdateKeyframesTree>b__238_1(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::<UpdateKeyframesTree>b__238_3(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::<UpdateKeyframesTree>b__238_5(UnityEngine.EventSystems.PointerEventData)
+  [Private, HideBySig] System.Void Timeline.Timeline::<DeleteSelectedKeyframes>b__288_0(System.Boolean)
+  [Private, HideBySig] System.Boolean Timeline.Timeline::<SaveSingle>b__307_1(Timeline.LeafNode`1<Timeline.Interpolable>)
+[NestedPrivate, BeforeFieldInit] Timeline.Timeline/HeaderDisplay
+  [Public] UnityEngine.GameObject Timeline.Timeline/HeaderDisplay::gameObject
+  [Public] UnityEngine.UI.LayoutElement Timeline.Timeline/HeaderDisplay::layoutElement
+  [Public] UnityEngine.RectTransform Timeline.Timeline/HeaderDisplay::container
+  [Public] UnityEngine.UI.Text Timeline.Timeline/HeaderDisplay::name
+  [Public] UnityEngine.UI.InputField Timeline.Timeline/HeaderDisplay::inputField
+  [Public] System.Boolean Timeline.Timeline/HeaderDisplay::expanded
+  [Public] Timeline.GroupNode`1<Timeline.Timeline/InterpolableGroup> Timeline.Timeline/HeaderDisplay::group
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/HeaderDisplay::.ctor()
+[NestedPrivate, BeforeFieldInit] Timeline.Timeline/InterpolableDisplay
+  [Public] UnityEngine.GameObject Timeline.Timeline/InterpolableDisplay::gameObject
+  [Public] UnityEngine.UI.LayoutElement Timeline.Timeline/InterpolableDisplay::layoutElement
+  [Public] UnityEngine.RectTransform Timeline.Timeline/InterpolableDisplay::container
+  [Public] UnityEngine.CanvasGroup Timeline.Timeline/InterpolableDisplay::group
+  [Public] UnityEngine.UI.Toggle Timeline.Timeline/InterpolableDisplay::enabled
+  [Public] UnityEngine.UI.Text Timeline.Timeline/InterpolableDisplay::name
+  [Public] UnityEngine.UI.InputField Timeline.Timeline/InterpolableDisplay::inputField
+  [Public] UnityEngine.UI.Image Timeline.Timeline/InterpolableDisplay::background
+  [Public] UnityEngine.UI.Image Timeline.Timeline/InterpolableDisplay::selectedOutline
+  [Public] UnityEngine.UI.RawImage Timeline.Timeline/InterpolableDisplay::gridBackground
+  [Public] Timeline.LeafNode`1<Timeline.Interpolable> Timeline.Timeline/InterpolableDisplay::interpolable
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/InterpolableDisplay::.ctor()
+[NestedPrivate, BeforeFieldInit] Timeline.Timeline/InterpolableModelDisplay
+  [Public] UnityEngine.GameObject Timeline.Timeline/InterpolableModelDisplay::gameObject
+  [Public] UnityEngine.UI.LayoutElement Timeline.Timeline/InterpolableModelDisplay::layoutElement
+  [Public] UnityEngine.UI.Text Timeline.Timeline/InterpolableModelDisplay::name
+  [Public] Timeline.InterpolableModel Timeline.Timeline/InterpolableModelDisplay::model
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/InterpolableModelDisplay::.ctor()
+[NestedPrivate, BeforeFieldInit] Timeline.Timeline/KeyframeDisplay
+  [Public] UnityEngine.GameObject Timeline.Timeline/KeyframeDisplay::gameObject
+  [Public] UnityEngine.UI.RawImage Timeline.Timeline/KeyframeDisplay::image
+  [Public] Timeline.Keyframe Timeline.Timeline/KeyframeDisplay::keyframe
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/KeyframeDisplay::.ctor()
+[NestedPrivate, BeforeFieldInit] Timeline.Timeline/CurveKeyframeDisplay
+  [Public] UnityEngine.GameObject Timeline.Timeline/CurveKeyframeDisplay::gameObject
+  [Public] UnityEngine.UI.RawImage Timeline.Timeline/CurveKeyframeDisplay::image
+  [Public] UILib.EventHandlers.PointerDownHandler Timeline.Timeline/CurveKeyframeDisplay::pointerDownHandler
+  [Public] UILib.EventHandlers.ScrollHandler Timeline.Timeline/CurveKeyframeDisplay::scrollHandler
+  [Public] UILib.EventHandlers.DragHandler Timeline.Timeline/CurveKeyframeDisplay::dragHandler
+  [Public] UILib.EventHandlers.PointerEnterHandler Timeline.Timeline/CurveKeyframeDisplay::pointerEnterHandler
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/CurveKeyframeDisplay::.ctor()
+[NestedPrivate, BeforeFieldInit] Timeline.Timeline/SingleFileDisplay
+  [Public] UnityEngine.UI.Toggle Timeline.Timeline/SingleFileDisplay::toggle
+  [Public] UnityEngine.UI.Text Timeline.Timeline/SingleFileDisplay::text
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/SingleFileDisplay::.ctor()
+[NestedPrivate, BeforeFieldInit] Timeline.Timeline/InterpolableGroup
+  [Public] System.String Timeline.Timeline/InterpolableGroup::name
+  [Public] System.Boolean Timeline.Timeline/InterpolableGroup::expanded
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/InterpolableGroup::.ctor()
+[NestedAssembly, Sealed] Timeline.Timeline/Autoplay
+  [Public, SpecialName, RTSpecialName] System.Int32 Timeline.Timeline/Autoplay::value__
+  [Public, Static, Literal, HasDefault] Timeline.Timeline/Autoplay Timeline.Timeline/Autoplay::Ignore
+  [Public, Static, Literal, HasDefault] Timeline.Timeline/Autoplay Timeline.Timeline/Autoplay::Yes
+  [Public, Static, Literal, HasDefault] Timeline.Timeline/Autoplay Timeline.Timeline/Autoplay::No
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/Expression_Start_Patches
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/Expression_Start_Patches::Prefix(ExpressionBone)
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/Expression_OnDestroy_Patches
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/Expression_OnDestroy_Patches::Prefix(ExpressionBone)
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/Expression_LateUpdate_Patches
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/Expression_LateUpdate_Patches::Postfix()
+[NestedPrivate, BeforeFieldInit] Timeline.Timeline/Studio_Duplicate_Patches
+  [Public, Static, HideBySig] System.Void Timeline.Timeline/Studio_Duplicate_Patches::Postfix(Studio.Studio)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/Studio_Duplicate_Patches::.ctor()
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/ObjectInfo_Load_Patches
+  [Private, Static, HideBySig] System.Collections.Generic.IEnumerable`1<HarmonyLib.CodeInstruction> Timeline.Timeline/ObjectInfo_Load_Patches::Transpiler(System.Collections.Generic.IEnumerable`1<HarmonyLib.CodeInstruction>)
+  [Private, Static, HideBySig] System.Int32 Timeline.Timeline/ObjectInfo_Load_Patches::Injected(System.Int32,Studio.ObjectInfo)
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/SceneInfo_Import_Patches
+  [Assembly, Static, InitOnly] System.Collections.Generic.Dictionary`2<System.Int32,System.Int32> Timeline.Timeline/SceneInfo_Import_Patches::_newToOldKeys
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/SceneInfo_Import_Patches::Prefix()
+  [Private, Static, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/SceneInfo_Import_Patches::.cctor()
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/Studio_InitScene_Patches
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/Studio_InitScene_Patches::Postfix()
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/GuideSelect_OnPointerClick_Patches
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/GuideSelect_OnPointerClick_Patches::Postfix()
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/GuideMove_OnPointerDown_Patches
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/GuideMove_OnPointerDown_Patches::Postfix()
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/GuideRotation_OnPointerDown_Patches
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/GuideRotation_OnPointerDown_Patches::Postfix()
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/GuideScale_OnPointerDown_Patches
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/GuideScale_OnPointerDown_Patches::Postfix()
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/OCI_OnDelete_Patches
+  [Public, Static, HideBySig] System.Void Timeline.Timeline/OCI_OnDelete_Patches::ManualPatch(HarmonyLib.Harmony)
+  [Private, Static, HideBySig] System.Void Timeline.Timeline/OCI_OnDelete_Patches::Prefix(System.Object)
+[NestedAssembly, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/WorkspaceCtrl_OnClickDelete_Patches
+  [Private, Static, HideBySig] System.Boolean Timeline.Timeline/WorkspaceCtrl_OnClickDelete_Patches::Prefix()
+[NestedPrivate, Abstract, Sealed, BeforeFieldInit] Timeline.Timeline/ShortcutKeyCtrl_Update_Patches
+  [Private, Static, HideBySig] System.Collections.Generic.IEnumerable`1<HarmonyLib.CodeInstruction> Timeline.Timeline/ShortcutKeyCtrl_Update_Patches::Transpiler(System.Collections.Generic.IEnumerable`1<HarmonyLib.CodeInstruction>)
+  [Private, Static, HideBySig] System.Boolean Timeline.Timeline/ShortcutKeyCtrl_Update_Patches::PreventKeyIfCtrl(UnityEngine.KeyCode)
+[NestedPrivate, Sealed, BeforeFieldInit] Timeline.Timeline/<HighlightInterpolable_Routine>d__228
+  [Private] System.Int32 Timeline.Timeline/<HighlightInterpolable_Routine>d__228::<>1__state
+  [Private] System.Object Timeline.Timeline/<HighlightInterpolable_Routine>d__228::<>2__current
+  [Public] Timeline.Timeline/InterpolableDisplay Timeline.Timeline/<HighlightInterpolable_Routine>d__228::display
+  [Public] Timeline.Interpolable Timeline.Timeline/<HighlightInterpolable_Routine>d__228::interpolable
+  [Public] Timeline.Timeline Timeline.Timeline/<HighlightInterpolable_Routine>d__228::<>4__this
+  [Private] UnityEngine.Color Timeline.Timeline/<HighlightInterpolable_Routine>d__228::<first>5__2
+  [Private] UnityEngine.Color Timeline.Timeline/<HighlightInterpolable_Routine>d__228::<second>5__3
+  [Private] System.Single Timeline.Timeline/<HighlightInterpolable_Routine>d__228::<startTime>5__4
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Timeline/<HighlightInterpolable_Routine>d__228::.ctor(System.Int32)
+  [Private, Final, Virtual, HideBySig, VtableLayoutMask] System.Void Timeline.Timeline/<HighlightInterpolable_Routine>d__228::System.IDisposable.Dispose()
+  [Private, Final, Virtual, HideBySig, VtableLayoutMask] System.Boolean Timeline.Timeline/<HighlightInterpolable_Routine>d__228::MoveNext()
+  [Private, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Object Timeline.Timeline/<HighlightInterpolable_Routine>d__228::System.Collections.Generic.IEnumerator<System.Object>.get_Current()
+  [Private, Final, Virtual, HideBySig, VtableLayoutMask] System.Void Timeline.Timeline/<HighlightInterpolable_Routine>d__228::System.Collections.IEnumerator.Reset()
+  [Private, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Object Timeline.Timeline/<HighlightInterpolable_Routine>d__228::System.Collections.IEnumerator.get_Current()
+[BeforeFieldInit] Timeline.TimelineButton
+  [Private, Static, Literal, HasDefault] System.Single Timeline.TimelineButton::BlinkTime
+  [Private, Static] BepInEx.Configuration.ConfigEntry`1<System.Boolean> Timeline.TimelineButton::_nagShown
+  [Private] UnityEngine.Coroutine Timeline.TimelineButton::_currentlyIsPlaying
+  [Private] System.Boolean Timeline.TimelineButton::_currentlyShown
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.TimelineButton::.ctor(BepInEx.BaseUnityPlugin)
+  [Public, HideBySig, SpecialName] System.Boolean Timeline.TimelineButton::get_CurrentlyIsPlaying()
+  [Public, HideBySig, SpecialName] System.Void Timeline.TimelineButton::set_CurrentlyIsPlaying(System.Boolean)
+  [Family, Virtual, HideBySig] System.Void Timeline.TimelineButton::CreateControl()
+  [Private, Static, HideBySig] System.Void Timeline.TimelineButton::DoClick(UnityEngine.EventSystems.PointerEventData/InputButton)
+  [Private, Static, HideBySig] System.Boolean Timeline.TimelineButton::AnyInterpolables()
+  [Private, HideBySig] System.Collections.IEnumerator Timeline.TimelineButton::BlinkerCo()
+  [Private, HideBySig] System.Void Timeline.TimelineButton::UpdateButtonColor(System.Boolean)
+  [Public, HideBySig] System.Void Timeline.TimelineButton::UpdateButton()
+[Public, Sealed] Timeline.INodeType
+  [Public, SpecialName, RTSpecialName] System.Int32 Timeline.INodeType::value__
+  [Public, Static, Literal, HasDefault] Timeline.INodeType Timeline.INodeType::Leaf
+  [Public, Static, Literal, HasDefault] Timeline.INodeType Timeline.INodeType::Group
+[Public, Interface, Abstract, BeforeFieldInit] Timeline.INode
+  [Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName] Timeline.INodeType Timeline.INode::get_type()
+  [Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName] Timeline.IGroupNode Timeline.INode::get_parent()
+  [Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName] System.Void Timeline.INode::set_parent(Timeline.IGroupNode)
+[Public, Interface, Abstract, BeforeFieldInit] Timeline.IGroupNode
+  [Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName] System.Collections.Generic.List`1<Timeline.INode> Timeline.IGroupNode::get_children()
+  [Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName] System.Void Timeline.IGroupNode::set_children(System.Collections.Generic.List`1<Timeline.INode>)
+[Public, BeforeFieldInit] Timeline.LeafNode`1
+  [Public] TLeaf Timeline.LeafNode`1::obj
+  [Private, InitOnly] System.Int32 Timeline.LeafNode`1::_hashCode
+  [Private] Timeline.IGroupNode Timeline.LeafNode`1::<parent>k__BackingField
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] Timeline.INodeType Timeline.LeafNode`1::get_type()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] Timeline.IGroupNode Timeline.LeafNode`1::get_parent()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Void Timeline.LeafNode`1::set_parent(Timeline.IGroupNode)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.LeafNode`1::.ctor(TLeaf)
+  [Assembly, Static, HideBySig] System.Int32 Timeline.LeafNode`1::ComputeHashCode(TLeaf)
+  [Public, Virtual, HideBySig] System.Int32 Timeline.LeafNode`1::GetHashCode()
+[Public, BeforeFieldInit] Timeline.GroupNode`1
+  [Public] TGroup Timeline.GroupNode`1::obj
+  [Private, InitOnly] System.Int32 Timeline.GroupNode`1::_hashCode
+  [Private] Timeline.IGroupNode Timeline.GroupNode`1::<parent>k__BackingField
+  [Private] System.Collections.Generic.List`1<Timeline.INode> Timeline.GroupNode`1::<children>k__BackingField
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] Timeline.INodeType Timeline.GroupNode`1::get_type()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] Timeline.IGroupNode Timeline.GroupNode`1::get_parent()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Void Timeline.GroupNode`1::set_parent(Timeline.IGroupNode)
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Collections.Generic.List`1<Timeline.INode> Timeline.GroupNode`1::get_children()
+  [Public, Final, Virtual, HideBySig, VtableLayoutMask, SpecialName] System.Void Timeline.GroupNode`1::set_children(System.Collections.Generic.List`1<Timeline.INode>)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.GroupNode`1::.ctor(TGroup)
+  [Assembly, Static, HideBySig] System.Int32 Timeline.GroupNode`1::ComputeHashCode(TGroup)
+  [Public, Virtual, HideBySig] System.Int32 Timeline.GroupNode`1::GetHashCode()
+[Public, BeforeFieldInit] Timeline.Tree`2
+  [Private, InitOnly] Timeline.GroupNode`1<TGroup> Timeline.Tree`2::_rootGroup
+  [Private, InitOnly] System.Collections.Generic.Dictionary`2<System.Int32,Timeline.INode> Timeline.Tree`2::_nodes
+  [Public, HideBySig, SpecialName] System.Collections.Generic.List`1<Timeline.INode> Timeline.Tree`2::get_tree()
+  [Public, HideBySig] Timeline.LeafNode`1<TLeaf> Timeline.Tree`2::AddLeaf(TLeaf,Timeline.GroupNode`1<TGroup>)
+  [Public, HideBySig] Timeline.GroupNode`1<TGroup> Timeline.Tree`2::AddGroup(TGroup,Timeline.GroupNode`1<TGroup>)
+  [Public, HideBySig] Timeline.LeafNode`1<TLeaf> Timeline.Tree`2::GetLeafNode(TLeaf)
+  [Public, HideBySig] Timeline.GroupNode`1<TGroup> Timeline.Tree`2::GetGroupNode(TGroup)
+  [Public, HideBySig] System.Void Timeline.Tree`2::Recurse(System.Action`2<Timeline.INode,System.Int32>)
+  [Public, HideBySig] System.Void Timeline.Tree`2::Recurse(Timeline.GroupNode`1<TGroup>,System.Action`2<Timeline.INode,System.Int32>)
+  [Public, HideBySig] System.Boolean Timeline.Tree`2::Any(System.Func`2<Timeline.LeafNode`1<TLeaf>,System.Boolean>)
+  [Public, HideBySig] System.Boolean Timeline.Tree`2::Any(Timeline.GroupNode`1<TGroup>,System.Func`2<Timeline.LeafNode`1<TLeaf>,System.Boolean>)
+  [Public, HideBySig] System.Void Timeline.Tree`2::RemoveLeaf(TLeaf)
+  [Public, HideBySig] System.Void Timeline.Tree`2::RemoveGroup(TGroup)
+  [Public, HideBySig] System.Void Timeline.Tree`2::Remove(Timeline.INode)
+  [Public, HideBySig] System.Void Timeline.Tree`2::Clear()
+  [Public, HideBySig] System.Void Timeline.Tree`2::ParentTo(Timeline.INode,Timeline.GroupNode`1<TGroup>)
+  [Public, HideBySig] System.Void Timeline.Tree`2::ParentTo(System.Collections.Generic.IEnumerable`1<Timeline.INode>,Timeline.GroupNode`1<TGroup>)
+  [Public, HideBySig] Timeline.GroupNode`1<TGroup> Timeline.Tree`2::GroupTogether(System.Collections.Generic.IEnumerable`1<TLeaf>,TGroup)
+  [Public, HideBySig] System.Void Timeline.Tree`2::MoveUp(Timeline.INode)
+  [Public, HideBySig] System.Void Timeline.Tree`2::MoveUp(System.Collections.Generic.IEnumerable`1<Timeline.INode>)
+  [Public, HideBySig] System.Void Timeline.Tree`2::MoveDown(Timeline.INode)
+  [Public, HideBySig] System.Void Timeline.Tree`2::MoveDown(System.Collections.Generic.IEnumerable`1<Timeline.INode>)
+  [Private, HideBySig] System.Void Timeline.Tree`2::RemoveInternal(Timeline.INode)
+  [Private, Static, HideBySig] System.Void Timeline.Tree`2::RemoveRecursive(Timeline.GroupNode`1<TGroup>,Timeline.INode)
+  [Private, HideBySig] System.Void Timeline.Tree`2::Recurse(Timeline.GroupNode`1<TGroup>,System.Action`2<Timeline.INode,System.Int32>,System.Int32)
+  [Public, HideBySig, SpecialName, RTSpecialName] System.Void Timeline.Tree`2::.ctor()
+  [Private, HideBySig] System.Int32 Timeline.Tree`2::<MoveUp>b__20_0(Timeline.INode)
+  [Private, HideBySig] System.Int32 Timeline.Tree`2::<MoveDown>b__22_0(Timeline.INode)
+[NestedAssembly, ExplicitLayout, Sealed] <PrivateImplementationDetails>/__StaticArrayInitTypeSize=128

@@ -1,0 +1,908 @@
+{
+  "seed": 20261129,
+  "split_assignment": null,
+  "cross_character_validation": null,
+  "policy": "Keep each pose family together. The collected character alone cannot furnish a role-disjoint test set.",
+  "groups": [
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_000",
+      "samples": [
+        "p2_000_0",
+        "p2_000_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_001",
+      "samples": [
+        "p2_001_0",
+        "p2_001_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_002",
+      "samples": [
+        "p2_002_0",
+        "p2_002_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_003",
+      "samples": [
+        "p2_003_0",
+        "p2_003_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_004",
+      "samples": [
+        "p2_004_0",
+        "p2_004_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_005",
+      "samples": [
+        "p2_005_0",
+        "p2_005_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_006",
+      "samples": [
+        "p2_006_0",
+        "p2_006_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_007",
+      "samples": [
+        "p2_007_0",
+        "p2_007_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_008",
+      "samples": [
+        "p2_008_0",
+        "p2_008_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_009",
+      "samples": [
+        "p2_009_0",
+        "p2_009_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_010",
+      "samples": [
+        "p2_010_0",
+        "p2_010_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_011",
+      "samples": [
+        "p2_011_0",
+        "p2_011_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_012",
+      "samples": [
+        "p2_012_0",
+        "p2_012_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_013",
+      "samples": [
+        "p2_013_0",
+        "p2_013_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_014",
+      "samples": [
+        "p2_014_0",
+        "p2_014_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_015",
+      "samples": [
+        "p2_015_0",
+        "p2_015_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_016",
+      "samples": [
+        "p2_016_0",
+        "p2_016_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_017",
+      "samples": [
+        "p2_017_0",
+        "p2_017_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_018",
+      "samples": [
+        "p2_018_0",
+        "p2_018_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_019",
+      "samples": [
+        "p2_019_0",
+        "p2_019_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_020",
+      "samples": [
+        "p2_020_0",
+        "p2_020_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_021",
+      "samples": [
+        "p2_021_0",
+        "p2_021_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_022",
+      "samples": [
+        "p2_022_0",
+        "p2_022_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_023",
+      "samples": [
+        "p2_023_0",
+        "p2_023_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_024",
+      "samples": [
+        "p2_024_0",
+        "p2_024_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_025",
+      "samples": [
+        "p2_025_0",
+        "p2_025_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_026",
+      "samples": [
+        "p2_026_0",
+        "p2_026_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_027",
+      "samples": [
+        "p2_027_0",
+        "p2_027_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_028",
+      "samples": [
+        "p2_028_0",
+        "p2_028_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_029",
+      "samples": [
+        "p2_029_0",
+        "p2_029_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_030",
+      "samples": [
+        "p2_030_0",
+        "p2_030_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_031",
+      "samples": [
+        "p2_031_0",
+        "p2_031_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_032",
+      "samples": [
+        "p2_032_0",
+        "p2_032_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_033",
+      "samples": [
+        "p2_033_0",
+        "p2_033_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_034",
+      "samples": [
+        "p2_034_0",
+        "p2_034_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_035",
+      "samples": [
+        "p2_035_0",
+        "p2_035_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_036",
+      "samples": [
+        "p2_036_0",
+        "p2_036_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_037",
+      "samples": [
+        "p2_037_0",
+        "p2_037_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_038",
+      "samples": [
+        "p2_038_0",
+        "p2_038_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_039",
+      "samples": [
+        "p2_039_0",
+        "p2_039_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_040",
+      "samples": [
+        "p2_040_0",
+        "p2_040_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_041",
+      "samples": [
+        "p2_041_0",
+        "p2_041_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_042",
+      "samples": [
+        "p2_042_0",
+        "p2_042_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_043",
+      "samples": [
+        "p2_043_0",
+        "p2_043_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_044",
+      "samples": [
+        "p2_044_0",
+        "p2_044_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_045",
+      "samples": [
+        "p2_045_0",
+        "p2_045_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_046",
+      "samples": [
+        "p2_046_0",
+        "p2_046_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_047",
+      "samples": [
+        "p2_047_0",
+        "p2_047_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_048",
+      "samples": [
+        "p2_048_0",
+        "p2_048_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_049",
+      "samples": [
+        "p2_049_0",
+        "p2_049_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_050",
+      "samples": [
+        "p2_050_0",
+        "p2_050_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_051",
+      "samples": [
+        "p2_051_0",
+        "p2_051_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_052",
+      "samples": [
+        "p2_052_0",
+        "p2_052_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_053",
+      "samples": [
+        "p2_053_0",
+        "p2_053_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_054",
+      "samples": [
+        "p2_054_0",
+        "p2_054_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_055",
+      "samples": [
+        "p2_055_0",
+        "p2_055_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_056",
+      "samples": [
+        "p2_056_0",
+        "p2_056_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_057",
+      "samples": [
+        "p2_057_0",
+        "p2_057_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_058",
+      "samples": [
+        "p2_058_0",
+        "p2_058_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_059",
+      "samples": [
+        "p2_059_0",
+        "p2_059_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_060",
+      "samples": [
+        "p2_060_0",
+        "p2_060_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_061",
+      "samples": [
+        "p2_061_0",
+        "p2_061_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_062",
+      "samples": [
+        "p2_062_0",
+        "p2_062_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_063",
+      "samples": [
+        "p2_063_0",
+        "p2_063_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_064",
+      "samples": [
+        "p2_064_0",
+        "p2_064_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_065",
+      "samples": [
+        "p2_065_0",
+        "p2_065_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_066",
+      "samples": [
+        "p2_066_0",
+        "p2_066_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_067",
+      "samples": [
+        "p2_067_0",
+        "p2_067_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_068",
+      "samples": [
+        "p2_068_0",
+        "p2_068_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_069",
+      "samples": [
+        "p2_069_0",
+        "p2_069_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_070",
+      "samples": [
+        "p2_070_0",
+        "p2_070_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_071",
+      "samples": [
+        "p2_071_0",
+        "p2_071_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_072",
+      "samples": [
+        "p2_072_0",
+        "p2_072_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_073",
+      "samples": [
+        "p2_073_0",
+        "p2_073_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_074",
+      "samples": [
+        "p2_074_0",
+        "p2_074_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_075",
+      "samples": [
+        "p2_075_0",
+        "p2_075_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_076",
+      "samples": [
+        "p2_076_0",
+        "p2_076_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_077",
+      "samples": [
+        "p2_077_0",
+        "p2_077_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_078",
+      "samples": [
+        "p2_078_0",
+        "p2_078_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_079",
+      "samples": [
+        "p2_079_0",
+        "p2_079_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_080",
+      "samples": [
+        "p2_080_0",
+        "p2_080_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_081",
+      "samples": [
+        "p2_081_0",
+        "p2_081_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_082",
+      "samples": [
+        "p2_082_0",
+        "p2_082_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_083",
+      "samples": [
+        "p2_083_0",
+        "p2_083_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_084",
+      "samples": [
+        "p2_084_0",
+        "p2_084_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_085",
+      "samples": [
+        "p2_085_0",
+        "p2_085_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_086",
+      "samples": [
+        "p2_086_0",
+        "p2_086_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_087",
+      "samples": [
+        "p2_087_0",
+        "p2_087_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_088",
+      "samples": [
+        "p2_088_0",
+        "p2_088_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_089",
+      "samples": [
+        "p2_089_0",
+        "p2_089_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_090",
+      "samples": [
+        "p2_090_0",
+        "p2_090_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_091",
+      "samples": [
+        "p2_091_0",
+        "p2_091_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_092",
+      "samples": [
+        "p2_092_0",
+        "p2_092_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_093",
+      "samples": [
+        "p2_093_0",
+        "p2_093_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_094",
+      "samples": [
+        "p2_094_0",
+        "p2_094_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_095",
+      "samples": [
+        "p2_095_0",
+        "p2_095_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_096",
+      "samples": [
+        "p2_096_0",
+        "p2_096_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_097",
+      "samples": [
+        "p2_097_0",
+        "p2_097_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_098",
+      "samples": [
+        "p2_098_0",
+        "p2_098_1"
+      ]
+    },
+    {
+      "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+      "character_id": "character_001",
+      "pose_family_id": "family_099",
+      "samples": [
+        "p2_099_0",
+        "p2_099_1"
+      ]
+    }
+  ]
+}

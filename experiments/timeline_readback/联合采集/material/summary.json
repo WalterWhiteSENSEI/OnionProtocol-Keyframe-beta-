@@ -1,0 +1,21 @@
+{
+  "session": "300c0491027d420abc6f48ce674c592a",
+  "sha256": "588c3d2cefe5a16362586961b759505e17358b9029f38f070160aec521bd4504",
+  "target": {
+    "key": 0,
+    "path": "N_chouisei/N_move/acs_O_cube",
+    "renderer": -12964,
+    "index": 0,
+    "material": "m_koi_stu_kihon01_02 (Instance) (Instance)",
+    "instance": -13222,
+    "shader": "Shader Forge/main_item_studio_alpha",
+    "value": 0.5,
+    "override": null,
+    "original": null
+  },
+  "property": "Cutoff",
+  "requested": 0.625,
+  "untouched_slots": 1,
+  "restored": true,
+  "cleanup": true
+}

@@ -1,0 +1,120 @@
+[
+  {
+    "task_id": "historical_candidate_replay",
+    "priority": "P0",
+    "status": "blocked",
+    "evidence_paths": [
+      "validation/offline_candidate_gate.json",
+      "sessions/030a551ab542400c80bd2ac6a1c33d48/evidence/source_baseline.json"
+    ],
+    "reason": "Live source session and FK expected-before values do not match. Re-solve and bind to this live baseline before replay.",
+    "counts": {}
+  },
+  {
+    "task_id": "fk_registry_and_response",
+    "priority": "P0",
+    "status": "partial",
+    "evidence_paths": [
+      "sessions/030a551ab542400c80bd2ac6a1c33d48/controller_mapping.json",
+      "sessions/030a551ab542400c80bd2ac6a1c33d48/operations.json"
+    ],
+    "reason": "Runtime list captured. Tested FK axes and combinations are scoped to the loaded character. Whole-hand presets, wrap and clamp sweeps are open.",
+    "counts": {
+      "trials": 39,
+      "successful": 37
+    }
+  },
+  {
+    "task_id": "ik_modes_and_residuals",
+    "priority": "P0",
+    "status": "partial",
+    "evidence_paths": [
+      "validation/closed_loop_metrics.json",
+      "sessions/030a551ab542400c80bd2ac6a1c33d48/operations.json"
+    ],
+    "reason": "Both mode orders, two root orientations, combined endpoints and auxiliary rows were sampled. Explicit-parent nonconnect, attachment and a different-chain-only mix are open.",
+    "counts": {
+      "trials": 11,
+      "within_effector_tolerance": 3
+    }
+  },
+  {
+    "task_id": "refusal_and_cleanup",
+    "priority": "P0",
+    "status": "completed",
+    "evidence_paths": [
+      "sessions/030a551ab542400c80bd2ac6a1c33d48/evidence/rejection.json",
+      "validation/cleanup.json"
+    ],
+    "reason": "Preflight tests use the same FK gate check without issuing a write. Restore errors are recorded independently from registry cleanup.",
+    "counts": {}
+  },
+  {
+    "task_id": "landmarks_and_joint_geometry",
+    "priority": "P1",
+    "status": "partial",
+    "evidence_paths": [
+      "anatomy/landmarks.json",
+      "anatomy/joint_axes.json",
+      "anatomy/palm_surface.json"
+    ],
+    "reason": "Same-frame bone landmarks, included angles and unsigned opposite hand-mesh samples when available. Signed palm direction, distal skin tip, elbow flexion sign and foot contact plane remain unresolved.",
+    "counts": {}
+  },
+  {
+    "task_id": "binding_and_scale",
+    "priority": "P1",
+    "status": "partial",
+    "evidence_paths": [
+      "anatomy/binding_scale.json"
+    ],
+    "reason": "Uniform/nonuniform root-scale trials and historical bindposes. Metre conversion, full binding rest and independently edited morphology remain unresolved.",
+    "counts": {}
+  },
+  {
+    "task_id": "collider_probes_and_consumers",
+    "priority": "P1",
+    "status": "partial",
+    "evidence_paths": [
+      "geometry/probe_results.json",
+      "geometry/consumer_mapping.json",
+      "geometry/collider_rules.json"
+    ],
+    "reason": "X/Z native capsule rays plus shear, mirror, degeneration and dynamic bounds. J694 instance association, skin correspondence and actual self-contact remain unresolved.",
+    "counts": {
+      "trials": 10
+    }
+  },
+  {
+    "task_id": "runtime_pose_dataset",
+    "priority": "P2",
+    "status": "completed",
+    "evidence_paths": [
+      "dataset/samples.jsonl",
+      "dataset/pose_pairs.jsonl",
+      "validation/validation.json"
+    ],
+    "reason": "FK-centered dataset. IK closed-loop residuals and gated states are in the P0 log. Distinct characters, physical contact labels and an independent cross-character split are unavailable in this run.",
+    "counts": {
+      "samples": 200,
+      "pairs": 100,
+      "families": 100
+    }
+  },
+  {
+    "task_id": "camera_and_scene_interface",
+    "priority": "P3",
+    "status": "partial",
+    "evidence_paths": [
+      "sessions/030a551ab542400c80bd2ac6a1c33d48/evidence/projection.json",
+      "sessions/030a551ab542400c80bd2ac6a1c33d48/evidence/scene_capabilities.json",
+      "supplement/observations.json",
+      "validation/supplement_validation.json"
+    ],
+    "reason": "Projection matrices, named interfaces and relative roots with an in-memory duplicate. Save/load round-trip, physical support, attachment and distinct-character interactions remain open.",
+    "counts": {
+      "same_frame_projection_records": 56,
+      "two_object_conditions": 5
+    }
+  }
+]

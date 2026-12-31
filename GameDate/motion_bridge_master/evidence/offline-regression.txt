@@ -1,0 +1,14 @@
+s..........F
+======================================================================
+FAIL: test_unreachable_and_soft_priority (test_motion_v02.MotionTests.test_unreachable_and_soft_priority)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Code\KKAI\tests\test_motion_v02.py", line 28, in test_unreachable_and_soft_priority
+    s=solve_pose(r,goals,active=[n]);self.assertTrue(s['feasible']);self.assertFalse(s['goals'][1]['met'])
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.073s
+
+FAILED (failures=1, skipped=1)

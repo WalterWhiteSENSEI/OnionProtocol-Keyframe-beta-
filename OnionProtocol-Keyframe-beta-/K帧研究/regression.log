@@ -1,0 +1,51 @@
+=== RUN   TestKKAIKeyCount
+    kkai_key_count_test.go:17: direct keys=3 counted=3 perTrack=1 previewTimes=1 classification=dynamic
+--- PASS: TestKKAIKeyCount (0.00s)
+=== RUN   TestKKAIRealDesktop
+    kkai_survey_test.go:341: S20 first track 120 times, 43 within 42.2 seconds
+    kkai_survey_test.go:378: S34 7 tracks 658 keys, exact source slices, target 8, selected sha256 69407db0d37c3b6543db7546bf48766df3d05a9f1d225d747e635185be3babe0
+--- PASS: TestKKAIRealDesktop (8.98s)
+=== RUN   TestModCardDependenciesMatchV2SceneRules
+--- PASS: TestModCardDependenciesMatchV2SceneRules (0.00s)
+=== RUN   TestModCardDependenciesStreamLargeScene
+--- PASS: TestModCardDependenciesStreamLargeScene (0.06s)
+=== RUN   TestCompletionSceneSkipsOversizedTexture
+--- PASS: TestCompletionSceneSkipsOversizedTexture (0.00s)
+=== RUN   TestCompletionSceneAcrossWindows
+--- PASS: TestCompletionSceneAcrossWindows (0.01s)
+=== RUN   TestCompletionSceneBoundsAndCancellation
+--- PASS: TestCompletionSceneBoundsAndCancellation (0.00s)
+=== RUN   TestCompletionSceneCacheRechecksChangedCard
+--- PASS: TestCompletionSceneCacheRechecksChangedCard (0.03s)
+=== RUN   TestSceneDigest
+--- PASS: TestSceneDigest (0.00s)
+=== RUN   TestSceneCacheAdmissionAndStop
+--- PASS: TestSceneCacheAdmissionAndStop (0.00s)
+=== RUN   TestSceneCacheRechecksSource
+--- PASS: TestSceneCacheRechecksSource (0.00s)
+=== RUN   TestUnityStream
+--- PASS: TestUnityStream (0.00s)
+=== RUN   TestSceneAnalyzeExportAndExtract
+--- PASS: TestSceneAnalyzeExportAndExtract (0.01s)
+=== RUN   TestSceneTimelineErrorsRemainInReport
+--- PASS: TestSceneTimelineErrorsRemainInReport (0.00s)
+=== RUN   TestSceneObjectLabelsByDictionaryKey
+--- PASS: TestSceneObjectLabelsByDictionaryKey (0.00s)
+=== RUN   TestSceneTimelineExportBeyondPreview
+--- PASS: TestSceneTimelineExportBeyondPreview (0.26s)
+=== RUN   TestSceneTrackBindingsAndSelection
+--- PASS: TestSceneTrackBindingsAndSelection (0.00s)
+=== RUN   TestSceneWorkbenchPreviewsAndSelectedExtraction
+--- PASS: TestSceneWorkbenchPreviewsAndSelectedExtraction (0.01s)
+=== RUN   TestSceneExtractNumberedCoverAndPaddedPortrait
+--- PASS: TestSceneExtractNumberedCoverAndPaddedPortrait (0.01s)
+=== RUN   TestSceneV2FixtureExtraction
+    scene_analysis_test.go:413: provide V2 scene card samples for cross-version extraction verification
+--- SKIP: TestSceneV2FixtureExtraction (0.00s)
+=== RUN   TestSceneV2ReportAndJSON
+    scene_analysis_test.go:456: provide V2 scene report and JSON references
+--- SKIP: TestSceneV2ReportAndJSON (0.00s)
+=== RUN   TestShareSceneStructuralTimelineAndAutomaticPlayback
+--- PASS: TestShareSceneStructuralTimelineAndAutomaticPlayback (0.00s)
+PASS
+ok  	onionprotocol-desktop/internal/desktop	9.397s

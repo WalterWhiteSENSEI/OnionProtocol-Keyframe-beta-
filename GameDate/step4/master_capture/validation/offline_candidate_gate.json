@@ -1,0 +1,231 @@
+{
+  "schema": "kkai.master.candidate_gate.v1",
+  "decision": "rejected_before_write",
+  "old_session": "e8ea6d4605f6474699cf62a8c955dd8e",
+  "matches_historical_manifest": true,
+  "current_session": "030a551ab542400c80bd2ac6a1c33d48",
+  "historical_snapshot": "fk_nonzero_reference",
+  "historical_plan_executable": false,
+  "historical_plan": {
+    "repository_path": "data/processed/game_control/offline_candidate.json",
+    "sha256": "307be8f3e1dd64c0a7e218a095869d8145527dc7cc969db61f126da640f31cf5"
+  },
+  "historical_frame": {
+    "game_date_path": "step3/calibration_next/snapshots/fk_nonzero_reference.json",
+    "sha256": "e99256ea005619b2fca09e2d7ffe1ce58e669d309fa936952cf13d3233889afd"
+  },
+  "current_frame": "sessions/030a551ab542400c80bd2ac6a1c33d48/evidence/source_baseline.json",
+  "matching_character_relative_bone_paths": 992,
+  "counts": [
+    992,
+    992
+  ],
+  "character_identity_verified_across_sessions": null,
+  "root_world_then": [
+    [
+      1,
+      0,
+      0,
+      -1.37986422e-06
+    ],
+    [
+      0,
+      1,
+      0,
+      1.23611975
+    ],
+    [
+      0,
+      0,
+      1,
+      -0.02477312
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "root_world_now": [
+    [
+      1,
+      0,
+      0,
+      -1.37986422e-06
+    ],
+    [
+      0,
+      1,
+      0,
+      1.23611975
+    ],
+    [
+      0,
+      0,
+      1,
+      -0.02477312
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "root_matrix_max_component_delta": 0.0,
+  "local_matrix_max_component_delta": {
+    "n": 992,
+    "median": 0.0,
+    "p95": 1.910631349999892e-05,
+    "max": 0.6222946
+  },
+  "commands": [
+    {
+      "semantic": "right_shoulder",
+      "path": "/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]",
+      "historical_id": "fk:159:15",
+      "current_source_id": "fk:16:15",
+      "expected_raw": [
+        11,
+        -19,
+        27
+      ],
+      "current_raw": [
+        0,
+        0,
+        0
+      ],
+      "local_matrix_then": [
+        [
+          0.8142607,
+          -0.484606981,
+          -0.319586575,
+          0.09395945
+        ],
+        [
+          0.445649445,
+          0.874636233,
+          -0.190809026,
+          0
+        ],
+        [
+          0.371989369,
+          0.0129447132,
+          0.9281467,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "local_matrix_now": [
+        [
+          0.9991036,
+          -4.64105954e-09,
+          0.0423311628,
+          0.09395945
+        ],
+        [
+          -8.935016e-09,
+          1,
+          3.20521963e-07,
+          0
+        ],
+        [
+          -0.0423311628,
+          -3.206129e-07,
+          0.9991036,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "semantic": "right_elbow",
+      "path": "/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]/cf_j_forearm01_R[4]",
+      "historical_id": "fk:160:16",
+      "current_source_id": "fk:17:16",
+      "expected_raw": [
+        -13,
+        17,
+        29
+      ],
+      "current_raw": [
+        0,
+        0,
+        0
+      ],
+      "local_matrix_then": [
+        [
+          0.8045174,
+          -0.521149,
+          0.284878224,
+          0.253053
+        ],
+        [
+          0.472384065,
+          0.85220325,
+          0.224951059,
+          4.93654056e-07
+        ],
+        [
+          -0.360007137,
+          -0.04640513,
+          0.931794763,
+          -4.99104281e-05
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "local_matrix_now": [
+        [
+          0.9991023,
+          6.81462e-06,
+          -0.04236289,
+          0.253053
+        ],
+        [
+          -1.06706248e-05,
+          1,
+          -9.079703e-05,
+          4.93654056e-07
+        ],
+        [
+          0.04236289,
+          9.116757e-05,
+          0.9991023,
+          -4.99104281e-05
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "historical_desired_wrist_world_unity_u": [
+    0.426950663,
+    2.81226039,
+    0.0793964
+  ],
+  "historical_target_source": {
+    "game_date_path": "step3/calibration_next/snapshots/fk_chain_shoulder_elbow.json",
+    "sha256": "71deaa2ff5ff7061eaf2a49c2c12af9413fef22cfbc0980ae6bd471f1156eeb5"
+  },
+  "reason": "Session-scoped identity and nonzero FK preconditions are not established in the live source. No historical values were sent."
+}

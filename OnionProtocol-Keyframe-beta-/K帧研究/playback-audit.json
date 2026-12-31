@@ -1,0 +1,26 @@
+{
+  "scene": "S34",
+  "sourceXmlSha256": "58658581033d6d29e5087457699e1b785be1d37119e14d668c330d89582565bb",
+  "mode": "offline",
+  "timeRange": "[0,93)",
+  "testTimes": 22670,
+  "gridHz": 240,
+  "packetBytes": 20680,
+  "channels": 8,
+  "tracks": [
+    {
+      "joint": "cf_j_neck",
+      "rawKeys": 64,
+      "maxOnionDeg": 0.00011055626998826764,
+      "maxPacketCoefficientsDeg": 0.00010910946612599647,
+      "loopGapDeg": 21.87883464652289
+    },
+    {
+      "joint": "cf_j_head",
+      "rawKeys": 83,
+      "maxOnionDeg": 0.00007768871060327629,
+      "maxPacketCoefficientsDeg": 0.0000768396281626449,
+      "loopGapDeg": 12.939089472788888
+    }
+  ]
+}

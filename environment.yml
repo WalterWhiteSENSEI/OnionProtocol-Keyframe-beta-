@@ -1,0 +1,19 @@
+name: KKAI
+
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - sympy
+  - matplotlib
+  - plotly
+  - pandas
+  - networkx
+  - jupyterlab
+  - ipykernel
+  - pytest
+  - beautifulsoup4
+  - requests
+  - pip
+  - pip:
+      - pdfplumber

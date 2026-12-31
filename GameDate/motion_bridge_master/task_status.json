@@ -1,0 +1,88 @@
+[
+  {
+    "task_id": "P0.1",
+    "status": "done",
+    "evidence": [
+      "inventory/load_comparison.json",
+      "inventory/timeline_live_models.json",
+      "api/README.md"
+    ],
+    "reason": "Installed binaries and live registered models reconciled. Native clock and persistence are evidenced by IL."
+  },
+  {
+    "task_id": "P0.2.baseline",
+    "status": "done",
+    "evidence": [
+      "capture/sessions/7ed246f061b94e33908ab00bff686b1e/snapshots/motion_baseline.json",
+      "execution/validation.json"
+    ],
+    "reason": "Pure FK baseline, full affine state and MasterCapture.verify_hashes passed."
+  },
+  {
+    "task_id": "P0.2.offline_candidate",
+    "status": "done",
+    "evidence": [
+      "generated/game_motion.json",
+      "generated/offline_validation.json"
+    ],
+    "reason": "Fresh same-session solver output, explicitly offline-only."
+  },
+  {
+    "task_id": "P0.2.live_replay",
+    "status": "blocked",
+    "evidence": [
+      "execution/candidate_seen.json",
+      "evidence/runtime-exit-last-matching-lines.txt"
+    ],
+    "reason": "Studio terminated after observing the candidate and before preflight snapshot or feedback. Cause is unresolved."
+  },
+  {
+    "task_id": "P0.3.A_B_G_H",
+    "status": "partial",
+    "evidence": [
+      "execution/timeline_delegate_witness.json"
+    ],
+    "reason": "Detached real delegates sampled. Registered tracks, native real-time clock and all timeline endpoints remain unmeasured."
+  },
+  {
+    "task_id": "P0.3.C_D_E_F_I_J_K_M",
+    "status": "blocked",
+    "evidence": [
+      "api/README.md",
+      "execution/candidate_seen.json"
+    ],
+    "reason": "No completed registered-track playback. Actual frame timing, key conflicts, IK coverage and pause/seek were not measured."
+  },
+  {
+    "task_id": "P0.3.L",
+    "status": "blocked",
+    "evidence": [
+      "api/README.md"
+    ],
+    "reason": "Scene persistence independently scoped to a separate authorized test scene. No scene was saved or loaded by this collector."
+  },
+  {
+    "task_id": "P1.fk",
+    "status": "partial",
+    "evidence": [
+      "anatomy/fk_response_index.json"
+    ],
+    "reason": "54 body and finger controls verified. Skirt/Hair tracked separately. This run did not verify affected descendant matrices at each signed input."
+  },
+  {
+    "task_id": "P1.geometry",
+    "status": "partial",
+    "evidence": [
+      "geometry/collider_evidence.json"
+    ],
+    "reason": "Baseline collider matrices and registrations collected. Need motion evidence for deforming geometry and signed surface landmarks."
+  },
+  {
+    "task_id": "P2",
+    "status": "blocked",
+    "evidence": [
+      "execution/validation.json"
+    ],
+    "reason": "No real replay feedback available for a motion dataset."
+  }
+]

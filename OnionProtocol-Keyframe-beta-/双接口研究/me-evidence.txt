@@ -1,0 +1,203 @@
+KK_MaterialEditor, Version=5.0.0.0, Culture=neutral, PublicKeyToken=null
+03A848EB008133C911C3BF8093CA766FF000586CD832AA2994EA46370A2C93F3
+System.Void KK_Plugins.MaterialEditor.SceneController::SetProjectorProperty(System.Int32,UnityEngine.Projector,MaterialEditorAPI.MaterialAPI/ProjectorProperties,System.Single,System.Boolean)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetRendererProperty(System.Int32,UnityEngine.Renderer,MaterialEditorAPI.MaterialAPI/RendererProperties,System.String,System.Boolean)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialNameProperty(System.Int32,UnityEngine.Renderer,UnityEngine.Material,System.String,System.Boolean)
+System.String KK_Plugins.MaterialEditor.SceneController::GetMaterialNamePropertyValue(System.Int32,UnityEngine.Renderer,UnityEngine.Material)
+System.String KK_Plugins.MaterialEditor.SceneController::GetMaterialNamePropertyValueOriginal(System.Int32,UnityEngine.Renderer,UnityEngine.Material)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialCubemapFromFile(System.Int32,UnityEngine.Material,System.String,System.String)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialCubemap(System.Int32,UnityEngine.Material,System.String,System.Byte[])
+UnityEngine.Cubemap KK_Plugins.MaterialEditor.SceneController::GetMaterialCubemap(System.Int32,UnityEngine.Material,System.String)
+System.Boolean KK_Plugins.MaterialEditor.SceneController::GetMaterialCubemapOriginal(System.Int32,UnityEngine.Material,System.String)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialFloatProperty(System.Int32,UnityEngine.Material,System.String,System.Single,System.Boolean)
+System.Nullable`1<System.Single> KK_Plugins.MaterialEditor.SceneController::GetMaterialFloatPropertyValue(System.Int32,UnityEngine.Material,System.String)
+System.Nullable`1<System.Single> KK_Plugins.MaterialEditor.SceneController::GetMaterialFloatPropertyValueOriginal(System.Int32,UnityEngine.Material,System.String)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialKeywordProperty(System.Int32,UnityEngine.Material,System.String,System.Boolean,System.Boolean)
+System.Nullable`1<System.Boolean> KK_Plugins.MaterialEditor.SceneController::GetMaterialKeywordPropertyValue(System.Int32,UnityEngine.Material,System.String)
+System.Nullable`1<System.Boolean> KK_Plugins.MaterialEditor.SceneController::GetMaterialKeywordPropertyValueOriginal(System.Int32,UnityEngine.Material,System.String)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialColorProperty(System.Int32,UnityEngine.Material,System.String,UnityEngine.Color,System.Boolean)
+System.Nullable`1<UnityEngine.Color> KK_Plugins.MaterialEditor.SceneController::GetMaterialColorPropertyValue(System.Int32,UnityEngine.Material,System.String)
+System.Nullable`1<UnityEngine.Color> KK_Plugins.MaterialEditor.SceneController::GetMaterialColorPropertyValueOriginal(System.Int32,UnityEngine.Material,System.String)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialVectorProperty(System.Int32,UnityEngine.Material,System.String,UnityEngine.Vector4,System.Boolean)
+System.Nullable`1<UnityEngine.Vector4> KK_Plugins.MaterialEditor.SceneController::GetMaterialVectorPropertyValue(System.Int32,UnityEngine.Material,System.String)
+System.Nullable`1<UnityEngine.Vector4> KK_Plugins.MaterialEditor.SceneController::GetMaterialVectorPropertyValueOriginal(System.Int32,UnityEngine.Material,System.String)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialTextureFromFile(System.Int32,UnityEngine.Material,System.String,System.String,System.Boolean)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialTexture(System.Int32,UnityEngine.Material,System.String,System.Byte[])
+UnityEngine.Texture KK_Plugins.MaterialEditor.SceneController::GetMaterialTexture(System.Int32,UnityEngine.Material,System.String)
+System.Boolean KK_Plugins.MaterialEditor.SceneController::GetMaterialTextureOriginal(System.Int32,UnityEngine.Material,System.String)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialTextureOffset(System.Int32,UnityEngine.Material,System.String,UnityEngine.Vector2,System.Boolean)
+System.Nullable`1<UnityEngine.Vector2> KK_Plugins.MaterialEditor.SceneController::GetMaterialTextureOffset(System.Int32,UnityEngine.Material,System.String)
+System.Nullable`1<UnityEngine.Vector2> KK_Plugins.MaterialEditor.SceneController::GetMaterialTextureOffsetOriginal(System.Int32,UnityEngine.Material,System.String)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialTextureScale(System.Int32,UnityEngine.Material,System.String,UnityEngine.Vector2,System.Boolean)
+System.Nullable`1<UnityEngine.Vector2> KK_Plugins.MaterialEditor.SceneController::GetMaterialTextureScale(System.Int32,UnityEngine.Material,System.String)
+System.Nullable`1<UnityEngine.Vector2> KK_Plugins.MaterialEditor.SceneController::GetMaterialTextureScaleOriginal(System.Int32,UnityEngine.Material,System.String)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialShader(System.Int32,UnityEngine.Material,System.String,System.Boolean)
+System.String KK_Plugins.MaterialEditor.SceneController::GetMaterialShader(System.Int32,UnityEngine.Material)
+System.String KK_Plugins.MaterialEditor.SceneController::GetMaterialShaderOriginal(System.Int32,UnityEngine.Material)
+System.Void KK_Plugins.MaterialEditor.SceneController::SetMaterialShaderRenderQueue(System.Int32,UnityEngine.Material,System.Int32,System.Boolean)
+System.Nullable`1<System.Int32> KK_Plugins.MaterialEditor.SceneController::GetMaterialShaderRenderQueue(System.Int32,UnityEngine.Material)
+System.Nullable`1<System.Int32> KK_Plugins.MaterialEditor.SceneController::GetMaterialShaderRenderQueueOriginal(System.Int32,UnityEngine.Material)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetProjectorProperty(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Projector,MaterialEditorAPI.MaterialAPI/ProjectorProperties,System.Single,UnityEngine.GameObject,System.Boolean)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetRendererProperty(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Renderer,MaterialEditorAPI.MaterialAPI/RendererProperties,System.String,UnityEngine.GameObject,System.Boolean)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialNameProperty(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Renderer,UnityEngine.Material,System.String,UnityEngine.GameObject,System.Boolean)
+System.String KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialNamePropertyValue(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Renderer,UnityEngine.Material,UnityEngine.GameObject)
+System.String KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialNamePropertyValueOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Renderer,UnityEngine.Material,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialCubemapFromFile(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,System.String,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialCubemap(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,System.Byte[],UnityEngine.GameObject)
+UnityEngine.Cubemap KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialCubemap(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Boolean KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialCubemapOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialFloatProperty(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,System.Single,UnityEngine.GameObject,System.Boolean)
+System.Nullable`1<System.Single> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialFloatPropertyValue(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Nullable`1<System.Single> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialFloatPropertyValueOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialKeywordProperty(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,System.Boolean,UnityEngine.GameObject,System.Boolean)
+System.Nullable`1<System.Boolean> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialKeywordPropertyValue(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Nullable`1<System.Boolean> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialKeywordPropertyValueOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialColorProperty(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.Color,UnityEngine.GameObject,System.Boolean)
+System.Nullable`1<UnityEngine.Color> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialColorPropertyValue(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Nullable`1<UnityEngine.Color> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialColorPropertyValueOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialVectorProperty(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.Vector4,UnityEngine.GameObject,System.Boolean)
+System.Nullable`1<UnityEngine.Vector4> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialVectorPropertyValue(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Nullable`1<UnityEngine.Vector4> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialVectorPropertyValueOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialTextureFromFile(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,System.String,UnityEngine.GameObject,System.Boolean)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialTexture(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,System.Byte[],UnityEngine.GameObject)
+UnityEngine.Texture KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialTexture(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Boolean KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialTextureOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialTextureOffset(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.Vector2,UnityEngine.GameObject,System.Boolean)
+System.Nullable`1<UnityEngine.Vector2> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialTextureOffset(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Nullable`1<UnityEngine.Vector2> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialTextureOffsetOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialTextureScale(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.Vector2,UnityEngine.GameObject,System.Boolean)
+System.Nullable`1<UnityEngine.Vector2> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialTextureScale(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Nullable`1<UnityEngine.Vector2> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialTextureScaleOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialShader(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.String,UnityEngine.GameObject,System.Boolean)
+System.String KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialShader(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,UnityEngine.GameObject)
+System.String KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialShaderOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,UnityEngine.GameObject)
+System.Void KK_Plugins.MaterialEditor.MaterialEditorCharaController::SetMaterialShaderRenderQueue(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,System.Int32,UnityEngine.GameObject,System.Boolean)
+System.Nullable`1<System.Int32> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialShaderRenderQueue(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,UnityEngine.GameObject)
+System.Nullable`1<System.Int32> KK_Plugins.MaterialEditor.MaterialEditorCharaController::GetMaterialShaderRenderQueueOriginal(System.Int32,KK_Plugins.MaterialEditor.MaterialEditorCharaController/ObjectType,UnityEngine.Material,UnityEngine.GameObject)
+MaterialEditorAPI.TimelineCompatibilityHelper/MaterialInfo MaterialEditorAPI.TimelineCompatibilityHelper::ReadMaterialInfoXml(Studio.ObjectCtrlInfo,System.Xml.XmlNode)
+IL_0000: ldarg.1
+IL_0001: callvirt System.Xml.XmlAttributeCollection System.Xml.XmlNode::get_Attributes()
+IL_0006: ldstr "gameObjectPath"
+IL_000b: callvirt System.Xml.XmlAttribute System.Xml.XmlAttributeCollection::get_ItemOf(System.String)
+IL_0010: callvirt System.String System.Xml.XmlNode::get_Value()
+IL_0015: ldarg.1
+IL_0016: callvirt System.Xml.XmlAttributeCollection System.Xml.XmlNode::get_Attributes()
+IL_001b: ldstr "materialName"
+IL_0020: callvirt System.Xml.XmlAttribute System.Xml.XmlAttributeCollection::get_ItemOf(System.String)
+IL_0025: callvirt System.String System.Xml.XmlNode::get_Value()
+IL_002a: ldarg.1
+IL_002b: callvirt System.Xml.XmlAttributeCollection System.Xml.XmlNode::get_Attributes()
+IL_0030: ldstr "propertyName"
+IL_0035: callvirt System.Xml.XmlAttribute System.Xml.XmlAttributeCollection::get_ItemOf(System.String)
+IL_003a: callvirt System.String System.Xml.XmlNode::get_Value()
+IL_003f: ldarg.1
+IL_0040: callvirt System.Xml.XmlAttributeCollection System.Xml.XmlNode::get_Attributes()
+IL_0045: ldstr "rendererName"
+IL_004a: callvirt System.Xml.XmlAttribute System.Xml.XmlAttributeCollection::get_ItemOf(System.String)
+IL_004f: callvirt System.String System.Xml.XmlNode::get_Value()
+IL_0054: newobj System.Void MaterialEditorAPI.TimelineCompatibilityHelper/MaterialInfo::.ctor(System.String,System.String,System.String,System.String)
+IL_0059: ret
+System.Boolean MaterialEditorAPI.TimelineCompatibilityHelper::CheckIntegrity(Studio.ObjectCtrlInfo,MaterialEditorAPI.TimelineCompatibilityHelper/MaterialInfo,System.Object,System.Object,MaterialEditorAPI.RowModel/RowItemType)
+IL_0000: ldarg.0
+IL_0001: brfalse.s IL_0079
+IL_0003: ldarg.1
+IL_0004: brfalse.s IL_0079
+IL_0006: ldarg.0
+IL_0007: isinst Studio.OCIItem
+IL_000c: stloc.0
+IL_000d: ldloc.0
+IL_000e: brfalse.s IL_0025
+IL_0010: ldloc.0
+IL_0011: ldfld UnityEngine.GameObject Studio.OCIItem::objectItem
+IL_0016: callvirt UnityEngine.Transform UnityEngine.GameObject::get_transform()
+IL_001b: ldnull
+IL_001c: call System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+IL_0021: brfalse.s IL_0025
+IL_0023: ldc.i4.0
+IL_0024: ret
+IL_0025: ldarg.0
+IL_0026: isinst Studio.OCIChar
+IL_002b: stloc.1
+IL_002c: ldloc.1
+IL_002d: brfalse.s IL_0070
+IL_002f: ldloc.1
+IL_0030: ldfld ChaControl Studio.OCIChar::charInfo
+IL_0035: ldnull
+IL_0036: call System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+IL_003b: brtrue.s IL_006e
+IL_003d: ldloc.1
+IL_003e: ldfld ChaControl Studio.OCIChar::charInfo
+IL_0043: callvirt UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_0048: ldnull
+IL_0049: call System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+IL_004e: brtrue.s IL_006e
+IL_0050: ldloc.1
+IL_0051: ldfld ChaControl Studio.OCIChar::charInfo
+IL_0056: callvirt UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_005b: ldarg.1
+IL_005c: ldfld System.String MaterialEditorAPI.TimelineCompatibilityHelper/MaterialInfo::subPath
+IL_0061: callvirt UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+IL_0066: ldnull
+IL_0067: call System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+IL_006c: brfalse.s IL_0070
+IL_006e: ldc.i4.0
+IL_006f: ret
+IL_0070: ldarg.1
+IL_0071: ldarg.s rowType
+IL_0073: callvirt System.Boolean MaterialEditorAPI.TimelineCompatibilityHelper/MaterialInfo::CheckIntegrity(MaterialEditorAPI.RowModel/RowItemType)
+IL_0078: ret
+IL_0079: ldc.i4.0
+IL_007a: ret
+System.Boolean MaterialEditorAPI.TimelineCompatibilityHelper::IsCompatibleWithTarget(MaterialEditorAPI.RowModel/RowItemType)
+IL_0000: call MaterialEditorAPI.SelectedInterpolable MaterialEditorAPI.MaterialEditorUI::get_selectedInterpolable()
+IL_0005: brfalse IL_008e
+IL_000a: call MaterialEditorAPI.SelectedInterpolable MaterialEditorAPI.MaterialEditorUI::get_selectedInterpolable()
+IL_000f: ldfld UnityEngine.GameObject MaterialEditorAPI.SelectedInterpolable::GameObject
+IL_0014: ldnull
+IL_0015: call System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)
+IL_001a: brfalse.s IL_008e
+IL_001c: call MaterialEditorAPI.SelectedInterpolable MaterialEditorAPI.MaterialEditorUI::get_selectedInterpolable()
+IL_0021: ldfld MaterialEditorAPI.RowModel/RowItemType MaterialEditorAPI.SelectedInterpolable::RowType
+IL_0026: ldarg.0
+IL_0027: bne.un.s IL_008e
+IL_0029: ldarg.0
+IL_002a: brtrue.s IL_003f
+IL_002c: call MaterialEditorAPI.SelectedInterpolable MaterialEditorAPI.MaterialEditorUI::get_selectedInterpolable()
+IL_0031: ldfld System.String MaterialEditorAPI.SelectedInterpolable::RendererName
+IL_0036: call System.Boolean MaterialEditorAPI.Extensions::IsNullOrEmpty(System.String)
+IL_003b: brtrue.s IL_003f
+IL_003d: ldc.i4.1
+IL_003e: ret
+IL_003f: ldarg.0
+IL_0040: ldc.i4.7
+IL_0041: bne.un.s IL_0056
+IL_0043: call MaterialEditorAPI.SelectedInterpolable MaterialEditorAPI.MaterialEditorUI::get_selectedInterpolable()
+IL_0048: ldfld System.String MaterialEditorAPI.SelectedInterpolable::MaterialName
+IL_004d: call System.Boolean MaterialEditorAPI.Extensions::IsNullOrEmpty(System.String)
+IL_0052: brtrue.s IL_0056
+IL_0054: ldc.i4.1
+IL_0055: ret
+IL_0056: ldarg.0
+IL_0057: ldc.i4.s 10
+IL_0059: beq.s IL_006a
+IL_005b: ldarg.0
+IL_005c: ldc.i4.s 12
+IL_005e: beq.s IL_006a
+IL_0060: ldarg.0
+IL_0061: ldc.i4.s 13
+IL_0063: beq.s IL_006a
+IL_0065: ldarg.0
+IL_0066: ldc.i4.s 16
+IL_0068: bne.un.s IL_008e
+IL_006a: call MaterialEditorAPI.SelectedInterpolable MaterialEditorAPI.MaterialEditorUI::get_selectedInterpolable()
+IL_006f: ldfld System.String MaterialEditorAPI.SelectedInterpolable::MaterialName
+IL_0074: call System.Boolean MaterialEditorAPI.Extensions::IsNullOrEmpty(System.String)
+IL_0079: brtrue.s IL_008e
+IL_007b: call MaterialEditorAPI.SelectedInterpolable MaterialEditorAPI.MaterialEditorUI::get_selectedInterpolable()
+IL_0080: ldfld System.String MaterialEditorAPI.SelectedInterpolable::PropertyName
+IL_0085: call System.Boolean MaterialEditorAPI.Extensions::IsNullOrEmpty(System.String)
+IL_008a: brtrue.s IL_008e
+IL_008c: ldc.i4.1
+IL_008d: ret
+IL_008e: ldc.i4.0
+IL_008f: ret

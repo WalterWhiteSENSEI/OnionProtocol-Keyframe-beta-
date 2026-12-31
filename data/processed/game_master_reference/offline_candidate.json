@@ -1,0 +1,47 @@
+{
+  "schema": "kkai.offline_control_plan.v1",
+  "session": "030a551ab542400c80bd2ac6a1c33d48",
+  "snapshot": "p0_fk_positive_chain_before",
+  "frame_index": 949809,
+  "snapshot_sha256": "d868df750aaf96f2e54823c8a1e930a8610642fdd778ac804807460d8a1e652a",
+  "executable": false,
+  "goal_raw_unity_u": [
+    0.520018756,
+    2.7293365,
+    0.02056387
+  ],
+  "predicted_residual_u": 6.958685155003669e-12,
+  "trial_envelope_delta_deg": 30,
+  "commands": [
+    {
+      "controller_id": "fk:159:15",
+      "bone_id": "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]",
+      "field": "ChangeAmount.rot",
+      "expected_before": [
+        0,
+        0,
+        0
+      ],
+      "value": [
+        4.411234413910265,
+        -0.06893959375557632,
+        14.624721019494102
+      ]
+    },
+    {
+      "controller_id": "fk:160:16",
+      "bone_id": "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]/cf_j_forearm01_R[4]",
+      "field": "ChangeAmount.rot",
+      "expected_before": [
+        0,
+        0,
+        0
+      ],
+      "value": [
+        -0.10315620175982672,
+        -13.81565853130627,
+        20.313114982028242
+      ]
+    }
+  ]
+}

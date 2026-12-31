@@ -1,0 +1,1870 @@
+TAP version 13
+# Subtest: each axis preset turns its signed arrow toward the front position
+ok 1 - each axis preset turns its signed arrow toward the front position
+  ---
+  duration_ms: 1.9199
+  type: 'test'
+  ...
+# Subtest: orbit is orthonormal in camera space, with true foreshortening and Z up
+ok 2 - orbit is orthonormal in camera space, with true foreshortening and Z up
+  ---
+  duration_ms: 8.0639
+  type: 'test'
+  ...
+# Subtest: AZ catalog keeps all four groups and native shader defaults for both editions
+ok 3 - AZ catalog keeps all four groups and native shader defaults for both editions
+  ---
+  duration_ms: 7.1156
+  type: 'test'
+  ...
+# Subtest: ME overrides survive a legacy AZ shader change, including zero and queue
+ok 4 - ME overrides survive a legacy AZ shader change, including zero and queue
+  ---
+  duration_ms: 0.6482
+  type: 'test'
+  ...
+# Subtest: facial makeup keeps its authored secondary UVs without replacing the face atlas
+ok 5 - facial makeup keeps its authored secondary UVs without replacing the face atlas
+  ---
+  duration_ms: 4.2279
+  type: 'test'
+  ...
+# Subtest: duplicate renderer names resolve by instance and preserve sparse material slots
+ok 6 - duplicate renderer names resolve by instance and preserve sparse material slots
+  ---
+  duration_ms: 1.6303
+  type: 'test'
+  ...
+# Subtest: Unity clip keeps unbound offsets, skips IK tracks and transmits shaped bind corrections
+ok 7 - Unity clip keeps unbound offsets, skips IK tracks and transmits shaped bind corrections
+  ---
+  duration_ms: 0.9449
+  type: 'test'
+  ...
+# Subtest: PregnancyPlus sliders without an enable flag require manual preview and reset cleanly
+ok 8 - PregnancyPlus sliders without an enable flag require manual preview and reset cleanly
+  ---
+  duration_ms: 2.059
+  type: 'test'
+  ...
+# Subtest: saved options, manual overrides and restore stay isolated
+ok 9 - saved options, manual overrides and restore stay isolated
+  ---
+  duration_ms: 0.6141
+  type: 'test'
+  ...
+# Subtest: rig parent links preserve local offset, skip unknown bones and unrelated slots
+ok 10 - rig parent links preserve local offset, skip unknown bones and unrelated slots
+  ---
+  duration_ms: 1.4535
+  type: 'test'
+  ...
+# Subtest: DBDE uses scoped paths and interpolates serialized Hermite curves once per chain
+ok 11 - DBDE uses scoped paths and interpolates serialized Hermite curves once per chain
+  ---
+  duration_ms: 1.3234
+  type: 'test'
+  ...
+# Subtest: AdvIK applies a periodic pose without cumulative drift
+ok 12 - AdvIK applies a periodic pose without cumulative drift
+  ---
+  duration_ms: 2.6667
+  type: 'test'
+  ...
+# Subtest: parametric silhouette adjustments are bounded and leave the source buffer untouched
+ok 13 - parametric silhouette adjustments are bounded and leave the source buffer untouched
+  ---
+  duration_ms: 1.971
+  type: 'test'
+  ...
+# Subtest: blink phases use random intervals, independent speeds and a frame-count hold
+ok 14 - blink phases use random intervals, independent speeds and a frame-count hold
+  ---
+  duration_ms: 1.5425
+  type: 'test'
+  ...
+# Subtest: gaze follows bounded angles, while eyes and mouth have independent 150 ms fades
+ok 15 - gaze follows bounded angles, while eyes and mouth have independent 150 ms fades
+  ---
+  duration_ms: 1.6846
+  type: 'test'
+  ...
+# Subtest: finishing a transition commits its last pose even if selection and openness are unchanged
+ok 16 - finishing a transition commits its last pose even if selection and openness are unchanged
+  ---
+  duration_ms: 1.5159
+  type: 'test'
+  ...
+# Subtest: the fringe alpha pass is clipped to an earlier eye mask with a separate cutoff
+ok 17 - the fringe alpha pass is clipped to an earlier eye mask with a separate cutoff
+  ---
+  duration_ms: 2.2504
+  type: 'test'
+  ...
+# Subtest: late top material matching keeps every unresolved record outside the confirmed set
+ok 18 - late top material matching keeps every unresolved record outside the confirmed set
+  ---
+  duration_ms: 2.2776
+  type: 'test'
+  ...
+# Subtest: constant displacement belongs only to the copied shell without a map
+ok 19 - constant displacement belongs only to the copied shell without a map
+  ---
+  duration_ms: 1.2841
+  type: 'test'
+  ...
+# Subtest: late alpha irises keep the early white stencil and test nearer geometry
+ok 20 - late alpha irises keep the early white stencil and test nearer geometry
+  ---
+  duration_ms: 3.8868
+  type: 'test'
+  ...
+# Subtest: compatible rendering exports the same culling, alpha, depth and blend choices to both engines
+ok 21 - compatible rendering exports the same culling, alpha, depth and blend choices to both engines
+  ---
+  duration_ms: 1.7314
+  type: 'test'
+  ...
+# Subtest: custom stencil writes cannot leak into eyelids, including copied passes
+ok 22 - custom stencil writes cannot leak into eyelids, including copied passes
+  ---
+  duration_ms: 0.9344
+  type: 'test'
+  ...
+# Subtest: null and unresolved material slots preserve valid submesh and copy binding
+ok 23 - null and unresolved material slots preserve valid submesh and copy binding
+  ---
+  duration_ms: 3.0737
+  type: 'test'
+  ...
+# Subtest: fully closed eye occludes only dedicated irises and restores prior visibility
+ok 24 - fully closed eye occludes only dedicated irises and restores prior visibility
+  ---
+  duration_ms: 0.3728
+  type: 'test'
+  ...
+# Subtest: collapsed rig scales stay invertible without changing finite mirrored joints
+ok 25 - collapsed rig scales stay invertible without changing finite mirrored joints
+  ---
+  duration_ms: 0.1986
+  type: 'test'
+  ...
+# Subtest: stock clothing rejects missing joints and out-of-range indices before creating a mesh
+ok 26 - stock clothing rejects missing joints and out-of-range indices before creating a mesh
+  ---
+  duration_ms: 2.0884
+  type: 'test'
+  ...
+# Subtest: diagnostics audit actual bindings, exempt empty irises, and keep hidden edits separate
+ok 27 - diagnostics audit actual bindings, exempt empty irises, and keep hidden edits separate
+  ---
+  duration_ms: 2.5252
+  type: 'test'
+  ...
+# Subtest: diagnostics separate bindings from availability, redact paths and discard stale Unity data
+ok 28 - diagnostics separate bindings from availability, redact paths and discard stale Unity data
+  ---
+  duration_ms: 1.5077
+  type: 'test'
+  ...
+# Subtest: a measured copy queue is already final, eye passes still own their stencil order
+ok 29 - a measured copy queue is already final, eye passes still own their stencil order
+  ---
+  duration_ms: 0.4897
+  type: 'test'
+  ...
+# Subtest: studio alpha copies respect the shader depth switch without biasing the base out
+ok 30 - studio alpha copies respect the shader depth switch without biasing the base out
+  ---
+  duration_ms: 0.3606
+  type: 'test'
+  ...
+# Subtest: a paired front fringe respects its translucent underpass and reads the eye mask only after the iris
+ok 31 - a paired front fringe respects its translucent underpass and reads the eye mask only after the iris
+  ---
+  duration_ms: 0.4379
+  type: 'test'
+  ...
+# Subtest: auto output follows the display in game style and keeps manual choices
+ok 32 - auto output follows the display in game style and keeps manual choices
+  ---
+  duration_ms: 1.2492
+  type: 'test'
+  ...
+# Subtest: output reports the actual buffer space when P3 is unavailable
+ok 33 - output reports the actual buffer space when P3 is unavailable
+  ---
+  duration_ms: 0.3208
+  type: 'test'
+  ...
+# Subtest: daylight is neutral, dusk is warm and night is cool with a continuous transition
+ok 34 - daylight is neutral, dusk is warm and night is cool with a continuous transition
+  ---
+  duration_ms: 3.3
+  type: 'test'
+  ...
+# Subtest: background comparisons keep the key, fill and light angle unchanged
+ok 35 - background comparisons keep the key, fill and light angle unchanged
+  ---
+  duration_ms: 2.002
+  type: 'test'
+  ...
+# Subtest: garment groups separate composite jackets, hair accessories and either shoe slot
+ok 36 - garment groups separate composite jackets, hair accessories and either shoe slot
+  ---
+  duration_ms: 0.6719
+  type: 'test'
+  ...
+# Subtest: group toggle remembers a mixed selection and reset respects trial hairstyle defaults
+ok 37 - group toggle remembers a mixed selection and reset respects trial hairstyle defaults
+  ---
+  duration_ms: 0.4739
+  type: 'test'
+  ...
+# Subtest: Unity coverage follows the owning layer across toggle, partial visibility and reset
+ok 38 - Unity coverage follows the owning layer across toggle, partial visibility and reset
+  ---
+  duration_ms: 0.3697
+  type: 'test'
+  ...
+# Subtest: drawer pan and fit travel together, reverse from the current frame and finish exactly
+ok 39 - drawer pan and fit travel together, reverse from the current frame and finish exactly
+  ---
+  duration_ms: 8.6251
+  type: 'test'
+  ...
+# Subtest: duplicate layout events do not restart easing and dragging stays live
+ok 40 - duplicate layout events do not restart easing and dragging stays live
+  ---
+  duration_ms: 5.5233
+  type: 'test'
+  ...
+# Subtest: a burst of drag events renders the last pose once without changing the fit
+ok 41 - a burst of drag events renders the last pose once without changing the fit
+  ---
+  duration_ms: 1.6555
+  type: 'test'
+  ...
+# Subtest: dragging during drawer animation preserves the transition and final angle
+ok 42 - dragging during drawer animation preserves the transition and final angle
+  ---
+  duration_ms: 0.4524
+  type: 'test'
+  ...
+# Subtest: presets take the short orbit, interpolate lens and allow an immediate reduced-motion reset
+ok 43 - presets take the short orbit, interpolate lens and allow an immediate reduced-motion reset
+  ---
+  duration_ms: 0.4023
+  type: 'test'
+  ...
+# Subtest: a slow first layout cannot consume the entire transition in one frame
+ok 44 - a slow first layout cannot consume the entire transition in one frame
+  ---
+  duration_ms: 0.2922
+  type: 'test'
+  ...
+# Subtest: brow range is independent of lid correction and uses its selected blendshape pair
+ok 45 - brow range is independent of lid correction and uses its selected blendshape pair
+  ---
+  duration_ms: 3.3592
+  type: 'test'
+  ...
+# Subtest: late eye shader replacement drops only the two unsupported glint maps
+ok 46 - late eye shader replacement drops only the two unsupported glint maps
+  ---
+  duration_ms: 1.7047
+  type: 'test'
+  ...
+# Subtest: the reference axes are captured before independent shaped parent rotations
+ok 47 - the reference axes are captured before independent shaped parent rotations
+  ---
+  duration_ms: 2.8899
+  type: 'test'
+  ...
+# Subtest: two virtual camera targets share the shaped centre's scale, with half-unit near clamp
+ok 48 - two virtual camera targets share the shaped centre's scale, with half-unit near clamp
+  ---
+  duration_ms: 1.6579
+  type: 'test'
+  ...
+# Subtest: a camera behind the head uses the pitched forward target, never an inverted gaze
+ok 49 - a camera behind the head uses the pitched forward target, never an inverted gaze
+  ---
+  duration_ms: 1.408
+  type: 'test'
+  ...
+# Subtest: eyelids and iris consume the same late gaze once per simulation step
+ok 50 - eyelids and iris consume the same late gaze once per simulation step
+  ---
+  duration_ms: 0.7297
+  type: 'test'
+  ...
+# Subtest: manual aperture sets the rate and cap, blinking changes the rate independently
+ok 51 - manual aperture sets the rate and cap, blinking changes the rate independently
+  ---
+  duration_ms: 0.3374
+  type: 'test'
+  ...
+# Subtest: shoe adjustments are scoped by edition, shoe type and mod catalog entry
+ok 52 - shoe adjustments are scoped by edition, shoe type and mod catalog entry
+  ---
+  duration_ms: 1.4199
+  type: 'test'
+  ...
+# Subtest: shoe values retain profile precision, reject invalid input and discard unrelated fields
+ok 53 - shoe values retain profile precision, reject invalid input and discard unrelated fields
+  ---
+  duration_ms: 1.0752
+  type: 'test'
+  ...
+# Subtest: remembered values including flat feet take precedence over profiles and detection
+ok 54 - remembered values including flat feet take precedence over profiles and detection
+  ---
+  duration_ms: 0.3572
+  type: 'test'
+  ...
+# Subtest: both soles must improve, and the neutral skeleton is restored after measurement
+ok 55 - both soles must improve, and the neutral skeleton is restored after measurement
+  ---
+  duration_ms: 11.5864
+  type: 'test'
+  ...
+# Subtest: flat, asymmetric, poorly fitting and accessory shoes keep the original pose
+ok 56 - flat, asymmetric, poorly fitting and accessory shoes keep the original pose
+  ---
+  duration_ms: 1.3434
+  type: 'test'
+  ...
+# Subtest: fit adapts to the incline and never accumulates pitch between trials
+ok 57 - fit adapts to the incline and never accumulates pitch between trials
+  ---
+  duration_ms: 6.7394
+  type: 'test'
+  ...
+# Subtest: forward-leaning stilettos separate the heel tip from the forefoot before pitching
+ok 58 - forward-leaning stilettos separate the heel tip from the forefoot before pitching
+  ---
+  duration_ms: 7.8416
+  type: 'test'
+  ...
+# Subtest: a single angled heel does not cause automatic fitting of the other shoe
+ok 59 - a single angled heel does not cause automatic fitting of the other shoe
+  ---
+  duration_ms: 0.5732
+  type: 'test'
+  ...
+# Subtest: Unity inherits stock queues only when the material requests the shader default
+ok 60 - Unity inherits stock queues only when the material requests the shader default
+  ---
+  duration_ms: 1.9034
+  type: 'test'
+  ...
+# Subtest: equal-depth garment skin patches resolve before their original body
+ok 61 - equal-depth garment skin patches resolve before their original body
+  ---
+  duration_ms: 0.4407
+  type: 'test'
+  ...
+# Subtest: material wheel preserves hue on grayscale and round trips normalized RGB
+ok 62 - material wheel preserves hue on grayscale and round trips normalized RGB
+  ---
+  duration_ms: 1.998
+  type: 'test'
+  ...
+# Subtest: editing opacity preserves exact HDR channels and gain leaves opacity alone
+ok 63 - editing opacity preserves exact HDR channels and gain leaves opacity alone
+  ---
+  duration_ms: 0.3447
+  type: 'test'
+  ...
+# Subtest: shader picker offers replacements even when the current material has a full shader name
+ok 64 - shader picker offers replacements even when the current material has a full shader name
+  ---
+  duration_ms: 1.0573
+  type: 'test'
+  ...
+# Subtest: hierarchy separates face and body, preserving repeated renderer names across slots
+ok 65 - hierarchy separates face and body, preserving repeated renderer names across slots
+  ---
+  duration_ms: 0.3494
+  type: 'test'
+  ...
+# Subtest: inspector only exposes relevant sections and keeps unknown fields once
+ok 66 - inspector only exposes relevant sections and keeps unknown fields once
+  ---
+  duration_ms: 1.5672
+  type: 'test'
+  ...
+# Subtest: renderer outline follows selection without tinting material or writing a draft
+ok 67 - renderer outline follows selection without tinting material or writing a draft
+  ---
+  duration_ms: 0.4135
+  type: 'test'
+  ...
+# Subtest: advanced lighting bypasses the shader when disabled, comparing or all strengths zero
+ok 68 - advanced lighting bypasses the shader when disabled, comparing or all strengths zero
+  ---
+  duration_ms: 5.9851
+  type: 'test'
+  ...
+# Subtest: preview reads game line units without rounding 0.307 or losing explicit zero
+ok 69 - preview reads game line units without rounding 0.307 or losing explicit zero
+  ---
+  duration_ms: 0.474
+  type: 'test'
+  ...
+# Subtest: unavailable mod presets do not accidentally select an unrelated ramp with the same slot
+ok 70 - unavailable mod presets do not accidentally select an unrelated ramp with the same slot
+  ---
+  duration_ms: 0.5166
+  type: 'test'
+  ...
+# Subtest: reverse atlas faces draw one side without changing adjacent trim or source buffers
+ok 71 - reverse atlas faces draw one side without changing adjacent trim or source buffers
+  ---
+  duration_ms: 3.6078
+  type: 'test'
+  ...
+# Subtest: front and reverse hair atlas regions can share one material across two slots
+ok 72 - front and reverse hair atlas regions can share one material across two slots
+  ---
+  duration_ms: 0.8346
+  type: 'test'
+  ...
+# Subtest: copies, different poses, UV matches, front layers and explicit culling stay intact
+ok 73 - copies, different poses, UV matches, front layers and explicit culling stay intact
+  ---
+  duration_ms: 0.6875
+  type: 'test'
+  ...
+# Subtest: removal skips duplicate card overrides, preserves UVs and keeps shared originals
+ok 74 - removal skips duplicate card overrides, preserves UVs and keeps shared originals
+  ---
+  duration_ms: 6.6429
+  type: 'test'
+  ...
+# Subtest: only repository glove-slot coats over an existing top are opt-in
+ok 75 - only repository glove-slot coats over an existing top are opt-in
+  ---
+  duration_ms: 1.3979
+  type: 'test'
+  ...
+# Subtest: one-piece outfits suppress the separate lower layer but keep their own lower panel
+ok 76 - one-piece outfits suppress the separate lower layer but keep their own lower panel
+  ---
+  duration_ms: 0.8786
+  type: 'test'
+  ...
+# Subtest: KK studio alpha replacement uses its own depth pass even at an early queue
+ok 77 - KK studio alpha replacement uses its own depth pass even at an early queue
+  ---
+  duration_ms: 0.8931
+  type: 'test'
+  ...
+# Subtest: preview clothing visibility can ignore a hide without disabling maps or exposing other states
+ok 78 - preview clothing visibility can ignore a hide without disabling maps or exposing other states
+  ---
+  duration_ms: 0.7674
+  type: 'test'
+  ...
+# Subtest: hair defaults respect renderer roles and can be disabled without mutating the packet
+ok 79 - hair defaults respect renderer roles and can be disabled without mutating the packet
+  ---
+  duration_ms: 0.7147
+  type: 'test'
+  ...
+# Subtest: unselected absent shoes in KK and KKS retain dormant edit indices
+ok 80 - unselected absent shoes in KK and KKS retain dormant edit indices
+  ---
+  duration_ms: 0.7167
+  type: 'test'
+  ...
+# Subtest: renderer material arrays support copy chains before scoped sequential renames
+ok 81 - renderer material arrays support copy chains before scoped sequential renames
+  ---
+  duration_ms: 0.7206
+  type: 'test'
+  ...
+# Subtest: front hair worn as an accessory inherits the plugin queue before explicit material edits
+ok 82 - front hair worn as an accessory inherits the plugin queue before explicit material edits
+  ---
+  duration_ms: 0.6109
+  type: 'test'
+  ...
+# Subtest: an explicit empty iris hides only the chosen side and keeps authored overlay passes
+ok 83 - an explicit empty iris hides only the chosen side and keeps authored overlay passes
+  ---
+  duration_ms: 0.6592
+  type: 'test'
+  ...
+# Subtest: a collapsed accessory stays dormant without poisoning other mesh transforms
+ok 84 - a collapsed accessory stays dormant without poisoning other mesh transforms
+  ---
+  duration_ms: 0.3935
+  type: 'test'
+  ...
+# Subtest: converted uniform renderer names respect the saved slot and disabled trim
+ok 85 - converted uniform renderer names respect the saved slot and disabled trim
+  ---
+  duration_ms: 0.2713
+  type: 'test'
+  ...
+# Subtest: displaced converted shirt fits over the inner layer with only its own waist trim
+ok 86 - displaced converted shirt fits over the inner layer with only its own waist trim
+  ---
+  duration_ms: 3.3016
+  type: 'test'
+  ...
+# Subtest: two cutout shirts replace only automatic top coverage and preserve explicit masks
+ok 87 - two cutout shirts replace only automatic top coverage and preserve explicit masks
+  ---
+  duration_ms: 4.3904
+  type: 'test'
+  ...
+# Subtest: live edits keep all original properties immutable and use distinct draft maps
+ok 88 - live edits keep all original properties immutable and use distinct draft maps
+  ---
+  duration_ms: 0.8356
+  type: 'test'
+  ...
+# Subtest: only the most recent material update can replace a slot, even if loading finishes out of order
+ok 89 - only the most recent material update can replace a slot, even if loading finishes out of order
+  ---
+  duration_ms: 0.9519
+  type: 'test'
+  ...
+# Subtest: edits stay in the selected slot and copies keep separate overrides
+ok 90 - edits stay in the selected slot and copies keep separate overrides
+  ---
+  duration_ms: 1.3331
+  type: 'test'
+  ...
+# Subtest: composite clothing maps to slot zero, renderer settings remain local
+ok 91 - composite clothing maps to slot zero, renderer settings remain local
+  ---
+  duration_ms: 0.2968
+  type: 'test'
+  ...
+# Subtest: shader selection maps names to fixed profiles
+ok 92 - shader selection maps names to fixed profiles
+  ---
+  duration_ms: 0.1192
+  type: 'test'
+  ...
+# Subtest: Unity object names control visibility without counting hidden surfaces as drawn
+ok 93 - Unity object names control visibility without counting hidden surfaces as drawn
+  ---
+  duration_ms: 0.3603
+  type: 'test'
+  ...
+# Subtest: a material appearing in multiple states only counts once
+ok 94 - a material appearing in multiple states only counts once
+  ---
+  duration_ms: 0.1723
+  type: 'test'
+  ...
+# Subtest: Maker snapshots require exact identities and split shared renderer instances
+ok 95 - Maker snapshots require exact identities and split shared renderer instances
+  ---
+  duration_ms: 1.3472
+  type: 'test'
+  ...
+# Subtest: Maker sampling respects custom shadows and ignores out-of-range values
+ok 96 - Maker sampling respects custom shadows and ignores out-of-range values
+  ---
+  duration_ms: 0.2354
+  type: 'test'
+  ...
+# Subtest: a HairFrontPlus substitution drops the prefab alpha queue but respects a saved queue
+ok 97 - a HairFrontPlus substitution drops the prefab alpha queue but respects a saved queue
+  ---
+  duration_ms: 0.2296
+  type: 'test'
+  ...
+# Subtest: KK swaps use profile defaults before authored overrides, preserving character eye queues
+ok 98 - KK swaps use profile defaults before authored overrides, preserving character eye queues
+  ---
+  duration_ms: 0.3979
+  type: 'test'
+  ...
+# Subtest: rename targets one renderer, and keyword changes affect only its final name
+ok 99 - rename targets one renderer, and keyword changes affect only its final name
+  ---
+  duration_ms: 3.5693
+  type: 'test'
+  ...
+# Subtest: Unity trailing material slots repeat only the final submesh, including lash shadows
+ok 100 - Unity trailing material slots repeat only the final submesh, including lash shadows
+  ---
+  duration_ms: 0.3916
+  type: 'test'
+  ...
+# Subtest: object selection maps submeshes to materials and never hides another renderer with a shared material
+ok 101 - object selection maps submeshes to materials and never hides another renderer with a shared material
+  ---
+  duration_ms: 0.5872
+  type: 'test'
+  ...
+# Subtest: live MaterialEditor keyword flags are boolean and undo leaves the source intact
+ok 102 - live MaterialEditor keyword flags are boolean and undo leaves the source intact
+  ---
+  duration_ms: 0.2768
+  type: 'test'
+  ...
+# Subtest: VMD tracks sort by frame, mirror Z, honor camera cuts and IK switches
+ok 103 - VMD tracks sort by frame, mirror Z, honor camera cuts and IK switches
+  ---
+  duration_ms: 7.2658
+  type: 'test'
+  ...
+# Subtest: VMD input rejects damaged sections and non-finite bone data
+ok 104 - VMD input rejects damaged sections and non-finite bone data
+  ---
+  duration_ms: 1.0718
+  type: 'test'
+  ...
+# Subtest: folder probes check the same frames without keeping animation objects
+ok 105 - folder probes check the same frames without keeping animation objects
+  ---
+  duration_ms: 0.8004
+  type: 'test'
+  ...
+# Subtest: a multi-song selection prefers tracks in one folder and fully decodes only the chosen set
+ok 106 - a multi-song selection prefers tracks in one folder and fully decodes only the chosen set
+  ---
+  duration_ms: 2.0969
+  type: 'test'
+  ...
+# Subtest: directory drops traverse all batches and match by VMD tracks, not filename
+ok 107 - directory drops traverse all batches and match by VMD tracks, not filename
+  ---
+  duration_ms: 1.705
+  type: 'test'
+  ...
+# Subtest: cancelled imports discard old results and an empty folder gives a clear error
+ok 108 - cancelled imports discard old results and an empty folder gives a clear error
+  ---
+  duration_ms: 0.6978
+  type: 'test'
+  ...
+# Subtest: MMD channels drive both facial channels and preserve held weights
+ok 109 - MMD channels drive both facial channels and preserve held weights
+  ---
+  duration_ms: 0.4045
+  type: 'test'
+  ...
+# Subtest: two-link IK keeps the ankle planted across a crouch and backwards seek
+ok 110 - two-link IK keeps the ankle planted across a crouch and backwards seek
+  ---
+  duration_ms: 5.5481
+  type: 'test'
+  ...
+# Subtest: face skin uses the expression rate even with a custom blush texture, preserving explicit colors
+ok 111 - face skin uses the expression rate even with a custom blush texture, preserving explicit colors
+  ---
+  duration_ms: 2.8171
+  type: 'test'
+  ...
+# Subtest: blush leaves eye highlights, nails, copies and unrelated shaders alone
+ok 112 - blush leaves eye highlights, nails, copies and unrelated shaders alone
+  ---
+  duration_ms: 0.3399
+  type: 'test'
+  ...
+# Subtest: KK and KKS AZ face inspector agrees with the scene on load, shader swaps and explicit edits
+ok 113 - KK and KKS AZ face inspector agrees with the scene on load, shader swaps and explicit edits
+  ---
+  duration_ms: 2.2988
+  type: 'test'
+  ...
+# Subtest: a garment shader draft sends the selected profile with author overrides and falls back for texture changes
+ok 114 - a garment shader draft sends the selected profile with author overrides and falls back for texture changes
+  ---
+  duration_ms: 1.3003
+  type: 'test'
+  ...
+# Subtest: head accessories with an authored opaque ramp use the replacement instead of the previous dye mask
+ok 115 - head accessories with an authored opaque ramp use the replacement instead of the previous dye mask
+  ---
+  duration_ms: 0.6991
+  type: 'test'
+  ...
+# Subtest: KK Plus accessory cutouts use native reflections only with an explicit early depth pass
+ok 116 - KK Plus accessory cutouts use native reflections only with an explicit early depth pass
+  ---
+  duration_ms: 4.4732
+  type: 'test'
+  ...
+# Subtest: native coverage is limited to unmasked depth-writing alpha with the known blend equation
+ok 117 - native coverage is limited to unmasked depth-writing alpha with the known blend equation
+  ---
+  duration_ms: 0.6035
+  type: 'test'
+  ...
+# Subtest: native face contour supports a face overlay but leaves explicit outlines and eye layers untouched
+ok 118 - native face contour supports a face overlay but leaves explicit outlines and eye layers untouched
+  ---
+  duration_ms: 0.5112
+  type: 'test'
+  ...
+# Subtest: a repeated fringe is not treated like a single alpha cutout
+ok 119 - a repeated fringe is not treated like a single alpha cutout
+  ---
+  duration_ms: 0.9436
+  type: 'test'
+  ...
+# Subtest: a tint-only item uses shader white only when the missing albedo was never overridden
+ok 120 - a tint-only item uses shader white only when the missing albedo was never overridden
+  ---
+  duration_ms: 0.3917
+  type: 'test'
+  ...
+# Subtest: direct programs exclude unverified toon surfaces and recolourable clothing
+ok 121 - direct programs exclude unverified toon surfaces and recolourable clothing
+  ---
+  duration_ms: 0.2296
+  type: 'test'
+  ...
+# Subtest: painted KKS accessory tint uses the same route on edit and reopen
+ok 122 - painted KKS accessory tint uses the same route on edit and reopen
+  ---
+  duration_ms: 0.2324
+  type: 'test'
+  ...
+# Subtest: ObjImport replaces the selected static host, preserving the rig and submesh ranges
+ok 123 - ObjImport replaces the selected static host, preserving the rig and submesh ranges
+  ---
+  duration_ms: 1.9466
+  type: 'test'
+  ...
+# Subtest: base shader is inherited before exact imported overrides; stale Plane texture stays unused
+ok 124 - base shader is inherited before exact imported overrides; stale Plane texture stays unused
+  ---
+  duration_ms: 2.9453
+  type: 'test'
+  ...
+# Subtest: missing, skinned and truncated hosts never produce partial geometry
+ok 125 - missing, skinned and truncated hosts never produce partial geometry
+  ---
+  duration_ms: 0.3185
+  type: 'test'
+  ...
+# Subtest: auto selects the alpha pass per surface, not per card or clothing slot
+ok 126 - auto selects the alpha pass per surface, not per card or clothing slot
+  ---
+  duration_ms: 1.2154
+  type: 'test'
+  ...
+# Subtest: a face keeps its inherited contour without changing explicit material or iris passes
+ok 127 - a face keeps its inherited contour without changing explicit material or iris passes
+  ---
+  duration_ms: 0.2791
+  type: 'test'
+  ...
+# Subtest: row aliases retain IDs, skip absent layers and fall back to the head's existing wink
+ok 128 - row aliases retain IDs, skip absent layers and fall back to the head's existing wink
+  ---
+  duration_ms: 1.8076
+  type: 'test'
+  ...
+# Subtest: a suffixed face mesh needs an unambiguous bound head renderer
+ok 129 - a suffixed face mesh needs an unambiguous bound head renderer
+  ---
+  duration_ms: 1.0746
+  type: 'test'
+  ...
+# Subtest: ordinary, overlay and unnamed gag endpoints use one neutral mesh with no state left behind
+ok 130 - ordinary, overlay and unnamed gag endpoints use one neutral mesh with no state left behind
+  ---
+  duration_ms: 1.5792
+  type: 'test'
+  ...
+# Subtest: forward pass accepts only bounded constants or named numeric properties
+ok 131 - forward pass accepts only bounded constants or named numeric properties
+  ---
+  duration_ms: 1.3545
+  type: 'test'
+  ...
+# Subtest: material edits win over authored state and swapping shaders discards the old pass
+ok 132 - material edits win over authored state and swapping shaders discards the old pass
+  ---
+  duration_ms: 0.8603
+  type: 'test'
+  ...
+# Subtest: a local alpha pass can both write depth and blend, and a disabled depth test wins
+ok 133 - a local alpha pass can both write depth and blend, and a disabled depth test wins
+  ---
+  duration_ms: 0.2712
+  type: 'test'
+  ...
+# Subtest: a hanging tie clears a nearby sailor shirt without moving its anchor or shared data
+ok 134 - a hanging tie clears a nearby sailor shirt without moving its anchor or shared data
+  ---
+  duration_ms: 3.8265
+  type: 'test'
+  ...
+# Subtest: layered shirts keep a scaled clearance, leave other joints and shared vertices untouched
+ok 135 - layered shirts keep a scaled clearance, leave other joints and shared vertices untouched
+  ---
+  duration_ms: 1.398
+  type: 'test'
+  ...
+# Subtest: a zero-weight head accessory can follow manual turns without changing playback or explicit locks
+ok 136 - a zero-weight head accessory can follow manual turns without changing playback or explicit locks
+  ---
+  duration_ms: 24.7753
+  type: 'test'
+  ...
+# Subtest: coincident hair layers share drag motion only, leaving the saved weight and idle pose intact
+ok 137 - coincident hair layers share drag motion only, leaving the saved weight and idle pose intact
+  ---
+  duration_ms: 2.5748
+  type: 'test'
+  ...
+# Subtest: KKS and ordinary head-mounted hair use the authored component tick
+ok 138 - KKS and ordinary head-mounted hair use the authored component tick
+  ---
+  duration_ms: 0.7591
+  type: 'test'
+  ...
+# Subtest: noShake holds the saved pose even when gravity, wind and animation are active
+ok 139 - noShake holds the saved pose even when gravity, wind and animation are active
+  ---
+  duration_ms: 0.3546
+  type: 'test'
+  ...
+# Subtest: a held double layer responds only to manual inertia and returns to its anchor
+ok 140 - a held double layer responds only to manual inertia and returns to its anchor
+  ---
+  duration_ms: 2.1291
+  type: 'test'
+  ...
+# Subtest: a strand on the capsule axis escapes without NaNs or stretching
+ok 141 - a strand on the capsule axis escapes without NaNs or stretching
+  ---
+  duration_ms: 1.1409
+  type: 'test'
+  ...
+# Subtest: KK strand solver respects slow components, skipped updates and the three-step catch-up limit
+ok 142 - KK strand solver respects slow components, skipped updates and the three-step catch-up limit
+  ---
+  duration_ms: 0.8783
+  type: 'test'
+  ...
+# Subtest: a free head strand preserves inertia during a fast move before the length constraint
+ok 143 - a free head strand preserves inertia during a fast move before the length constraint
+  ---
+  duration_ms: 0.7149
+  type: 'test'
+  ...
+# Subtest: KK settles head strands without advancing the rig and projects contact after stiffness
+ok 144 - KK settles head strands without advancing the rig and projects contact after stiffness
+  ---
+  duration_ms: 0.8137
+  type: 'test'
+  ...
+# Subtest: strand gravity is relative to the rest frame and an authored force remains active
+ok 145 - strand gravity is relative to the rest frame and an authored force remains active
+  ---
+  duration_ms: 2.7137
+  type: 'test'
+  ...
+# Subtest: manual torso motion ignores remote prop bounds and respects stiffness locks
+ok 146 - manual torso motion ignores remote prop bounds and respects stiffness locks
+  ---
+  duration_ms: 6.7479
+  type: 'test'
+  ...
+# Subtest: manual inertia is independent of the stiffness travel limit until it reaches the limit
+ok 147 - manual inertia is independent of the stiffness travel limit until it reaches the limit
+  ---
+  duration_ms: 9.5067
+  type: 'test'
+  ...
+# Subtest: gravity sliders cannot disable inertial response, explicit inertia locks still can
+ok 148 - gravity sliders cannot disable inertial response, explicit inertia locks still can
+  ---
+  duration_ms: 22.3597
+  type: 'test'
+  ...
+# Subtest: authored draped cloth does not receive rest gravity twice
+ok 149 - authored draped cloth does not receive rest gravity twice
+  ---
+  duration_ms: 2.1902
+  type: 'test'
+  ...
+# Subtest: torso motion is shared by clothes, bounded, reversible and unaffected by wind
+ok 150 - torso motion is shared by clothes, bounded, reversible and unaffected by wind
+  ---
+  duration_ms: 1.8238
+  type: 'test'
+  ...
+# Subtest: torso follows clip acceleration and clears its correction on reset or disable
+ok 151 - torso follows clip acceleration and clears its correction on reset or disable
+  ---
+  duration_ms: 0.3421
+  type: 'test'
+  ...
+# Subtest: missing, static and already applied torso profiles keep original skinning
+ok 152 - missing, static and already applied torso profiles keep original skinning
+  ---
+  duration_ms: 0.2922
+  type: 'test'
+  ...
+# Subtest: startup and restore defaults have zero wind without disabling dynamics
+ok 153 - startup and restore defaults have zero wind without disabling dynamics
+  ---
+  duration_ms: 4.0371
+  type: 'test'
+  ...
+# Subtest: moving roots, wind and resets preserve segment lengths
+ok 154 - moving roots, wind and resets preserve segment lengths
+  ---
+  duration_ms: 2.6046
+  type: 'test'
+  ...
+# Subtest: capsules move strands away from the body and disabling restores the rig
+ok 155 - capsules move strands away from the body and disabling restores the rig
+  ---
+  duration_ms: 0.5234
+  type: 'test'
+  ...
+# Subtest: turn inertia follows drag direction, not pointer event count, and settles at zero wind
+ok 156 - turn inertia follows drag direction, not pointer event count, and settles at zero wind
+  ---
+  duration_ms: 4.144
+  type: 'test'
+  ...
+# Subtest: inertia slider and per-role switches are independent of wind
+ok 157 - inertia slider and per-role switches are independent of wind
+  ---
+  duration_ms: 1.4306
+  type: 'test'
+  ...
+# Subtest: a paused turn preserves a moving chain's contact history and simulation clock
+ok 158 - a paused turn preserves a moving chain's contact history and simulation clock
+  ---
+  duration_ms: 3.5671
+  type: 'test'
+  ...
+# Subtest: pitch acts about camera right, and a pose reset or disabled physics cancels any queued turn
+ok 159 - pitch acts about camera right, and a pose reset or disabled physics cancels any queued turn
+  ---
+  duration_ms: 0.4015
+  type: 'test'
+  ...
+# Subtest: body socket ribbons respect zero spring, pin the root and settle without changing unforced accessories
+ok 160 - body socket ribbons respect zero spring, pin the root and settle without changing unforced accessories
+  ---
+  duration_ms: 5.4047
+  type: 'test'
+  ...
+# Subtest: folded unbound skirt helpers extend the hem while real end joints keep their own transforms
+ok 161 - folded unbound skirt helpers extend the hem while real end joints keep their own transforms
+  ---
+  duration_ms: 3.9722
+  type: 'test'
+  ...
+# Subtest: long sleeve pendants stay pinned and hang on opposite sides when the arms lower
+ok 162 - long sleeve pendants stay pinned and hang on opposite sides when the arms lower
+  ---
+  duration_ms: 5.6954
+  type: 'test'
+  ...
+# Subtest: several garment particles can follow a single named joint without collapsing
+ok 163 - several garment particles can follow a single named joint without collapsing
+  ---
+  duration_ms: 0.7125
+  type: 'test'
+  ...
+# Subtest: shared anchor panels keep their span and clear a raised knee
+ok 164 - shared anchor panels keep their span and clear a raised knee
+  ---
+  duration_ms: 1.8212
+  type: 'test'
+  ...
+# Subtest: KKS skirt fallback binds existing contiguous joints only
+ok 165 - KKS skirt fallback binds existing contiguous joints only
+  ---
+  duration_ms: 0.8463
+  type: 'test'
+  ...
+# Subtest: skirt clears a single lifted leg on reset and while moving, even in a tilted pelvis
+ok 166 - skirt clears a single lifted leg on reset and while moving, even in a tilted pelvis
+  ---
+  duration_ms: 4.529
+  type: 'test'
+  ...
+# Subtest: sleeve fitting separates overlapping layers but leaves cuffs, seams and shared packet data intact
+ok 167 - sleeve fitting separates overlapping layers but leaves cuffs, seams and shared packet data intact
+  ---
+  duration_ms: 1.2806
+  type: 'test'
+  ...
+# Subtest: native physics data affects the solver independently of card plugin records and detaches cleanly
+ok 168 - native physics data affects the solver independently of card plugin records and detaches cleanly
+  ---
+  duration_ms: 0.6502
+  type: 'test'
+  ...
+# Subtest: plugin colliders attach by bone name, work without card collision metadata and release on detach
+ok 169 - plugin colliders attach by bone name, work without card collision metadata and release on detach
+  ---
+  duration_ms: 0.5755
+  type: 'test'
+  ...
+# Subtest: accessory records bind to the exact slot, file and component without mutating the packet
+ok 170 - accessory records bind to the exact slot, file and component without mutating the packet
+  ---
+  duration_ms: 3.2144
+  type: 'test'
+  ...
+# Subtest: nested accessory roots split only the verified palette and DBDE overrides DBE without doubling a curve
+ok 171 - nested accessory roots split only the verified palette and DBDE overrides DBE without doubling a curve
+  ---
+  duration_ms: 0.7656
+  type: 'test'
+  ...
+# Subtest: plugin panel distinguishes active clothing fit from missing and disabled accessory physics
+ok 172 - plugin panel distinguishes active clothing fit from missing and disabled accessory physics
+  ---
+  duration_ms: 0.8583
+  type: 'test'
+  ...
+# Subtest: KSOX face and body underlays switch independently and leave upper layers intact
+ok 173 - KSOX face and body underlays switch independently and leave upper layers intact
+  ---
+  duration_ms: 0.4479
+  type: 'test'
+  ...
+# Subtest: preview adapters are independent and do not mutate the original packet or next card
+ok 174 - preview adapters are independent and do not mutate the original packet or next card
+  ---
+  duration_ms: 0.2977
+  type: 'test'
+  ...
+# Subtest: a rig fallback is reported as inactive even if ABMX was requested
+ok 175 - a rig fallback is reported as inactive even if ABMX was requested
+  ---
+  duration_ms: 0.1724
+  type: 'test'
+  ...
+# Subtest: hair settings apply to matching accessory slots only and preserve explicit material edits
+ok 176 - hair settings apply to matching accessory slots only and preserve explicit material edits
+  ---
+  duration_ms: 9.9691
+  type: 'test'
+  ...
+# Subtest: historical captures never enter the default material path
+ok 177 - historical captures never enter the default material path
+  ---
+  duration_ms: 0.3714
+  type: 'test'
+  ...
+# Subtest: local game lookup preserves RGB slice order and rejects truncated data
+ok 178 - local game lookup preserves RGB slice order and rejects truncated data
+  ---
+  duration_ms: 60.4475
+  type: 'test'
+  ...
+# Subtest: post controls convert exposure stops and bound invalid values
+ok 179 - post controls convert exposure stops and bound invalid values
+  ---
+  duration_ms: 0.6432
+  type: 'test'
+  ...
+# Subtest: KK grades once before two reductions, a quarter-size cutoff and two separable blurs
+ok 180 - KK grades once before two reductions, a quarter-size cutoff and two separable blurs
+  ---
+  duration_ms: 5.8808
+  type: 'test'
+  ...
+# Subtest: without a local lookup, requests for the KK effect retain the regular pipeline
+ok 181 - without a local lookup, requests for the KK effect retain the regular pipeline
+  ---
+  duration_ms: 0.979
+  type: 'test'
+  ...
+# Subtest: bloom thresholds only the first level and resets colour controls between draws
+ok 182 - bloom thresholds only the first level and resets colour controls between draws
+  ---
+  duration_ms: 0.793
+  type: 'test'
+  ...
+# Subtest: bloom filters linear half- and quarter-size buffers, keeps the stencil and releases resources
+ok 183 - bloom filters linear half- and quarter-size buffers, keeps the stencil and releases resources
+  ---
+  duration_ms: 2.819
+  type: 'test'
+  ...
+# Subtest: fallback for missing HDR or incomplete framebuffers leaves preview available
+ok 184 - fallback for missing HDR or incomplete framebuffers leaves preview available
+  ---
+  duration_ms: 0.9342
+  type: 'test'
+  ...
+# Subtest: KK/KKS Custom indices correspond to the maker groups
+ok 185 - KK/KKS Custom indices correspond to the maker groups
+  ---
+  duration_ms: 2.1132
+  type: 'test'
+  ...
+# Subtest: draft leaves authored precision and untouched accessory slots alone
+ok 186 - draft leaves authored precision and untouched accessory slots alone
+  ---
+  duration_ms: 0.8283
+  type: 'test'
+  ...
+# Subtest: 衣装可以和捏脸同一份草稿提交，整套含空槽，单件不误清空
+ok 187 - 衣装可以和捏脸同一份草稿提交，整套含空槽，单件不误清空
+  ---
+  duration_ms: 1.3445
+  type: 'test'
+  ...
+# Subtest: 发型、饰品和衣装独立保存，饰品优先填空槽
+ok 188 - 发型、饰品和衣装独立保存，饰品优先填空槽
+  ---
+  duration_ms: 0.9202
+  type: 'test'
+  ...
+# Subtest: 添加物体优先使用空饰品槽，满槽时扩展，不覆盖已有饰品
+ok 189 - 添加物体优先使用空饰品槽，满槽时扩展，不覆盖已有饰品
+  ---
+  duration_ms: 0.7521
+  type: 'test'
+  ...
+# Subtest: 鞋子只能替换指定的室内或室外鞋，两双鞋编号相同也按 GUID 区分
+ok 190 - 鞋子只能替换指定的室内或室外鞋，两双鞋编号相同也按 GUID 区分
+  ---
+  duration_ms: 0.4377
+  type: 'test'
+  ...
+# Subtest: painted item garments ignore a leftover template tint but preserve masks and card edits
+ok 191 - painted item garments ignore a leftover template tint but preserve masks and card edits
+  ---
+  duration_ms: 14.0895
+  type: 'test'
+  ...
+# Subtest: stock accessories export all three mask colours before shading without requiring edits
+ok 192 - stock accessories export all three mask colours before shading without requiring edits
+  ---
+  duration_ms: 2.5802
+  type: 'test'
+  ...
+# Subtest: legacy gaze restoration requires a full renderer pair and preserves the input UVs
+ok 193 - legacy gaze restoration requires a full renderer pair and preserves the input UVs
+  ---
+  duration_ms: 0.9346
+  type: 'test'
+  ...
+# Subtest: painted UTS stockings and untinted hair do not reuse a replaced prefab dye
+ok 194 - painted UTS stockings and untinted hair do not reuse a replaced prefab dye
+  ---
+  duration_ms: 4.8285
+  type: 'test'
+  ...
+# Subtest: KKUTSalpha caps opacity after sampling and respects the serialized CullMode
+ok 195 - KKUTSalpha caps opacity after sampling and respects the serialized CullMode
+  ---
+  duration_ms: 1.4059
+  type: 'test'
+  ...
+# Subtest: KCOX resolves the active colour pair, respects replacements and exports both blend switches
+ok 196 - KCOX resolves the active colour pair, respects replacements and exports both blend switches
+  ---
+  duration_ms: 3.7227
+  type: 'test'
+  ...
+# Subtest: converted bra renderers inherit top coverage without replacing the saved material mask
+ok 197 - converted bra renderers inherit top coverage without replacing the saved material mask
+  ---
+  duration_ms: 2.4078
+  type: 'test'
+  ...
+# Subtest: KK Vanilla Plus garment cutouts occlude later layers and respect depth overrides
+ok 198 - KK Vanilla Plus garment cutouts occlude later layers and respect depth overrides
+  ---
+  duration_ms: 3.1454
+  type: 'test'
+  ...
+# Subtest: KK accessory cutouts respect the saved Plus depth switch without making lace opaque
+ok 199 - KK accessory cutouts respect the saved Plus depth switch without making lace opaque
+  ---
+  duration_ms: 3.6467
+  type: 'test'
+  ...
+# Subtest: double-sided Plus accessories with a zero cutoff retain default depth and native shading
+ok 200 - double-sided Plus accessories with a zero cutoff retain default depth and native shading
+  ---
+  duration_ms: 3.7783
+  type: 'test'
+  ...
+# Subtest: binocular UVs preserve baked neutral offsets and follow asymmetric gaze limits
+ok 201 - binocular UVs preserve baked neutral offsets and follow asymmetric gaze limits
+  ---
+  duration_ms: 0.4127
+  type: 'test'
+  ...
+# Subtest: moving iris emission and independent glint offsets reach both shader paths
+ok 202 - moving iris emission and independent glint offsets reach both shader paths
+  ---
+  duration_ms: 2.0663
+  type: 'test'
+  ...
+# Subtest: stock KK hair with a gloss atlas does not receive the fallback band
+ok 203 - stock KK hair with a gloss atlas does not receive the fallback band
+  ---
+  duration_ms: 0.9819
+  type: 'test'
+  ...
+# Subtest: eye control limits the default pose and applies gaze only to camera-following eyes
+ok 204 - eye control limits the default pose and applies gaze only to camera-following eyes
+  ---
+  duration_ms: 0.3965
+  type: 'test'
+  ...
+# Subtest: Plus hosiery shares the garment highlight without changing transparent items or custom blends
+ok 205 - Plus hosiery shares the garment highlight without changing transparent items or custom blends
+  ---
+  duration_ms: 2.6227
+  type: 'test'
+  ...
+# Subtest: stock sheer tights retain fractional alpha in both renderers while opaque shoes keep depth writes
+ok 206 - stock sheer tights retain fractional alpha in both renderers while opaque shoes keep depth writes
+  ---
+  duration_ms: 1.6512
+  type: 'test'
+  ...
+# Subtest: painted clothing uses its own texture color but still honors explicit tints
+ok 207 - painted clothing uses its own texture color but still honors explicit tints
+  ---
+  duration_ms: 2.5928
+  type: 'test'
+  ...
+# Subtest: KK hair coverage accepts red-only masks without suppressing explicit or garment channels
+ok 208 - KK hair coverage accepts red-only masks without suppressing explicit or garment channels
+  ---
+  duration_ms: 4.816
+  type: 'test'
+  ...
+# Subtest: prefab skin masks suppress placeholder lines and whites without a material edit
+ok 209 - prefab skin masks suppress placeholder lines and whites without a material edit
+  ---
+  duration_ms: 1.1561
+  type: 'test'
+  ...
+# Subtest: only sclera groups on a merged head write the moving iris aperture
+ok 210 - only sclera groups on a merged head write the moving iris aperture
+  ---
+  duration_ms: 1.9098
+  type: 'test'
+  ...
+# Subtest: unpaired irises use mesh depth without exposing a stencil through the head
+ok 211 - unpaired irises use mesh depth without exposing a stencil through the head
+  ---
+  duration_ms: 0.6932
+  type: 'test'
+  ...
+# Subtest: solid late-queue HairPlus occludes rear strands but leaves alpha and copy passes alone
+ok 212 - solid late-queue HairPlus occludes rear strands but leaves alpha and copy passes alone
+  ---
+  duration_ms: 4.0652
+  type: 'test'
+  ...
+# Subtest: stock hair tint alpha does not hide fringe or the studio copy's explicit coverage
+ok 213 - stock hair tint alpha does not hide fringe or the studio copy's explicit coverage
+  ---
+  duration_ms: 0.6618
+  type: 'test'
+  ...
+# Subtest: linear PNGs skip sRGB decoding for painted albedo in both renderers
+ok 214 - linear PNGs skip sRGB decoding for painted albedo in both renderers
+  ---
+  duration_ms: 1.1116
+  type: 'test'
+  ...
+# Subtest: hair accessory with a replaced shader uses its own palette and respects explicit colours
+ok 215 - hair accessory with a replaced shader uses its own palette and respects explicit colours
+  ---
+  duration_ms: 1.5554
+  type: 'test'
+  ...
+# Subtest: late KK outfit atlases keep the serialized ZWrite when a card changes the map
+ok 216 - late KK outfit atlases keep the serialized ZWrite when a card changes the map
+  ---
+  duration_ms: 4.8107
+  type: 'test'
+  ...
+# Subtest: KK main_alpha follows the resolved garment material independently of the clothing slot
+ok 217 - KK main_alpha follows the resolved garment material independently of the clothing slot
+  ---
+  duration_ms: 2.8321
+  type: 'test'
+  ...
+# Subtest: painted imports with a single colour texture do not double the stock shade band
+ok 218 - painted imports with a single colour texture do not double the stock shade band
+  ---
+  duration_ms: 2.2397
+  type: 'test'
+  ...
+# Subtest: painted fringe without a root dye does not take a second, white gradient
+ok 219 - painted fringe without a root dye does not take a second, white gradient
+  ---
+  duration_ms: 0.6944
+  type: 'test'
+  ...
+# Subtest: configured hair accessories with neutral defaults keep painted tips and authored dyes
+ok 220 - configured hair accessories with neutral defaults keep painted tips and authored dyes
+  ---
+  duration_ms: 1.7796
+  type: 'test'
+  ...
+# Subtest: KK and KKS keep cloth and trim ramps separate and sample masks as data
+ok 221 - KK and KKS keep cloth and trim ramps separate and sample masks as data
+  ---
+  duration_ms: 1.0538
+  type: 'test'
+  ...
+# Subtest: clothing edits honour zero strength, full-ramp override and explicit outline colour
+ok 222 - clothing edits honour zero strength, full-ramp override and explicit outline colour
+  ---
+  duration_ms: 1.5524
+  type: 'test'
+  ...
+# Subtest: unavailable trim masks keep the global ramp and only the inner shirt gets depth bias
+ok 223 - unavailable trim masks keep the global ramp and only the inner shirt gets depth bias
+  ---
+  duration_ms: 0.8356
+  type: 'test'
+  ...
+# Subtest: KK and KKS skin bind the game ramp, masks and packed detail normal even on unedited cards
+ok 224 - KK and KKS skin bind the game ramp, masks and packed detail normal even on unedited cards
+  ---
+  duration_ms: 0.9025
+  type: 'test'
+  ...
+# Subtest: missing skin maps leave the fallback usable and are identified separately from unused slots
+ok 225 - missing skin maps leave the fallback usable and are identified separately from unused slots
+  ---
+  duration_ms: 0.4274
+  type: 'test'
+  ...
+# Subtest: skin cast shadows are adjustable independently of ramp depth and gloss
+ok 226 - skin cast shadows are adjustable independently of ramp depth and gloss
+  ---
+  duration_ms: 0.5874
+  type: 'test'
+  ...
+# Subtest: stock clothing and hair grading stays separate from Mod shaders and restoration
+ok 227 - stock clothing and hair grading stays separate from Mod shaders and restoration
+  ---
+  duration_ms: 2.9783
+  type: 'test'
+  ...
+# Subtest: Unity receives authored edge extent only for compatible bodies and dyed fabric
+ok 228 - Unity receives authored edge extent only for compatible bodies and dyed fabric
+  ---
+  duration_ms: 0.7813
+  type: 'test'
+  ...
+# Subtest: stock fabric keeps ramp colour at narrow, zero and broad extents
+ok 229 - stock fabric keeps ramp colour at narrow, zero and broad extents
+  ---
+  duration_ms: 0.4035
+  type: 'test'
+  ...
+# Subtest: edited opaque cloth tints keep their own colour and the default light ramp
+ok 230 - edited opaque cloth tints keep their own colour and the default light ramp
+  ---
+  duration_ms: 0.3679
+  type: 'test'
+  ...
+# Subtest: stock shade balancing respects explicit tints and live shadow controls
+ok 231 - stock shade balancing respects explicit tints and live shadow controls
+  ---
+  duration_ms: 0.8605
+  type: 'test'
+  ...
+# Subtest: cutout front hair retains depth without flattening authored alpha
+ok 232 - cutout front hair retains depth without flattening authored alpha
+  ---
+  duration_ms: 0.557
+  type: 'test'
+  ...
+# Subtest: generated KSOX skin is used once, before upper layers and MaterialEditor
+ok 233 - generated KSOX skin is used once, before upper layers and MaterialEditor
+  ---
+  duration_ms: 3.1326
+  type: 'test'
+  ...
+# Subtest: copied garment skin follows body layers, without painting unrelated accessories
+ok 234 - copied garment skin follows body layers, without painting unrelated accessories
+  ---
+  duration_ms: 0.4355
+  type: 'test'
+  ...
+# Subtest: face overlays use the primary custom skin and leave transparent eye slots alone
+ok 235 - face overlays use the primary custom skin and leave transparent eye slots alone
+  ---
+  duration_ms: 0.5547
+  type: 'test'
+  ...
+# Subtest: custom cf_<model> skin keeps the face atlas, depth and ink despite an unrelated alpha edit
+ok 236 - custom cf_<model> skin keeps the face atlas, depth and ink despite an unrelated alpha edit
+  ---
+  duration_ms: 0.8303
+  type: 'test'
+  ...
+# Subtest: painted UTS hair does not add a second stock highlight, manual specular remains available
+ok 237 - painted UTS hair does not add a second stock highlight, manual specular remains available
+  ---
+  duration_ms: 0.507
+  type: 'test'
+  ...
+# Subtest: eye gaze uses the shaped head hierarchy and asymmetric horizontal travel
+ok 238 - eye gaze uses the shaped head hierarchy and asymmetric horizontal travel
+  ---
+  duration_ms: 11.9631
+  type: 'test'
+  ...
+# Subtest: a MaterialEditor iris replacement owns the final pupil without a second overlay
+ok 239 - a MaterialEditor iris replacement owns the final pupil without a second overlay
+  ---
+  duration_ms: 0.6024
+  type: 'test'
+  ...
+# Subtest: a loaded face replacement owns the atlas, but UV changes and a failed map keep the overlays
+ok 240 - a loaded face replacement owns the atlas, but UV changes and a failed map keep the overlays
+  ---
+  duration_ms: 0.7404
+  type: 'test'
+  ...
+# Subtest: the baked complexion correction is shared and does not change manually tinted maps
+ok 241 - the baked complexion correction is shared and does not change manually tinted maps
+  ---
+  duration_ms: 1.5155
+  type: 'test'
+  ...
+# Subtest: a dedicated sclera with an EyePlus shader never gets a duplicate iris
+ok 242 - a dedicated sclera with an EyePlus shader never gets a duplicate iris
+  ---
+  duration_ms: 0.5178
+  type: 'test'
+  ...
+# Subtest: KKUTS reflection mask is a data texture with a separate transform
+ok 243 - KKUTS reflection mask is a data texture with a separate transform
+  ---
+  duration_ms: 0.4992
+  type: 'test'
+  ...
+# Subtest: KKUTS skin reads highlight colour and independent mask tiling
+ok 244 - KKUTS skin reads highlight colour and independent mask tiling
+  ---
+  duration_ms: 0.496
+  type: 'test'
+  ...
+# Subtest: KKUTS separates multiplicative MatCap from strength and preserves the authored tint
+ok 245 - KKUTS separates multiplicative MatCap from strength and preserves the authored tint
+  ---
+  duration_ms: 0.6306
+  type: 'test'
+  ...
+# Subtest: KK SkinPlus bodies inherit skin light inputs without applying the body ramp to a face
+ok 246 - KK SkinPlus bodies inherit skin light inputs without applying the body ramp to a face
+  ---
+  duration_ms: 1.3155
+  type: 'test'
+  ...
+# Subtest: Plus hair albedo requires untinted detail without gloss, gradient or painted replacement
+ok 247 - Plus hair albedo requires untinted detail without gloss, gradient or painted replacement
+  ---
+  duration_ms: 1.4057
+  type: 'test'
+  ...
+# Subtest: painted Plus hair keeps its tone model without changing opacity or the depth buffer
+ok 248 - painted Plus hair keeps its tone model without changing opacity or the depth buffer
+  ---
+  duration_ms: 0.4562
+  type: 'test'
+  ...
+# Subtest: PPCAM upper-body coverage follows the top and preserves explicit skin mask edits
+ok 249 - PPCAM upper-body coverage follows the top and preserves explicit skin mask edits
+  ---
+  duration_ms: 0.737
+  type: 'test'
+  ...
+# Subtest: preview skin is opt-in, temporary and bypassed while comparing
+ok 250 - preview skin is opt-in, temporary and bypassed while comparing
+  ---
+  duration_ms: 1.9919
+  type: 'test'
+  ...
+# Subtest: body and face changes stay independent and only textures use the last word
+ok 251 - body and face changes stay independent and only textures use the last word
+  ---
+  duration_ms: 0.5731
+  type: 'test'
+  ...
+# Subtest: skin scale is independent per region and omitted for defaults, compare and bypass
+ok 252 - skin scale is independent per region and omitted for defaults, compare and bypass
+  ---
+  duration_ms: 1.3382
+  type: 'test'
+  ...
+# Subtest: a hidden renderer remains selectable beside visible materials in the same accessory slot
+ok 253 - a hidden renderer remains selectable beside visible materials in the same accessory slot
+  ---
+  duration_ms: 1.6444
+  type: 'test'
+  ...
+# Subtest: slot 21 keeps its exact renderer and submaterial even when another slot has identical names
+ok 254 - slot 21 keeps its exact renderer and submaterial even when another slot has identical names
+  ---
+  duration_ms: 2.4921
+  type: 'test'
+  ...
+# Subtest: quick colors honour the saved spelling and ignore non-colour vectors
+ok 255 - quick colors honour the saved spelling and ignore non-colour vectors
+  ---
+  duration_ms: 1.3435
+  type: 'test'
+  ...
+# Subtest: natural profile is directional, is the default and can switch to the original solver
+ok 256 - natural profile is directional, is the default and can switch to the original solver
+  ---
+  duration_ms: 6.4679
+  type: 'test'
+  ...
+# Subtest: each segment conserves rest length and volume, has independent lag, and comes to rest
+ok 257 - each segment conserves rest length and volume, has independent lag, and comes to rest
+  ---
+  duration_ms: 16.169
+  type: 'test'
+  ...
+# Subtest: rapid pose change, profile change and disable release every previous correction
+ok 258 - rapid pose change, profile change and disable release every previous correction
+  ---
+  duration_ms: 1.2379
+  type: 'test'
+  ...
+# Subtest: import normalizes bounded values and rejects malformed and unrelated files
+ok 259 - import normalizes bounded values and rejects malformed and unrelated files
+  ---
+  duration_ms: 2.0481
+  type: 'test'
+  ...
+# Subtest: Studio FK freezes a base frame and uses mirrored Unity rotations
+ok 260 - Studio FK freezes a base frame and uses mirrored Unity rotations
+  ---
+  duration_ms: 2.2861
+  type: 'test'
+  ...
+# Subtest: invalid FK and malformed motion data are rejected before application
+ok 261 - invalid FK and malformed motion data are rejected before application
+  ---
+  duration_ms: 0.4792
+  type: 'test'
+  ...
+# Subtest: costume accessories below the soles do not move the floor on restore
+ok 262 - costume accessories below the soles do not move the floor on restore
+  ---
+  duration_ms: 2.892
+  type: 'test'
+  ...
+# Subtest: ankle midpoint stays fixed through a full turn regardless of tail or side prop
+ok 263 - ankle midpoint stays fixed through a full turn regardless of tail or side prop
+  ---
+  duration_ms: 1.8148
+  type: 'test'
+  ...
+# Subtest: heel-aware pivot accounts for the posed lower leg without changing the rig
+ok 264 - heel-aware pivot accounts for the posed lower leg without changing the rig
+  ---
+  duration_ms: 0.9243
+  type: 'test'
+  ...
+# Subtest: incomplete rigs prefer a symmetric fallback over a lone foot
+ok 265 - incomplete rigs prefer a symmetric fallback over a lone foot
+  ---
+  duration_ms: 0.2986
+  type: 'test'
+  ...
+# Subtest: turntable rotates skin, outlines and rigid attachments together without rotating simulation space
+ok 266 - turntable rotates skin, outlines and rigid attachments together without rotating simulation space
+  ---
+  duration_ms: 7.5399
+  type: 'test'
+  ...
+# Subtest: hair light follows head tilt and model yaw, with one preview gain shared by live materials
+ok 267 - hair light follows head tilt and model yaw, with one preview gain shared by live materials
+  ---
+  duration_ms: 1.9099
+  type: 'test'
+  ...
+# Subtest: accessory binding requires a valid weighted palette and exact geometry
+ok 268 - accessory binding requires a valid weighted palette and exact geometry
+  ---
+  duration_ms: 0.6796
+  type: 'test'
+  ...
+# Subtest: FPS uses delivered frames and resets on idle and disposal
+ok 269 - FPS uses delivered frames and resets on idle and disposal
+  ---
+  duration_ms: 4.7142
+  type: 'test'
+  ...
+# Subtest: adaptive resolution requires sustained slow delivery and a large payload, and recovers without oscillating
+ok 270 - adaptive resolution requires sustained slow delivery and a large payload, and recovers without oscillating
+  ---
+  duration_ms: 0.4705
+  type: 'test'
+  ...
+# Subtest: vignette reproduces the normalized Unity falloff for non-square canvases
+ok 271 - vignette reproduces the normalized Unity falloff for non-square canvases
+  ---
+  duration_ms: 2.5517
+  type: 'test'
+  ...
+# Subtest: Unity row decoding preserves RGBA, reverses scan order and clears the previous silhouette
+ok 272 - Unity row decoding preserves RGBA, reverses scan order and clears the previous silhouette
+  ---
+  duration_ms: 0.6597
+  type: 'test'
+  ...
+# Subtest: Unity post trailer preserves the settings order used by the C\# player
+ok 273 - Unity post trailer preserves the settings order used by the C\# player
+  ---
+  duration_ms: 0.4675
+  type: 'test'
+  ...
+# Subtest: direct Unity canvas never acquires a WebGL context or paints stale resized frames
+ok 274 - direct Unity canvas never acquires a WebGL context or paints stale resized frames
+  ---
+  duration_ms: 2.9542
+  type: 'test'
+  ...
+# Subtest: playback presents one frame per refresh, skips stale bursts and cancels hidden frames
+ok 275 - playback presents one frame per refresh, skips stale bursts and cancels hidden frames
+  ---
+  duration_ms: 1.2343
+  type: 'test'
+  ...
+# Subtest: streamed playback keeps two ordered poses and falls back on disconnect
+ok 276 - streamed playback keeps two ordered poses and falls back on disconnect
+  ---
+  duration_ms: 34.6228
+  type: 'test'
+  ...
+# Subtest: switching away drops queued Unity poses and rejects late frames even after a fast return
+ok 277 - switching away drops queued Unity poses and rejects late frames even after a fast return
+  ---
+  duration_ms: 1.6599
+  type: 'test'
+  ...
+# Subtest: Unity reads only card texture headers until an editor thumbnail is requested
+ok 278 - Unity reads only card texture headers until an editor thumbnail is requested
+  ---
+  duration_ms: 4.6913
+  type: 'test'
+  ...
+# Subtest: Unity iris parameters survive a disabled WebGL compile callback and retain independent tint alpha
+ok 279 - Unity iris parameters survive a disabled WebGL compile callback and retain independent tint alpha
+  ---
+  duration_ms: 5.6341
+  type: 'test'
+  ...
+# Subtest: the embedded viewer uses the inline PNG header and fetches the original only for editing
+ok 280 - the embedded viewer uses the inline PNG header and fetches the original only for editing
+  ---
+  duration_ms: 35.2383
+  type: 'test'
+  ...
+# Subtest: the cold player boots during the matching read, without attaching a partial card
+ok 281 - the cold player boots during the matching read, without attaching a partial card
+  ---
+  duration_ms: 2.3166
+  type: 'test'
+  ...
+# Subtest: late events from an earlier open of the same path cannot replace the new session
+ok 282 - late events from an earlier open of the same path cannot replace the new session
+  ---
+  duration_ms: 4.3902
+  type: 'test'
+  ...
+# Subtest: switching detaches the old surface, explicit stop terminates the replacement
+ok 283 - switching detaches the old surface, explicit stop terminates the replacement
+  ---
+  duration_ms: 1.1805
+  type: 'test'
+  ...
+# Subtest: Unity starts before the viewer and attaches only once
+ok 284 - Unity starts before the viewer and attaches only once
+  ---
+  duration_ms: 1.0384
+  type: 'test'
+  ...
+# Subtest: a superseded launch stops its own session before the next open
+ok 285 - a superseded launch stops its own session before the next open
+  ---
+  duration_ms: 1.0348
+  type: 'test'
+  ...
+# Subtest: early launch failure is reported to the correct viewer
+ok 286 - early launch failure is reported to the correct viewer
+  ---
+  duration_ms: 1.1632
+  type: 'test'
+  ...
+# Subtest: environment-only plugins and expected mixed entries are separate from failures
+ok 287 - environment-only plugins and expected mixed entries are separate from failures
+  ---
+  duration_ms: 1.5743
+  type: 'test'
+  ...
+# Subtest: JetPack companion selection previews the closure without granting or enabling anything
+ok 288 - JetPack companion selection previews the closure without granting or enabling anything
+  ---
+  duration_ms: 1.4813
+  type: 'test'
+  ...
+# Subtest: adapter approvals are separate from select-all, links and dependency choices
+ok 289 - adapter approvals are separate from select-all, links and dependency choices
+  ---
+  duration_ms: 0.6019
+  type: 'test'
+  ...
+# Subtest: preview filters distinguish discovery, startup and libraries
+ok 290 - preview filters distinguish discovery, startup and libraries
+  ---
+  duration_ms: 0.1927
+  type: 'test'
+  ...
+# Subtest: dependency diagnostics name only unavailable entries and retain the original cause
+ok 291 - dependency diagnostics name only unavailable entries and retain the original cause
+  ---
+  duration_ms: 0.2846
+  type: 'test'
+  ...
+# Subtest: Unity dependencies enable the API unit without changing independent colour settings
+ok 292 - Unity dependencies enable the API unit without changing independent colour settings
+  ---
+  duration_ms: 0.3035
+  type: 'test'
+  ...
+# Subtest: linked plugins keep current and default selections independent
+ok 293 - linked plugins keep current and default selections independent
+  ---
+  duration_ms: 0.3255
+  type: 'test'
+  ...
+# Subtest: all user groupings preserve transitive constraints on enable, disable and regroup
+ok 294 - all user groupings preserve transitive constraints on enable, disable and regroup
+  ---
+  duration_ms: 858.1273
+  type: 'test'
+  ...
+# Subtest: a blank card can opt in to either physical adapter or link both
+ok 295 - a blank card can opt in to either physical adapter or link both
+  ---
+  duration_ms: 0.2339
+  type: 'test'
+  ...
+# Subtest: local files obey dependencies, user groups and cycles without coupling the two columns
+ok 296 - local files obey dependencies, user groups and cycles without coupling the two columns
+  ---
+  duration_ms: 0.2309
+  type: 'test'
+  ...
+# Subtest: motion filters separate sources, poses, controls and physics without modifying selections
+ok 297 - motion filters separate sources, poses, controls and physics without modifying selections
+  ---
+  duration_ms: 0.5781
+  type: 'test'
+  ...
+# Subtest: UV wireframe respects renderer, submesh, lining ranges and shared edges
+ok 298 - UV wireframe respects renderer, submesh, lining ranges and shared edges
+  ---
+  duration_ms: 2.4414
+  type: 'test'
+  ...
+# Subtest: UV transform is applied before flipping V for the original PNG
+ok 299 - UV transform is applied before flipping V for the original PNG
+  ---
+  duration_ms: 0.3208
+  type: 'test'
+  ...
+# Subtest: repeat copies the original edge into both tiles without bridging the seam
+ok 300 - repeat copies the original edge into both tiles without bridging the seam
+  ---
+  duration_ms: 0.6923
+  type: 'test'
+  ...
+# Subtest: UV export keeps original aspect and supports 4K without upscaling by default
+ok 301 - UV export keeps original aspect and supports 4K without upscaling by default
+  ---
+  duration_ms: 0.2387
+  type: 'test'
+  ...
+# Subtest: pose picks match only the selected renderer and slot and use the open texture's ST
+ok 302 - pose picks match only the selected renderer and slot and use the open texture's ST
+  ---
+  duration_ms: 0.6532
+  type: 'test'
+  ...
+# Subtest: reverse lookup checks repeated islands, negative tiles and triangle interiors
+ok 303 - reverse lookup checks repeated islands, negative tiles and triangle interiors
+  ---
+  duration_ms: 0.3395
+  type: 'test'
+  ...
+# Subtest: pre-posed KK eyelids are neutralized once and Unity receives the same mirrored deltas
+ok 304 - pre-posed KK eyelids are neutralized once and Unity receives the same mirrored deltas
+  ---
+  duration_ms: 5.1966
+  type: 'test'
+  ...
+# Subtest: KK expression indices link different lash and face poses and preserve fixed winks
+ok 305 - KK expression indices link different lash and face poses and preserve fixed winks
+  ---
+  duration_ms: 0.8007
+  type: 'test'
+  ...
+# Subtest: facial controls combine compatible per-mesh deltas and reset without drift
+ok 306 - facial controls combine compatible per-mesh deltas and reset without drift
+  ---
+  duration_ms: 0.4055
+  type: 'test'
+  ...
+# Subtest: invalid and partial clip packets are rejected before playback
+ok 307 - invalid and partial clip packets are rejected before playback
+  ---
+  duration_ms: 0.6404
+  type: 'test'
+  ...
+# Subtest: window X and system close share a single prompt and cancellation never discards
+ok 308 - window X and system close share a single prompt and cancellation never discards
+  ---
+  duration_ms: 9.8406
+  type: 'test'
+  ...
+# Subtest: ending a preview ignores other pages, but the window protects every remaining draft
+ok 309 - ending a preview ignores other pages, but the window protects every remaining draft
+  ---
+  duration_ms: 3.7489
+  type: 'test'
+  ...
+# Subtest: cancelling an update exit never schedules a restart
+ok 310 - cancelling an update exit never schedules a restart
+  ---
+  duration_ms: 1.2909
+  type: 'test'
+  ...
+1..310
+# tests 310
+# suites 0
+# pass 310
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1196.7372

@@ -1,0 +1,43 @@
+{
+  "schema": "kkai.offline_control_plan.v1",
+  "session": "e8ea6d4605f6474699cf62a8c955dd8e",
+  "snapshot": "fk_nonzero_reference",
+  "frame_index": 725829,
+  "executable": false,
+  "commands": [
+    {
+      "semantic": "right_shoulder",
+      "controller_id": "fk:159:15",
+      "bone_id": "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]",
+      "field": "ChangeAmount.rot",
+      "expected_before": [
+        11,
+        -19,
+        27
+      ],
+      "value": [
+        12.550466739244815,
+        -22.52699558808102,
+        17.825205091461083
+      ],
+      "unit": "raw absolute degrees ZXY"
+    },
+    {
+      "semantic": "right_elbow",
+      "controller_id": "fk:160:16",
+      "bone_id": "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]/cf_j_forearm01_R[4]",
+      "field": "ChangeAmount.rot",
+      "expected_before": [
+        -13,
+        17,
+        29
+      ],
+      "value": [
+        -14.646988097733239,
+        9.094433712042296,
+        39.38703673902515
+      ],
+      "unit": "raw absolute degrees ZXY"
+    }
+  ]
+}

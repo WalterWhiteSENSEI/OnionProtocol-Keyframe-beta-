@@ -1,0 +1,17 @@
+--- a/internal/desktop/scene_timeline.go
++++ b/internal/desktop/scene_timeline.go
+@@ -239,12 +239,12 @@
+ 		switch token := token.(type) {
+ 		case xml.StartElement:
+ 			depth++
+-			if len(opened) > 0 && depth == opened[len(opened)-1].depth+1 {
++			if token.Name.Local == "keyframe" && len(opened) > 0 && depth == opened[len(opened)-1].depth+1 {
+ 				parent := &opened[len(opened)-1]
+ 				parent.keys++
+ 				if parent.preview >= 0 {
+ 					row := &preview[parent.preview]
+-					if len(row.Times) < scenePreviewKeyframes && token.Name.Local == "keyframe" {
++					if len(row.Times) < scenePreviewKeyframes {
+ 						for _, attr := range token.Attr {
+ 							if attr.Name.Local == "time" {
+ 								if seconds, err := strconv.ParseFloat(attr.Value, 64); err == nil && seconds >= 0 && !math.IsInf(seconds, 0) {

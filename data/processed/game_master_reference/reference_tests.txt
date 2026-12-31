@@ -1,0 +1,51 @@
+test_analytic_ik (test_dev001.CoreTests.test_analytic_ik) ... ok
+test_bounded_ik (test_dev001.CoreTests.test_bounded_ik) ... ok
+test_collision (test_dev001.CoreTests.test_collision) ... ok
+test_fk_rest_and_branches (test_dev001.CoreTests.test_fk_rest_and_branches) ... ok
+test_jacobian_and_nullspace (test_dev001.CoreTests.test_jacobian_and_nullspace) ... ok
+test_nonidentity_rest (test_dev001.CoreTests.test_nonidentity_rest) ... ok
+test_numerical_ik (test_dev001.CoreTests.test_numerical_ik) ... ok
+test_semantics (test_dev001.CoreTests.test_semantics) ... ok
+test_support (test_dev001.CoreTests.test_support) ... ok
+test_transforms (test_dev001.CoreTests.test_transforms) ... ok
+test_benchmark (test_dev002_003.Integration.test_benchmark) ... ok
+test_geometry (test_dev002_003.Integration.test_geometry) ... ok
+test_reference_invariance (test_dev002_003.Integration.test_reference_invariance) ... ok
+test_reject_scaled_and_cycle (test_dev002_003.Integration.test_reject_scaled_and_cycle) ... ok
+test_roundtrip (test_dev002_003.Integration.test_roundtrip) ... ok
+test_unmapped_anatomy (test_dev002_003.Integration.test_unmapped_anatomy) ... ok
+test_basis_affine (test_dev005_calibration.CalibrationTests.test_basis_affine) ... ok
+test_capsule_conversion (test_dev005_calibration.CalibrationTests.test_capsule_conversion) ... ok
+test_coverage_and_units (test_dev005_calibration.CalibrationTests.test_coverage_and_units) ... ok
+test_fk (test_dev005_calibration.CalibrationTests.test_fk) ... ok
+test_gates (test_dev005_calibration.CalibrationTests.test_gates) ... ok
+test_ik_feedback (test_dev005_calibration.CalibrationTests.test_ik_feedback) ... ok
+test_restore (test_dev005_calibration.CalibrationTests.test_restore) ... ok
+test_root (test_dev005_calibration.CalibrationTests.test_root) ... ok
+test_calibration_required (test_dev005_raw.GameRawTests.test_calibration_required) ... ok
+test_coverage (test_dev005_raw.GameRawTests.test_coverage) ... ok
+test_dynamic_geometry (test_dev005_raw.GameRawTests.test_dynamic_geometry) ... ok
+test_native_geometry_not_assumed (test_dev005_raw.GameRawTests.test_native_geometry_not_assumed) ... ok
+test_projection_math_only (test_dev005_raw.GameRawTests.test_projection_math_only) ... ok
+test_raw_measurements_no_si (test_dev005_raw.GameRawTests.test_raw_measurements_no_si) ... ok
+test_body_reference (test_dev005c_control.ControlTests.test_body_reference) ... ok
+test_coverage (test_dev005c_control.ControlTests.test_coverage) ... ok
+test_fk_replay (test_dev005c_control.ControlTests.test_fk_replay) ... ok
+test_gates (test_dev005c_control.ControlTests.test_gates) ... ok
+test_ik (test_dev005c_control.ControlTests.test_ik) ... ok
+test_inverse_candidate (test_dev005c_control.ControlTests.test_inverse_candidate) ... ok
+test_nonconnect_unverified (test_dev005c_control.ControlTests.test_nonconnect_unverified) ... ok
+test_order (test_dev005c_control.ControlTests.test_order) ... ok
+test_restoration (test_dev005c_control.ControlTests.test_restoration) ... ok
+test_candidate (test_dev006_master.MasterTests.test_candidate) ... ok
+test_fk (test_dev006_master.MasterTests.test_fk) ... ok
+test_ik (test_dev006_master.MasterTests.test_ik) ... ok
+test_integrity (test_dev006_master.MasterTests.test_integrity) ... ok
+test_questions (test_dev006_master.MasterTests.test_questions) ... ok
+test_scoring (test_dev006_master.MasterTests.test_scoring) ... ok
+test_split (test_dev006_master.MasterTests.test_split) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 21.266s
+
+OK

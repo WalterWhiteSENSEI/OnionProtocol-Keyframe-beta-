@@ -1,0 +1,1000 @@
+{
+  "registrySession": "7ed246f061b94e33908ab00bff686b1e",
+  "catalog": {
+    "camera": {
+      "scenes": 58,
+      "tracks": 155,
+      "enabled": 131,
+      "keys": 9563,
+      "registered": [
+        "cameraFOV",
+        "cameraOPos",
+        "cameraORot",
+        "cameraOZoom",
+        "cameraPos",
+        "cameraRot"
+      ],
+      "observed": [
+        "cameraFOV",
+        "cameraOPos",
+        "cameraORot",
+        "cameraOZoom",
+        "cameraPos",
+        "cameraRot"
+      ]
+    },
+    "light": {
+      "scenes": 12,
+      "tracks": 22,
+      "enabled": 22,
+      "keys": 325,
+      "registered": [
+        "lightColor",
+        "lightOnOff",
+        "lightRange",
+        "lightShadows",
+        "lightSpotAngle",
+        "lightStrength"
+      ],
+      "observed": [
+        "lightColor",
+        "lightOnOff",
+        "lightRange",
+        "lightStrength"
+      ]
+    },
+    "material": {
+      "scenes": 13,
+      "tracks": 120,
+      "enabled": 120,
+      "keys": 411,
+      "registered": [
+        "colorProperty",
+        "floatProperty",
+        "projectorFloatProperty",
+        "receiveShadows",
+        "renderQueue",
+        "shader",
+        "shadowCastingMode",
+        "targetEnabled",
+        "textureOffsetProperty",
+        "textureProperty",
+        "textureScaleProperty",
+        "vectorProperty"
+      ],
+      "observed": [
+        "colorProperty",
+        "floatProperty",
+        "targetEnabled"
+      ]
+    },
+    "itemModels": {
+      "scenes": 80,
+      "tracks": 701,
+      "enabled": 690,
+      "keys": 11366,
+      "registered": [
+        "itemAlpha",
+        "itemAnimationTime",
+        "itemColor1",
+        "itemColor2",
+        "itemColor3",
+        "itemColor4",
+        "itemEmissionColor",
+        "itemEmissionPower",
+        "itemLightCancel",
+        "itemLineColor",
+        "itemLineWidth",
+        "itemPanelColor",
+        "itemPanelPatternClamp",
+        "itemPanelPatternRotation",
+        "itemPanelPatternUV",
+        "itemPatternClamp1",
+        "itemPatternClamp2",
+        "itemPatternClamp3",
+        "itemPatternColor1",
+        "itemPatternColor2",
+        "itemPatternColor3",
+        "itemPatternRotation1",
+        "itemPatternRotation2",
+        "itemPatternRotation3",
+        "itemPatternUV1",
+        "itemPatternUV2",
+        "itemPatternUV3",
+        "itemShadowColor"
+      ],
+      "observed": [
+        "itemAlpha",
+        "itemAnimationTime",
+        "itemColor1"
+      ]
+    },
+    "candidateItemTargets": {
+      "scenes": 87,
+      "tracks": 5686,
+      "enabled": 5443,
+      "keys": 172700
+    },
+    "verifiedFKRotationPaths": {
+      "scenes": 67,
+      "tracks": 2393,
+      "enabled": 2385,
+      "keys": 64258
+    },
+    "ikTargets": {
+      "scenes": 46,
+      "tracks": 968,
+      "enabled": 965,
+      "keys": 56205
+    }
+  },
+  "typeConflicts": [
+    {
+      "scene": "S33",
+      "track": "9",
+      "model": "lightColor",
+      "kind": "3",
+      "object_index": "398",
+      "tree_index": "332",
+      "dict_key": "998"
+    },
+    {
+      "scene": "S33",
+      "track": "10",
+      "model": "lightStrength",
+      "kind": "3",
+      "object_index": "398",
+      "tree_index": "332",
+      "dict_key": "998"
+    },
+    {
+      "scene": "S33",
+      "track": "11",
+      "model": "lightRange",
+      "kind": "3",
+      "object_index": "398",
+      "tree_index": "332",
+      "dict_key": "998"
+    },
+    {
+      "scene": "S33",
+      "track": "13",
+      "model": "lightOnOff",
+      "kind": "3",
+      "object_index": "33",
+      "tree_index": "723",
+      "dict_key": "43"
+    },
+    {
+      "scene": "S33",
+      "track": "14",
+      "model": "lightOnOff",
+      "kind": "1",
+      "object_index": "85",
+      "tree_index": "339",
+      "dict_key": "150"
+    },
+    {
+      "scene": "S33",
+      "track": "15",
+      "model": "lightOnOff",
+      "kind": "3",
+      "object_index": "398",
+      "tree_index": "332",
+      "dict_key": "998"
+    },
+    {
+      "scene": "S33",
+      "track": "16",
+      "model": "lightOnOff",
+      "kind": "1",
+      "object_index": "29",
+      "tree_index": "684",
+      "dict_key": "38"
+    },
+    {
+      "scene": "S33",
+      "track": "18",
+      "model": "charClothes",
+      "kind": "1",
+      "object_index": "104",
+      "tree_index": "341",
+      "dict_key": "222"
+    },
+    {
+      "scene": "S33",
+      "track": "19",
+      "model": "charClothes",
+      "kind": "1",
+      "object_index": "104",
+      "tree_index": "341",
+      "dict_key": "222"
+    },
+    {
+      "scene": "S33",
+      "track": "20",
+      "model": "charClothes",
+      "kind": "1",
+      "object_index": "104",
+      "tree_index": "341",
+      "dict_key": "222"
+    },
+    {
+      "scene": "S33",
+      "track": "21",
+      "model": "charClothes",
+      "kind": "3",
+      "object_index": "405",
+      "tree_index": "477",
+      "dict_key": "1181"
+    },
+    {
+      "scene": "S33",
+      "track": "109",
+      "model": "charAnimation",
+      "kind": "1",
+      "object_index": "104",
+      "tree_index": "341",
+      "dict_key": "222"
+    },
+    {
+      "scene": "S33",
+      "track": "207",
+      "model": "charAnimation",
+      "kind": "3",
+      "object_index": "405",
+      "tree_index": "477",
+      "dict_key": "1181"
+    },
+    {
+      "scene": "S33",
+      "track": "253",
+      "model": "characterRightHand",
+      "kind": "1",
+      "object_index": "78",
+      "tree_index": "527",
+      "dict_key": "120"
+    },
+    {
+      "scene": "S33",
+      "track": "254",
+      "model": "characterLeftHand",
+      "kind": "1",
+      "object_index": "78",
+      "tree_index": "527",
+      "dict_key": "120"
+    },
+    {
+      "scene": "S33",
+      "track": "267",
+      "model": "charAnimation",
+      "kind": "1",
+      "object_index": "78",
+      "tree_index": "527",
+      "dict_key": "120"
+    }
+  ],
+  "exeSHA256": "9d03bfa4d59955db11c662c6fed0bf34388f43852707fbe700e110302b1642fc",
+  "tests": [
+    {
+      "scene": "S01",
+      "successes": 11,
+      "rejections": 8,
+      "drafts": [
+        {
+          "sha256": "10019560169baee0ddb8c59c0535212e946ec59246e3793d0c1c24fe0617d80f",
+          "edits": [
+            {
+              "domain": "camera",
+              "track": 2,
+              "model": "cameraFOV",
+              "key": 0,
+              "before": [
+                "23"
+              ],
+              "after": [
+                "32"
+              ]
+            }
+          ]
+        },
+        {
+          "sha256": "d3284cd076955fe74439858c667127143117316a230c651df1f9b35250f4831a",
+          "edits": [
+            {
+              "domain": "camera",
+              "track": 2,
+              "model": "cameraFOV",
+              "key": 0,
+              "before": [
+                "23"
+              ],
+              "after": [
+                "36"
+              ]
+            },
+            {
+              "domain": "scene",
+              "track": 7,
+              "model": "guideObjectPos",
+              "key": 0,
+              "before": [
+                "-0.003956795",
+                "0",
+                "-4.656613E-10"
+              ],
+              "after": [
+                "0.1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "domain": "material",
+              "track": 50,
+              "model": "floatProperty",
+              "key": 0,
+              "before": [
+                "1.4444"
+              ],
+              "after": [
+                "1.25"
+              ]
+            }
+          ]
+        }
+      ],
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "summary": {
+        "draftTracks": {
+          "camera": 4,
+          "material": 1,
+          "scene": 27
+        },
+        "durationSeconds": 43,
+        "environmentComplete": true,
+        "keys": 1969,
+        "mode": "offline",
+        "objectTypes": {
+          "Character / 角色": 2,
+          "Folder / 文件夹": 29,
+          "Item / 物件": 45,
+          "Light / 灯光": 1
+        },
+        "objects": 77,
+        "sceneVersion": "1.0.4.2",
+        "timelineSHA256": "34ff83fa61f62761f40f9ae03439706d020c680f4d360930a0728fdab203a40b",
+        "tracks": 51,
+        "tracksPerDomain": {
+          "camera": 4,
+          "character": 4,
+          "material": 1,
+          "scene": 42
+        }
+      },
+      "cameraSlots": 11,
+      "layout": "layout_plan_only",
+      "exit": 0,
+      "sourceUnchanged": true
+    },
+    {
+      "scene": "S17",
+      "successes": 4,
+      "rejections": 0,
+      "drafts": [
+        {
+          "sha256": "d7ea8969b2e2d613c488df7f5138d81c9d76a904d52881b81a606d6719e80758",
+          "edits": [
+            {
+              "domain": "material",
+              "track": 73,
+              "model": "colorProperty",
+              "key": 0,
+              "before": [
+                "1",
+                "1",
+                "0.96",
+                "0.430263132"
+              ],
+              "after": [
+                "0.6",
+                "0.6",
+                "0.6",
+                "1"
+              ]
+            }
+          ]
+        }
+      ],
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "summary": {
+        "draftTracks": {
+          "camera": 1,
+          "material": 8,
+          "scene": 6
+        },
+        "durationSeconds": 41,
+        "environmentComplete": true,
+        "keys": 2001,
+        "mode": "offline",
+        "objectTypes": {
+          "Camera / 相机": 1,
+          "Character / 角色": 2,
+          "Folder / 文件夹": 200,
+          "Item / 物件": 44
+        },
+        "objects": 247,
+        "sceneVersion": "1.0.4.2",
+        "timelineSHA256": "037ce1f1c9ebdf35d43d816e384e2a15b11a4ad1fc087ed174fc7d1d687a8daa",
+        "tracks": 134,
+        "tracksPerDomain": {
+          "camera": 1,
+          "character": 12,
+          "material": 8,
+          "other": 1,
+          "scene": 112
+        }
+      },
+      "cameraSlots": 11,
+      "exit": 0,
+      "sourceUnchanged": true
+    },
+    {
+      "scene": "S20",
+      "successes": 4,
+      "rejections": 0,
+      "drafts": [
+        {
+          "sha256": "49303adcc8e736a2c4c6cfe431468c62c75a6ae9c7d6edd35cdc8be956d018c9",
+          "edits": [
+            {
+              "domain": "material",
+              "track": 37,
+              "model": "targetEnabled",
+              "key": 0,
+              "before": [
+                "false"
+              ],
+              "after": [
+                "true"
+              ]
+            }
+          ]
+        }
+      ],
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "summary": {
+        "draftTracks": {
+          "camera": 1,
+          "material": 4,
+          "scene": 5
+        },
+        "durationSeconds": 42.2,
+        "environmentComplete": true,
+        "keys": 4999,
+        "mode": "offline",
+        "objectTypes": {
+          "Camera / 相机": 1,
+          "Character / 角色": 6,
+          "Folder / 文件夹": 249,
+          "Item / 物件": 96
+        },
+        "objects": 352,
+        "sceneVersion": "1.0.4.2",
+        "timelineSHA256": "b72bc2a3ba396966d8e6e6a8e261f805db4c338abe5a30432a8d7da5ba1dd165",
+        "tracks": 177,
+        "tracksPerDomain": {
+          "camera": 1,
+          "character": 14,
+          "material": 4,
+          "scene": 158
+        }
+      },
+      "cameraSlots": 11,
+      "exit": 0,
+      "sourceUnchanged": true
+    },
+    {
+      "scene": "S18",
+      "successes": 7,
+      "rejections": 2,
+      "drafts": [
+        {
+          "sha256": "c46cfa5ffe11aec6fd2bc4f85bd28f415df18bcc2ea80a6a0c378d2c19454168",
+          "edits": [
+            {
+              "domain": "camera",
+              "track": 1,
+              "model": "cameraFOV",
+              "key": 0,
+              "before": [
+                "43.6687737"
+              ],
+              "after": [
+                "40"
+              ]
+            },
+            {
+              "domain": "light",
+              "track": 5,
+              "model": "lightOnOff",
+              "key": 0,
+              "before": [
+                "false"
+              ],
+              "after": [
+                "true"
+              ]
+            },
+            {
+              "domain": "character",
+              "track": 26,
+              "model": "guideObjectRot",
+              "key": 0,
+              "before": [
+                "-0.102369741",
+                "-0.306353927",
+                "0.0260847546",
+                "0.9460376"
+              ],
+              "after": [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            },
+            {
+              "domain": "scene",
+              "track": 83,
+              "model": "guideObjectPos",
+              "key": 0,
+              "before": [
+                "0.0513947234",
+                "-0.009114885",
+                "0.045568388"
+              ],
+              "after": [
+                "0",
+                "0",
+                "0"
+              ]
+            }
+          ]
+        }
+      ],
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "summary": {
+        "draftTracks": {
+          "camera": 4,
+          "character": 76,
+          "light": 1,
+          "scene": 35
+        },
+        "durationSeconds": 265,
+        "environmentComplete": true,
+        "keys": 13455,
+        "mode": "offline",
+        "objectTypes": {
+          "Camera / 相机": 1,
+          "Character / 角色": 3,
+          "Folder / 文件夹": 58,
+          "Item / 物件": 155,
+          "Light / 灯光": 2
+        },
+        "objects": 219,
+        "sceneVersion": "1.0.4.2",
+        "timelineSHA256": "5668cdd4afd05b3b509d1dbd65bdfa23a3fcd8bb4c4763ddf0d8f80c71a578e3",
+        "tracks": 519,
+        "tracksPerDomain": {
+          "camera": 6,
+          "character": 137,
+          "light": 2,
+          "other": 44,
+          "scene": 330
+        }
+      },
+      "cameraSlots": 11,
+      "exit": 0,
+      "sourceUnchanged": true
+    },
+    {
+      "scene": "S33",
+      "successes": 4,
+      "rejections": 7,
+      "drafts": [],
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "summary": {
+        "bindingConflictTracks": [
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          109,
+          207,
+          253,
+          254,
+          267
+        ],
+        "draftTracks": {
+          "camera": 4
+        },
+        "durationSeconds": 239.5,
+        "environmentComplete": true,
+        "keys": 12802,
+        "mode": "offline",
+        "objectTrackEditsBlocked": true,
+        "objectTypes": {
+          "Camera / 相机": 70,
+          "Character / 角色": 2,
+          "Folder / 文件夹": 214,
+          "Item / 物件": 515,
+          "Light / 灯光": 5
+        },
+        "objects": 806,
+        "sceneVersion": "1.0.4.2",
+        "timelineSHA256": "50738e813ea3a7e3da6241f28c8349d48abe0ddd225796c456b4f22a80b2279b",
+        "tracks": 612,
+        "tracksPerDomain": {
+          "camera": 81,
+          "character": 1,
+          "light": 8,
+          "other": 40,
+          "scene": 482
+        }
+      },
+      "cameraSlots": 11,
+      "otherTracksOnLightObjects": [
+        183
+      ],
+      "rejectedLightTracks": [
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16
+      ],
+      "exit": 0,
+      "sourceUnchanged": true
+    },
+    {
+      "scene": "S34",
+      "successes": 6,
+      "rejections": 0,
+      "drafts": [
+        {
+          "sha256": "241e0813570d1d1f56692ca63991dd3e133ce4def1bf6ba4c84cd2cf8973eeed",
+          "edits": [
+            {
+              "domain": "character",
+              "track": 52,
+              "model": "guideObjectPos",
+              "key": 0,
+              "before": [
+                "0.0940569341",
+                "0.646623969",
+                "0.0584585443"
+              ],
+              "after": [
+                "0.09",
+                "0.65",
+                "0.06"
+              ]
+            },
+            {
+              "domain": "character",
+              "track": 57,
+              "model": "guideObjectRot",
+              "key": 0,
+              "before": [
+                "-0.140200108",
+                "0.057276845",
+                "-0.0465266332",
+                "-0.9873695"
+              ],
+              "after": [
+                "0",
+                "0",
+                "0",
+                "1"
+              ]
+            }
+          ]
+        }
+      ],
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "summary": {
+        "draftTracks": {
+          "camera": 4,
+          "character": 28,
+          "scene": 10
+        },
+        "durationSeconds": 93,
+        "environmentComplete": true,
+        "keys": 9813,
+        "mode": "offline",
+        "objectTypes": {
+          "Character / 角色": 2,
+          "Folder / 文件夹": 8,
+          "Item / 物件": 64
+        },
+        "objects": 74,
+        "sceneVersion": "1.0.4.2",
+        "timelineSHA256": "58658581033d6d29e5087457699e1b785be1d37119e14d668c330d89582565bb",
+        "tracks": 117,
+        "tracksPerDomain": {
+          "camera": 4,
+          "character": 58,
+          "other": 3,
+          "scene": 52
+        }
+      },
+      "cameraSlots": 11,
+      "beyondPreview": 275,
+      "exit": 0,
+      "sourceUnchanged": true
+    },
+    {
+      "scene": "S41",
+      "successes": 4,
+      "rejections": 2,
+      "drafts": [
+        {
+          "sha256": "8859b8d40db623be03c90feb3cb29aa412364d1b6994a4ed383c0205959905e1",
+          "edits": [
+            {
+              "domain": "light",
+              "track": 40,
+              "model": "lightColor",
+              "key": 0,
+              "before": [
+                "0.4675277",
+                "0.306547642",
+                "1",
+                "1"
+              ],
+              "after": [
+                "0.6",
+                "0.7",
+                "1",
+                "1"
+              ]
+            }
+          ]
+        }
+      ],
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "summary": {
+        "draftTracks": {
+          "camera": 4,
+          "character": 76,
+          "light": 4,
+          "scene": 19
+        },
+        "durationSeconds": 44.5,
+        "environmentComplete": true,
+        "keys": 7952,
+        "mode": "offline",
+        "objectTypes": {
+          "Character / 角色": 2,
+          "Folder / 文件夹": 51,
+          "Item / 物件": 47,
+          "Light / 灯光": 6
+        },
+        "objects": 106,
+        "sceneVersion": "1.0.4.2",
+        "timelineSHA256": "b466eee03d3a64ed7cad0edd842f537bdf526fd368acaf61420a6bc794c7b9df",
+        "tracks": 223,
+        "tracksPerDomain": {
+          "camera": 4,
+          "character": 111,
+          "light": 4,
+          "other": 4,
+          "scene": 100
+        }
+      },
+      "cameraSlots": 11,
+      "exit": 0,
+      "sourceUnchanged": true
+    },
+    {
+      "scene": "S63",
+      "successes": 4,
+      "rejections": 0,
+      "drafts": [
+        {
+          "sha256": "5afdf697cec7606a20794cfb0ed45a25ac68f4fe4d3c75397d30c576edc2cb1c",
+          "edits": [
+            {
+              "domain": "light",
+              "track": 130,
+              "model": "lightStrength",
+              "key": 0,
+              "before": [
+                "0.84"
+              ],
+              "after": [
+                "0.75"
+              ]
+            }
+          ]
+        }
+      ],
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "summary": {
+        "draftTracks": {
+          "camera": 1,
+          "character": 30,
+          "light": 2,
+          "scene": 34
+        },
+        "durationSeconds": 60,
+        "environmentComplete": true,
+        "keys": 8354,
+        "mode": "offline",
+        "objectTypes": {
+          "Camera / 相机": 2,
+          "Character / 角色": 2,
+          "Folder / 文件夹": 115,
+          "Item / 物件": 126,
+          "Light / 灯光": 1
+        },
+        "objects": 246,
+        "sceneVersion": "1.0.4.2",
+        "timelineSHA256": "b95cfae92c77cd211c00a0b38ea7e1fa91b9279528e8efe5afb295c0caec010b",
+        "tracks": 196,
+        "tracksPerDomain": {
+          "camera": 1,
+          "character": 55,
+          "light": 3,
+          "other": 1,
+          "scene": 136
+        }
+      },
+      "cameraSlots": 11,
+      "exit": 0,
+      "sourceUnchanged": true
+    }
+  ],
+  "armCard": {
+    "scene": "arm-card",
+    "cardSHA256": "fd0fa0d0ee42a612c64367443b66e317fdb398520587422aafd2506d1b2fb798",
+    "successes": 5,
+    "rejections": 1,
+    "protocol": "2025-11-25",
+    "tools": [
+      "kkai_draft",
+      "kkai_environment",
+      "kkai_keys",
+      "kkai_layout",
+      "kkai_objects",
+      "kkai_scene",
+      "kkai_tracks"
+    ],
+    "summary": {
+      "draftTracks": {
+        "character": 2
+      },
+      "durationSeconds": 1.25,
+      "environmentComplete": true,
+      "keys": 66,
+      "mode": "offline",
+      "objectTypes": {
+        "Character / 角色": 2
+      },
+      "objects": 2,
+      "sceneVersion": "1.0.4.2",
+      "timelineSHA256": "8c1ea5bf7497b0b9d9b6aeb7116887ab9e5aca8b290904b50712b75cc811e10a",
+      "tracks": 2,
+      "tracksPerDomain": {
+        "character": 2
+      }
+    },
+    "draftSHA256": "daedf8f9cc3c74f1ebe1f71183b397e3d6ad4a2131c83169d33b8521db5abf54",
+    "edits": [
+      {
+        "track": 0,
+        "key": 16,
+        "values": [
+          4.202302e-07,
+          0.101225622,
+          0.00367401354,
+          -0.9948568
+        ]
+      },
+      {
+        "track": 1,
+        "key": 16,
+        "values": [
+          4.172325e-06,
+          -0.08668627,
+          -0.2213377,
+          -0.9713368
+        ]
+      }
+    ],
+    "exit": 0,
+    "sourceUnchanged": true
+  }
+}

@@ -1,0 +1,572 @@
+{"block":7,"section":"2.1三维人体空间状态的数学表达","heading":"2.1三维人体空间状态的数学表达","kind":"paragraph","formula_count":0,"images":[]}
+{"block":10,"section":"2.1三维人体空间状态的数学表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":12,"section":"2.1.1建立多参考系人体模型","heading":"2.1.1建立多参考系人体模型","kind":"paragraph","formula_count":0,"images":[]}
+{"block":14,"section":"2.1.1建立多参考系人体模型","heading":null,"kind":"table","formula_count":0,"images":["word/media/image1.png","word/media/image2.png"]}
+{"block":17,"section":"2.1.1建立多参考系人体模型","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":18,"section":"2.1.2刚体空间变换","heading":"2.1.2刚体空间变换","kind":"paragraph","formula_count":0,"images":[]}
+{"block":21,"section":"2.1.2刚体空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":22,"section":"2.1.2刚体空间变换","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":23,"section":"2.1.2刚体空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":25,"section":"2.1.2刚体空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":27,"section":"2.1.2刚体空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":29,"section":"2.1.2刚体空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":31,"section":"2.1.3人体空间关系的不变性","heading":"2.1.3人体空间关系的不变性","kind":"paragraph","formula_count":0,"images":[]}
+{"block":32,"section":"2.1.3人体空间关系的不变性","heading":null,"kind":"table","formula_count":0,"images":["word/media/image3.png","word/media/image4.png"]}
+{"block":34,"section":"2.1.4实验模型与参数设置","heading":"2.1.4实验模型与参数设置","kind":"paragraph","formula_count":0,"images":[]}
+{"block":38,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":40,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":41,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":43,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":44,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":45,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":48,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":50,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":53,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":54,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":56,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":59,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":61,"section":"2.1.4实验模型与参数设置","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":62,"section":"2.1.5实验结果与分析","heading":"2.1.5实验结果与分析","kind":"paragraph","formula_count":0,"images":[]}
+{"block":64,"section":"2.1.5实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":65,"section":"2.1.5实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":66,"section":"2.1.6本节小结","heading":"2.1.6本节小结","kind":"paragraph","formula_count":0,"images":[]}
+{"block":69,"section":"2.1.6本节小结","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":71,"section":"2.1.6本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":72,"section":"2.1.6本节小结","heading":null,"kind":"paragraph","formula_count":4,"images":[]}
+{"block":74,"section":"2.2三维旋转的数学表征与人体骨骼朝向描述","heading":"2.2三维旋转的数学表征与人体骨骼朝向描述","kind":"paragraph","formula_count":0,"images":[]}
+{"block":75,"section":"2.2三维旋转的数学表征与人体骨骼朝向描述","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image5.png"]}
+{"block":76,"section":"2.2三维旋转的数学表征与人体骨骼朝向描述","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image6.png"]}
+{"block":79,"section":"2.2.1空间位置与空间朝向","heading":"2.2.1空间位置与空间朝向","kind":"paragraph","formula_count":0,"images":[]}
+{"block":81,"section":"2.2.1空间位置与空间朝向","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":82,"section":"2.2.1空间位置与空间朝向","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":84,"section":"2.2.1空间位置与空间朝向","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":86,"section":"2.2.1空间位置与空间朝向","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":87,"section":"2.2.1空间位置与空间朝向","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":88,"section":"2.2.1空间位置与空间朝向","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":89,"section":"2.2.2旋转矩阵及其几何意义","heading":"2.2.2旋转矩阵及其几何意义","kind":"paragraph","formula_count":0,"images":[]}
+{"block":91,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":92,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":93,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":95,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":97,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":98,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image7.png"]}
+{"block":101,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":102,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":104,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":108,"section":"2.2.2旋转矩阵及其几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":110,"section":"2.2.3欧拉角与三维旋转的顺序依赖性","heading":"2.2.3欧拉角与三维旋转的顺序依赖性","kind":"paragraph","formula_count":0,"images":[]}
+{"block":113,"section":"2.2.3欧拉角与三维旋转的顺序依赖性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":114,"section":"2.2.3欧拉角与三维旋转的顺序依赖性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":115,"section":"2.2.3欧拉角与三维旋转的顺序依赖性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":117,"section":"2.2.3欧拉角与三维旋转的顺序依赖性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":119,"section":"2.2.3欧拉角与三维旋转的顺序依赖性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":122,"section":"2.2.3欧拉角与三维旋转的顺序依赖性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":124,"section":"2.2.3欧拉角与三维旋转的顺序依赖性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":126,"section":"2.2.3欧拉角与三维旋转的顺序依赖性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":129,"section":"2.2.4轴角表示与旋转向量","heading":"2.2.4轴角表示与旋转向量","kind":"paragraph","formula_count":0,"images":[]}
+{"block":133,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":135,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":136,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":137,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":138,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image8.png"]}
+{"block":141,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":143,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":145,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":147,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":149,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":151,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":153,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":154,"section":"2.2.4轴角表示与旋转向量","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":157,"section":"2.2.5四元数及其旋转表达","heading":"2.2.5四元数及其旋转表达","kind":"paragraph","formula_count":0,"images":[]}
+{"block":159,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":161,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":163,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":165,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":166,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":167,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":169,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":171,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":173,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":174,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":176,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":178,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":182,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":184,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":187,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":188,"section":"2.2.5四元数及其旋转表达","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":189,"section":"2.2.6三维旋转表达方式的比较与选择","heading":"2.2.6三维旋转表达方式的比较与选择","kind":"paragraph","formula_count":0,"images":[]}
+{"block":192,"section":"2.2.6三维旋转表达方式的比较与选择","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":195,"section":"2.2.6三维旋转表达方式的比较与选择","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":197,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":"2.2.7骨骼朝向与人体解剖空间语义","kind":"paragraph","formula_count":0,"images":[]}
+{"block":200,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":206,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":207,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":209,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":211,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":215,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":217,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":220,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":222,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":223,"section":"2.2.7骨骼朝向与人体解剖空间语义","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":224,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","kind":"paragraph","formula_count":0,"images":[]}
+{"block":231,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":232,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":233,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":235,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":236,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":238,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":239,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":241,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":242,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":245,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":246,"section":"2.2.8三维旋转表征与骨骼朝向的数值实验（EXP-002）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":248,"section":"2.2.9本节小结","heading":"2.2.9本节小结","kind":"paragraph","formula_count":0,"images":[]}
+{"block":251,"section":"2.2.9本节小结","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":252,"section":"2.2.9本节小结","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":253,"section":"2.2.9本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":255,"section":"2.2.9本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":256,"section":"2.2.9本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":258,"section":"2.2.9本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":261,"section":"2.2.9本节小结","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":265,"section":"2.3人体骨骼层级建模与正向运动学","heading":"2.3人体骨骼层级建模与正向运动学","kind":"paragraph","formula_count":0,"images":[]}
+{"block":270,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":"2.3.1人体骨骼的拓扑结构与树模型","kind":"paragraph","formula_count":0,"images":[]}
+{"block":272,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image9.png"]}
+{"block":275,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":276,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":278,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":280,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":282,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image10.png"]}
+{"block":285,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":287,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":288,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":291,"section":"2.3.1人体骨骼的拓扑结构与树模型","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":294,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":"2.3.2骨骼静止姿态与局部空间变换","kind":"paragraph","formula_count":0,"images":[]}
+{"block":297,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":298,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":300,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":302,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":305,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":306,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":308,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":309,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":311,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":314,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"table","formula_count":4,"images":[]}
+{"block":316,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":318,"section":"2.3.2骨骼静止姿态与局部空间变换","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":320,"section":"2.3.3父子骨骼之间的空间变换传递","heading":"2.3.3父子骨骼之间的空间变换传递","kind":"paragraph","formula_count":0,"images":[]}
+{"block":321,"section":"2.3.3父子骨骼之间的空间变换传递","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":323,"section":"2.3.3父子骨骼之间的空间变换传递","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":324,"section":"2.3.3父子骨骼之间的空间变换传递","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":326,"section":"2.3.3父子骨骼之间的空间变换传递","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":328,"section":"2.3.3父子骨骼之间的空间变换传递","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":330,"section":"2.3.3父子骨骼之间的空间变换传递","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":332,"section":"2.3.3父子骨骼之间的空间变换传递","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":334,"section":"2.3.3父子骨骼之间的空间变换传递","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":337,"section":"2.3.4正向运动学的递归数学模型","heading":"2.3.4正向运动学的递归数学模型","kind":"paragraph","formula_count":0,"images":[]}
+{"block":338,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":339,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":341,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":343,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":344,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":345,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":347,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":349,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":350,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":351,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":352,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":353,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":355,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":356,"section":"2.3.4正向运动学的递归数学模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":358,"section":"2.3.5人体关节构型空间与自由度","heading":"2.3.5人体关节构型空间与自由度","kind":"paragraph","formula_count":0,"images":[]}
+{"block":360,"section":"2.3.5人体关节构型空间与自由度","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":361,"section":"2.3.5人体关节构型空间与自由度","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":362,"section":"2.3.5人体关节构型空间与自由度","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":364,"section":"2.3.5人体关节构型空间与自由度","heading":null,"kind":"table","formula_count":5,"images":[]}
+{"block":367,"section":"2.3.5人体关节构型空间与自由度","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":370,"section":"2.3.5人体关节构型空间与自由度","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":374,"section":"2.3.5人体关节构型空间与自由度","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":375,"section":"2.3.5人体关节构型空间与自由度","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":376,"section":"2.3.5人体关节构型空间与自由度","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":378,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","kind":"paragraph","formula_count":0,"images":[]}
+{"block":390,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image11.png"]}
+{"block":395,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":397,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":399,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":401,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":403,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image12.png"]}
+{"block":406,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":409,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":413,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":414,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":415,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":416,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":4,"images":[]}
+{"block":417,"section":"2.3.6人体骨骼层级变换与正向运动学数值实验（EXP-003）","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":418,"section":"2.3.7实验结果与分析","heading":"2.3.7实验结果与分析","kind":"paragraph","formula_count":0,"images":[]}
+{"block":422,"section":"2.3.7实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":424,"section":"2.3.7实验结果与分析","heading":null,"kind":"paragraph","formula_count":7,"images":[]}
+{"block":429,"section":"2.3.7实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":432,"section":"2.3.7实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":433,"section":"2.3.7实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":434,"section":"2.3.7实验结果与分析","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":435,"section":"2.3.7实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":437,"section":"2.3.7实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":442,"section":"2.3.7实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":447,"section":"2.3.7实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":448,"section":"2.3.8本节小结","heading":"2.3.8本节小结","kind":"paragraph","formula_count":0,"images":[]}
+{"block":451,"section":"2.3.8本节小结","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":453,"section":"2.3.8本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":455,"section":"2.3.8本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":457,"section":"2.3.8本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":459,"section":"2.3.8本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":461,"section":"2.3.8本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":463,"section":"2.3.8本节小结","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":464,"section":"2.3.8本节小结","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image13.png"]}
+{"block":467,"section":"2.3.8本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":468,"section":"2.3.8本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":471,"section":"2.4人体逆向运动学与关节构型求解","heading":"2.4人体逆向运动学与关节构型求解","kind":"paragraph","formula_count":0,"images":[]}
+{"block":474,"section":"2.4.1逆向运动学的数学定义","heading":"2.4.1逆向运动学的数学定义","kind":"paragraph","formula_count":0,"images":[]}
+{"block":476,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":478,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":480,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":483,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":484,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":486,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":487,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":488,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":489,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":492,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":494,"section":"2.4.1逆向运动学的数学定义","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":496,"section":"2.4.2双骨骼链模型与目标可达性","heading":"2.4.2双骨骼链模型与目标可达性","kind":"paragraph","formula_count":0,"images":[]}
+{"block":499,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":502,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":503,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":504,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":505,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"table","formula_count":0,"images":["word/media/image14.png","word/media/image15.png"]}
+{"block":508,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":511,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":513,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":514,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":515,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image16.png"]}
+{"block":518,"section":"2.4.2双骨骼链模型与目标可达性","heading":null,"kind":"table","formula_count":6,"images":[]}
+{"block":520,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":"2.4.3基于两球面相交的解析逆向运动学","kind":"paragraph","formula_count":0,"images":[]}
+{"block":522,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":523,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":525,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image17.png"]}
+{"block":528,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":529,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":530,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":532,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":533,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":535,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":536,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":538,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":541,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":542,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":543,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":544,"section":"2.4.3基于两球面相交的解析逆向运动学","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":545,"section":"2.4.4肘关节屈曲角与运动学冗余","heading":"2.4.4肘关节屈曲角与运动学冗余","kind":"paragraph","formula_count":0,"images":[]}
+{"block":547,"section":"2.4.4肘关节屈曲角与运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":549,"section":"2.4.4肘关节屈曲角与运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":551,"section":"2.4.4肘关节屈曲角与运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":553,"section":"2.4.4肘关节屈曲角与运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":556,"section":"2.4.4肘关节屈曲角与运动学冗余","heading":null,"kind":"table","formula_count":2,"images":[]}
+{"block":557,"section":"2.4.4肘关节屈曲角与运动学冗余","heading":null,"kind":"paragraph","formula_count":6,"images":[]}
+{"block":559,"section":"2.4.5 肘部弯曲方向与逆向运动学选解","heading":"2.4.5 肘部弯曲方向与逆向运动学选解","kind":"paragraph","formula_count":0,"images":[]}
+{"block":562,"section":"2.4.5 肘部弯曲方向与逆向运动学选解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":565,"section":"2.4.5 肘部弯曲方向与逆向运动学选解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":567,"section":"2.4.5 肘部弯曲方向与逆向运动学选解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":569,"section":"2.4.5 肘部弯曲方向与逆向运动学选解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":571,"section":"2.4.5 肘部弯曲方向与逆向运动学选解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":573,"section":"2.4.5 肘部弯曲方向与逆向运动学选解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":574,"section":"2.4.5 肘部弯曲方向与逆向运动学选解","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image18.png"]}
+{"block":577,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":"2.4.6 从几何位置解到骨骼旋转参数","kind":"paragraph","formula_count":0,"images":[]}
+{"block":580,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":582,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":584,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":586,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":587,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"table","formula_count":0,"images":["word/media/image19.png","word/media/image20.png"]}
+{"block":590,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":591,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":592,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image21.png"]}
+{"block":596,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":598,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":600,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":602,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":605,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":607,"section":"2.4.6 从几何位置解到骨骼旋转参数","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":609,"section":"2.4.7 双骨骼链解析逆向运动学数值实验（EXP-004）","heading":"2.4.7 双骨骼链解析逆向运动学数值实验（EXP-004）","kind":"paragraph","formula_count":0,"images":[]}
+{"block":616,"section":"2.4.7 双骨骼链解析逆向运动学数值实验（EXP-004）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":619,"section":"2.4.7 双骨骼链解析逆向运动学数值实验（EXP-004）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":621,"section":"2.4.7 双骨骼链解析逆向运动学数值实验（EXP-004）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":623,"section":"2.4.8 实验结果与分析","heading":"2.4.8 实验结果与分析","kind":"paragraph","formula_count":0,"images":[]}
+{"block":627,"section":"2.4.8 实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":630,"section":"2.4.8 实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":633,"section":"2.4.8 实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":634,"section":"2.4.8 实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":639,"section":"2.4.8 实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":640,"section":"2.4.8 实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":643,"section":"2.4.8 实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":647,"section":"2.4.8 实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":652,"section":"2.4.8 实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":654,"section":"2.4.8 实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":656,"section":"2.4.8 实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":657,"section":"2.4.8 实验结果与分析","heading":null,"kind":"paragraph","formula_count":4,"images":[]}
+{"block":658,"section":"2.4.9 逆向运动学中的约束与姿态选择问题","heading":"2.4.9 逆向运动学中的约束与姿态选择问题","kind":"paragraph","formula_count":0,"images":[]}
+{"block":660,"section":"2.4.9 逆向运动学中的约束与姿态选择问题","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":661,"section":"2.4.9 逆向运动学中的约束与姿态选择问题","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image22.png"]}
+{"block":665,"section":"2.4.9 逆向运动学中的约束与姿态选择问题","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":666,"section":"2.4.9 逆向运动学中的约束与姿态选择问题","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":667,"section":"2.4.9 逆向运动学中的约束与姿态选择问题","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":669,"section":"2.4.9 逆向运动学中的约束与姿态选择问题","heading":null,"kind":"table","formula_count":6,"images":[]}
+{"block":671,"section":"2.4.10 本节小结","heading":"2.4.10 本节小结","kind":"paragraph","formula_count":0,"images":[]}
+{"block":674,"section":"2.4.10 本节小结","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":676,"section":"2.4.10 本节小结","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image23.png"]}
+{"block":679,"section":"2.5 基于雅可比矩阵的数值逆向运动学","heading":"2.5 基于雅可比矩阵的数值逆向运动学","kind":"paragraph","formula_count":0,"images":[]}
+{"block":681,"section":"2.5.1 非线性运动学方程与局部线性化","heading":"2.5.1 非线性运动学方程与局部线性化","kind":"paragraph","formula_count":0,"images":[]}
+{"block":683,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":685,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":686,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":687,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":688,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":689,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":690,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":692,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":694,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":696,"section":"2.5.1 非线性运动学方程与局部线性化","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":699,"section":"2.5.2 雅可比矩阵的数学定义与几何意义","heading":"2.5.2 雅可比矩阵的数学定义与几何意义","kind":"paragraph","formula_count":0,"images":[]}
+{"block":700,"section":"2.5.2 雅可比矩阵的数学定义与几何意义","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":701,"section":"2.5.2 雅可比矩阵的数学定义与几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":703,"section":"2.5.2 雅可比矩阵的数学定义与几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":704,"section":"2.5.2 雅可比矩阵的数学定义与几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":705,"section":"2.5.2 雅可比矩阵的数学定义与几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":708,"section":"2.5.2 雅可比矩阵的数学定义与几何意义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":711,"section":"2.5.3 雅可比矩阵的解析计算与数值计算","heading":"2.5.3 雅可比矩阵的解析计算与数值计算","kind":"paragraph","formula_count":0,"images":[]}
+{"block":713,"section":"2.5.3 雅可比矩阵的解析计算与数值计算","heading":null,"kind":"paragraph","formula_count":4,"images":[]}
+{"block":716,"section":"2.5.3 雅可比矩阵的解析计算与数值计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":719,"section":"2.5.3 雅可比矩阵的解析计算与数值计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":722,"section":"2.5.3 雅可比矩阵的解析计算与数值计算","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":725,"section":"2.5.3 雅可比矩阵的解析计算与数值计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":726,"section":"2.5.3 雅可比矩阵的解析计算与数值计算","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":728,"section":"2.5.3 雅可比矩阵的解析计算与数值计算","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":730,"section":"2.5.4 雅可比转置法（Jacobian Transpose）","heading":"2.5.4 雅可比转置法（Jacobian Transpose）","kind":"paragraph","formula_count":0,"images":[]}
+{"block":733,"section":"2.5.4 雅可比转置法（Jacobian Transpose）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":734,"section":"2.5.4 雅可比转置法（Jacobian Transpose）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":736,"section":"2.5.4 雅可比转置法（Jacobian Transpose）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":738,"section":"2.5.4 雅可比转置法（Jacobian Transpose）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":739,"section":"2.5.4 雅可比转置法（Jacobian Transpose）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":741,"section":"2.5.4 雅可比转置法（Jacobian Transpose）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":744,"section":"2.5.5 Moore–Penrose 伪逆与最小二乘法","heading":"2.5.5 Moore–Penrose 伪逆与最小二乘法","kind":"paragraph","formula_count":0,"images":[]}
+{"block":746,"section":"2.5.5 Moore–Penrose 伪逆与最小二乘法","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":747,"section":"2.5.5 Moore–Penrose 伪逆与最小二乘法","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":749,"section":"2.5.5 Moore–Penrose 伪逆与最小二乘法","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":752,"section":"2.5.5 Moore–Penrose 伪逆与最小二乘法","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":754,"section":"2.5.5 Moore–Penrose 伪逆与最小二乘法","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":757,"section":"2.5.6 奇异构型与奇异值分解","heading":"2.5.6 奇异构型与奇异值分解","kind":"paragraph","formula_count":0,"images":[]}
+{"block":760,"section":"2.5.6 奇异构型与奇异值分解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":761,"section":"2.5.6 奇异构型与奇异值分解","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":763,"section":"2.5.6 奇异构型与奇异值分解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":764,"section":"2.5.6 奇异构型与奇异值分解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":766,"section":"2.5.6 奇异构型与奇异值分解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":768,"section":"2.5.6 奇异构型与奇异值分解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":771,"section":"2.5.6 奇异构型与奇异值分解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":773,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":"2.5.7 阻尼最小二乘法（Damped Least Squares）","kind":"paragraph","formula_count":0,"images":[]}
+{"block":775,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":776,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":777,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":779,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":781,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":782,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":784,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":786,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":788,"section":"2.5.7 阻尼最小二乘法（Damped Least Squares）","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":789,"section":"2.5.8 零空间与人体运动学冗余","heading":"2.5.8 零空间与人体运动学冗余","kind":"paragraph","formula_count":0,"images":[]}
+{"block":792,"section":"2.5.8 零空间与人体运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":793,"section":"2.5.8 零空间与人体运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":794,"section":"2.5.8 零空间与人体运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":797,"section":"2.5.8 零空间与人体运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":798,"section":"2.5.8 零空间与人体运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":799,"section":"2.5.8 零空间与人体运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":802,"section":"2.5.8 零空间与人体运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":803,"section":"2.5.8 零空间与人体运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":804,"section":"2.5.8 零空间与人体运动学冗余","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":807,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","kind":"paragraph","formula_count":0,"images":[]}
+{"block":813,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":815,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":816,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":817,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":818,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":821,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":824,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":827,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":829,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":831,"section":"2.5.9 双末端数值逆向运动学与三维可视化实验（EXP-005）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":833,"section":"2.5.10实验结果与分析","heading":"2.5.10实验结果与分析","kind":"paragraph","formula_count":0,"images":[]}
+{"block":834,"section":"2.5.10实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":["word/media/image24.png","word/media/image25.png","word/media/image26.png","word/media/image27.png","word/media/image28.png","word/media/image29.png","word/media/image30.png","word/media/image31.png"]}
+{"block":838,"section":"2.5.10实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":840,"section":"2.5.10实验结果与分析","heading":null,"kind":"paragraph","formula_count":4,"images":[]}
+{"block":841,"section":"2.5.10实验结果与分析","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":843,"section":"2.5.10实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":845,"section":"2.5.10实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":847,"section":"2.5.11 本节小结","heading":"2.5.11 本节小结","kind":"paragraph","formula_count":0,"images":[]}
+{"block":851,"section":"2.6 人体解剖运动学与关节约束","heading":"2.6 人体解剖运动学与关节约束","kind":"paragraph","formula_count":0,"images":[]}
+{"block":854,"section":"2.6.1 人体解剖平面与运动方向","heading":"2.6.1 人体解剖平面与运动方向","kind":"paragraph","formula_count":0,"images":[]}
+{"block":855,"section":"2.6.1 人体解剖平面与运动方向","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image32.png"]}
+{"block":860,"section":"2.6.1 人体解剖平面与运动方向","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":862,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":"2.6.2 骨骼局部参考系与解剖参考系","kind":"paragraph","formula_count":0,"images":[]}
+{"block":865,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":867,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":868,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":869,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":870,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":871,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":872,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":875,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":876,"section":"2.6.2 骨骼局部参考系与解剖参考系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":878,"section":"2.6.3 人体关节自由度与活动范围","heading":"2.6.3 人体关节自由度与活动范围","kind":"paragraph","formula_count":0,"images":[]}
+{"block":879,"section":"2.6.3 人体关节自由度与活动范围","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":880,"section":"2.6.3 人体关节自由度与活动范围","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":881,"section":"2.6.3 人体关节自由度与活动范围","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image33.png"]}
+{"block":885,"section":"2.6.3 人体关节自由度与活动范围","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":887,"section":"2.6.4 关节约束对人体可达空间的影响","heading":"2.6.4 关节约束对人体可达空间的影响","kind":"paragraph","formula_count":0,"images":[]}
+{"block":889,"section":"2.6.4 关节约束对人体可达空间的影响","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":890,"section":"2.6.4 关节约束对人体可达空间的影响","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":891,"section":"2.6.4 关节约束对人体可达空间的影响","heading":null,"kind":"paragraph","formula_count":3,"images":[]}
+{"block":892,"section":"2.6.4 关节约束对人体可达空间的影响","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image34.png"]}
+{"block":895,"section":"2.6.4 关节约束对人体可达空间的影响","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":897,"section":"2.6.4 关节约束对人体可达空间的影响","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":899,"section":"2.6.5 基于关节约束的逆向运动学求解","heading":"2.6.5 基于关节约束的逆向运动学求解","kind":"paragraph","formula_count":0,"images":[]}
+{"block":901,"section":"2.6.5 基于关节约束的逆向运动学求解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":903,"section":"2.6.5 基于关节约束的逆向运动学求解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":906,"section":"2.6.5 基于关节约束的逆向运动学求解","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":908,"section":"2.6.5 基于关节约束的逆向运动学求解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":910,"section":"2.6.5 基于关节约束的逆向运动学求解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":911,"section":"2.6.5 基于关节约束的逆向运动学求解","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":912,"section":"2.6.6 末端目标与人体中间关节约束","heading":"2.6.6 末端目标与人体中间关节约束","kind":"paragraph","formula_count":0,"images":[]}
+{"block":915,"section":"2.6.6 末端目标与人体中间关节约束","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":917,"section":"2.6.6 末端目标与人体中间关节约束","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":918,"section":"2.6.6 末端目标与人体中间关节约束","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":921,"section":"2.6.7 人体关节活动范围约束与三维姿态求解实验（EXP-006）","heading":"2.6.7 人体关节活动范围约束与三维姿态求解实验（EXP-006）","kind":"paragraph","formula_count":0,"images":[]}
+{"block":927,"section":"2.6.7 人体关节活动范围约束与三维姿态求解实验（EXP-006）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":928,"section":"2.6.7 人体关节活动范围约束与三维姿态求解实验（EXP-006）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":930,"section":"2.6.7 人体关节活动范围约束与三维姿态求解实验（EXP-006）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":932,"section":"2.6.7 人体关节活动范围约束与三维姿态求解实验（EXP-006）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":935,"section":"2.6.7 人体关节活动范围约束与三维姿态求解实验（EXP-006）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":937,"section":"2.6.8 实验结果与分析","heading":"2.6.8 实验结果与分析","kind":"paragraph","formula_count":0,"images":[]}
+{"block":938,"section":"2.6.8 实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":["word/media/image35.png","word/media/image36.png","word/media/image37.png","word/media/image38.png"]}
+{"block":941,"section":"2.6.8 实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":943,"section":"2.6.9 本节小结","heading":"2.6.9 本节小结","kind":"paragraph","formula_count":0,"images":[]}
+{"block":947,"section":"2.6.9 本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":948,"section":"2.6.9 本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":951,"section":"2.7 人体空间几何与物理约束","heading":"2.7 人体空间几何与物理约束","kind":"paragraph","formula_count":0,"images":[]}
+{"block":954,"section":"2.7 人体空间几何与物理约束","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":956,"section":"2.7.1 人体骨段的空间几何建模","heading":"2.7.1 人体骨段的空间几何建模","kind":"paragraph","formula_count":0,"images":[]}
+{"block":958,"section":"2.7.1 人体骨段的空间几何建模","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":960,"section":"2.7.1 人体骨段的空间几何建模","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":961,"section":"2.7.1 人体骨段的空间几何建模","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":962,"section":"2.7.1 人体骨段的空间几何建模","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":964,"section":"2.7.1 人体骨段的空间几何建模","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image39.png"]}
+{"block":966,"section":"2.7.1 人体骨段的空间几何建模","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":968,"section":"2.7.1 人体骨段的空间几何建模","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image40.png"]}
+{"block":971,"section":"2.7.2 球体与胶囊体的数学定义","heading":"2.7.2 球体与胶囊体的数学定义","kind":"paragraph","formula_count":0,"images":[]}
+{"block":974,"section":"2.7.2 球体与胶囊体的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":978,"section":"2.7.2 球体与胶囊体的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":979,"section":"2.7.2 球体与胶囊体的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":981,"section":"2.7.2 球体与胶囊体的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":982,"section":"2.7.2 球体与胶囊体的数学定义","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image41.png"]}
+{"block":985,"section":"2.7.2 球体与胶囊体的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":986,"section":"2.7.2 球体与胶囊体的数学定义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":987,"section":"2.7.3 点与线段之间的最短距离","heading":"2.7.3 点与线段之间的最短距离","kind":"paragraph","formula_count":0,"images":[]}
+{"block":988,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":990,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":991,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":992,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":993,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":994,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":995,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":996,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":997,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":998,"section":"2.7.3 点与线段之间的最短距离","heading":null,"kind":"table","formula_count":3,"images":[]}
+{"block":1000,"section":"2.7.4 人体自身碰撞检测","heading":"2.7.4 人体自身碰撞检测","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1003,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1004,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1005,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1006,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1007,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1008,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":1009,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1010,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image42.png"]}
+{"block":1013,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1014,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1015,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1016,"section":"2.7.4 人体自身碰撞检测","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1017,"section":"2.7.5 人体部位接触约束","heading":"2.7.5 人体部位接触约束","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1021,"section":"2.7.5 人体部位接触约束","heading":null,"kind":"paragraph","formula_count":4,"images":[]}
+{"block":1023,"section":"2.7.5 人体部位接触约束","heading":null,"kind":"table","formula_count":4,"images":[]}
+{"block":1025,"section":"2.7.5 人体部位接触约束","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1026,"section":"2.7.5 人体部位接触约束","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1028,"section":"2.7.6 人体质心与静态支撑关系","heading":"2.7.6 人体质心与静态支撑关系","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1030,"section":"2.7.6 人体质心与静态支撑关系","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":1031,"section":"2.7.6 人体质心与静态支撑关系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1032,"section":"2.7.6 人体质心与静态支撑关系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1034,"section":"2.7.6 人体质心与静态支撑关系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1036,"section":"2.7.6 人体质心与静态支撑关系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1038,"section":"2.7.6 人体质心与静态支撑关系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1040,"section":"2.7.6 人体质心与静态支撑关系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1041,"section":"2.7.6 人体质心与静态支撑关系","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1043,"section":"2.7.7 人体空间几何约束与三维姿态筛选实验（EXP-007）","heading":"2.7.7 人体空间几何约束与三维姿态筛选实验（EXP-007）","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1048,"section":"2.7.7 人体空间几何约束与三维姿态筛选实验（EXP-007）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1051,"section":"2.7.7 人体空间几何约束与三维姿态筛选实验（EXP-007）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1053,"section":"2.7.7 人体空间几何约束与三维姿态筛选实验（EXP-007）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1054,"section":"2.7.7 人体空间几何约束与三维姿态筛选实验（EXP-007）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1055,"section":"2.7.7 人体空间几何约束与三维姿态筛选实验（EXP-007）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1056,"section":"2.7.7 人体空间几何约束与三维姿态筛选实验（EXP-007）","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1058,"section":"2.7.7 人体空间几何约束与三维姿态筛选实验（EXP-007）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1059,"section":"2.7.8 实验结果与分析","heading":"2.7.8 实验结果与分析","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1061,"section":"2.7.8 实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1063,"section":"2.7.8 实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1064,"section":"2.7.9 本节小结","heading":"2.7.9 本节小结","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1066,"section":"2.7.9 本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1068,"section":"2.8 面向大语言模型的人体空间语义与参数化知识表征","heading":"2.8 面向大语言模型的人体空间语义与参数化知识表征","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1070,"section":"2.8.1 大语言模型的三维人体空间理解问题","heading":"2.8.1 大语言模型的三维人体空间理解问题","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1079,"section":"2.8.1 大语言模型的三维人体空间理解问题","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1080,"section":"2.8.1 大语言模型的三维人体空间理解问题","heading":null,"kind":"paragraph","formula_count":5,"images":[]}
+{"block":1081,"section":"2.8.2 PoseScript 空间语义编码机制","heading":"2.8.2 PoseScript 空间语义编码机制","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1083,"section":"2.8.2 PoseScript 空间语义编码机制","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1085,"section":"2.8.3 PoseFix 姿态差异与修改指令表达","heading":"2.8.3 PoseFix 姿态差异与修改指令表达","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1087,"section":"2.8.3 PoseFix 姿态差异与修改指令表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1088,"section":"2.8.3 PoseFix 姿态差异与修改指令表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1090,"section":"2.8.3 PoseFix 姿态差异与修改指令表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1092,"section":"2.8.3 PoseFix 姿态差异与修改指令表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1095,"section":"2.8.3 PoseFix 姿态差异与修改指令表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1096,"section":"2.8.3 PoseFix 姿态差异与修改指令表达","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1097,"section":"2.8.3 PoseFix 姿态差异与修改指令表达","heading":null,"kind":"paragraph","formula_count":2,"images":[]}
+{"block":1098,"section":"2.8.4 连续空间参数与离散空间语义","heading":"2.8.4 连续空间参数与离散空间语义","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1101,"section":"2.8.4 连续空间参数与离散空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1104,"section":"2.8.4 连续空间参数与离散空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1105,"section":"2.8.4 连续空间参数与离散空间语义","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1106,"section":"2.8.4 连续空间参数与离散空间语义","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1110,"section":"2.8.5 KKAI 人体空间知识表征模型","heading":"2.8.5 KKAI 人体空间知识表征模型","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1112,"section":"2.8.5 KKAI 人体空间知识表征模型","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1114,"section":"2.8.5 KKAI 人体空间知识表征模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1116,"section":"2.8.5 KKAI 人体空间知识表征模型","heading":null,"kind":"table","formula_count":8,"images":[]}
+{"block":1117,"section":"2.8.5 KKAI 人体空间知识表征模型","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1119,"section":"2.8.6 人体空间关系的确定性计算","heading":"2.8.6 人体空间关系的确定性计算","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1121,"section":"2.8.6 人体空间关系的确定性计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1123,"section":"2.8.6 人体空间关系的确定性计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1125,"section":"2.8.6 人体空间关系的确定性计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1126,"section":"2.8.6 人体空间关系的确定性计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1128,"section":"2.8.6 人体空间关系的确定性计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1130,"section":"2.8.6 人体空间关系的确定性计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1131,"section":"2.8.6 人体空间关系的确定性计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1134,"section":"2.8.6 人体空间关系的确定性计算","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1137,"section":"2.8.7 结构化姿态数据与空间查询机制","heading":"2.8.7 结构化姿态数据与空间查询机制","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1140,"section":"2.8.7 结构化姿态数据与空间查询机制","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1154,"section":"2.8.8 人体空间语义提取实验（EXP-008）","heading":"2.8.8 人体空间语义提取实验（EXP-008）","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1159,"section":"2.8.8 人体空间语义提取实验（EXP-008）","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1160,"section":"2.8.9 实验结果与分析","heading":"2.8.9 实验结果与分析","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1161,"section":"2.8.9 实验结果与分析","heading":null,"kind":"paragraph","formula_count":0,"images":["word/media/image43.png"]}
+{"block":1165,"section":"2.8.9 实验结果与分析","heading":null,"kind":"table","formula_count":0,"images":[]}
+{"block":1166,"section":"2.8.10 本节小结","heading":"2.8.10 本节小结","kind":"paragraph","formula_count":0,"images":[]}
+{"block":1168,"section":"2.8.10 本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1169,"section":"2.8.10 本节小结","heading":null,"kind":"paragraph","formula_count":1,"images":[]}
+{"block":1170,"section":"2.8.10 本节小结","heading":null,"kind":"paragraph","formula_count":2,"images":[]}

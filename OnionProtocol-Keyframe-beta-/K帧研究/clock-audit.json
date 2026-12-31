@@ -1,0 +1,13 @@
+{
+  "ends_at_duration": 1041,
+  "entirely_after": 26,
+  "includes_negative": 5,
+  "submillisecond_pairs": 95,
+  "has_time_after_end": 537,
+  "segment_spans_end": 493,
+  "end_span_cards": 41,
+  "approximately_equal_pairs": 34,
+  "approximately_equal_cards": 10,
+  "approximately_equal_tracks": 29,
+  "different_xml_values": 19
+}

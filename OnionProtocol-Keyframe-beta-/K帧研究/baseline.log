@@ -1,0 +1,7 @@
+=== RUN   TestKKAIKeyCount
+    kkai_key_count_test.go:17: direct keys=3 counted=9 perTrack=3 previewTimes=1 classification=animation
+    kkai_key_count_test.go:19: extra plugin nodes affected key count or classification
+--- FAIL: TestKKAIKeyCount (0.00s)
+FAIL
+FAIL	onionprotocol-desktop/internal/desktop	0.023s
+FAIL

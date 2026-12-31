@@ -1,0 +1,11 @@
+--- a/frontend/scene.js
++++ b/frontend/scene.js
+@@ -566,7 +566,7 @@
+         '<div class="scene-section-head" id="scene-track-pager" hidden><span class="scene-note" id="scene-track-range"></span>' +
+         '<div class="scene-actions"><button class="scene-button" type="button" id="scene-track-prev">上一页</button>' +
+         '<button class="scene-button" type="button" id="scene-track-next">下一页</button></div></div>' : "") +
+-      (canExport && (data.interpolable_count > rows.length || rows.some(row => row.keyframes > (row.times?.length || 0))) ?
++      (canExport && (last > scale || data.interpolable_count > rows.length || rows.some(row => row.keyframes > (row.times?.length || 0))) ?
+         '<p class="scene-note">预览仅显示部分轨道或关键帧，XML 包含完整数据。</p>' : "") +
+       (!canExport && !data.parse_error ? '<p class="scene-note">没有可导出的 Timeline 轨道</p>' : '') +
+       '<dl class="scene-fields scene-timeline-fields">' + fields([

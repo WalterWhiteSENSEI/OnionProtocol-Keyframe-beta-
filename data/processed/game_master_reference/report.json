@@ -1,0 +1,336 @@
+{
+  "hashes": 428,
+  "frames": 371,
+  "max_affine_component_error": 6.551123632458911e-07,
+  "nodes": 994,
+  "controllers": 141,
+  "colliders": 60,
+  "verified_fk_paths": 20,
+  "samples": 200,
+  "pairs": 100,
+  "fk": [
+    {
+      "id": "p0_fk_cf_j_hips_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.6409014617751543e-07,
+      "max_all_u": 0.08859866226507034,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_hips_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.6626411008167453e-07,
+      "max_all_u": 0.022715278583446345,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_spine01_neg",
+      "status": "replayed",
+      "max_landmark_u": 2.161551090442699e-07,
+      "max_all_u": 0.07389926711241285,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_spine01_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.902230790470616e-07,
+      "max_all_u": 0.0867284472359391,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_spine02_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.508504202020728e-07,
+      "max_all_u": 0.09981704557507257,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_spine02_pos",
+      "status": "replayed",
+      "max_landmark_u": 2.020864914243163e-07,
+      "max_all_u": 0.09680743621944093,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_spine03_neg",
+      "status": "observed_failure",
+      "reason": "Missing control, gate or rotational discrepancy."
+    },
+    {
+      "id": "p0_fk_cf_j_spine03_pos",
+      "status": "observed_failure",
+      "reason": "Missing control, gate or rotational discrepancy."
+    },
+    {
+      "id": "p0_fk_cf_j_neck_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.1302173937527697,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_neck_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.12192419052002133,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_head_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.1348531719511415,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_head_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.13017160968794028,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_shoulder_R_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.3438620938884624e-07,
+      "max_all_u": 0.01353928201206033,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_shoulder_R_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 1.0762860389019792e-05,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_shoulder_L_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 9.324689671238222e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_shoulder_L_pos",
+      "status": "replayed",
+      "max_landmark_u": 2.0350634727901354e-07,
+      "max_all_u": 7.244633630267628e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_thigh00_R_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.013610125689931994,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_thigh00_R_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.0213032788523172,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_thigh00_L_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.013610070269864185,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_thigh00_L_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.02086088086101736,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_leg03_R_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.0021255156636178375,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_leg03_R_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 1.834870857404463e-06,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_leg03_L_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 5.386459758551801e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_leg03_L_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_foot_R_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_foot_R_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_foot_L_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_foot_L_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_index01_R_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_index01_R_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_index01_L_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_index01_L_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_thumb01_R_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_thumb01_R_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_thumb01_L_neg",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_cf_j_thumb01_L_pos",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 1.3313327151111752e-06
+    },
+    {
+      "id": "p0_fk_positive_chain",
+      "status": "replayed",
+      "max_landmark_u": 2.2027725570399556e-07,
+      "max_all_u": 0.0628361648504776,
+      "max_rotation_deg": 2.1634291383303555e-06
+    },
+    {
+      "id": "p0_fk_repeat_chain",
+      "status": "replayed",
+      "max_landmark_u": 2.2027725570399556e-07,
+      "max_all_u": 2.922499832111257e-07,
+      "max_rotation_deg": 2.1634291383303555e-06
+    },
+    {
+      "id": "p0_fk_alternate_initial",
+      "status": "replayed",
+      "max_landmark_u": 1.2473359420071387e-07,
+      "max_all_u": 0.09472334224860747,
+      "max_rotation_deg": 2.000550377798318e-06
+    }
+  ],
+  "ik": {
+    "input_success": 10,
+    "target_success": 10,
+    "effector_success": 3,
+    "restore_success": 11
+  },
+  "ik_trials": 11,
+  "candidate": {
+    "schema": "kkai.offline_control_plan.v1",
+    "session": "030a551ab542400c80bd2ac6a1c33d48",
+    "snapshot": "p0_fk_positive_chain_before",
+    "frame_index": 949809,
+    "snapshot_sha256": "d868df750aaf96f2e54823c8a1e930a8610642fdd778ac804807460d8a1e652a",
+    "executable": false,
+    "goal_raw_unity_u": [
+      0.520018756,
+      2.7293365,
+      0.02056387
+    ],
+    "predicted_residual_u": 6.958685155003669e-12,
+    "trial_envelope_delta_deg": 30,
+    "commands": [
+      {
+        "controller_id": "fk:159:15",
+        "bone_id": "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]",
+        "field": "ChangeAmount.rot",
+        "expected_before": [
+          0,
+          0,
+          0
+        ],
+        "value": [
+          4.411234413910265,
+          -0.06893959375557632,
+          14.624721019494102
+        ]
+      },
+      {
+        "controller_id": "fk:160:16",
+        "bone_id": "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]/cf_j_forearm01_R[4]",
+        "field": "ChangeAmount.rot",
+        "expected_before": [
+          0,
+          0,
+          0
+        ],
+        "value": [
+          -0.10315620175982672,
+          -13.81565853130627,
+          20.313114982028242
+        ]
+      }
+    ]
+  }
+}

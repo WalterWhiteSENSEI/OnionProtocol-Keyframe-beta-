@@ -1,0 +1,225 @@
+{
+  "status": {
+    "tracks": 90,
+    "empty_timeline": 10,
+    "png_only": 3,
+    "no_timeline_plugin": 8,
+    "no_index_no_timeline_detected": 7
+  },
+  "unique_nonempty_xml": 88,
+  "totals": {
+    "missing_enabled": 0,
+    "unrecognized_enabled": 0,
+    "extra_track_children": 0,
+    "tracks": 17728,
+    "keys": 722901,
+    "enabled_tracks": 17236,
+    "empty_tracks": 0,
+    "one_key_tracks": 1561,
+    "over_preview_limit": 414,
+    "keys_beyond_256": 46464,
+    "unlisted_owner_id": 5,
+    "object_refs": 16540,
+    "unresolved_refs": 0,
+    "nonfinite_or_missing_time": 0,
+    "duplicate_float32_times": 0,
+    "unsorted_tracks": 0,
+    "negative_time": 5,
+    "past_duration_f32": 4136,
+    "past_duration_tracks": 537,
+    "omitted_before_plot": 46465,
+    "omitted_by_duration_filter": 3820,
+    "min_dt_lt_1e_5_tracks": 27,
+    "node_outside_unit_value": 3344,
+    "node_outside_unit_time": 0,
+    "curve_nodes": 1598901,
+    "invalid_value_tracks": 0,
+    "quaternion_keys": 213880,
+    "nonunit_quaternions": 7,
+    "adjacent_negative_dot": 44923,
+    "moving_ik": 693,
+    "gated_moving_ik": 693,
+    "kkpe_invalid_value_tracks": 0,
+    "kkpe_quaternion_keys": 39674,
+    "kkpe_nonunit_quaternions": 0,
+    "kkpe_adjacent_negative_dot": 3596,
+    "moving_fk": 2017,
+    "gated_moving_fk": 1976
+  },
+  "curves": {
+    "smoothstep": 490008,
+    "infinite_tangent": 13910,
+    "two_node_custom": 39318,
+    "linear": 127171,
+    "multi_node": 52494
+  },
+  "targets": {
+    "global": 1188,
+    "other_object": 10977,
+    "character_other": 959,
+    "ik_work": 968,
+    "kkpe_other_path": 941,
+    "kkpe_verified_path": 126,
+    "fk_verified": 2403,
+    "root_path": 126,
+    "look_at_path": 33,
+    "secondary_Breast": 6,
+    "secondary_Skirt": 1
+  },
+  "controllers": {
+    "ik_work": {
+      "guideObjectPos": {
+        "tracks": 765,
+        "enabled": 762,
+        "keys": 47600,
+        "moving": 583,
+        "gated_moving": 583
+      },
+      "guideObjectRot": {
+        "tracks": 202,
+        "enabled": 202,
+        "keys": 8461,
+        "moving": 110,
+        "gated_moving": 110
+      },
+      "guideObjectScale": {
+        "tracks": 1,
+        "enabled": 1,
+        "keys": 144,
+        "moving": 0,
+        "gated_moving": 0
+      }
+    },
+    "kkpe_other_path": {
+      "bonePos": {
+        "tracks": 381,
+        "enabled": 379,
+        "keys": 36912,
+        "moving": 346
+      },
+      "boneScale": {
+        "tracks": 259,
+        "enabled": 255,
+        "keys": 25516,
+        "moving": 221
+      },
+      "boneRot": {
+        "tracks": 301,
+        "enabled": 287,
+        "keys": 32403,
+        "moving": 262
+      }
+    },
+    "kkpe_verified_path": {
+      "bonePos": {
+        "tracks": 52,
+        "enabled": 52,
+        "keys": 5625,
+        "moving": 47
+      },
+      "boneRot": {
+        "tracks": 67,
+        "enabled": 66,
+        "keys": 3758,
+        "moving": 58
+      },
+      "boneScale": {
+        "tracks": 7,
+        "enabled": 7,
+        "keys": 705,
+        "moving": 7
+      }
+    },
+    "fk_verified": {
+      "guideObjectRot": {
+        "tracks": 2393,
+        "enabled": 2385,
+        "keys": 64258,
+        "moving": 2017,
+        "gated_moving": 1976
+      },
+      "guideObjectPos": {
+        "tracks": 4,
+        "enabled": 4,
+        "keys": 34,
+        "moving": 0,
+        "gated_moving": 0
+      },
+      "guideObjectScale": {
+        "tracks": 6,
+        "enabled": 6,
+        "keys": 136,
+        "moving": 0,
+        "gated_moving": 0
+      }
+    },
+    "root_path": {
+      "guideObjectPos": {
+        "tracks": 66,
+        "enabled": 65,
+        "keys": 1081,
+        "moving": 38
+      },
+      "guideObjectRot": {
+        "tracks": 57,
+        "enabled": 56,
+        "keys": 653,
+        "moving": 34
+      },
+      "guideObjectScale": {
+        "tracks": 3,
+        "enabled": 3,
+        "keys": 3,
+        "moving": 0
+      }
+    },
+    "look_at_path": {
+      "guideObjectPos": {
+        "tracks": 32,
+        "enabled": 31,
+        "keys": 1030,
+        "moving": 30
+      },
+      "guideObjectRot": {
+        "tracks": 1,
+        "enabled": 1,
+        "keys": 11,
+        "moving": 0
+      }
+    },
+    "secondary_Breast": {
+      "guideObjectRot": {
+        "tracks": 6,
+        "enabled": 6,
+        "keys": 816,
+        "moving": 6,
+        "gated_moving": 4
+      }
+    },
+    "secondary_Skirt": {
+      "guideObjectRot": {
+        "tracks": 1,
+        "enabled": 1,
+        "keys": 3,
+        "moving": 1,
+        "gated_moving": 1
+      }
+    }
+  },
+  "intervals_s": {
+    "count": 705173,
+    "minimum": 9.5367431640625e-07,
+    "median": 0.2999992370605469,
+    "p95": 3.19492244720459,
+    "maximum": 317.0
+  },
+  "scenes_with": {
+    "long_tracks": 40,
+    "past_end": 44,
+    "silent_omissions": 27,
+    "moving_fk": 65,
+    "gated_moving_fk": 65,
+    "moving_ik": 45,
+    "gated_moving_ik": 45
+  }
+}

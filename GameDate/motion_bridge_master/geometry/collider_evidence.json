@@ -1,0 +1,15 @@
+{
+  "session": "7ed246f061b94e33908ab00bff686b1e",
+  "baseline": "capture/sessions/7ed246f061b94e33908ab00bff686b1e/snapshots/motion_baseline.json",
+  "registry": "capture/sessions/7ed246f061b94e33908ab00bff686b1e/colliders.json",
+  "counts": {
+    "DynamicBoneCollider, Assembly-CSharp": 41,
+    "UnityEngine.CapsuleCollider, UnityEngine": 13,
+    "UnityEngine.SphereCollider, UnityEngine": 6
+  },
+  "runtime_motion_probe": null,
+  "runtime_motion_probe_reason": "No actual replay frames were captured.",
+  "metres_per_unity_unit": null,
+  "j694_association": null,
+  "self_collision_observed": null
+}

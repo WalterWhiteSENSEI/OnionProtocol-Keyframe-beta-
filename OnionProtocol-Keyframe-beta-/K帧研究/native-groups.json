@@ -1,0 +1,156 @@
+{
+  "studio_sha256": "902B9A237337B17A64514BDB0D857B460ECE4FB6A57C658375DD32C5FA504C45",
+  "timeline_sha256": "9FFED4302261C96F287396244DB6D59797076C66CE605A0DA14AA3B0D6666C55",
+  "fk_parts": [
+    128,
+    256,
+    512,
+    1,
+    32,
+    64,
+    1024
+  ],
+  "groups": [
+    {
+      "Name": "Body",
+      "Constant": 1
+    },
+    {
+      "Name": "RightLeg",
+      "Constant": 2
+    },
+    {
+      "Name": "LeftLeg",
+      "Constant": 4
+    },
+    {
+      "Name": "RightArm",
+      "Constant": 8
+    },
+    {
+      "Name": "LeftArm",
+      "Constant": 16
+    },
+    {
+      "Name": "RightHand",
+      "Constant": 32
+    },
+    {
+      "Name": "LeftHand",
+      "Constant": 64
+    },
+    {
+      "Name": "Hair",
+      "Constant": 128
+    },
+    {
+      "Name": "Neck",
+      "Constant": 256
+    },
+    {
+      "Name": "Breast",
+      "Constant": 512
+    },
+    {
+      "Name": "Skirt",
+      "Constant": 1024
+    }
+  ],
+  "ik_targets": [
+    {
+      "Name": "Body",
+      "Constant": 0
+    },
+    {
+      "Name": "LeftShoulder",
+      "Constant": 1
+    },
+    {
+      "Name": "LeftArmChain",
+      "Constant": 2
+    },
+    {
+      "Name": "LeftHand",
+      "Constant": 3
+    },
+    {
+      "Name": "RightShoulder",
+      "Constant": 4
+    },
+    {
+      "Name": "RightArmChain",
+      "Constant": 5
+    },
+    {
+      "Name": "RightHand",
+      "Constant": 6
+    },
+    {
+      "Name": "LeftThigh",
+      "Constant": 7
+    },
+    {
+      "Name": "LeftLegChain",
+      "Constant": 8
+    },
+    {
+      "Name": "LeftFoot",
+      "Constant": 9
+    },
+    {
+      "Name": "RightThigh",
+      "Constant": 10
+    },
+    {
+      "Name": "RightLegChain",
+      "Constant": 11
+    },
+    {
+      "Name": "RightFoot",
+      "Constant": 12
+    }
+  ],
+  "ik_group_selection": [
+    "IL_0000: ldc.i4.0",
+    "IL_0001: stloc.0",
+    "IL_0002: br IL_00d4",
+    "IL_0007: newobj System.Void Studio.OCIChar/<ActiveIK>c__AnonStorey4::.ctor()",
+    "IL_000c: stloc.1",
+    "IL_000d: ldloc.1",
+    "IL_000e: ldc.i4.1",
+    "IL_000f: ldloc.0",
+    "IL_0010: ldc.i4.s 31",
+    "IL_0012: and",
+    "IL_0013: shl",
+    "IL_0014: stfld Studio.OIBoneInfo/BoneGroup Studio.OCIChar/<ActiveIK>c__AnonStorey4::target",
+    "IL_0019: ldarg.1",
+    "IL_001a: ldloc.1",
+    "IL_001b: ldfld Studio.OIBoneInfo/BoneGroup Studio.OCIChar/<ActiveIK>c__AnonStorey4::target",
+    "IL_0020: and",
+    "IL_0021: brtrue IL_002b",
+    "IL_0026: br IL_00d0",
+    "IL_002b: ldarg.3",
+    "IL_002c: brtrue IL_0052",
+    "IL_0031: ldarg.0",
+    "IL_0032: call Studio.OICharInfo Studio.OCIChar::get_oiCharInfo()",
+    "IL_0037: ldfld System.Boolean[] Studio.OICharInfo::activeIK",
+    "IL_003c: ldloc.0",
+    "IL_003d: ldelema System.Boolean",
+    "IL_0042: ldarg.2",
+    "IL_0043: call System.Boolean Studio.Utility::SetStruct<System.Boolean>(T&,T)",
+    "IL_0048: brtrue IL_0052"
+  ],
+  "ik_work_name": [
+    "IL_00ba: ldarg.3",
+    "IL_00bb: callvirt System.String UnityEngine.Object::get_name()",
+    "IL_00c0: ldstr \"(work)\"",
+    "IL_00c5: call System.String System.String::Concat(System.String,System.String)",
+    "IL_00ca: newobj System.Void UnityEngine.GameObject::.ctor(System.String)",
+    "IL_00cf: stloc.3",
+    "IL_00d0: ldloc.3",
+    "IL_00d1: callvirt UnityEngine.Transform UnityEngine.GameObject::get_transform()",
+    "IL_00d6: ldarg.0",
+    "IL_00d7: ldfld ChaControl Studio.OCIChar::charInfo",
+    "IL_00dc: callvirt UnityEngine.Transform UnityEngine.Component::get_transform()"
+  ]
+}

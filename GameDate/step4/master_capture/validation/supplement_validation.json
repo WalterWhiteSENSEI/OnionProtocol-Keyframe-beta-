@@ -1,0 +1,35 @@
+{
+  "capture_session": "8c19d8e3f00a447bbe8202c98af434b3",
+  "evidence": "supplement/observations.json",
+  "conditions": 5,
+  "body_mesh_hits": 60,
+  "mesh_hits_by_renderer": {
+    "o_shadowcaster": 60,
+    "o_body_a": 60
+  },
+  "barycentric_position_error_u": {
+    "n": 120,
+    "median": 2.1293217341988074e-08,
+    "p95": 5.8097094116868065e-08,
+    "max": 8.307718539863498e-08
+  },
+  "world_position_error_u": {
+    "n": 120,
+    "median": 9.093516026767468e-08,
+    "p95": 2.0958718365265653e-07,
+    "max": 2.3890658773178e-07
+  },
+  "ray_reconstruction_error_u": {
+    "n": 120,
+    "median": 8.402326377359248e-08,
+    "p95": 2.1098170925081554e-07,
+    "max": 2.8449281384684063e-07
+  },
+  "relative_matrix_error": {
+    "n": 5,
+    "median": 3.013578009358753e-08,
+    "p95": 9.013578008421063e-08,
+    "max": 1.0013578011225377e-07
+  },
+  "cleanup_report": "supplement/cleanup.json"
+}

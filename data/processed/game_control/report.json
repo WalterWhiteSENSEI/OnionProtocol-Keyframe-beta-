@@ -1,0 +1,614 @@
+{
+  "session": "e8ea6d4605f6474699cf62a8c955dd8e",
+  "frames": 31,
+  "nodes": 994,
+  "colliders": 60,
+  "controllers": 141,
+  "verified": 14,
+  "tentative": 16,
+  "unit": "Unity world unit",
+  "order_errors_deg": {
+    "xyz": 17.215969872880844,
+    "xzy": 8.997744288998108,
+    "yxz": 18.39783350427964,
+    "yzx": 16.039193574965935,
+    "zxy": 3.567834471851826e-06,
+    "zyx": 6.47552608047526
+  },
+  "fk": [
+    {
+      "snapshot": "fk_three_right_shoulder",
+      "baseline": "fk_enabled",
+      "edits": {
+        "right_shoulder": [
+          15,
+          25,
+          35
+        ]
+      },
+      "rotation_errors_deg": {
+        "right_shoulder": 3.567834471851826e-06
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 9.961385441593383e-08,
+        "left_hand": 9.961385441593383e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 1.1239282812075157e-07,
+        "right_wrist": 1.274269268739503e-07,
+        "right_hand": 1.274269268739503e-07,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.027112147819429586
+    },
+    {
+      "snapshot": "fk_three_right_elbow",
+      "baseline": "fk_enabled",
+      "edits": {
+        "right_elbow": [
+          15,
+          25,
+          35
+        ]
+      },
+      "rotation_errors_deg": {
+        "right_elbow": 3.567834471851826e-06
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 9.961385441593383e-08,
+        "left_hand": 9.961385441593383e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 9.614219208103552e-08,
+        "right_wrist": 1.1053158509369042e-07,
+        "right_hand": 1.1053158509369042e-07,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.06986861552888035
+    },
+    {
+      "snapshot": "fk_three_right_wrist",
+      "baseline": "fk_enabled",
+      "edits": {
+        "right_wrist": [
+          15,
+          25,
+          35
+        ]
+      },
+      "rotation_errors_deg": {
+        "right_wrist": 3.567834471851826e-06
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 9.961385441593383e-08,
+        "left_hand": 9.961385441593383e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 9.614219208103552e-08,
+        "right_wrist": 8.043036036526313e-08,
+        "right_hand": 8.043036036526313e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.0988093973822504
+    },
+    {
+      "snapshot": "fk_nonzero_elbow_absolute",
+      "baseline": "fk_nonzero_reference",
+      "edits": {
+        "right_elbow": [
+          -6,
+          8,
+          41
+        ]
+      },
+      "rotation_errors_deg": {
+        "right_elbow": 2.1811209414463417e-06
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 9.961385441593383e-08,
+        "left_hand": 9.961385441593383e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 5.4747878995527904e-08,
+        "right_wrist": 3.3712280388449456e-08,
+        "right_hand": 3.3712280388449456e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.05726112622295185
+    },
+    {
+      "snapshot": "fk_chain_shoulder_elbow",
+      "baseline": "fk_nonzero_reference",
+      "edits": {
+        "right_shoulder": [
+          19,
+          -13,
+          18
+        ],
+        "right_elbow": [
+          -6,
+          8,
+          41
+        ]
+      },
+      "rotation_errors_deg": {
+        "right_shoulder": 1.8166364461938212e-06,
+        "right_elbow": 2.1811209414463417e-06
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 9.961385441593383e-08,
+        "left_hand": 9.961385441593383e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 5.219959376063353e-08,
+        "right_wrist": 3.368294765463519e-08,
+        "right_hand": 3.368294765463519e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.057261254513074906
+    },
+    {
+      "snapshot": "fk_control_left_shoulder",
+      "baseline": "fk_extended_enabled",
+      "edits": {
+        "left_shoulder": [
+          0,
+          0,
+          12
+        ]
+      },
+      "rotation_errors_deg": {
+        "left_shoulder": 2.7981812414099395e-08
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 7.318784804890031e-08,
+        "left_wrist": 1.0806454530802984e-07,
+        "left_hand": 1.0806454530802984e-07,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 9.614219208103552e-08,
+        "right_wrist": 8.043036036526313e-08,
+        "right_hand": 8.043036036526313e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.01157407122950138
+    },
+    {
+      "snapshot": "fk_control_left_elbow",
+      "baseline": "fk_extended_enabled",
+      "edits": {
+        "left_elbow": [
+          0,
+          0,
+          12
+        ]
+      },
+      "rotation_errors_deg": {
+        "left_elbow": 2.7981812414099395e-08
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 1.1557094957908711e-07,
+        "left_hand": 1.1557094957908711e-07,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 9.614219208103552e-08,
+        "right_wrist": 8.043036036526313e-08,
+        "right_hand": 8.043036036526313e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.010962143218302222
+    },
+    {
+      "snapshot": "fk_control_left_wrist",
+      "baseline": "fk_extended_enabled",
+      "edits": {
+        "left_wrist": [
+          0,
+          0,
+          12
+        ]
+      },
+      "rotation_errors_deg": {
+        "left_wrist": 2.7981812414099395e-08
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 9.961385441593383e-08,
+        "left_hand": 9.961385441593383e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 9.614219208103552e-08,
+        "right_wrist": 8.043036036526313e-08,
+        "right_hand": 8.043036036526313e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.010928973846497715
+    },
+    {
+      "snapshot": "fk_control_right_knee",
+      "baseline": "fk_extended_enabled",
+      "edits": {
+        "right_knee": [
+          12,
+          0,
+          0
+        ]
+      },
+      "rotation_errors_deg": {
+        "right_knee": 2.7981812414099395e-08
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 9.961385441593383e-08,
+        "left_hand": 9.961385441593383e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 9.614219208103552e-08,
+        "right_wrist": 8.043036036526313e-08,
+        "right_hand": 8.043036036526313e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 2.725721109841035e-08,
+        "right_foot": 2.3285060345498207e-08
+      },
+      "max_node_error": 0.04951543497163798
+    },
+    {
+      "snapshot": "fk_control_left_knee",
+      "baseline": "fk_extended_enabled",
+      "edits": {
+        "left_knee": [
+          12,
+          0,
+          0
+        ]
+      },
+      "rotation_errors_deg": {
+        "left_knee": 2.7981812414099395e-08
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 9.961385441593383e-08,
+        "left_hand": 9.961385441593383e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 8.717642447002605e-08,
+        "left_foot": 9.546000103293516e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 9.614219208103552e-08,
+        "right_wrist": 8.043036036526313e-08,
+        "right_hand": 8.043036036526313e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.04951533547589926
+    },
+    {
+      "snapshot": "fk_control_torso",
+      "baseline": "fk_extended_enabled",
+      "edits": {
+        "torso": [
+          0,
+          0,
+          12
+        ]
+      },
+      "rotation_errors_deg": {
+        "torso": 2.7981812414099395e-08
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 1.2137397922286232e-07,
+        "head": 9.344835045110585e-08,
+        "left_shoulder": 1.2275214526943433e-07,
+        "left_elbow": 1.2330982025453083e-08,
+        "left_wrist": 4.5619362870559694e-08,
+        "left_hand": 4.5619362870559694e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 1.6515302388418968e-08,
+        "right_elbow": 1.5469909260661209e-07,
+        "right_wrist": 7.359953171436819e-08,
+        "right_hand": 7.359953171436819e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.13665905051135865
+    },
+    {
+      "snapshot": "fk_control_head",
+      "baseline": "fk_extended_enabled",
+      "edits": {
+        "head": [
+          0,
+          0,
+          12
+        ]
+      },
+      "rotation_errors_deg": {
+        "head": 2.7981812414099395e-08
+      },
+      "landmark_errors": {
+        "pelvis": 1.5111999651757988e-08,
+        "chest": 3.741638558324773e-08,
+        "head": 1.0966894962834028e-08,
+        "left_shoulder": 9.944328984473807e-08,
+        "left_elbow": 9.949956018756767e-08,
+        "left_wrist": 9.961385441593383e-08,
+        "left_hand": 9.961385441593383e-08,
+        "left_hip": 1.2471676178718062e-07,
+        "left_knee": 6.121776788020633e-08,
+        "left_ankle": 5.478273895123595e-08,
+        "left_foot": 4.377434302825461e-08,
+        "right_shoulder": 9.99469112366885e-08,
+        "right_elbow": 9.614219208103552e-08,
+        "right_wrist": 8.043036036526313e-08,
+        "right_hand": 8.043036036526313e-08,
+        "right_hip": 1.2473359420071387e-07,
+        "right_knee": 2.0199422870695593e-08,
+        "right_ankle": 3.582983472120395e-08,
+        "right_foot": 8.568665204422739e-08
+      },
+      "max_node_error": 0.17313772050905887
+    }
+  ],
+  "ik": [
+    {
+      "snapshot": "ik_right_hand_world_x",
+      "semantic": "right_wrist",
+      "input_error": 1.429537795219895e-07,
+      "target_prediction_error": 4.380375401074664e-08,
+      "snapshot_effector_error": 0.0,
+      "pre_error": 0.0009279148722707092,
+      "effector_error": 0.008735763339584802,
+      "restored_guide_error": 1.0000000005838672e-07,
+      "wait_frames": 45
+    },
+    {
+      "snapshot": "ik_right_hand_world_y",
+      "semantic": "right_wrist",
+      "input_error": 1.0650409229029038e-07,
+      "target_prediction_error": 1.6816116115247064e-07,
+      "snapshot_effector_error": 0.0,
+      "pre_error": 0.06901732357065242,
+      "effector_error": 0.0009278682712891139,
+      "restored_guide_error": 0.0,
+      "wait_frames": 45
+    },
+    {
+      "snapshot": "ik_right_hand_world_z",
+      "semantic": "right_wrist",
+      "input_error": 9.391247801684596e-08,
+      "target_prediction_error": 5.690147311182956e-08,
+      "snapshot_effector_error": 0.0,
+      "pre_error": 0.06901732357065242,
+      "effector_error": 0.0009278074734362063,
+      "restored_guide_error": 0.0,
+      "wait_frames": 45
+    },
+    {
+      "snapshot": "ik_right_hand_combined",
+      "semantic": "right_wrist",
+      "input_error": 3.606920657181673e-08,
+      "target_prediction_error": 1.1602598265163613e-07,
+      "snapshot_effector_error": 0.0,
+      "pre_error": 0.06901732357065242,
+      "effector_error": 0.0009279424615918207,
+      "restored_guide_error": 0.0,
+      "wait_frames": 45
+    },
+    {
+      "snapshot": "ik_control_left_wrist",
+      "semantic": "left_wrist",
+      "input_error": 6.329502068113083e-08,
+      "target_prediction_error": 6.329502068113083e-08,
+      "snapshot_effector_error": 0.0,
+      "pre_error": 0.0003448124729465824,
+      "effector_error": 0.0003447170693459998,
+      "restored_guide_error": 0.0,
+      "wait_frames": 45
+    },
+    {
+      "snapshot": "ik_control_right_ankle",
+      "semantic": "right_ankle",
+      "input_error": 2.040894499631442e-08,
+      "target_prediction_error": 4.0651002656088e-09,
+      "snapshot_effector_error": 0.0,
+      "pre_error": 0.045985100203926675,
+      "effector_error": 7.716107505739805e-06,
+      "restored_guide_error": 0.0,
+      "wait_frames": 45
+    },
+    {
+      "snapshot": "ik_control_left_ankle",
+      "semantic": "left_ankle",
+      "input_error": 2.002070011314416e-08,
+      "target_prediction_error": 1.004133653666138e-08,
+      "snapshot_effector_error": 0.0,
+      "pre_error": 0.04598512191897074,
+      "effector_error": 1.3547014425588196e-07,
+      "restored_guide_error": 0.0,
+      "wait_frames": 45
+    }
+  ],
+  "body_frame": [
+    {
+      "snapshot": "baseline",
+      "angle_error_deg": 0.0,
+      "origin_error": 0.0
+    },
+    {
+      "snapshot": "root_transformed_ik_off",
+      "angle_error_deg": 2.374150991379438e-05,
+      "origin_error": 0.0
+    }
+  ],
+  "restoration": {
+    "controller_inputs_restored": true,
+    "modes_restored": true,
+    "max_landmark_error": 0.0,
+    "max_node_error": 0.008358264835780005
+  },
+  "unresolved": [
+    "Palmar normals and digit direction",
+    "Positive elbow anatomical flexion axes",
+    "J694 correspondence",
+    "Rig-wide bind/rest pose and physical scale",
+    "Nonconnect=true live test on this rig",
+    "Native geometry with shear, reflected scale, or other axis configurations"
+  ],
+  "inverse_candidate": {
+    "plan": {
+      "schema": "kkai.offline_control_plan.v1",
+      "session": "e8ea6d4605f6474699cf62a8c955dd8e",
+      "snapshot": "fk_nonzero_reference",
+      "frame_index": 725829,
+      "executable": false,
+      "commands": [
+        {
+          "semantic": "right_shoulder",
+          "controller_id": "fk:159:15",
+          "bone_id": "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]",
+          "field": "ChangeAmount.rot",
+          "expected_before": [
+            11,
+            -19,
+            27
+          ],
+          "value": [
+            12.550466739244815,
+            -22.52699558808102,
+            17.825205091461083
+          ],
+          "unit": "raw absolute degrees ZXY"
+        },
+        {
+          "semantic": "right_elbow",
+          "controller_id": "fk:160:16",
+          "bone_id": "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]/cf_j_forearm01_R[4]",
+          "field": "ChangeAmount.rot",
+          "expected_before": [
+            -13,
+            17,
+            29
+          ],
+          "value": [
+            -14.646988097733239,
+            9.094433712042296,
+            39.38703673902515
+          ],
+          "unit": "raw absolute degrees ZXY"
+        }
+      ]
+    },
+    "predicted_position_error": 4.616194230054708e-12,
+    "position_met": true,
+    "optimizer_success": true,
+    "nfev": 33,
+    "unit": "Unity world unit",
+    "scope": "offline local search; no anatomical, collision or live feasibility guarantee"
+  }
+}

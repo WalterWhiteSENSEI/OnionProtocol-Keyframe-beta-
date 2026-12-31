@@ -1,0 +1,15 @@
+[
+  {
+    "snapshot_id": "initial",
+    "frame_index": 45578,
+    "bones": 994,
+    "bone_coverage": 1.0,
+    "skinning_bones": 320,
+    "mirrored_bone_world_matrices": 0,
+    "nonuniform_bone_lossy_scales": 608,
+    "colliders": 60,
+    "controllers": 141,
+    "unmapped_landmarks": 0,
+    "bones_with_unknown_rest": 994
+  }
+]

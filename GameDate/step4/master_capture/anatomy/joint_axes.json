@@ -1,0 +1,302 @@
+{
+  "schema": "kkai.master.joint_geometry.v1",
+  "method": "Included angle from world vectors leaving the middle joint. The signed anatomical axes remain unresolved.",
+  "angles": [
+    {
+      "snapshot_id": "master_baseline",
+      "side": "R",
+      "elbow_deg": 177.5599280562803,
+      "knee_deg": 178.99999904864504,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/master_baseline.json"
+    },
+    {
+      "snapshot_id": "master_baseline",
+      "side": "L",
+      "elbow_deg": 177.47031100572482,
+      "knee_deg": 178.99999006915652,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/master_baseline.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_0_neg",
+      "side": "R",
+      "elbow_deg": 179.98798168551954,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_0_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_0_neg",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_0_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_1_neg",
+      "side": "R",
+      "elbow_deg": 169.9878669892733,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_1_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_1_neg",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_1_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_2_neg",
+      "side": "R",
+      "elbow_deg": 170.00064356629534,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_2_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_2_neg",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_2_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_0_pos",
+      "side": "R",
+      "elbow_deg": 179.9877463652382,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_0_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_0_pos",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_0_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_1_pos",
+      "side": "R",
+      "elbow_deg": 170.0121320506743,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_1_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_1_pos",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_1_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_2_pos",
+      "side": "R",
+      "elbow_deg": 169.99931780833938,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_2_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_R_2_pos",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_R_2_pos.json"
+    },
+    {
+      "snapshot_id": "p1_hand_R_neg",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_hand_R_neg.json"
+    },
+    {
+      "snapshot_id": "p1_hand_R_neg",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_hand_R_neg.json"
+    },
+    {
+      "snapshot_id": "p1_hand_R_pos",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_hand_R_pos.json"
+    },
+    {
+      "snapshot_id": "p1_hand_R_pos",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_hand_R_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_0_neg",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_0_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_0_neg",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_0_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_1_neg",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_1_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_1_neg",
+      "side": "L",
+      "elbow_deg": 170.01090533717138,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_1_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_2_neg",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_2_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_2_neg",
+      "side": "L",
+      "elbow_deg": 169.99993414135812,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_2_neg.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_0_pos",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_0_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_0_pos",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_0_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_1_pos",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_1_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_1_pos",
+      "side": "L",
+      "elbow_deg": 169.98909466891166,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_1_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_2_pos",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_2_pos.json"
+    },
+    {
+      "snapshot_id": "p1_elbow_L_2_pos",
+      "side": "L",
+      "elbow_deg": 170.00004689601369,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_elbow_L_2_pos.json"
+    },
+    {
+      "snapshot_id": "p1_hand_L_neg",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_hand_L_neg.json"
+    },
+    {
+      "snapshot_id": "p1_hand_L_neg",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_hand_L_neg.json"
+    },
+    {
+      "snapshot_id": "p1_hand_L_pos",
+      "side": "R",
+      "elbow_deg": 179.9878504286483,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_hand_L_pos.json"
+    },
+    {
+      "snapshot_id": "p1_hand_L_pos",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_hand_L_pos.json"
+    },
+    {
+      "snapshot_id": "p1_scale_0",
+      "side": "R",
+      "elbow_deg": 155.6128399179391,
+      "knee_deg": 179.99999172235738,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_scale_0.json"
+    },
+    {
+      "snapshot_id": "p1_scale_0",
+      "side": "L",
+      "elbow_deg": 179.98909466588168,
+      "knee_deg": 179.99997265257593,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_scale_0.json"
+    },
+    {
+      "snapshot_id": "p1_scale_1",
+      "side": "R",
+      "elbow_deg": 155.6128388890696,
+      "knee_deg": 179.99999100493648,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_scale_1.json"
+    },
+    {
+      "snapshot_id": "p1_scale_1",
+      "side": "L",
+      "elbow_deg": 179.98909104941765,
+      "knee_deg": 179.99997253289297,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_scale_1.json"
+    },
+    {
+      "snapshot_id": "p1_scale_2",
+      "side": "R",
+      "elbow_deg": 158.71297640724168,
+      "knee_deg": 179.99998943940324,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_scale_2.json"
+    },
+    {
+      "snapshot_id": "p1_scale_2",
+      "side": "L",
+      "elbow_deg": 179.98996621341024,
+      "knee_deg": 179.9999651936683,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_scale_2.json"
+    },
+    {
+      "snapshot_id": "p1_scale_3",
+      "side": "R",
+      "elbow_deg": 158.71297419180797,
+      "knee_deg": 179.9999891668269,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_scale_3.json"
+    },
+    {
+      "snapshot_id": "p1_scale_3",
+      "side": "L",
+      "elbow_deg": 179.98996010692193,
+      "knee_deg": 179.99996637605673,
+      "evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/snapshots/p1_scale_3.json"
+    }
+  ],
+  "signed_elbow_flexion_axis": null,
+  "clinical_rom": null
+}

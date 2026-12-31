@@ -1,0 +1,151 @@
+{
+  "session": "f014111b298d45b7a33a7a952dc62532",
+  "sha256": "d81756b55aeeffc97045bd338f5ab081f26b3472dfc3bfbda6547eb2e56b7ddd",
+  "cleanup": true,
+  "item": {
+    "group": 0,
+    "category": 0,
+    "no": 1,
+    "key": 0,
+    "bundle": "studio/00.unity3d",
+    "asset": "p_koi_stu_cube01_02",
+    "scale_enabled": true
+  },
+  "light": {
+    "no": 2,
+    "key": 1,
+    "bundle": "studio/00.unity3d",
+    "asset": "p_stneo_Spotlight"
+  },
+  "hierarchy": {
+    "frames": 7,
+    "keys": [
+      0,
+      1
+    ],
+    "attached_root_keys": [
+      0
+    ],
+    "light_displacements_u": {
+      "translate": 0.269258277495795,
+      "rotate": 0.15935013896250322,
+      "scale": 0.20039014821634873
+    },
+    "max_matrix_entry_error": 1.242576525006811e-07,
+    "max_guide_angle_deg": 2.491625963315579e-06,
+    "max_light_matrix_entry_error": 1.242576525006811e-07,
+    "scaled_cube_world": [
+      1.25,
+      1.25,
+      1.25
+    ],
+    "scaled_light_local": [
+      0.8000001,
+      0.8,
+      0.8
+    ],
+    "scaled_light_world": [
+      1,
+      1,
+      1
+    ],
+    "detached": true
+  },
+  "camera": {
+    "slots": [
+      {
+        "pos": [
+          -1.37986422e-06,
+          1.23611975,
+          -0.02477312
+        ],
+        "rotate": [
+          11.4000044,
+          180.000015,
+          2.07652214e-13
+        ],
+        "distance": [
+          0,
+          0,
+          -4.3200016
+        ],
+        "parse": 23
+      },
+      {
+        "pos": [
+          -1.37986422e-06,
+          1.23611975,
+          -0.02477312
+        ],
+        "rotate": [
+          15.4000044,
+          193.000015,
+          2
+        ],
+        "distance": [
+          0,
+          0,
+          -4.67000151
+        ],
+        "parse": 30
+      }
+    ],
+    "recalled": [
+      0,
+      1,
+      0
+    ],
+    "frames": 5,
+    "points": 20,
+    "max_position_u": 4.052265828726357e-07,
+    "max_rotation_deg": 3.671629126173646e-06,
+    "max_px": 0.0001230367723669807,
+    "max_viewport": 7.803239329456197e-08,
+    "max_depth_u": 1.1198524356714756e-06,
+    "max_recall_px": 0.0,
+    "cube_origin_shift_px": 41.52456086906761,
+    "outside_xy": 0
+  },
+  "spotlight": {
+    "type": "Spot",
+    "target": "All",
+    "mask": 2064,
+    "frames": 8,
+    "before": {
+      "intensity": 1,
+      "range": 10,
+      "angle": 30,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "enabled": true,
+      "shadow": true
+    },
+    "requested": {
+      "intensity": 1.25,
+      "range": 11.5,
+      "angle": 37,
+      "color": [
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "shadow": false,
+      "enabled": false
+    },
+    "max_component_error": 0.0,
+    "restored": true
+  },
+  "restored": {
+    "objects": [],
+    "tracks": 0,
+    "slots": 10,
+    "clock": 0,
+    "duration": 10,
+    "playing": false
+  }
+}

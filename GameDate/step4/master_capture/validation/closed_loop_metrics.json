@@ -1,0 +1,519 @@
+{
+  "ik": [
+    {
+      "operation_id": "p0_ik_0",
+      "controller_id": "ik:275:3",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 5.897359309808753e-05
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 5.897359309808753e-05,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_0",
+      "controller_id": "ik:278:6",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 0.0001356331479190066
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 0.0001356331479190066,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_1",
+      "controller_id": "ik:275:3",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 5.897359309808753e-05
+      },
+      "angles_deg": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 2.4148365394514667e-06
+      },
+      "frame_end_effector_error_u": 5.897359309808753e-05,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_1",
+      "controller_id": "ik:278:6",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 0.0001356331479190066
+      },
+      "angles_deg": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 5.915117333884393e-06
+      },
+      "frame_end_effector_error_u": 0.0001356331479190066,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_1",
+      "controller_id": "ik:281:9",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 2.292247805582063e-08
+      },
+      "angles_deg": {
+        "guide": 2.4148365394514667e-06,
+        "solver": 2.4148365394514667e-06,
+        "effector": 1.4839037026763449
+      },
+      "frame_end_effector_error_u": 2.292247805582063e-08,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_1",
+      "controller_id": "ik:284:12",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 6.45823199950571e-05
+      },
+      "angles_deg": {
+        "guide": 2.4148365394514667e-06,
+        "solver": 2.4148365394514667e-06,
+        "effector": 1.4839039580689677
+      },
+      "frame_end_effector_error_u": 6.45823199950571e-05,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_2",
+      "controller_id": "ik:275:3",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 5.887837536523345e-05
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 5.887837536523345e-05,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_2",
+      "controller_id": "ik:278:6",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 0.0001355700131447718
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 0.0001355700131447718,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_2",
+      "controller_id": "ik:281:9",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 1.4070284303728086e-07
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 1.4070284303728086e-07,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_2",
+      "controller_id": "ik:284:12",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 6.447224369266787e-05
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 6.447224369266787e-05,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_3",
+      "controller_id": "ik:275:3",
+      "position_u": {
+        "guide": 2.6999999958032816e-08,
+        "solver": 2.6999999958032816e-08,
+        "effector": 5.8921843963053015e-05
+      },
+      "angles_deg": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 5.399738656763832e-06
+      },
+      "frame_end_effector_error_u": 5.8921843963053015e-05,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_3",
+      "controller_id": "ik:278:6",
+      "position_u": {
+        "guide": 2.9000000012491256e-08,
+        "solver": 2.9000000012491256e-08,
+        "effector": 0.00013557952668447095
+      },
+      "angles_deg": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 2.4148365394514667e-06
+      },
+      "frame_end_effector_error_u": 0.00013557952668447095,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_3",
+      "controller_id": "ik:281:9",
+      "position_u": {
+        "guide": 4.903060263554534e-09,
+        "solver": 4.903060263554534e-09,
+        "effector": 2.6000000000192536e-08
+      },
+      "angles_deg": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 1.4839022329221296
+      },
+      "frame_end_effector_error_u": 2.6000000000192536e-08,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_3",
+      "controller_id": "ik:284:12",
+      "position_u": {
+        "guide": 4.200000000564863e-09,
+        "solver": 4.200000000564863e-09,
+        "effector": 6.451040459347553e-05
+      },
+      "angles_deg": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 1.483900103921714
+      },
+      "frame_end_effector_error_u": 6.451040459347553e-05,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_4",
+      "controller_id": "ik:275:3",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 5.897359309808753e-05
+      },
+      "angles_deg": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 2.4148365394514667e-06
+      },
+      "frame_end_effector_error_u": 5.897359309808753e-05,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_4",
+      "controller_id": "ik:278:6",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 0.0001356331479190066
+      },
+      "angles_deg": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 5.915117333884393e-06
+      },
+      "frame_end_effector_error_u": 0.0001356331479190066,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_4",
+      "controller_id": "ik:281:9",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 2.292247805582063e-08
+      },
+      "angles_deg": {
+        "guide": 2.4148365394514667e-06,
+        "solver": 2.4148365394514667e-06,
+        "effector": 1.4839037026763449
+      },
+      "frame_end_effector_error_u": 2.292247805582063e-08,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_4",
+      "controller_id": "ik:284:12",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 6.45823199950571e-05
+      },
+      "angles_deg": {
+        "guide": 2.4148365394514667e-06,
+        "solver": 2.4148365394514667e-06,
+        "effector": 1.4839039580689677
+      },
+      "frame_end_effector_error_u": 6.45823199950571e-05,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_5",
+      "controller_id": "ik:275:3",
+      "position_u": {
+        "guide": 0.01603123720120492,
+        "solver": 0.01603123720120492,
+        "effector": 0.06251944409761831
+      },
+      "angles_deg": {
+        "guide": 6.000000733898823,
+        "solver": 6.000000733898823,
+        "effector": 6.000000947342291
+      },
+      "frame_end_effector_error_u": 0.06251944409761831,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_5",
+      "controller_id": "ik:278:6",
+      "position_u": {
+        "guide": 0.016031227220654594,
+        "solver": 0.016031227220654594,
+        "effector": 0.0625010153458673
+      },
+      "angles_deg": {
+        "guide": 6.000000947342291,
+        "solver": 6.000000947342291,
+        "effector": 6.000000947342291
+      },
+      "frame_end_effector_error_u": 0.0625010153458673,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_5",
+      "controller_id": "ik:281:9",
+      "position_u": {
+        "guide": 0.016031189294671688,
+        "solver": 0.016031189294671688,
+        "effector": 0.03784138320561122
+      },
+      "angles_deg": {
+        "guide": 6.00000082279884,
+        "solver": 6.00000082279884,
+        "effector": 6.937326121532197
+      },
+      "frame_end_effector_error_u": 0.03784138320561122,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_5",
+      "controller_id": "ik:284:12",
+      "position_u": {
+        "guide": 0.016031198626456893,
+        "solver": 0.016031198626456893,
+        "effector": 0.03784095673823542
+      },
+      "angles_deg": {
+        "guide": 6.00000109094234,
+        "solver": 6.00000109094234,
+        "effector": 6.937361434771526
+      },
+      "frame_end_effector_error_u": 0.03784095673823542,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_aux_272",
+      "controller_id": "ik:272:0",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 0.007633596845423188
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 0.007633596845423188,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_aux_273",
+      "controller_id": "ik:273:1",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 0.008049724348589736
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 0.008049724348589736,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_aux_274",
+      "controller_id": "ik:274:2",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 0.07641676705282095
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 0.07641676705282095,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_aux_276",
+      "controller_id": "ik:276:4",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 0.0016960933769437207
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 0.0016960933769437207,
+      "restored_effector_error_u": 0
+    },
+    {
+      "operation_id": "p0_ik_aux_277",
+      "controller_id": "ik:277:5",
+      "position_u": {
+        "guide": 0.0,
+        "solver": 0.0,
+        "effector": 0.07576979036293718
+      },
+      "angles_deg": {
+        "guide": null,
+        "solver": null,
+        "effector": null
+      },
+      "frame_end_effector_error_u": 0.07576979036293718,
+      "restored_effector_error_u": 0
+    }
+  ],
+  "fk_positive_control": [
+    {
+      "operation_id": "p0_fk_positive_chain",
+      "before": [
+        0.5763458,
+        2.54074287,
+        -0.04717218
+      ],
+      "after": [
+        0.520018756,
+        2.7293365,
+        0.02056387
+      ],
+      "observed_wrist_delta_u": 0.2081549077777351,
+      "target_rotation_errors_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "operation_id": "p0_fk_repeat_chain",
+      "before": [
+        0.520018756,
+        2.7293365,
+        0.02056387
+      ],
+      "after": [
+        0.520018756,
+        2.7293365,
+        0.02056387
+      ],
+      "observed_wrist_delta_u": 0.0,
+      "target_rotation_errors_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "operation_id": "p0_fk_alternate_initial",
+      "before": [
+        0.520018756,
+        2.7293365,
+        0.02056387
+      ],
+      "after": [
+        0.499521643,
+        2.788407,
+        -0.0459887572
+      ],
+      "observed_wrist_delta_u": 0.09131652533253183,
+      "target_rotation_errors_deg": [
+        0.03956468,
+        0,
+        0
+      ]
+    }
+  ],
+  "ik_effector_error_u": {
+    "n": 27,
+    "median": 0.0001355700131447718,
+    "p95": 0.07179468648334152,
+    "max": 0.07641676705282095
+  },
+  "ik_solver_error_u": {
+    "n": 27,
+    "median": 0.0,
+    "p95": 0.016031218642395283,
+    "max": 0.01603123720120492
+  },
+  "ik_restore_error_u": {
+    "n": 27,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0
+  },
+  "ik_effector_error_deg": {
+    "n": 16,
+    "median": 1.4839029677992372,
+    "p95": 6.937334949842029,
+    "max": 6.937361434771526
+  }
+}

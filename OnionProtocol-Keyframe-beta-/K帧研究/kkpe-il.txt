@@ -1,0 +1,67 @@
+KKPE, Version=2.21.5.0, Culture=neutral, PublicKeyToken=null
+9592DB533FD084DDF3CCF15ACA8FABFD8CF79E46096D82A8AB5F9C4B1E4C35F4
+System.Object HSPE.AMModules.BonesEditor/TimelineCompatibility::ReadParameterFromXml(Studio.ObjectCtrlInfo,System.Xml.XmlNode)
+IL_0000: ldarg.0
+IL_0001: ldfld Studio.GuideObject Studio.ObjectCtrlInfo::guideObject
+IL_0006: ldfld UnityEngine.Transform Studio.GuideObject::transformTarget
+IL_000b: callvirt !!0 UnityEngine.Component::GetComponent<HSPE.PoseController>()
+IL_0010: stloc.0
+IL_0011: ldloc.0
+IL_0012: ldfld HSPE.AMModules.BonesEditor HSPE.PoseController::_bonesEditor
+IL_0017: ldloc.0
+IL_0018: callvirt UnityEngine.Transform UnityEngine.Component::get_transform()
+IL_001d: ldarg.1
+IL_001e: callvirt System.Xml.XmlAttributeCollection System.Xml.XmlNode::get_Attributes()
+IL_0023: ldstr "parameter"
+IL_0028: callvirt System.Xml.XmlAttribute System.Xml.XmlAttributeCollection::get_ItemOf(System.String)
+IL_002d: callvirt System.String System.Xml.XmlNode::get_Value()
+IL_0032: callvirt UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+IL_0037: newobj System.Void ToolBox.Extensions.HashedPair`2<HSPE.AMModules.BonesEditor,UnityEngine.Transform>::.ctor(T,T2)
+IL_003c: ret
+System.Void HSPE.AMModules.BonesEditor/TimelineCompatibility/<>c::<Populate>b__0_0(Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single)
+IL_0022: call UnityEngine.Vector3 UnityEngine.Vector3::LerpUnclamped(UnityEngine.Vector3,UnityEngine.Vector3,System.Single)
+IL_0027: callvirt System.Void HSPE.AMModules.BonesEditor::SetBonePosition(UnityEngine.Transform,UnityEngine.Vector3)
+System.Object HSPE.AMModules.BonesEditor/TimelineCompatibility/<>c::<Populate>b__0_2(System.Object,System.Xml.XmlNode)
+IL_0001: ldstr "value"
+IL_0006: call UnityEngine.Vector3 ToolBox.Extensions.XmlExtensions::ReadVector3(System.Xml.XmlNode,System.String)
+System.Void HSPE.AMModules.BonesEditor/TimelineCompatibility/<>c::<Populate>b__0_5(Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single)
+IL_0022: call UnityEngine.Quaternion UnityEngine.Quaternion::SlerpUnclamped(UnityEngine.Quaternion,UnityEngine.Quaternion,System.Single)
+IL_0027: callvirt System.Void HSPE.AMModules.BonesEditor::SetBoneRotation(UnityEngine.Transform,UnityEngine.Quaternion)
+System.Object HSPE.AMModules.BonesEditor/TimelineCompatibility/<>c::<Populate>b__0_7(System.Object,System.Xml.XmlNode)
+IL_0001: ldstr "value"
+IL_0006: call UnityEngine.Quaternion ToolBox.Extensions.XmlExtensions::ReadQuaternion(System.Xml.XmlNode,System.String)
+System.Void HSPE.AMModules.BonesEditor/TimelineCompatibility/<>c::<Populate>b__0_10(Studio.ObjectCtrlInfo,System.Object,System.Object,System.Object,System.Single)
+IL_0022: call UnityEngine.Vector3 UnityEngine.Vector3::LerpUnclamped(UnityEngine.Vector3,UnityEngine.Vector3,System.Single)
+IL_0027: callvirt System.Void HSPE.AMModules.BonesEditor::SetBoneScale(UnityEngine.Transform,UnityEngine.Vector3)
+System.Object HSPE.AMModules.BonesEditor/TimelineCompatibility/<>c::<Populate>b__0_12(System.Object,System.Xml.XmlNode)
+IL_0001: ldstr "value"
+IL_0006: call UnityEngine.Vector3 ToolBox.Extensions.XmlExtensions::ReadVector3(System.Xml.XmlNode,System.String)
+System.Void HSPE.AMModules.BonesEditor::LateUpdate()
+IL_000f: call System.Void HSPE.AMModules.BonesEditor::ApplyBoneManualCorrection()
+System.Void HSPE.AMModules.BonesEditor::IKExecutionOrderOnPostLateUpdate()
+IL_0001: call System.Void HSPE.AMModules.BonesEditor::ApplyBoneManualCorrection()
+System.Void HSPE.AMModules.BonesEditor::SetBonePosition(UnityEngine.Transform,UnityEngine.Vector3)
+IL_0007: call HSPE.AMModules.BonesEditor/TransformData HSPE.AMModules.BonesEditor::SetBoneDirty(UnityEngine.GameObject)
+IL_0028: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_localPosition()
+System.Void HSPE.AMModules.BonesEditor::SetBoneRotation(UnityEngine.Transform,UnityEngine.Quaternion)
+IL_0010: callvirt System.Boolean HSPE.AMModules.GenericOCITarget::get_fkEnabled()
+IL_0023: callvirt Studio.OCIChar/BoneInfo HSPE.AMModules.GenericOCITarget::GetBoneInfo(UnityEngine.GameObject)
+IL_002d: callvirt System.Boolean Studio.OCIChar/BoneInfo::get_active()
+IL_0032: brtrue.s IL_006b
+IL_003b: call HSPE.AMModules.BonesEditor/TransformData HSPE.AMModules.BonesEditor::SetBoneDirty(UnityEngine.GameObject)
+IL_0048: stfld HSPE.EditableValue`1<UnityEngine.Quaternion> HSPE.AMModules.BonesEditor/TransformData::rotation
+IL_0058: brtrue.s IL_006b
+IL_005c: callvirt UnityEngine.Quaternion UnityEngine.Transform::get_localRotation()
+System.Void HSPE.AMModules.BonesEditor::SetBoneScale(UnityEngine.Transform,UnityEngine.Vector3)
+IL_0007: call HSPE.AMModules.BonesEditor/TransformData HSPE.AMModules.BonesEditor::SetBoneDirty(UnityEngine.GameObject)
+IL_0028: callvirt UnityEngine.Vector3 UnityEngine.Transform::get_localScale()
+System.Void HSPE.AMModules.BonesEditor::ApplyBoneManualCorrection()
+IL_0001: ldfld System.Collections.Generic.Dictionary`2<UnityEngine.GameObject,HSPE.AMModules.BonesEditor/TransformData> HSPE.AMModules.BonesEditor::_dirtyBones
+IL_0011: ldfld System.Collections.Generic.Dictionary`2<UnityEngine.GameObject,HSPE.AMModules.BonesEditor/TransformData> HSPE.AMModules.BonesEditor::_dirtyBones
+IL_006f: callvirt System.Void UnityEngine.Transform::set_localScale(UnityEngine.Vector3)
+IL_007b: ldflda HSPE.EditableValue`1<UnityEngine.Quaternion> HSPE.AMModules.BonesEditor/TransformData::rotation
+IL_009a: ldfld HSPE.EditableValue`1<UnityEngine.Quaternion> HSPE.AMModules.BonesEditor/TransformData::rotation
+IL_00a4: callvirt System.Void UnityEngine.Transform::set_localRotation(UnityEngine.Quaternion)
+IL_00d9: callvirt System.Void UnityEngine.Transform::set_localPosition(UnityEngine.Vector3)
+IL_0104: ldfld System.Collections.Generic.Dictionary`2<UnityEngine.GameObject,HSPE.AMModules.BonesEditor/TransformData> HSPE.AMModules.BonesEditor::_dirtyBones
+IL_0159: stfld System.Collections.Generic.Dictionary`2<UnityEngine.GameObject,HSPE.AMModules.BonesEditor/TransformData> HSPE.AMModules.BonesEditor::_dirtyBones

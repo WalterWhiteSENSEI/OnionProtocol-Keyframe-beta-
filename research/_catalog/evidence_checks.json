@@ -1,0 +1,143 @@
+{
+  "manifests": [
+    {
+      "file": "GameDate/step4/master_capture/manifest.json",
+      "checked": 428,
+      "errors": []
+    },
+    {
+      "file": "GameDate/motion_bridge_master/manifest.json",
+      "checked": 72,
+      "errors": []
+    },
+    {
+      "file": "GameDate/motion_bridge_master/capture/manifest.json",
+      "checked": 9,
+      "errors": []
+    },
+    {
+      "file": "GameDate/step1/manifest.json",
+      "checked_frame_references": 1,
+      "errors": []
+    },
+    {
+      "file": "GameDate/step2/calibration/manifest.json",
+      "checked_frame_references": 35,
+      "errors": []
+    },
+    {
+      "file": "GameDate/step3/calibration_next/manifest.json",
+      "checked_frame_references": 31,
+      "errors": []
+    }
+  ],
+  "data/processed/exp009_real/": {
+    "questions": 2000,
+    "arms": 3,
+    "matching_ids_and_splits": true,
+    "splits": {
+      "dev": 400,
+      "train": 1200,
+      "test": 400
+    },
+    "families": 100,
+    "cross_split_family_count": 0,
+    "llm_invoked": false
+  },
+  "data/synthetic/exp009/": {
+    "questions": 144,
+    "arms": 3,
+    "matching_ids_and_splits": true
+  },
+  "timeline_csv": {
+    "scenes": 118,
+    "scenes_with_tracks": 90,
+    "tracks": 17728,
+    "keys": 722901,
+    "xml_reuse": [
+      [
+        "S50",
+        "S12"
+      ],
+      [
+        "S114",
+        "S07"
+      ]
+    ]
+  },
+  "dual": {
+    "cards": 8,
+    "normal": 44,
+    "expected_rejections": 19,
+    "drafts": 8,
+    "edits": 14,
+    "same_exe_sha256": true,
+    "conflicts": 16
+  },
+  "projection": {
+    "records": 56,
+    "landmark_records": 672,
+    "unique_frames": 56,
+    "unique_projections": 1,
+    "unique_camera_extrinsics": 1,
+    "unique_fov": [
+      23
+    ],
+    "pixel_rects": [
+      [
+        0,
+        0,
+        2560,
+        1440
+      ]
+    ]
+  },
+  "master": {
+    "snapshots": 371,
+    "fk": {
+      "replayed": 37,
+      "observed_failure": 2
+    },
+    "ik": {
+      "input_success": 10,
+      "target_success": 10,
+      "effector_success": 3,
+      "restore_success": 11
+    },
+    "samples": 200,
+    "pairs": 100
+  },
+  "bridge": {
+    "witness_count": 12,
+    "model_count": 235,
+    "fk_count": 54,
+    "live_feedback_frames": 0
+  },
+  "face": {
+    "characterMouthOpen": {
+      "tracks": 32,
+      "keys": 1807
+    },
+    "characterEyesOpen": {
+      "tracks": 18,
+      "keys": 1467
+    },
+    "characterMouth": {
+      "tracks": 11,
+      "keys": 140
+    },
+    "characterEyes": {
+      "tracks": 9,
+      "keys": 205
+    },
+    "characterEyebrows": {
+      "tracks": 3,
+      "keys": 87
+    }
+  },
+  "face_total": {
+    "scenes": 28,
+    "tracks": 73,
+    "keys": 3706
+  }
+}

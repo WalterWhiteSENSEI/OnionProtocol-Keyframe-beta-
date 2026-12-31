@@ -1,0 +1,17 @@
+{
+  "runtime_config_sha256_before": "dd873d932889c13de4a4be72689640d7a3fc633f1a4b3656c3d20864e6dacbaa",
+  "runtime_config_sha256_after": "dd873d932889c13de4a4be72689640d7a3fc633f1a4b3656c3d20864e6dacbaa",
+  "runtime_config_bytes_restored": true,
+  "source_root_matrix_max_component_delta": 0.0,
+  "source_root_guide_equal": true,
+  "watched_source_control_rows_equal": true,
+  "source_visibility_restored": true,
+  "object_keys_restored": true,
+  "selection_restored": true,
+  "copy_removed": true,
+  "geometry": {
+    "probe_destroyed": true
+  },
+  "runtime_error": null,
+  "runtime_evidence": "sessions/030a551ab542400c80bd2ac6a1c33d48/evidence/cleanup.json"
+}

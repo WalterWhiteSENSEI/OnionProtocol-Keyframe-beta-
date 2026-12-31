@@ -1,0 +1,282 @@
+{
+  "session": "fb7b52811fc249dfb446352cf428e9b4",
+  "sha256": "792414f18f9aea18fb89f80e74087ae3bb4c912ceaaad9070b752d6d04ddadfa",
+  "actor": 0,
+  "guides": [
+    16,
+    17,
+    18
+  ],
+  "shape_index": 0,
+  "shape_label": "身長",
+  "root_unchanged": true,
+  "fk_offsets_deg": [
+    [
+      8,
+      -7,
+      12
+    ],
+    [
+      0,
+      0,
+      16
+    ]
+  ],
+  "stages": {
+    "base": {
+      "frames": [
+        988,
+        996,
+        1004
+      ],
+      "height": 0.3,
+      "height_category": 1,
+      "height_scale": [
+        0.888,
+        0.888,
+        0.888
+      ],
+      "local_offset_norms": [
+        0.25305300492247573,
+        0.24999998504598692
+      ],
+      "lengths": {
+        "neutral": {
+          "upper_u": 0.22471107957091246,
+          "lower_u": 0.22200000304177483,
+          "span_u": 0.446711080102252
+        },
+        "fk": {
+          "upper_u": 0.22471107956639205,
+          "lower_u": 0.22200002651443163,
+          "span_u": 0.4423635589531424
+        },
+        "reset": {
+          "upper_u": 0.22471107957091246,
+          "lower_u": 0.22200000304177483,
+          "span_u": 0.446711080102252
+        }
+      },
+      "wrist_delta_u": [
+        -0.03655213099999999,
+        0.14947915000000012,
+        0.0715266256
+      ],
+      "default_wrist_delta_error_u": 0.0,
+      "fk_check": [
+        {
+          "pose": "neutral",
+          "max_angle_deg": 0.0,
+          "max_joint_error_u": 8.888593791654544e-08,
+          "wrist_error_u": 2.995933676397968e-08
+        },
+        {
+          "pose": "fk",
+          "max_angle_deg": 1.6620710569316939e-06,
+          "max_joint_error_u": 5.7769694593702845e-08,
+          "wrist_error_u": 3.682178763975152e-08
+        },
+        {
+          "pose": "reset",
+          "max_angle_deg": 0.0,
+          "max_joint_error_u": 8.888593791654544e-08,
+          "wrist_error_u": 2.995933676397968e-08
+        }
+      ],
+      "max_reset_drift_u": 0.0
+    },
+    "low": {
+      "frames": [
+        1034,
+        1042,
+        1050
+      ],
+      "height": 0.2,
+      "height_category": 0,
+      "height_scale": [
+        0.872,
+        0.872,
+        0.872
+      ],
+      "local_offset_norms": [
+        0.25305300492247573,
+        0.24999998504598692
+      ],
+      "lengths": {
+        "neutral": {
+          "upper_u": 0.2206622262920211,
+          "lower_u": 0.2179999680416764,
+          "span_u": 0.43866219186842814
+        },
+        "fk": {
+          "upper_u": 0.2206622150193398,
+          "lower_u": 0.21800002501320068,
+          "span_u": 0.43439302665694374
+        },
+        "reset": {
+          "upper_u": 0.2206622262920211,
+          "lower_u": 0.2179999680416764,
+          "span_u": 0.43866219186842814
+        }
+      },
+      "wrist_delta_u": [
+        -0.03589350000000002,
+        0.1467857400000001,
+        0.0702378535
+      ],
+      "default_wrist_delta_error_u": 0.003057643822945931,
+      "fk_check": [
+        {
+          "pose": "neutral",
+          "max_angle_deg": 0.0,
+          "max_joint_error_u": 8.063662514993083e-08,
+          "wrist_error_u": 4.527087673349294e-08
+        },
+        {
+          "pose": "fk",
+          "max_angle_deg": 1.6620710569316939e-06,
+          "max_joint_error_u": 7.508785888333841e-08,
+          "wrist_error_u": 4.12309966051753e-08
+        },
+        {
+          "pose": "reset",
+          "max_angle_deg": 0.0,
+          "max_joint_error_u": 8.063662514993083e-08,
+          "wrist_error_u": 4.527087673349294e-08
+        }
+      ],
+      "max_reset_drift_u": 0.0
+    },
+    "high": {
+      "frames": [
+        1080,
+        1088,
+        1096
+      ],
+      "height": 0.8,
+      "height_category": 2,
+      "height_scale": [
+        0.968,
+        0.968,
+        0.968
+      ],
+      "local_offset_norms": [
+        0.25305300492247573,
+        0.24999998504598692
+      ],
+      "lengths": {
+        "neutral": {
+          "upper_u": 0.2449553137645678,
+          "lower_u": 0.2419999840450171,
+          "span_u": 0.4869552950743054
+        },
+        "fk": {
+          "upper_u": 0.2449553043642997,
+          "lower_u": 0.24200008153172664,
+          "span_u": 0.4822161409613399
+        },
+        "reset": {
+          "upper_u": 0.2449553137645678,
+          "lower_u": 0.2419999840450171,
+          "span_u": 0.4869552950743054
+        }
+      },
+      "wrist_delta_u": [
+        -0.039845109000000045,
+        0.16294573999999984,
+        0.0779704675
+      ],
+      "default_wrist_delta_error_u": 0.015287767945935485,
+      "fk_check": [
+        {
+          "pose": "neutral",
+          "max_angle_deg": 0.0,
+          "max_joint_error_u": 6.445861773344743e-08,
+          "wrist_error_u": 6.445861773344743e-08
+        },
+        {
+          "pose": "fk",
+          "max_angle_deg": 1.6620710569316939e-06,
+          "max_joint_error_u": 1.2128421665945078e-07,
+          "wrist_error_u": 8.934609625029726e-08
+        },
+        {
+          "pose": "reset",
+          "max_angle_deg": 0.0,
+          "max_joint_error_u": 6.445861773344743e-08,
+          "wrist_error_u": 6.445861773344743e-08
+        }
+      ],
+      "max_reset_drift_u": 0.0
+    },
+    "restored": {
+      "frames": [
+        1126,
+        1134,
+        1142
+      ],
+      "height": 0.3,
+      "height_category": 1,
+      "height_scale": [
+        0.888,
+        0.888,
+        0.888
+      ],
+      "local_offset_norms": [
+        0.25305300492247573,
+        0.24999998504598692
+      ],
+      "lengths": {
+        "neutral": {
+          "upper_u": 0.22471107957091246,
+          "lower_u": 0.22200000304177483,
+          "span_u": 0.446711080102252
+        },
+        "fk": {
+          "upper_u": 0.22471107956639205,
+          "lower_u": 0.22200002651443163,
+          "span_u": 0.4423635589531424
+        },
+        "reset": {
+          "upper_u": 0.22471107957091246,
+          "lower_u": 0.22200000304177483,
+          "span_u": 0.446711080102252
+        }
+      },
+      "wrist_delta_u": [
+        -0.03655213099999999,
+        0.14947915000000012,
+        0.0715266256
+      ],
+      "default_wrist_delta_error_u": 0.0,
+      "fk_check": [
+        {
+          "pose": "neutral",
+          "max_angle_deg": 0.0,
+          "max_joint_error_u": 8.888593791654544e-08,
+          "wrist_error_u": 2.995933676397968e-08
+        },
+        {
+          "pose": "fk",
+          "max_angle_deg": 1.6620710569316939e-06,
+          "max_joint_error_u": 5.7769694593702845e-08,
+          "wrist_error_u": 3.682178763975152e-08
+        },
+        {
+          "pose": "reset",
+          "max_angle_deg": 0.0,
+          "max_joint_error_u": 8.888593791654544e-08,
+          "wrist_error_u": 2.995933676397968e-08
+        }
+      ],
+      "max_reset_drift_u": 0.0
+    }
+  },
+  "high_minus_low_u": {
+    "upper_u": 0.024293087472546715,
+    "lower_u": 0.0240000160033407,
+    "span_u": 0.048293103205877264
+  },
+  "max_restoration_drift_u": 0.0,
+  "cleanup": true
+}

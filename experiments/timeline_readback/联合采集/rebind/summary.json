@@ -1,0 +1,116 @@
+{
+  "session": "9ee5d8d7aaa1411793f32094db1c5e73",
+  "sha256": "14d680106c8a0e244a302519e0384ce0035714bf70feae792aadbdcd57db5ca9",
+  "xml_sha256": "373b652077b0e653bda75cf4655aa91e0672f3276759e8b0e6fde7e68f80f566",
+  "source_session": "9681b80a5c194590a16a9c9fbd02679a",
+  "actor": 0,
+  "guides": [
+    16,
+    17
+  ],
+  "elbow_conflict": {
+    "blocked_guide": 17,
+    "preserved_key_time_s": 0.5,
+    "same_instance": true,
+    "added_tracks": 0,
+    "reset_frame": 2209
+  },
+  "stages": {
+    "low": {
+      "height": 0.2,
+      "height_scale": [
+        0.872,
+        0.872,
+        0.872
+      ],
+      "lengths": {
+        "upper_u": 0.2206622262920211,
+        "lower_u": 0.2179999680416764,
+        "span_u": 0.43866219186842814
+      },
+      "max_shoulder_drift_u": 0.0,
+      "max_arm_reset_u": 0.0,
+      "motion": {
+        "seek": {
+          "count": 33,
+          "max": {
+            "angle_deg": 2.731754192570733e-05,
+            "fk_u": 1.3642681608073963e-07,
+            "elbow_fk_u": 1.2131238463939702e-07,
+            "goal_u": 3.1447050284812737e-07
+          },
+          "peak_frame": 2243,
+          "peak_clock": 0.84375
+        },
+        "play": {
+          "count": 60,
+          "max": {
+            "angle_deg": 5.30854015962784e-05,
+            "fk_u": 4.554047635721385e-07,
+            "elbow_fk_u": 1.8017788346147947e-07,
+            "goal_u": 0.00026896510608848297
+          },
+          "peak_frame": 2250,
+          "peak_clock": 0.0171051025
+        },
+        "wraps": 0,
+        "first_frame": 2250,
+        "last_frame": 2309,
+        "clock_max_error_s": 7.09999999659594e-06,
+        "wrist_restored_u": 0.0,
+        "elbow_restored_deg": 0.0,
+        "keys_per_track": 33
+      }
+    },
+    "high": {
+      "height": 0.8,
+      "height_scale": [
+        0.968,
+        0.968,
+        0.968
+      ],
+      "lengths": {
+        "upper_u": 0.2449553137645678,
+        "lower_u": 0.2419999840450171,
+        "span_u": 0.4869552950743054
+      },
+      "max_shoulder_drift_u": 0.0,
+      "max_arm_reset_u": 0.0,
+      "motion": {
+        "seek": {
+          "count": 33,
+          "max": {
+            "angle_deg": 2.731754192570733e-05,
+            "fk_u": 1.45034333875876e-07,
+            "elbow_fk_u": 1.1223357621869282e-07,
+            "goal_u": 3.0250544460160326e-07
+          },
+          "peak_frame": 2377,
+          "peak_clock": 0.84375
+        },
+        "play": {
+          "count": 61,
+          "max": {
+            "angle_deg": 5.1452888326002995e-05,
+            "fk_u": 3.393464866891058e-07,
+            "elbow_fk_u": 1.7771365600810266e-07,
+            "goal_u": 0.0002911412901124709
+          },
+          "peak_frame": 2384,
+          "peak_clock": 0.0166015625
+        },
+        "wraps": 0,
+        "first_frame": 2384,
+        "last_frame": 2444,
+        "clock_max_error_s": 6.554000023140105e-06,
+        "wrist_restored_u": 0.0,
+        "elbow_restored_deg": 0.0,
+        "keys_per_track": 33
+      }
+    }
+  },
+  "max_wrist_delta_difference_u": 0.011714764559125204,
+  "peak_time_s": 0.5,
+  "max_restoration_drift_u": 0.0,
+  "cleanup": true
+}

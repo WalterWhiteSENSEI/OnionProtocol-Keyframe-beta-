@@ -1,0 +1,320 @@
+{
+  "process_id": 22600,
+  "unity": "5.6.2f1",
+  "studio": "1.0",
+  "known_installations": [
+    {
+      "installed_relative_path": "BepinEx/KKVMDPlayExtSavePlugin.dll",
+      "sha256": "88bdc97d4e1f4bc487f00796bf0f1fe154d8aae0e8e44b0b75c3117d3f494686",
+      "declared_guids": [
+        "KKVMDPlayExtSavePlugin.KKVMDPlayExtSavePlugin"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "KKVMDPlayExtSavePlugin.KKVMDPlayExtSavePlugin",
+          "name": "KKVMDPlayExtSavePlugin",
+          "version": "0.0.11",
+          "path": "E:\\H\\Koikatu\\BepInEx\\KKVMDPlayExtSavePlugin.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/KKVMDPlayPlugin.dll",
+      "sha256": "82df4fa3999289a3cf0f570ef7112b1f011378edf9821955c178dada52ebb22a",
+      "declared_guids": [
+        "KKVMDPlayPlugin.KKVMDPlayPlugin"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "KKVMDPlayPlugin.KKVMDPlayPlugin",
+          "name": "KKVMDPlayPlugin",
+          "version": "0.0.13",
+          "path": "E:\\H\\Koikatu\\BepInEx\\KKVMDPlayPlugin.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/AnimationCurveEditor.Old.dll",
+      "sha256": "ede654fcef08d9178eb6e6a77430ee2ca7c7e579824bc37e3eabb974cb87c1f5",
+      "declared_guids": [],
+      "current_process_plugins": [],
+      "runtime_instantiated": null
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/AnimationLoader.Koikatu.dll",
+      "sha256": "e971de557ba6d8c527a07a8915703391436d6ae267bb57ed17619dd94e17857f",
+      "declared_guids": [
+        "essuhauled.animationloader"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "essuhauled.animationloader",
+          "name": "Animation Loader",
+          "version": "1.1.3.4",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\AnimationLoader.Koikatu.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/IllusionFixes/KK_Fix_PoseLoad.dll",
+      "sha256": "4cd3f9b419e8cd03143d165cf6ec9d9fa04955020276abc580929245aecea07d",
+      "declared_guids": [
+        "Fix_PoseLoad"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "Fix_PoseLoad",
+          "name": "Pose Load Fix",
+          "version": "22.2",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\IllusionFixes\\KK_Fix_PoseLoad.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KK_AdvIKPlugin.dll",
+      "sha256": "d925cac7258a5436065513424866ba1f24121f480ab691da03d7a57a2b7f90b8",
+      "declared_guids": [
+        "orange.spork.advikplugin"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "orange.spork.advikplugin",
+          "name": "AdvIKPlugin",
+          "version": "1.7.1",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\KK_AdvIKPlugin.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KK_MakerAnimatePoseToggle.dll",
+      "sha256": "a0d4b3c0e02beac796113824424ab996a133c4924781247cb0e447531aa53b08",
+      "declared_guids": [
+        "com.njaecha.MakerAnimatePoseToggle"
+      ],
+      "current_process_plugins": [],
+      "runtime_instantiated": false
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KK_Plugins/KK_AnimationOverdrive.dll",
+      "sha256": "98d919d41560d2b087b2c1dae95734b288c0c7f03e241289a117e5e2c13a856b",
+      "declared_guids": [
+        "com.deathweasel.bepinex.animationoverdrive"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "com.deathweasel.bepinex.animationoverdrive",
+          "name": "Animation Overdrive",
+          "version": "1.1",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\KK_Plugins\\KK_AnimationOverdrive.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KK_Plugins/KK_PoseQuickLoad.dll",
+      "sha256": "c220d21c425e162b9031b78d513ab6905fb0fcda158fe45d007eda42ba1038db",
+      "declared_guids": [
+        "com.deathweasel.bepinex.posequickload"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "com.deathweasel.bepinex.posequickload",
+          "name": "Pose Quick Load",
+          "version": "1.1",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\KK_Plugins\\KK_PoseQuickLoad.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KK_Plugins/KK_PoseTools.dll",
+      "sha256": "bcdfdbe7193dbd8542eb5448b4774935380b0771a3dd789279a6bd80a2c1347a",
+      "declared_guids": [
+        "com.deathweasel.bepinex.posefolders"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "com.deathweasel.bepinex.posefolders",
+          "name": "Pose Tools",
+          "version": "1.1.3",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\KK_Plugins\\KK_PoseTools.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KK_Plugins/KK_PoseUnlocker.dll",
+      "sha256": "adbee9755f8a8062f2ec02c0279492fa3d1d5b19f21c5539f87694943af9a3b7",
+      "declared_guids": [
+        "com.deathweasel.bepinex.poseunlocker"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "com.deathweasel.bepinex.poseunlocker",
+          "name": "Pose Gender Restriction Unlocker",
+          "version": "1.0",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\KK_Plugins\\KK_PoseUnlocker.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KK_Plugins/KK_TimelineFlowControl.dll",
+      "sha256": "1387cbac6e234061a3d7d5b3c1f6e1d5b430f7688d24f1414fc6790e159c2615",
+      "declared_guids": [
+        "TimelineFlowControl"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "TimelineFlowControl",
+          "name": "Timeline Flow Control Logic",
+          "version": "1.0",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\KK_Plugins\\KK_TimelineFlowControl.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KK_ShalltyUtils.dll",
+      "sha256": "7cca95ace39e6317b4d63d78c2532d7a57589153e2aa6c5f8d1eb78dc40ebcbf",
+      "declared_guids": [
+        "com.shallty.shalltyutils"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "com.shallty.shalltyutils",
+          "name": "Shallty Utils",
+          "version": "1.3.1",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\KK_ShalltyUtils.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KK_TimelineVoiceControl.dll",
+      "sha256": "a05ec2b8fe6a08e7a327d5a82a012277c06b91ff33407b43a1c3a47ee395ac32",
+      "declared_guids": [
+        "com.rikkibalboa.bepinex.studioVoiceControl"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "com.rikkibalboa.bepinex.studioVoiceControl",
+          "name": "StudioVoiceControl",
+          "version": "1.1",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\KK_TimelineVoiceControl.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/KKPE.dll",
+      "sha256": "9592db533fd084ddf3ccf15aca8fabfd8cf79e46096d82a8ab5f9c4b1e4c35f4",
+      "declared_guids": [
+        "com.joan6694.kkplugins.kkpe"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "com.joan6694.kkplugins.kkpe",
+          "name": "KKPE",
+          "version": "2.21.5",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\KKPE.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/NodesConstraints.dll",
+      "sha256": "f1cfcb60a30e34ff51e8dca2f8c7abad54c9e14b3be989c4cb9120d757945349",
+      "declared_guids": [
+        "com.joan6694.illusionplugins.nodesconstraints"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "com.joan6694.illusionplugins.nodesconstraints",
+          "name": "NodesConstraints",
+          "version": "1.6.3",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\NodesConstraints.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/PoseLib.KK.dll",
+      "sha256": "37074d486d4d03b6561f8e7b91f9f335ed32478e1a908f1b4fc07b40fe33eb13",
+      "declared_guids": [
+        "org.fox.poselib"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "org.fox.poselib",
+          "name": "PoseLibrary",
+          "version": "1.4.0",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\PoseLib.KK.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/RuntimeUnityEditor/RuntimeUnityEditor.Bepin5.dll",
+      "sha256": "89238353df0e10cd1216c6f24fa98582ab235c31877bfbf33d34c0d65fd35239",
+      "declared_guids": [
+        "RuntimeUnityEditor"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "RuntimeUnityEditor",
+          "name": "Runtime Unity Editor",
+          "version": "6.3.2",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\RuntimeUnityEditor\\RuntimeUnityEditor.Bepin5.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/RuntimeUnityEditor/RuntimeUnityEditor.Core.dll",
+      "sha256": "20d48a0681f982c88777a86ad7716ab97c0d2ec616656e1728c9d8fb38aa2d42",
+      "declared_guids": [],
+      "current_process_plugins": [],
+      "runtime_instantiated": null
+    },
+    {
+      "installed_relative_path": "BepinEx/plugins/Timeline.dll",
+      "sha256": "9ffed4302261c96f287396244db6d59797076c66ce605a0da14aa3b0d6666c55",
+      "declared_guids": [
+        "com.joan6694.illusionplugins.timeline"
+      ],
+      "current_process_plugins": [
+        {
+          "guid": "com.joan6694.illusionplugins.timeline",
+          "name": "Timeline",
+          "version": "1.5.6",
+          "path": "E:\\H\\Koikatu\\BepInEx\\plugins\\Timeline.dll",
+          "instantiated": true
+        }
+      ],
+      "runtime_instantiated": true
+    }
+  ],
+  "registered_track_models": 235
+}

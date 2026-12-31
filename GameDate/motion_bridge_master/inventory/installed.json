@@ -1,0 +1,840 @@
+{
+  "install_root": "E:\\H\\Koikatu",
+  "source": "Installed assemblies read with Mono.Cecil, no game code invoked.",
+  "process": [],
+  "plugins": [
+    {
+      "path": "BepinEx/KKVMDPlayExtSavePlugin.dll",
+      "bytes": 10752,
+      "sha256": "88bdc97d4e1f4bc487f00796bf0f1fe154d8aae0e8e44b0b75c3117d3f494686",
+      "assembly": "KKVMDPlayExtSavePlugin",
+      "assembly_version": "0.0.11.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx4, Version=4.1.0.0, Culture=neutral, PublicKeyToken=null",
+        "KKVMDPlayPlugin, Version=0.0.13.0, Culture=neutral, PublicKeyToken=null",
+        "ExtensibleSaveFormat, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "BepInEx, Version=5.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "KKVMDPlayExtSavePlugin.KKVMDPlayExtSavePlugin",
+          "guid": "KKVMDPlayExtSavePlugin.KKVMDPlayExtSavePlugin",
+          "name": "KKVMDPlayExtSavePlugin",
+          "version": "0.0.11",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                null
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/KKVMDPlayPlugin.dll",
+      "bytes": 269824,
+      "sha256": "82df4fa3999289a3cf0f570ef7112b1f011378edf9821955c178dada52ebb22a",
+      "assembly": "KKVMDPlayPlugin",
+      "assembly_version": "0.0.13.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx4, Version=4.1.0.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony_BepInEx4, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "BepInEx, Version=5.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "KKVMDPlayPlugin.KKVMDPlugin",
+          "guid": "KKVMDPlayPlugin.KKVMDPlayPlugin",
+          "name": "KKVMDPlayPlugin",
+          "version": "0.0.13",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/AnimationCurveEditor.Old.dll",
+      "bytes": 22016,
+      "sha256": "ede654fcef08d9178eb6e6a77430ee2ca7c7e579824bc37e3eabb974cb87c1f5",
+      "assembly": "AnimationCurveEditor.Old",
+      "assembly_version": "1.0.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/AnimationLoader.Koikatu.dll",
+      "bytes": 101888,
+      "sha256": "e971de557ba6d8c527a07a8915703391436d6ae267bb57ed17619dd94e17857f",
+      "assembly": "AnimationLoader.Koikatu",
+      "assembly_version": "1.1.3.4",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.15.0, Culture=neutral, PublicKeyToken=null",
+        "KKAPI, Version=1.31.2.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Xml.Linq, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "0Harmony, Version=2.5.4.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "TextMeshPro-1.0.55.56.0b12, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Runtime.Serialization, Version=3.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "Sideloader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed",
+        "Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "AnimationLoader.SwapAnim",
+          "guid": "essuhauled.animationloader",
+          "name": "Animation Loader",
+          "version": "1.1.3.4",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "marco.kkapi",
+                "1.31.2"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "com.bepis.bepinex.sideloader",
+                "17.0"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "Koikatu"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "Koikatsu Party"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "KoikatuVR"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "Koikatsu Party VR"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/IllusionFixes/KK_Fix_PoseLoad.dll",
+      "bytes": 15360,
+      "sha256": "4cd3f9b419e8cd03143d165cf6ec9d9fa04955020276abc580929245aecea07d",
+      "assembly": "KK_Fix_PoseLoad",
+      "assembly_version": "22.2.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "ExtensibleSaveFormat, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony, Version=2.9.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "IllusionFixes.PoseLoad",
+          "guid": "Fix_PoseLoad",
+          "name": "Pose Load Fix",
+          "version": "22.2",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "com.bepis.bepinex.extendedsave",
+                "21.0"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KK_AdvIKPlugin.dll",
+      "bytes": 117760,
+      "sha256": "d925cac7258a5436065513424866ba1f24121f480ab691da03d7a57a2b7f90b8",
+      "assembly": "KK_AdvIKPlugin",
+      "assembly_version": "1.0.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.4.0, Culture=neutral, PublicKeyToken=null",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "KKAPI, Version=1.16.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "ExtensibleSaveFormat, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "KKABMX, Version=4.4.1.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "TextMeshPro-1.0.55.56.0b12, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony, Version=2.2.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "AdvIKPlugin.AdvIKPlugin",
+          "guid": "orange.spork.advikplugin",
+          "name": "AdvIKPlugin",
+          "version": "1.7.1",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "marco.kkapi",
+                "1.16"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                null
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "KKABMX.Core",
+                "4.4.1"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KK_MakerAnimatePoseToggle.dll",
+      "bytes": 6144,
+      "sha256": "a0d4b3c0e02beac796113824424ab996a133c4924781247cb0e447531aa53b08",
+      "assembly": "KK_MakerAnimatePoseToggle",
+      "assembly_version": "1.0.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.3.0.0, Culture=neutral, PublicKeyToken=null",
+        "KKAPI, Version=1.21.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "MakerAnimatePoseToggle.MakerAnimatePoseToggle",
+          "guid": "com.njaecha.MakerAnimatePoseToggle",
+          "name": "KK_MakerAnimatePoseToggle",
+          "version": "1.1.0",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "marco.kkapi",
+                "1.21"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "Koikatu"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KK_Plugins/KK_AnimationOverdrive.dll",
+      "bytes": 18432,
+      "sha256": "98d919d41560d2b087b2c1dae95734b288c0c7f03e241289a117e5e2c13a856b",
+      "assembly": "KK_AnimationOverdrive",
+      "assembly_version": "1.1.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony, Version=2.9.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      ],
+      "bepinex": [
+        {
+          "type": "KK_Plugins.AnimationOverdrive",
+          "guid": "com.deathweasel.bepinex.animationoverdrive",
+          "name": "Animation Overdrive",
+          "version": "1.1",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KK_Plugins/KK_PoseQuickLoad.dll",
+      "bytes": 18432,
+      "sha256": "c220d21c425e162b9031b78d513ab6905fb0fcda158fe45d007eda42ba1038db",
+      "assembly": "KK_PoseQuickLoad",
+      "assembly_version": "1.1.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony, Version=2.9.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      ],
+      "bepinex": [
+        {
+          "type": "KK_Plugins.PoseQuickLoad",
+          "guid": "com.deathweasel.bepinex.posequickload",
+          "name": "Pose Quick Load",
+          "version": "1.1",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KK_Plugins/KK_PoseTools.dll",
+      "bytes": 35328,
+      "sha256": "bcdfdbe7193dbd8542eb5448b4774935380b0771a3dd789279a6bd80a2c1347a",
+      "assembly": "KK_PoseTools",
+      "assembly_version": "1.1.3.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "ExtensibleSaveFormat, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony, Version=2.9.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "KK_Plugins.PoseTools.Plugin",
+          "guid": "com.deathweasel.bepinex.posefolders",
+          "name": "Pose Tools",
+          "version": "1.1.3",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "com.bepis.bepinex.extendedsave",
+                "21.0"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KK_Plugins/KK_PoseUnlocker.dll",
+      "bytes": 16896,
+      "sha256": "adbee9755f8a8062f2ec02c0279492fa3d1d5b19f21c5539f87694943af9a3b7",
+      "assembly": "KK_PoseUnlocker",
+      "assembly_version": "1.0.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.15.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony, Version=2.5.4.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      ],
+      "bepinex": [
+        {
+          "type": "KK_Plugins.PoseUnlocker",
+          "guid": "com.deathweasel.bepinex.poseunlocker",
+          "name": "Pose Gender Restriction Unlocker",
+          "version": "1.0",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KK_Plugins/KK_TimelineFlowControl.dll",
+      "bytes": 34816,
+      "sha256": "1387cbac6e234061a3d7d5b3c1f6e1d5b430f7688d24f1414fc6790e159c2615",
+      "assembly": "KK_TimelineFlowControl",
+      "assembly_version": "1.0.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "KKAPI, Version=1.45.1.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Timeline, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      ],
+      "bepinex": [
+        {
+          "type": "TimelineFlowControl.FlowControlPlugin",
+          "guid": "TimelineFlowControl",
+          "name": "Timeline Flow Control Logic",
+          "version": "1.0",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "marco.kkapi",
+                "1.45.1"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "com.joan6694.illusionplugins.timeline",
+                "1.5.1"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KK_ShalltyUtils.dll",
+      "bytes": 421888,
+      "sha256": "7cca95ace39e6317b4d63d78c2532d7a57589153e2aa6c5f8d1eb78dc40ebcbf",
+      "assembly": "KK_ShalltyUtils",
+      "assembly_version": "1.3.1.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "0Harmony, Version=2.9.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Timeline, Version=1.5.6.0, Culture=neutral, PublicKeyToken=null",
+        "Vectrosity, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "ExtensibleSaveFormat, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "NodesConstraints, Version=1.6.3.0, Culture=neutral, PublicKeyToken=null",
+        "KKAPI, Version=1.43.0.0, Culture=neutral, PublicKeyToken=null",
+        "KKPE, Version=2.21.5.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "ShalltyUtils.ShalltyUtils",
+          "guid": "com.shallty.shalltyutils",
+          "name": "Shallty Utils",
+          "version": "1.3.1",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "marco.kkapi",
+                "1.43"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "com.joan6694.illusionplugins.timeline",
+                "1.5.6"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "com.joan6694.illusionplugins.nodesconstraints",
+                "1.6.3"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KK_TimelineVoiceControl.dll",
+      "bytes": 14848,
+      "sha256": "a05ec2b8fe6a08e7a327d5a82a012277c06b91ff33407b43a1c3a47ee395ac32",
+      "assembly": "KK_TimelineVoiceControl",
+      "assembly_version": "1.1.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "Timeline, Version=1.5.1.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "KKAPI, Version=1.42.1.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony, Version=2.9.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      ],
+      "bepinex": [
+        {
+          "type": "Plugins.StudioVoiceControl",
+          "guid": "com.rikkibalboa.bepinex.studioVoiceControl",
+          "name": "StudioVoiceControl",
+          "version": "1.1",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/KKPE.dll",
+      "bytes": 576000,
+      "sha256": "9592db533fd084ddf3ccf15aca8fabfd8cf79e46096d82a8ab5f9c4b1e4c35f4",
+      "assembly": "KKPE",
+      "assembly_version": "2.21.5.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "0Harmony, Version=2.9.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Vectrosity, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "KKAPI, Version=1.43.0.0, Culture=neutral, PublicKeyToken=null",
+        "ExtensibleSaveFormat, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "TextMeshPro-1.0.55.56.0b12, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "HSPE.HSPE",
+          "guid": "com.joan6694.kkplugins.kkpe",
+          "name": "KKPE",
+          "version": "2.21.5",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                null
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "marco.kkapi",
+                "1.43"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/NodesConstraints.dll",
+      "bytes": 119808,
+      "sha256": "f1cfcb60a30e34ff51e8dca2f8c7abad54c9e14b3be989c4cb9120d757945349",
+      "assembly": "NodesConstraints",
+      "assembly_version": "1.6.3.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "0Harmony, Version=2.9.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "KKAPI, Version=1.43.0.0, Culture=neutral, PublicKeyToken=null",
+        "Vectrosity, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "ExtensibleSaveFormat, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "NodesConstraints.NodesConstraints",
+          "guid": "com.joan6694.illusionplugins.nodesconstraints",
+          "name": "NodesConstraints",
+          "version": "1.6.3",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "marco.kkapi",
+                "1.43"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/PoseLib.KK.dll",
+      "bytes": 51712,
+      "sha256": "37074d486d4d03b6561f8e7b91f9f335ed32478e1a908f1b4fc07b40fe33eb13",
+      "assembly": "PoseLib.KK",
+      "assembly_version": "0.0.0.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "KKAPI, Version=1.42.2.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "PoseLib.KKS.Entry",
+          "guid": "org.fox.poselib",
+          "name": "PoseLibrary",
+          "version": "1.4.0",
+          "declared_constraints": []
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/RuntimeUnityEditor/RuntimeUnityEditor.Bepin5.dll",
+      "bytes": 60928,
+      "sha256": "89238353df0e10cd1216c6f24fa98582ab235c31877bfbf33d34c0d65fd35239",
+      "assembly": "RuntimeUnityEditor.Bepin5",
+      "assembly_version": "6.3.2.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "BepInEx, Version=5.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "RuntimeUnityEditor.Core, Version=6.3.2.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "0Harmony, Version=2.6.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+      ],
+      "bepinex": [
+        {
+          "type": "RuntimeUnityEditor.Bepin5.RuntimeUnityEditor5",
+          "guid": "RuntimeUnityEditor",
+          "name": "Runtime Unity Editor",
+          "version": "6.3.2",
+          "declared_constraints": []
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/RuntimeUnityEditor/RuntimeUnityEditor.Core.dll",
+      "bytes": 316928,
+      "sha256": "20d48a0681f982c88777a86ad7716ab97c0d2ec616656e1728c9d8fb38aa2d42",
+      "assembly": "RuntimeUnityEditor.Core",
+      "assembly_version": "6.3.2.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "mcs, Version=6.13.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "0Harmony, Version=2.6.0.0, Culture=neutral, PublicKeyToken=null",
+        "Unity.InputSystem, Version=1.5.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    },
+    {
+      "path": "BepinEx/plugins/Timeline.dll",
+      "bytes": 483840,
+      "sha256": "9ffed4302261c96f287396244db6d59797076c66ce605a0da14aa3b0d6666c55",
+      "assembly": "Timeline",
+      "assembly_version": "1.5.6.0",
+      "references": [
+        "mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "System.Core, Version=3.5.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "BepInEx, Version=5.4.22.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "System.Xml, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "0Harmony, Version=2.9.0.0, Culture=neutral, PublicKeyToken=null",
+        "System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+        "Sideloader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "ExtensibleSaveFormat, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "KKAPI, Version=1.43.0.0, Culture=neutral, PublicKeyToken=null",
+        "Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      ],
+      "bepinex": [
+        {
+          "type": "Timeline.Timeline",
+          "guid": "com.joan6694.illusionplugins.timeline",
+          "name": "Timeline",
+          "version": "1.5.6",
+          "declared_constraints": [
+            {
+              "attribute": "BepInEx.BepInProcess",
+              "args": [
+                "CharaStudio"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "com.bepis.bepinex.sideloader",
+                "21.0"
+              ]
+            },
+            {
+              "attribute": "BepInEx.BepInDependency",
+              "args": [
+                "marco.kkapi",
+                "1.43"
+              ]
+            }
+          ]
+        }
+      ],
+      "live_loaded": null,
+      "live_reason": "Requires current process Chainloader observation."
+    }
+  ]
+}

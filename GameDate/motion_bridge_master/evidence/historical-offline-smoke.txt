@@ -1,0 +1,1 @@
+{"scope": "historical offline smoke test, no live candidate published", "frames": 13, "verified_fk_controls": 20, "interpolation": "linear", "offline_wrist_error_u": 0.0013729051677012398, "executable": false, "feasible": true}

@@ -1,0 +1,71 @@
+{
+  "session": "7ed246f061b94e33908ab00bff686b1e",
+  "raw": [
+    {
+      "snapshot_id": "motion_baseline",
+      "frame_index": 12014,
+      "bones": 994,
+      "bone_coverage": 1.0,
+      "skinning_bones": 320,
+      "mirrored_bone_world_matrices": 0,
+      "nonuniform_bone_lossy_scales": 616,
+      "colliders": 60,
+      "controllers": 141,
+      "unmapped_landmarks": 0,
+      "bones_with_unknown_rest": 994
+    }
+  ],
+  "hashes_verified": 9,
+  "body_fk_verified": 54,
+  "motions": {
+    "offline_keyframes": 13,
+    "live_feedback_frames": 0,
+    "offline_wrist_goal_error_u": 0.0013729051677012398,
+    "live_wrist_goal_error_u": null,
+    "live_timing_error_s": null,
+    "live_parameter_error_deg": null,
+    "candidate_received_frame": 12408
+  },
+  "timeline_delegate_witness": {
+    "cases": 12,
+    "rotation": [
+      {
+        "fraction": 0.2,
+        "quaternion_vs_raw_euler_deg": 0.18997253420033572,
+        "observed_vs_realized_local_deg": 8.407683163261533e-07,
+        "quaternion_model_error_deg": 0
+      },
+      {
+        "fraction": 0.4,
+        "quaternion_vs_raw_euler_deg": 0.28580602630853247,
+        "observed_vs_realized_local_deg": 1.0586766499993353e-05,
+        "quaternion_model_error_deg": 0
+      },
+      {
+        "fraction": 0.6,
+        "quaternion_vs_raw_euler_deg": 0.2865755774685041,
+        "observed_vs_realized_local_deg": 9.878874341744813e-06,
+        "quaternion_model_error_deg": 0
+      },
+      {
+        "fraction": 0.8,
+        "quaternion_vs_raw_euler_deg": 0.19149424014275193,
+        "observed_vs_realized_local_deg": 2.3736653129536437e-06,
+        "quaternion_model_error_deg": 0
+      }
+    ],
+    "restore_inputs": {
+      "shoulder_deg": 0,
+      "root_position_u": 0,
+      "root_scale": 0
+    }
+  },
+  "cleanup": {
+    "runtime_editor_hash_matched": true,
+    "first_attempt_copy_removed": true,
+    "first_attempt_keys_restored": true,
+    "last_attempt_cleanup_observed": false,
+    "process_exited": true,
+    "scene_or_card_save_called": false
+  }
+}
