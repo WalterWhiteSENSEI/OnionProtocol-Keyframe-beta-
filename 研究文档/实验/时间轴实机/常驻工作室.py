@@ -19,6 +19,7 @@ ME = Path("BepInEx/plugins/KK_Plugins/KK_MaterialEditor.dll")
 HOST = WORK / "BepInEx/plugins/KkaiSession.dll"
 TASKS = {"scene": "镜头与层级", "material": "材质", "body": "体型", "rebind": "轨道重绑"}
 CARDS = {"scene": ("场景持久化", "挂接与灯光.png"), "material": ("材质持久化", "材质对照.png")}
+JOINT = {"rebind": "多人物整场景", "scene": "切镜与光照", "body": "肩腿初值", "material": "贴图恢复"}
 
 
 def isolated():
@@ -87,7 +88,7 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def queue(tasks, out, persistence=False):
+def queue(tasks, out, persistence=False, joint=False, sync_ik=False):
     isolated()
     pid = running()
     if not pid or (WORK / "stop").exists() or (WORK / "ready").read_text("ascii") != str(pid):
@@ -97,6 +98,14 @@ def queue(tasks, out, persistence=False):
     if persistence and not set(tasks).intersection(CARDS):
         raise ValueError("--persistence requires scene or material")
     labels = dict(TASKS)
+    if sync_ik and not (joint and "body" in tasks):
+        raise ValueError("--sync-ik requires --joint and body")
+    if joint:
+        if persistence:
+            raise ValueError("Use one experiment mode per batch")
+        labels.update(JOINT)
+        if sync_ik:
+            labels["body"] = "骨点同步"
     if persistence:
         labels.update({task: label for task, (label, _) in CARDS.items()})
     if out.is_relative_to(WORK):
@@ -109,6 +118,7 @@ def queue(tasks, out, persistence=False):
     sources = [HERE / name for name in ("时间轴探针.cs", "重载探针.cs", "场景探针.cs",
                                         "材质探针.cs", "体型探针.cs", "轨道重绑探针.cs")]
     sources.extend(HERE.parent / label / (label + ".cs") for label, _ in CARDS.values())
+    sources.extend(HERE / (label + ".cs") for label in JOINT.values())
     # Mono may resolve two assemblies with identical names to the first loaded
     # version. Build with a unique assembly identity, keeping the host filename.
     identity = "KkaiBatch" + uuid.uuid4().hex
@@ -126,6 +136,10 @@ def queue(tasks, out, persistence=False):
         folder = batch / task
         folder.mkdir()
         task_hashes = hashes.copy()
+        if joint:
+            (folder / "joint").touch()
+        if sync_ik and task == "body":
+            (folder / "sync-ik").touch()
         if task in CARDS and persistence:
             (folder / "persistence").touch()
         if task == "rebind":
@@ -152,6 +166,10 @@ def queue(tasks, out, persistence=False):
         for task in tasks:
             target = out / labels[task]
             shutil.copyfile(batch / task / "observations.jsonl", target / "observations.jsonl")
+            if joint and task == "rebind":
+                card = batch / task / "联合场景.png"
+                if card.is_file():
+                    shutil.copyfile(card, target / card.name)
             if task in CARDS and persistence:
                 card = batch / task / CARDS[task][1]
                 if card.is_file():
@@ -174,6 +192,8 @@ def verify(folder, task):
         print(task, "Unexpected probe, Studio process or task", file=sys.stderr)
         return False
     script = HERE / ("校验" + TASKS[task] + ".py")
+    if folder.name == JOINT.get(task) or (task == "body" and folder.name == "骨点同步"):
+        script = HERE / "校验联合实验.py"
     if task in CARDS and folder.name == CARDS[task][0]:
         script = HERE.parent / folder.name / ("校验" + folder.name + ".py")
     check = subprocess.run([sys.executable, "-B", script, log],
@@ -208,6 +228,8 @@ if __name__ == "__main__":
     submit = action.add_parser("run")
     submit.add_argument("tasks", nargs="+", choices=TASKS)
     submit.add_argument("--persistence", action="store_true", help="保存重载后复查挂灯场景或同款道具的材质")
+    submit.add_argument("--joint", action="store_true", help="多人物整场景、切镜与光照、肩腿初值对照")
+    submit.add_argument("--sync-ik", action="store_true", help="肩腿对照中切换 IK 前从骨点同步目标")
     submit.add_argument("--output", required=True, type=Path)
     action.add_parser("status")
     action.add_parser("stop")
@@ -215,7 +237,7 @@ if __name__ == "__main__":
     if args.action == "start":
         start(args.game.resolve())
     elif args.action == "run":
-        queue(args.tasks, args.output.resolve(), args.persistence)
+        queue(args.tasks, args.output.resolve(), args.persistence, args.joint, args.sync_ik)
     elif args.action == "stop":
         stop()
     else:

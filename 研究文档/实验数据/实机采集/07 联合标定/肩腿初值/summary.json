@@ -1,0 +1,596 @@
+{
+  "session": "bb4bdee2a31042f9907cd89aed94a131",
+  "sha256": "7eb5cae2d7708da012678346b6fe02b223a2d98340cd8b65c4eb3cdf07984e51",
+  "cleanup": true,
+  "synced": false,
+  "cases": [
+    {
+      "height": 0.2,
+      "offset": 0,
+      "leg_pass": 0,
+      "leg_gap_u": 0.01515631667189997,
+      "leg_initial_deg": 8.43920083595344e-08,
+      "initial_ankle_to_ik_deg": 1.9999999246897433,
+      "arm_pass": 0,
+      "max_elbow_gap_u": 0.01562922221956064,
+      "max_direction_deg": 0.3388849601781717,
+      "wrist_start": [
+        -0.5340712,
+        1.25480461,
+        -0.03089783
+      ],
+      "trials": {
+        "leg_x": {
+          "frame": 13471,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01515631667189997
+          },
+          "angle_deg": {
+            "guide": 1.7063210238457444e-07,
+            "solver": 1.7063210238457444e-07,
+            "effector": 1.0373613811912835e-06
+          },
+          "effector_met": false,
+          "initial_gap_u": 0.01515631667189997,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 8.43920083595344e-08,
+          "delta_angle_deg": 1.083231257678762e-06
+        },
+        "leg_y": {
+          "frame": 13591,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01515631667189997
+          },
+          "angle_deg": {
+            "guide": 3.6770524818256077e-07,
+            "solver": 3.6770524818256077e-07,
+            "effector": 1.4505186021545455e-06
+          },
+          "effector_met": false,
+          "initial_gap_u": 0.01515631667189997,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 8.43920083595344e-08,
+          "delta_angle_deg": 1.413653147646832e-06
+        },
+        "leg_z": {
+          "frame": 13711,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01515631667189997
+          },
+          "angle_deg": {
+            "guide": 4.0161346323440803e-07,
+            "solver": 4.0161346323440803e-07,
+            "effector": 6.272396917218589e-07
+          },
+          "effector_met": false,
+          "initial_gap_u": 0.01515631667189997,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 8.43920083595344e-08,
+          "delta_angle_deg": 5.62720591502326e-07
+        },
+        "arm_0": {
+          "frame": 13831,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.0076442439791866625
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.0076442439791866625,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.005914878519526956,
+            "elbow_radius_u": 0.0009583907650734845,
+            "direction_error_deg": 0.3388849601781717,
+            "wrist_gap_u": 0.009741001393277594,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 0.0,
+          "wrist_target_delta_u": 0.0
+        },
+        "arm_-1": {
+          "frame": 13951,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01562922221956064
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.0076442439791866625,
+          "delta_residual_u": 0.010513855343088411,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.011176027503911277,
+            "elbow_radius_u": 0.0009583304805492911,
+            "direction_error_deg": 0.11312056957204182,
+            "wrist_gap_u": 0.00974100504497991,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 3.9948445230844506e-05,
+          "wrist_target_delta_u": 0.0
+        },
+        "arm_1": {
+          "frame": 14071,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01010935347892233
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.0076442439791866625,
+          "delta_residual_u": 0.010490367731590698,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.011066057031457696,
+            "elbow_radius_u": 0.0009584406549668351,
+            "direction_error_deg": 0.30480576808836635,
+            "wrist_gap_u": 0.009740767672099283,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 4.0811104502180936e-05,
+          "wrist_target_delta_u": 0.0
+        }
+      }
+    },
+    {
+      "height": 0.2,
+      "offset": 1,
+      "leg_pass": 0,
+      "leg_gap_u": 0.01515631667189997,
+      "leg_initial_deg": 8.43920083595344e-08,
+      "initial_ankle_to_ik_deg": 7.132463124658518,
+      "arm_pass": 0,
+      "max_elbow_gap_u": 0.01562922221956064,
+      "max_direction_deg": 0.3388849601781717,
+      "wrist_start": [
+        -0.5340712,
+        1.25480461,
+        -0.03089783
+      ],
+      "trials": {
+        "leg_x": {
+          "frame": 14276,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01515631667189997
+          },
+          "angle_deg": {
+            "guide": 1.7063210238457444e-07,
+            "solver": 1.7063210238457444e-07,
+            "effector": 1.0373613811912835e-06
+          },
+          "effector_met": false,
+          "initial_gap_u": 0.01515631667189997,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 8.43920083595344e-08,
+          "delta_angle_deg": 1.083231257678762e-06
+        },
+        "leg_y": {
+          "frame": 14396,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01515631667189997
+          },
+          "angle_deg": {
+            "guide": 3.6770524818256077e-07,
+            "solver": 3.6770524818256077e-07,
+            "effector": 1.4505186021545455e-06
+          },
+          "effector_met": false,
+          "initial_gap_u": 0.01515631667189997,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 8.43920083595344e-08,
+          "delta_angle_deg": 1.413653147646832e-06
+        },
+        "leg_z": {
+          "frame": 14516,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01515631667189997
+          },
+          "angle_deg": {
+            "guide": 4.0161346323440803e-07,
+            "solver": 4.0161346323440803e-07,
+            "effector": 6.272396917218589e-07
+          },
+          "effector_met": false,
+          "initial_gap_u": 0.01515631667189997,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 8.43920083595344e-08,
+          "delta_angle_deg": 5.62720591502326e-07
+        },
+        "arm_0": {
+          "frame": 14636,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.0076442439791866625
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.0076442439791866625,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.005914878519526956,
+            "elbow_radius_u": 0.0009583907650734845,
+            "direction_error_deg": 0.3388849601781717,
+            "wrist_gap_u": 0.009741001393277594,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 0.0,
+          "wrist_target_delta_u": 0.0
+        },
+        "arm_-1": {
+          "frame": 14756,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01562922221956064
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.0076442439791866625,
+          "delta_residual_u": 0.010513855343088411,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.011176027503911277,
+            "elbow_radius_u": 0.0009583304805492911,
+            "direction_error_deg": 0.11312056957204182,
+            "wrist_gap_u": 0.00974100504497991,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 3.9948445230844506e-05,
+          "wrist_target_delta_u": 0.0
+        },
+        "arm_1": {
+          "frame": 14876,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.01010935347892233
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.0076442439791866625,
+          "delta_residual_u": 0.010490367731590698,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.011066057031457696,
+            "elbow_radius_u": 0.0009584406549668351,
+            "direction_error_deg": 0.30480576808836635,
+            "wrist_gap_u": 0.009740767672099283,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 4.0811104502180936e-05,
+          "wrist_target_delta_u": 0.0
+        }
+      }
+    },
+    {
+      "height": 0.8,
+      "offset": 0,
+      "leg_pass": 3,
+      "leg_gap_u": 3.085845970394388e-05,
+      "leg_initial_deg": 6.664130959073487e-06,
+      "initial_ankle_to_ik_deg": 1.9999999246897433,
+      "arm_pass": 0,
+      "max_elbow_gap_u": 0.10594238023326416,
+      "max_direction_deg": 0.6266154827881645,
+      "wrist_start": [
+        -0.543797731,
+        1.25488174,
+        -0.0310279112
+      ],
+      "trials": {
+        "leg_x": {
+          "frame": 15081,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 3.085845970394388e-05
+          },
+          "angle_deg": {
+            "guide": 1.7063210238457444e-07,
+            "solver": 1.7063210238457444e-07,
+            "effector": 7.627712744143192e-06
+          },
+          "effector_met": true,
+          "initial_gap_u": 3.085845970394388e-05,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 6.664130959073487e-06,
+          "delta_angle_deg": 1.1403058214113303e-05
+        },
+        "leg_y": {
+          "frame": 15201,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 3.085845970394388e-05
+          },
+          "angle_deg": {
+            "guide": 3.6770524818256077e-07,
+            "solver": 3.6770524818256077e-07,
+            "effector": 4.428362404180286e-06
+          },
+          "effector_met": true,
+          "initial_gap_u": 3.085845970394388e-05,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 6.664130959073487e-06,
+          "delta_angle_deg": 1.0855386449085506e-05
+        },
+        "leg_z": {
+          "frame": 15321,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 3.085845970394388e-05
+          },
+          "angle_deg": {
+            "guide": 4.0161346323440803e-07,
+            "solver": 4.0161346323440803e-07,
+            "effector": 3.0936428374906076e-06
+          },
+          "effector_met": true,
+          "initial_gap_u": 3.085845970394388e-05,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 6.664130959073487e-06,
+          "delta_angle_deg": 8.782155188408556e-06
+        },
+        "arm_0": {
+          "frame": 15441,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.09661739868950772
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.09661739868950772,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.00976001184786978,
+            "elbow_radius_u": 0.10627902250416967,
+            "direction_error_deg": 0.12168877487489017,
+            "wrist_gap_u": 4.1909720202406394e-05,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 0.0,
+          "wrist_target_delta_u": 0.0
+        },
+        "arm_-1": {
+          "frame": 15561,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.08739362785685006
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.09661739868950772,
+          "delta_residual_u": 0.011607074819809193,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.01890946563342412,
+            "elbow_radius_u": 0.10627900902954233,
+            "direction_error_deg": 0.06636798455223622,
+            "wrist_gap_u": 4.1920061297801455e-05,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 3.439491232523943e-08,
+          "wrist_target_delta_u": 0.0
+        },
+        "arm_1": {
+          "frame": 15681,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.10594238023326416
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.09661739868950772,
+          "delta_residual_u": 0.07747670465024722,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.0008855303941843394,
+            "elbow_radius_u": 0.1062791944169695,
+            "direction_error_deg": 0.6266154827881645,
+            "wrist_gap_u": 4.19169420269588e-05,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 5.2928347734017395e-08,
+          "wrist_target_delta_u": 0.0
+        }
+      }
+    },
+    {
+      "height": 0.8,
+      "offset": 1,
+      "leg_pass": 3,
+      "leg_gap_u": 3.085845970394388e-05,
+      "leg_initial_deg": 6.664130959073487e-06,
+      "initial_ankle_to_ik_deg": 7.132463124658518,
+      "arm_pass": 0,
+      "max_elbow_gap_u": 0.10594238023326416,
+      "max_direction_deg": 0.6266154827881645,
+      "wrist_start": [
+        -0.543797731,
+        1.25488174,
+        -0.0310279112
+      ],
+      "trials": {
+        "leg_x": {
+          "frame": 15886,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 3.085845970394388e-05
+          },
+          "angle_deg": {
+            "guide": 1.7063210238457444e-07,
+            "solver": 1.7063210238457444e-07,
+            "effector": 7.627712744143192e-06
+          },
+          "effector_met": true,
+          "initial_gap_u": 3.085845970394388e-05,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 6.664130959073487e-06,
+          "delta_angle_deg": 1.1403058214113303e-05
+        },
+        "leg_y": {
+          "frame": 16006,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 3.085845970394388e-05
+          },
+          "angle_deg": {
+            "guide": 3.6770524818256077e-07,
+            "solver": 3.6770524818256077e-07,
+            "effector": 4.428362404180286e-06
+          },
+          "effector_met": true,
+          "initial_gap_u": 3.085845970394388e-05,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 6.664130959073487e-06,
+          "delta_angle_deg": 1.0855386449085506e-05
+        },
+        "leg_z": {
+          "frame": 16126,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 3.085845970394388e-05
+          },
+          "angle_deg": {
+            "guide": 4.0161346323440803e-07,
+            "solver": 4.0161346323440803e-07,
+            "effector": 3.0936428374906076e-06
+          },
+          "effector_met": true,
+          "initial_gap_u": 3.085845970394388e-05,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "initial_angle_deg": 6.664130959073487e-06,
+          "delta_angle_deg": 8.782155188408556e-06
+        },
+        "arm_0": {
+          "frame": 16246,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.09661739868950772
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.09661739868950772,
+          "delta_residual_u": 0.0,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.00976001184786978,
+            "elbow_radius_u": 0.10627902250416967,
+            "direction_error_deg": 0.12168877487489017,
+            "wrist_gap_u": 4.1909720202406394e-05,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 0.0,
+          "wrist_target_delta_u": 0.0
+        },
+        "arm_-1": {
+          "frame": 16366,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.08739362785685006
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.09661739868950772,
+          "delta_residual_u": 0.011607074819809193,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.01890946563342412,
+            "elbow_radius_u": 0.10627900902954233,
+            "direction_error_deg": 0.06636798455223622,
+            "wrist_gap_u": 4.1920061297801455e-05,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 3.439491232523943e-08,
+          "wrist_target_delta_u": 0.0
+        },
+        "arm_1": {
+          "frame": 16486,
+          "wait_frames": 90,
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.10594238023326416
+          },
+          "angle_deg": null,
+          "effector_met": false,
+          "initial_gap_u": 0.09661739868950772,
+          "delta_residual_u": 0.07747670465024722,
+          "restored": true,
+          "transverse": {
+            "guide_radius_u": 0.0008855303941843394,
+            "elbow_radius_u": 0.1062791944169695,
+            "direction_error_deg": 0.6266154827881645,
+            "wrist_gap_u": 4.19169420269588e-05,
+            "wrist_guide_gap_u": 0.0
+          },
+          "wrist_delta_u": 5.2928347734017395e-08,
+          "wrist_target_delta_u": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "session": "418fcda3a28649248a6ea2f30cf61726",
+  "sha256": "a477108a1459dcaf33da2195ba0e10aa33163528394e5d1ab3a047e4532f431e",
+  "cleanup": true,
+  "card": {
+    "sha256": "5820ca4798986d8aa1c57be41067794fec65a6cf8f623ea9e6faee5af0d19e38",
+    "bytes": 376263,
+    "frames": [
+      17057,
+      17157
+    ]
+  },
+  "restored": {
+    "frames": [
+      16818,
+      17067,
+      17245
+    ],
+    "camera_slots": 10,
+    "objects": 0,
+    "lights": 0,
+    "tracks": 0,
+    "selected": 0,
+    "clock": 0,
+    "duration": 10,
+    "playing": false
+  },
+  "track_keys": [
+    33,
+    33,
+    1
+  ],
+  "rollback": true,
+  "playback": {
+    "frames": 60,
+    "first": 17170,
+    "last": 17229,
+    "max_angle_deg": 5.7631501345832705e-05,
+    "peer_drift_u": 0.0,
+    "max_wrist_displacement_u": 0.10835309036159188
+  },
+  "material": {
+    "changed_slots": [
+      0,
+      1
+    ],
+    "color_reloaded": true,
+    "texture_reloaded": true,
+    "texture_after_remove": true
+  },
+  "max_matrix_delta": 1.4699999995038127e-07,
+  "max_follow_component_u": 9.00000000358947e-08
+}

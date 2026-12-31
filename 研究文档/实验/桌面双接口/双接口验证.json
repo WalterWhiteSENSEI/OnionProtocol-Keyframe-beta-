@@ -996,5 +996,72 @@
     ],
     "exit": 0,
     "sourceUnchanged": true
+  },
+  "jointCard": {
+    "scene": "joint-card",
+    "cardSHA256": "5820ca4798986d8aa1c57be41067794fec65a6cf8f623ea9e6faee5af0d19e38",
+    "successes": 7,
+    "rejections": 0,
+    "protocol": "2025-11-25",
+    "tools": [
+      "kkai_draft",
+      "kkai_environment",
+      "kkai_keys",
+      "kkai_layout",
+      "kkai_objects",
+      "kkai_scene",
+      "kkai_tracks"
+    ],
+    "summary": {
+      "draftTracks": {
+        "character": 3
+      },
+      "durationSeconds": 1.25,
+      "environmentComplete": true,
+      "keys": 67,
+      "mode": "offline",
+      "objectTypes": {
+        "Character / 角色": 2,
+        "Item / 物件": 2,
+        "Light / 灯光": 1
+      },
+      "objects": 5,
+      "sceneVersion": "1.0.4.2",
+      "timelineSHA256": "81e0bfe30c05769831e9172e45f21f42c5c3962a544d15b98ee97576bc825ced",
+      "tracks": 3,
+      "tracksPerDomain": {
+        "character": 3
+      }
+    },
+    "edits": [
+      {
+        "track": 1,
+        "key": 16,
+        "values": [
+          4.202302e-07,
+          0.101225622,
+          0.00367401354,
+          -0.9948568
+        ]
+      },
+      {
+        "track": 2,
+        "key": 16,
+        "values": [
+          4.172325e-06,
+          -0.08668627,
+          -0.2213377,
+          -0.9713368
+        ]
+      }
+    ],
+    "draftSHA256": "65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734",
+    "treeIndices": [
+      0,
+      4,
+      4
+    ],
+    "exit": 0,
+    "sourceUnchanged": true
   }
 }

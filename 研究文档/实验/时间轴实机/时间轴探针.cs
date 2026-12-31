@@ -172,6 +172,13 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
 #endif
         haveClock = true;
 #if KKAI_SESSION
+        bool joint = File.Exists(Path.Combine(directory, "joint"));
+        if (joint && task == "rebind") PersistenceState("before");
+        if (joint && (task == "scene" || task == "material"))
+        {
+            foreach (var step in task == "scene" ? CutTrial() : TextureRestoreTrial()) yield return step;
+            yield break;
+        }
         if (task == "scene" || task == "material")
         {
             bool reload = File.Exists(Path.Combine(directory, "persistence"));
@@ -207,7 +214,9 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
 #if KKAI_SESSION
         if (task == "body" || task == "rebind")
         {
-            foreach (var step in task == "body" ? BodyTrial() : RebindTrial()) yield return step;
+            var trial = task == "body" ? (joint ? InitialPoseTrial() : BodyTrial())
+                                       : (joint ? JointTrial() : RebindTrial());
+            foreach (var step in trial) yield return step;
             yield break;
         }
         throw new InvalidOperationException("Unknown session task");

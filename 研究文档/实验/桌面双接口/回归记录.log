@@ -1,16 +1,19 @@
 === RUN   TestCompletionStructuredLookupShadersAndSceneFolders
---- PASS: TestCompletionStructuredLookupShadersAndSceneFolders (0.14s)
+--- PASS: TestCompletionStructuredLookupShadersAndSceneFolders (0.06s)
 === RUN   TestKKAIEmbedded
     kkai_api_test.go:23: S01, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=1 draft=10019560169baee0ddb8c59c0535212e946ec59246e3793d0c1c24fe0617d80f
---- PASS: TestKKAIEmbedded (0.65s)
+--- PASS: TestKKAIEmbedded (0.64s)
 === RUN   TestKKAIArmCard
     kkai_api_test.go:35: arm-card, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=2 draft=daedf8f9cc3c74f1ebe1f71183b397e3d6ad4a2131c83169d33b8521db5abf54
 --- PASS: TestKKAIArmCard (0.19s)
+=== RUN   TestKKAIJointCard
+    kkai_api_test.go:50: joint-card, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=2 draft=65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734
+--- PASS: TestKKAIJointCard (0.19s)
 === RUN   TestKKAIKeyCount
     kkai_key_count_test.go:17: direct keys=3 counted=3 perTrack=1 previewTimes=1 classification=dynamic
 --- PASS: TestKKAIKeyCount (0.00s)
 === RUN   TestModCardDependenciesMatchV2SceneRules
---- PASS: TestModCardDependenciesMatchV2SceneRules (0.01s)
+--- PASS: TestModCardDependenciesMatchV2SceneRules (0.00s)
 === RUN   TestModCardDependenciesStreamLargeScene
 --- PASS: TestModCardDependenciesStreamLargeScene (0.05s)
 === RUN   TestCompletionSceneSkipsOversizedTexture
@@ -20,7 +23,7 @@
 === RUN   TestCompletionSceneBoundsAndCancellation
 --- PASS: TestCompletionSceneBoundsAndCancellation (0.00s)
 === RUN   TestCompletionSceneCacheRechecksChangedCard
---- PASS: TestCompletionSceneCacheRechecksChangedCard (0.08s)
+--- PASS: TestCompletionSceneCacheRechecksChangedCard (0.03s)
 === RUN   TestSceneDigest
 --- PASS: TestSceneDigest (0.00s)
 === RUN   TestSceneCacheAdmissionAndStop
@@ -28,13 +31,13 @@
 === RUN   TestSceneCacheRechecksSource
 --- PASS: TestSceneCacheRechecksSource (0.00s)
 === RUN   TestSceneAnalyzeExportAndExtract
---- PASS: TestSceneAnalyzeExportAndExtract (0.02s)
+--- PASS: TestSceneAnalyzeExportAndExtract (0.01s)
 === RUN   TestSceneTimelineErrorsRemainInReport
 --- PASS: TestSceneTimelineErrorsRemainInReport (0.00s)
 === RUN   TestSceneObjectLabelsByDictionaryKey
 --- PASS: TestSceneObjectLabelsByDictionaryKey (0.00s)
 === RUN   TestSceneTimelineExportBeyondPreview
---- PASS: TestSceneTimelineExportBeyondPreview (0.23s)
+--- PASS: TestSceneTimelineExportBeyondPreview (0.29s)
 === RUN   TestSceneTrackBindingsAndSelection
 --- PASS: TestSceneTrackBindingsAndSelection (0.00s)
 === RUN   TestSceneWorkbenchPreviewsAndSelectedExtraction
@@ -50,4 +53,4 @@
 === RUN   TestShareSceneStructuralTimelineAndAutomaticPlayback
 --- PASS: TestShareSceneStructuralTimelineAndAutomaticPlayback (0.00s)
 PASS
-ok  	onionprotocol-desktop/internal/desktop	1.421s
+ok  	onionprotocol-desktop/internal/desktop	1.513s

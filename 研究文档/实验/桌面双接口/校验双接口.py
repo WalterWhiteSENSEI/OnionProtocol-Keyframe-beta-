@@ -180,6 +180,53 @@ def validate_arm_card(output=None):
     return rec
 
 
+def validate_joint_card():
+    """Cross-check tree order against the saved Studio actors, then audit every XML edit."""
+    from xml.etree import ElementTree
+    folder = here.parents[1] / '实验数据/实机采集/07 联合标定/多人物整场景'
+    card = folder / '联合场景.png'
+    captured = [json.loads(s) for s in (folder / 'observations.jsonl').read_bytes().splitlines()]
+    prepared, = [r for r in captured if r['event'] == 'mixed' and r['stage'] == 'prepared']
+    saved, = [r for r in captured if r['event'] == 'persistence_card' and r['stage'] == 'saved']
+    data = card.read_bytes()
+    assert sha256(data).hexdigest() == saved['sha256'] and data.count(b'<root') == 1
+    start = data.index(b'<root')
+    xml = data[start:data.index(b'</root>', start) + len(b'</root>')]
+    rec = dict(scene='joint-card', cardSHA256=saved['sha256'], successes=0, rejections=0)
+    with session(card, rec) as call:
+        summary = call('kkai_scene')
+        assert summary['timelineSHA256'] == sha256(xml).hexdigest()
+        assert (summary['objects'], summary['tracks'], summary['keys']) == (5, 3, 67)
+        objects = {o['treeIndex']: o for o in call('kkai_objects')['objects']}
+        origin, peer = prepared['actors']
+        assert objects[4]['dictKey'] == origin['key'] and objects[0]['dictKey'] == peer['key']
+        assert objects[3]['light']['intensity'] == 1.375 and objects[1]['children'] == objects[2]['children'] == 1
+        tracks = call('kkai_tracks', domain='character')['tracks']
+        assert [t['treeIndex'] for t in tracks] == [0, 4, 4]
+        changes = []
+        for track, node in zip(tracks, ElementTree.fromstring(xml), strict=True):
+            person = peer if track['treeIndex'] == 0 else origin
+            path = track['parameters']['guideObjectPath']
+            joint, = [j for j in person['joints'] if j['path'] == path]
+            original, = [t for t in prepared['tracks'] if t['actor'] == person['key'] and t['guide'] == joint['guide']]
+            keys = call('kkai_keys', track=track['track'], limit=40)['keys']
+            assert len(keys) == len(original['keys'])
+            for item, key in zip(keys, node, strict=True):
+                assert item['fields'] == key.attrib and item['curve'] == [point.attrib for point in key]
+            if person is origin:
+                values = [float(keys[15]['fields'][c]) for c in track['channels']]
+                changes.append(dict(track=track['track'], key=16, values=values))
+        draft = call('kkai_draft', changes=changes)
+        assert len(draft['changes']) == 2 and all(c['target']['treeIndex'] == 4 for c in draft['changes'])
+        check_draft(xml, draft)
+        assert draft['draftSHA256'] == '65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734'
+        rec.update(summary=summary, edits=changes, draftSHA256=draft['draftSHA256'], treeIndices=[0, 4, 4])
+    assert digest(card) == rec['cardSHA256']
+    rec['sourceUnchanged'] = True
+    print('joint-card, 67 keys, peer and nested light OK', flush=True)
+    return rec
+
+
 def validate(code, batches):
     row = scenes[code]
     path = by_hash[row['PathHash']]
@@ -297,4 +344,5 @@ if __name__ == '__main__':
     report['exeSHA256']=digest(exe)
     report['tests']=[validate(code,batches) for code,batches in cases.items()]
     report['armCard'] = validate_arm_card()
+    report['jointCard'] = validate_joint_card()
     (here/'双接口验证.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

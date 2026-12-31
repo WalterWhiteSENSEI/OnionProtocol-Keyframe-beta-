@@ -43,6 +43,21 @@ func TestKKAIArmCard(t *testing.T) {
 	})
 }
 
+// In this card objectIndex 0 is treeIndex 4. The other character owns
+// the first track with the same elbow path.
+func TestKKAIJointCard(t *testing.T) {
+	source := filepath.Join("..", "..", "..", "研究文档", "实验数据", "实机采集", "07 联合标定", "多人物整场景", "联合场景.png")
+	testEmbeddedDraft(t, source, embeddedCase{
+		name: "joint-card", prompt: "只修改原点人物的右肩肘第 16 号键，沿用第 15 号键的姿态",
+		query: `{"track":1,"offset":15,"limit":2}`, witness: `"time":"0.46875"`,
+		changes: []kkEdit{
+			{Track: 1, Key: 16, Values: []float64{4.202302e-7, 0.101225622, 0.00367401354, -0.9948568}},
+			{Track: 2, Key: 16, Values: []float64{4.172325e-6, -0.08668627, -0.2213377, -0.9713368}},
+		},
+		digest: "65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734",
+	})
+}
+
 type embeddedCase struct {
 	name, prompt, query, witness, digest string
 	changes                              []kkEdit
