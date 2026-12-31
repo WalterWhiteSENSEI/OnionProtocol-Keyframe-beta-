@@ -12,25 +12,21 @@ dist/
 
 .env
 .venv/
-data/raw/
-research/references/**/*.pdf
-research/corpus/raw/
-/research/_catalog/navigation_before_merge.zip
+# 文献全文、逐页语料与本地历史包
+/研究文档/参考文献/**/*.pdf
+/研究文档/参考文献/**/*.jsonl
+/研究文档/资料索引/合并前导航备份.zip
+/研究文档/实验数据/实机采集/**/*.zip
+/研究文档/实验数据/实机采集/**/.staging/**
+!/研究文档/实验数据/实机采集/04 综合采集/.staging/integrate_supplement.py
+!/研究文档/实验数据/实机采集/04 综合采集/.staging/verify_config.py
+!/研究文档/实验数据/实机采集/05 运动桥接/.staging/playback-fragment.cs
 
-# Local Studio installation, trial staging and editor settings
+# 隔离工作室、旧会话和开发机设置
 /.vscode/
-/experiments/timeline_readback/.studio-*/
-/GameDate/**/.staging/**
-!/GameDate/step4/master_capture/.staging/integrate_supplement.py
-!/GameDate/step4/master_capture/.staging/verify_config.py
-!/GameDate/motion_bridge_master/.staging/playback-fragment.cs
-/GameDate/**/*.zip
+.studio-*/
+/研究文档/实验数据/复算输出/
+/研究文档/实验/桌面双接口/overlay.json
 
-# Portable build tools and generated overlays
-/OnionProtocol-Keyframe-beta-/.build-*/go/
-/OnionProtocol-Keyframe-beta-/.build-*/go*.zip
-/OnionProtocol-Keyframe-beta-/.build-*/gopath/
-/OnionProtocol-Keyframe-beta-/.build-*/gocache/
-/OnionProtocol-Keyframe-beta-/.build-*/deps/
-/OnionProtocol-Keyframe-beta-/.build-*/kkai-tests-*/
-/OnionProtocol-Keyframe-beta-/双接口研究/overlay.json
+# 本机 Go 工具链、运行副本及构建缓存
+/OnionProtocol-Keyframe-beta-/.build-*/

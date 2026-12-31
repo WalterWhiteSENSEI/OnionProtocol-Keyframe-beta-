@@ -1,0 +1,7 @@
+{
+  "Replace": {
+    "internal/desktop/scene_objects.go": "../研究文档/实验/框架对照/scene_objects_key_first.go",
+    "internal/desktop/scene_timeline.go": "../研究文档/实验/关键帧调查/scene_timeline_keyframes.go",
+    "frontend/scene.js": "../研究文档/实验/关键帧调查/scene-preview.js"
+  }
+}

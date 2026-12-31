@@ -1,0 +1,206 @@
+{
+  "verified_files": {
+    "package": 72,
+    "baseline": 9
+  },
+  "exits": [
+    {
+      "directory": "研究文档/实验数据/实机采集/05 运动桥接/evidence/attempt-02",
+      "session": "9d79877b7e854a22aa628adf06c60347",
+      "pid": 10884,
+      "baseline_frame": 110368,
+      "tsv_controls": 112,
+      "changed_controls": [
+        "fk:159:15",
+        "fk:160:16",
+        "fk:161:17"
+      ],
+      "tsv_times": 13,
+      "candidate_seen_frame": null,
+      "preflight_snapshot_saved": false,
+      "saved_feedback_rows": 0,
+      "exit_cause": null
+    },
+    {
+      "directory": "研究文档/实验数据/实机采集/05 运动桥接",
+      "session": "7ed246f061b94e33908ab00bff686b1e",
+      "pid": 22600,
+      "baseline_frame": 12014,
+      "tsv_controls": 3,
+      "changed_controls": [
+        "fk:159:15",
+        "fk:160:16",
+        "fk:161:17"
+      ],
+      "tsv_times": 13,
+      "candidate_seen_frame": 12408,
+      "preflight_snapshot_saved": false,
+      "saved_feedback_rows": 0,
+      "exit_cause": null
+    }
+  ],
+  "two_key_test": {
+    "scope": "offline_only",
+    "executable": false,
+    "session": "7ed246f061b94e33908ab00bff686b1e",
+    "baseline_frame": 12014,
+    "group_mask": 9,
+    "guide_key": 159,
+    "snapshot_sha256": "e1677c719188635ddda2431ac38c5c91487e31e795bff7287378c1e223b6ab69",
+    "track": {
+      "controller_id": "fk:159:15",
+      "bone_id": "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]/cf_d_shoulder_R[3]/cf_j_shoulder_R[0]/cf_j_arm00_R[2]",
+      "expected_before_xyz_deg": [
+        0,
+        0,
+        0
+      ],
+      "owner_hint": "Timeline",
+      "model_hint": "guideObjectRot",
+      "keys": [
+        {
+          "time_s": 0.0,
+          "raw_xyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "outgoing_curve": "linear"
+        },
+        {
+          "time_s": 0.5,
+          "raw_xyz_deg": [
+            8.0,
+            -7.0,
+            12.0
+          ],
+          "rotation_xyzw": [
+            0.06287917788104298,
+            -0.06784414954614194,
+            0.10831454762667383,
+            0.9898036871692253
+          ],
+          "outgoing_curve": "linear"
+        }
+      ]
+    },
+    "predicted": [
+      {
+        "time_s": 0.0,
+        "local_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "right_wrist_kkai_u": [
+          0.5763457397923599,
+          -0.0471721789594897,
+          2.5407428166802073
+        ]
+      },
+      {
+        "time_s": 0.125,
+        "local_xyzw": [
+          0.015770085174916893,
+          -0.017015299070648526,
+          0.02716526677538203,
+          0.999361712440563
+        ],
+        "right_wrist_kkai_u": [
+          0.5753744480066908,
+          -0.030671072480314643,
+          2.566186953959751
+        ]
+      },
+      {
+        "time_s": 0.25,
+        "local_xyzw": [
+          0.03152003865147693,
+          -0.034008876833863284,
+          0.054295855047101035,
+          0.9974476645842693
+        ],
+        "right_wrist_kkai_u": [
+          0.5724629399960439,
+          -0.013443114711808975,
+          2.590993296634575
+        ]
+      },
+      {
+        "time_s": 0.375,
+        "local_xyzw": [
+          0.047229754430948456,
+          -0.05095903971109105,
+          0.08135713058120896,
+          0.9942602998569882
+        ],
+        "right_wrist_kkai_u": [
+          0.5676260780504367,
+          0.004423751292520699,
+          2.6150352164907913
+        ]
+      },
+      {
+        "time_s": 0.5,
+        "local_xyzw": [
+          0.06287917788104298,
+          -0.06784414954614194,
+          0.10831454762667383,
+          0.9898036871692253
+        ],
+        "right_wrist_kkai_u": [
+          0.5608885527579585,
+          0.022838321062932508,
+          2.6381899874413777
+        ]
+      }
+    ],
+    "detached_rotation_comparison": [
+      {
+        "factor": 0.2,
+        "frame": 11972,
+        "guide_error_deg": 0.00535551524606182,
+        "local_error_deg": 0.005355191899428519
+      },
+      {
+        "factor": 0.4,
+        "frame": 11973,
+        "guide_error_deg": 0.0026751996162911983,
+        "local_error_deg": 0.0026703021348307397
+      },
+      {
+        "factor": 0.6,
+        "frame": 11974,
+        "guide_error_deg": 0.0026861194536890033,
+        "local_error_deg": 0.002681062808472929
+      },
+      {
+        "factor": 0.8,
+        "frame": 11975,
+        "guide_error_deg": 0.005346889538851062,
+        "local_error_deg": 0.00534758219143033
+      }
+    ],
+    "max_guide_error_deg": 0.00535551524606182,
+    "max_local_error_deg": 0.005355191899428519
+  },
+  "historical_playback": {
+    "offline_keyframes": 13,
+    "live_feedback_frames": 0,
+    "offline_wrist_goal_error_u": 0.0013729051677012398,
+    "live_wrist_goal_error_u": null,
+    "live_timing_error_s": null,
+    "live_parameter_error_deg": null,
+    "candidate_received_frame": 12408
+  },
+  "registered_track": null,
+  "native_clock_s": null,
+  "restored_after_playback": null
+}

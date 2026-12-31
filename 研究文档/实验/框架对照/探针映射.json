@@ -1,0 +1,5 @@
+{
+  "Replace": {
+    "internal/desktop/kkai_scene_probe_test.go": "../研究文档/实验/框架对照/kkai_scene_probe_test.go"
+  }
+}

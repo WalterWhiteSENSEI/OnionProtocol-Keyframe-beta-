@@ -1,0 +1,2843 @@
+{
+  "capture_session": "030a551ab542400c80bd2ac6a1c33d48",
+  "source": "\u7814\u7a76\u6587\u6863/\u5b9e\u9a8c\u6570\u636e/\u5b9e\u673a\u91c7\u96c6/04 \u7efc\u5408\u91c7\u96c6",
+  "position_tolerance_u": 0.002,
+  "rotation_tolerance_deg": 0.5,
+  "summary": {
+    "verified_capture_files": 428,
+    "fk_trials": 39,
+    "fk_pass": 37,
+    "fk_restore_snapshots": 37,
+    "fk_restore_with_controls_pass": 35,
+    "fk_command_status": {
+      "written": 43,
+      "unresolved_or_ambiguous": 2
+    },
+    "fk_controllers": 128,
+    "direct_fk_by_spine_path": {
+      "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]": 1,
+      "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]": 1,
+      "/@scene-id[-12]/@scene[0]/@scene[1]/@character[0]/p_cf_body_bone[0]/cf_j_root[1]/cf_n_height[0]/cf_j_hips[0]/cf_j_spine01[0]/cf_j_spine02[1]/cf_j_spine03[1]": 0
+    },
+    "ik_trials": 11,
+    "ik_trials_pass": {
+      "input": 10,
+      "target": 10,
+      "effector": 3,
+      "restore": 11
+    },
+    "ik_observations": 27,
+    "ik_observations_pass": {
+      "input": 23,
+      "target": 23,
+      "effector": 13,
+      "restore": 27
+    },
+    "ik_rotation_requests": 16,
+    "ik_effector_rotation_pass": 6,
+    "ik_effector_position_pass": 19
+  },
+  "FK": [
+    {
+      "operation": "p0_fk_cf_j_hips_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_hips_neg_before",
+        "result": "p0_fk_cf_j_hips_neg",
+        "restore": "p0_fk_cf_j_hips_neg_restored"
+      },
+      "frames": {
+        "before": 947541,
+        "result": 947572,
+        "restore": 947603
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_hips",
+          "controller": "fk:144:0",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_hips_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_hips_pos_before",
+        "result": "p0_fk_cf_j_hips_pos",
+        "restore": "p0_fk_cf_j_hips_pos_restored"
+      },
+      "frames": {
+        "before": 947604,
+        "result": 947635,
+        "restore": 947666
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_hips",
+          "controller": "fk:144:0",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_spine01_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_spine01_neg_before",
+        "result": "p0_fk_cf_j_spine01_neg",
+        "restore": "p0_fk_cf_j_spine01_neg_restored"
+      },
+      "frames": {
+        "before": 947667,
+        "result": 947698,
+        "restore": 947729
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_spine01",
+          "controller": "fk:148:4",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_spine01_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_spine01_pos_before",
+        "result": "p0_fk_cf_j_spine01_pos",
+        "restore": "p0_fk_cf_j_spine01_pos_restored"
+      },
+      "frames": {
+        "before": 947730,
+        "result": 947761,
+        "restore": 947792
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_spine01",
+          "controller": "fk:148:4",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_spine02_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_spine02_neg_before",
+        "result": "p0_fk_cf_j_spine02_neg",
+        "restore": "p0_fk_cf_j_spine02_neg_restored"
+      },
+      "frames": {
+        "before": 947793,
+        "result": 947824,
+        "restore": 947855
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_spine02",
+          "controller": "fk:147:3",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_spine02_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_spine02_pos_before",
+        "result": "p0_fk_cf_j_spine02_pos",
+        "restore": "p0_fk_cf_j_spine02_pos_restored"
+      },
+      "frames": {
+        "before": 947856,
+        "result": 947887,
+        "restore": 947918
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_spine02",
+          "controller": "fk:147:3",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_spine03_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_spine03_neg_before",
+        "result": "p0_fk_cf_j_spine03_neg",
+        "restore": "p0_fk_cf_j_spine03_neg_restored"
+      },
+      "frames": {
+        "before": 947919,
+        "result": 947950,
+        "restore": 947981
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 0,
+        "max_local_deg": null,
+        "max_raw_rotation_component_norm_deg": null,
+        "restore_ok": true
+      },
+      "input_ok": false,
+      "target_ok": false,
+      "observations": [
+        {
+          "bone": "cf_j_spine03",
+          "controller": null,
+          "status": "unresolved_or_ambiguous",
+          "input_deg": null,
+          "target_deg": null,
+          "input_ok": false,
+          "target_ok": false
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_spine03_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_spine03_pos_before",
+        "result": "p0_fk_cf_j_spine03_pos",
+        "restore": "p0_fk_cf_j_spine03_pos_restored"
+      },
+      "frames": {
+        "before": 947982,
+        "result": 948013,
+        "restore": 948044
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 0,
+        "max_local_deg": null,
+        "max_raw_rotation_component_norm_deg": null,
+        "restore_ok": true
+      },
+      "input_ok": false,
+      "target_ok": false,
+      "observations": [
+        {
+          "bone": "cf_j_spine03",
+          "controller": null,
+          "status": "unresolved_or_ambiguous",
+          "input_deg": null,
+          "target_deg": null,
+          "input_ok": false,
+          "target_ok": false
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_neck_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_neck_neg_before",
+        "result": "p0_fk_cf_j_neck_neg",
+        "restore": "p0_fk_cf_j_neck_neg_restored"
+      },
+      "frames": {
+        "before": 948045,
+        "result": 948076,
+        "restore": 948107
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_neck",
+          "controller": "fk:146:2",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_neck_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_neck_pos_before",
+        "result": "p0_fk_cf_j_neck_pos",
+        "restore": "p0_fk_cf_j_neck_pos_restored"
+      },
+      "frames": {
+        "before": 948108,
+        "result": 948139,
+        "restore": 948170
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_neck",
+          "controller": "fk:146:2",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_head_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_head_neg_before",
+        "result": "p0_fk_cf_j_head_neg",
+        "restore": "p0_fk_cf_j_head_neg_restored"
+      },
+      "frames": {
+        "before": 948171,
+        "result": 948202,
+        "restore": 948233
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_head",
+          "controller": "fk:145:1",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_head_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_head_pos_before",
+        "result": "p0_fk_cf_j_head_pos",
+        "restore": "p0_fk_cf_j_head_pos_restored"
+      },
+      "frames": {
+        "before": 948234,
+        "result": 948265,
+        "restore": 948296
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_head",
+          "controller": "fk:145:1",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_shoulder_R_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_shoulder_R_neg_before",
+        "result": "p0_fk_cf_j_shoulder_R_neg",
+        "restore": "p0_fk_cf_j_shoulder_R_neg_restored"
+      },
+      "frames": {
+        "before": 948297,
+        "result": 948328,
+        "restore": 948359
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_shoulder_R",
+          "controller": "fk:158:14",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_shoulder_R_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_shoulder_R_pos_before",
+        "result": "p0_fk_cf_j_shoulder_R_pos",
+        "restore": "p0_fk_cf_j_shoulder_R_pos_restored"
+      },
+      "frames": {
+        "before": 948360,
+        "result": 948391,
+        "restore": 948422
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_shoulder_R",
+          "controller": "fk:158:14",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_shoulder_L_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_shoulder_L_neg_before",
+        "result": "p0_fk_cf_j_shoulder_L_neg",
+        "restore": "p0_fk_cf_j_shoulder_L_neg_restored"
+      },
+      "frames": {
+        "before": 948423,
+        "result": 948454,
+        "restore": 948485
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_shoulder_L",
+          "controller": "fk:162:18",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_shoulder_L_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_shoulder_L_pos_before",
+        "result": "p0_fk_cf_j_shoulder_L_pos",
+        "restore": "p0_fk_cf_j_shoulder_L_pos_restored"
+      },
+      "frames": {
+        "before": 948486,
+        "result": 948517,
+        "restore": 948548
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_shoulder_L",
+          "controller": "fk:162:18",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_thigh00_R_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_thigh00_R_neg_before",
+        "result": "p0_fk_cf_j_thigh00_R_neg",
+        "restore": "p0_fk_cf_j_thigh00_R_neg_restored"
+      },
+      "frames": {
+        "before": 948549,
+        "result": 948580,
+        "restore": 948611
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_thigh00_R",
+          "controller": "fk:150:6",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_thigh00_R_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_thigh00_R_pos_before",
+        "result": "p0_fk_cf_j_thigh00_R_pos",
+        "restore": "p0_fk_cf_j_thigh00_R_pos_restored"
+      },
+      "frames": {
+        "before": 948612,
+        "result": 948643,
+        "restore": 948674
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_thigh00_R",
+          "controller": "fk:150:6",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_thigh00_L_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_thigh00_L_neg_before",
+        "result": "p0_fk_cf_j_thigh00_L_neg",
+        "restore": "p0_fk_cf_j_thigh00_L_neg_restored"
+      },
+      "frames": {
+        "before": 948675,
+        "result": 948706,
+        "restore": 948737
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_thigh00_L",
+          "controller": "fk:154:10",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_thigh00_L_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_thigh00_L_pos_before",
+        "result": "p0_fk_cf_j_thigh00_L_pos",
+        "restore": "p0_fk_cf_j_thigh00_L_pos_restored"
+      },
+      "frames": {
+        "before": 948738,
+        "result": 948769,
+        "restore": 948800
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_thigh00_L",
+          "controller": "fk:154:10",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_leg03_R_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_leg03_R_neg_before",
+        "result": "p0_fk_cf_j_leg03_R_neg",
+        "restore": "p0_fk_cf_j_leg03_R_neg_restored"
+      },
+      "frames": {
+        "before": 948801,
+        "result": 948832,
+        "restore": 948863
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_leg03_R",
+          "controller": "fk:152:8",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_leg03_R_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_leg03_R_pos_before",
+        "result": "p0_fk_cf_j_leg03_R_pos",
+        "restore": "p0_fk_cf_j_leg03_R_pos_restored"
+      },
+      "frames": {
+        "before": 948864,
+        "result": 948895,
+        "restore": 948926
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_leg03_R",
+          "controller": "fk:152:8",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_leg03_L_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_leg03_L_neg_before",
+        "result": "p0_fk_cf_j_leg03_L_neg",
+        "restore": "p0_fk_cf_j_leg03_L_neg_restored"
+      },
+      "frames": {
+        "before": 948927,
+        "result": 948958,
+        "restore": 948989
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_leg03_L",
+          "controller": "fk:156:12",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_leg03_L_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_leg03_L_pos_before",
+        "result": "p0_fk_cf_j_leg03_L_pos",
+        "restore": "p0_fk_cf_j_leg03_L_pos_restored"
+      },
+      "frames": {
+        "before": 948990,
+        "result": 949021,
+        "restore": 949052
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_leg03_L",
+          "controller": "fk:156:12",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_foot_R_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_foot_R_neg_before",
+        "result": "p0_fk_cf_j_foot_R_neg",
+        "restore": "p0_fk_cf_j_foot_R_neg_restored"
+      },
+      "frames": {
+        "before": 949053,
+        "result": 949084,
+        "restore": 949115
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_foot_R",
+          "controller": "fk:271:127",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_foot_R_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_foot_R_pos_before",
+        "result": "p0_fk_cf_j_foot_R_pos",
+        "restore": "p0_fk_cf_j_foot_R_pos_restored"
+      },
+      "frames": {
+        "before": 949116,
+        "result": 949147,
+        "restore": 949178
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_foot_R",
+          "controller": "fk:271:127",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_foot_L_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_foot_L_neg_before",
+        "result": "p0_fk_cf_j_foot_L_neg",
+        "restore": "p0_fk_cf_j_foot_L_neg_restored"
+      },
+      "frames": {
+        "before": 949179,
+        "result": 949210,
+        "restore": 949241
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_foot_L",
+          "controller": "fk:270:126",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_foot_L_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_foot_L_pos_before",
+        "result": "p0_fk_cf_j_foot_L_pos",
+        "restore": "p0_fk_cf_j_foot_L_pos_restored"
+      },
+      "frames": {
+        "before": 949242,
+        "result": 949273,
+        "restore": 949304
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_foot_L",
+          "controller": "fk:270:126",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_index01_R_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_index01_R_neg_before",
+        "result": "p0_fk_cf_j_index01_R_neg",
+        "restore": "p0_fk_cf_j_index01_R_neg_restored"
+      },
+      "frames": {
+        "before": 949305,
+        "result": 949336,
+        "restore": 949367
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_index01_R",
+          "controller": "fk:169:25",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_index01_R_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_index01_R_pos_before",
+        "result": "p0_fk_cf_j_index01_R_pos",
+        "restore": "p0_fk_cf_j_index01_R_pos_restored"
+      },
+      "frames": {
+        "before": 949368,
+        "result": 949399,
+        "restore": 949430
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_index01_R",
+          "controller": "fk:169:25",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_index01_L_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_index01_L_neg_before",
+        "result": "p0_fk_cf_j_index01_L_neg",
+        "restore": "p0_fk_cf_j_index01_L_neg_restored"
+      },
+      "frames": {
+        "before": 949431,
+        "result": 949462,
+        "restore": 949493
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_index01_L",
+          "controller": "fk:184:40",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_index01_L_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_index01_L_pos_before",
+        "result": "p0_fk_cf_j_index01_L_pos",
+        "restore": "p0_fk_cf_j_index01_L_pos_restored"
+      },
+      "frames": {
+        "before": 949494,
+        "result": 949525,
+        "restore": 949556
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_index01_L",
+          "controller": "fk:184:40",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_thumb01_R_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_thumb01_R_neg_before",
+        "result": "p0_fk_cf_j_thumb01_R_neg",
+        "restore": "p0_fk_cf_j_thumb01_R_neg_restored"
+      },
+      "frames": {
+        "before": 949557,
+        "result": 949588,
+        "restore": 949619
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_thumb01_R",
+          "controller": "fk:166:22",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_thumb01_R_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_thumb01_R_pos_before",
+        "result": "p0_fk_cf_j_thumb01_R_pos",
+        "restore": "p0_fk_cf_j_thumb01_R_pos_restored"
+      },
+      "frames": {
+        "before": 949620,
+        "result": 949651,
+        "restore": 949682
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_thumb01_R",
+          "controller": "fk:166:22",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_thumb01_L_neg",
+      "snapshots": {
+        "before": "p0_fk_cf_j_thumb01_L_neg_before",
+        "result": "p0_fk_cf_j_thumb01_L_neg",
+        "restore": "p0_fk_cf_j_thumb01_L_neg_restored"
+      },
+      "frames": {
+        "before": 949683,
+        "result": 949714,
+        "restore": 949745
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_thumb01_L",
+          "controller": "fk:181:37",
+          "status": "written",
+          "requested_xyz_deg": [
+            -9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_cf_j_thumb01_L_pos",
+      "snapshots": {
+        "before": "p0_fk_cf_j_thumb01_L_pos_before",
+        "result": "p0_fk_cf_j_thumb01_L_pos",
+        "restore": "p0_fk_cf_j_thumb01_L_pos_restored"
+      },
+      "frames": {
+        "before": 949746,
+        "result": 949777,
+        "restore": 949808
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 1,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_thumb01_L",
+          "controller": "fk:181:37",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            0,
+            0
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.3313327151111752e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_positive_chain",
+      "snapshots": {
+        "before": "p0_fk_positive_chain_before",
+        "result": "p0_fk_positive_chain",
+        "restore": null
+      },
+      "frames": {
+        "before": 949809,
+        "result": 949840
+      },
+      "restoration": null,
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_arm00_R",
+          "controller": "fk:159:15",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            -12,
+            13
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.5487341959404303e-06,
+          "input_ok": true,
+          "target_ok": true
+        },
+        {
+          "bone": "cf_j_forearm01_R",
+          "controller": "fk:160:16",
+          "status": "written",
+          "requested_xyz_deg": [
+            -8,
+            10,
+            21
+          ],
+          "input_deg": 0.0,
+          "target_deg": 2.1634291383303555e-06,
+          "input_ok": true,
+          "target_ok": true
+        },
+        {
+          "bone": "cf_j_hand_R",
+          "controller": "fk:161:17",
+          "status": "written",
+          "requested_xyz_deg": [
+            8,
+            11,
+            -15
+          ],
+          "input_deg": 0.0,
+          "target_deg": 5.88653596638624e-07,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_repeat_chain",
+      "snapshots": {
+        "before": "p0_fk_repeat_chain_before",
+        "result": "p0_fk_repeat_chain",
+        "restore": null
+      },
+      "frames": {
+        "before": 949841,
+        "result": 949872
+      },
+      "restoration": null,
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_arm00_R",
+          "controller": "fk:159:15",
+          "status": "written",
+          "requested_xyz_deg": [
+            9,
+            -12,
+            13
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.5487341959404303e-06,
+          "input_ok": true,
+          "target_ok": true
+        },
+        {
+          "bone": "cf_j_forearm01_R",
+          "controller": "fk:160:16",
+          "status": "written",
+          "requested_xyz_deg": [
+            -8,
+            10,
+            21
+          ],
+          "input_deg": 0.0,
+          "target_deg": 2.1634291383303555e-06,
+          "input_ok": true,
+          "target_ok": true
+        },
+        {
+          "bone": "cf_j_hand_R",
+          "controller": "fk:161:17",
+          "status": "written",
+          "requested_xyz_deg": [
+            8,
+            11,
+            -15
+          ],
+          "input_deg": 0.0,
+          "target_deg": 5.88653596638624e-07,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_fk_alternate_initial",
+      "snapshots": {
+        "before": "p0_fk_alternate_initial_before",
+        "result": "p0_fk_alternate_initial",
+        "restore": "p0_fk_alternate_initial_restored"
+      },
+      "frames": {
+        "before": 949873,
+        "result": 949904,
+        "restore": 949935
+      },
+      "restoration": {
+        "watched_drift_u": 0.0,
+        "controls": 3,
+        "max_local_deg": 0.0,
+        "max_raw_rotation_component_norm_deg": 0.0,
+        "restore_ok": true
+      },
+      "input_ok": true,
+      "target_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_arm00_R",
+          "controller": "fk:159:15",
+          "status": "written",
+          "requested_xyz_deg": [
+            4,
+            6,
+            24
+          ],
+          "input_deg": 0.0,
+          "target_deg": 2.000550377798318e-06,
+          "input_ok": true,
+          "target_ok": true
+        },
+        {
+          "bone": "cf_j_forearm01_R",
+          "controller": "fk:160:16",
+          "status": "written",
+          "requested_xyz_deg": [
+            8,
+            -4,
+            17
+          ],
+          "input_deg": 0.0,
+          "target_deg": 8.468423865287583e-07,
+          "input_ok": true,
+          "target_ok": true
+        },
+        {
+          "bone": "cf_j_hand_R",
+          "controller": "fk:161:17",
+          "status": "written",
+          "requested_xyz_deg": [
+            8,
+            -9,
+            10
+          ],
+          "input_deg": 0.0,
+          "target_deg": 1.807493443688199e-06,
+          "input_ok": true,
+          "target_ok": true
+        }
+      ]
+    }
+  ],
+  "IK": [
+    {
+      "operation": "p0_ik_0",
+      "snapshots": {
+        "before": "p0_ik_0_before",
+        "result": "p0_ik_0",
+        "restore": "p0_ik_0_restored"
+      },
+      "frames": {
+        "before": 949960,
+        "result": 950051,
+        "restore": 950142
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": true,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_hand_L",
+          "controller": "ik:275:3",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 5.897359309808753e-05
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 5.887617521179187e-05,
+          "guide_travel_u": 0.01603123720120492,
+          "bone_travel_u": 0.016031142829676003,
+          "initial_guide_bone_gap_deg": 2.5409169876613527e-06,
+          "final_guide_bone_gap_deg": 6.339240704876517e-06,
+          "world_rotation_increment_difference_deg": 7.052745460217017e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_hand_R",
+          "controller": "ik:278:6",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.0001356331479190066
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 0.00013557094940776752,
+          "guide_travel_u": 0.016031227220654594,
+          "bone_travel_u": 0.016031339794940525,
+          "initial_guide_bone_gap_deg": 5.591369920103123e-06,
+          "final_guide_bone_gap_deg": 4.307148334164175e-06,
+          "world_rotation_increment_difference_deg": 9.68546978714358e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_1",
+      "snapshots": {
+        "before": "p0_ik_1_before",
+        "result": "p0_ik_1",
+        "restore": "p0_ik_1_restored"
+      },
+      "frames": {
+        "before": 950167,
+        "result": 950258,
+        "restore": 950349
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": false,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_hand_L",
+          "controller": "ik:275:3",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 5.897359309808753e-05
+          },
+          "angles_deg": {
+            "guide": 1.1516309560378063e-27,
+            "solver": 1.1516309560378063e-27,
+            "effector": 2.551055513522673e-06
+          },
+          "initial_guide_bone_gap_u": 5.887617521179187e-05,
+          "guide_travel_u": 0.01603123720120492,
+          "bone_travel_u": 0.016031142829676003,
+          "initial_guide_bone_gap_deg": 2.5409169876613527e-06,
+          "final_guide_bone_gap_deg": 2.551055513522673e-06,
+          "world_rotation_increment_difference_deg": 2.0482695748884917e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_hand_R",
+          "controller": "ik:278:6",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.0001356331479190066
+          },
+          "angles_deg": {
+            "guide": 1.2613403103041413e-17,
+            "solver": 1.2613403103041413e-17,
+            "effector": 5.9684059595722415e-06
+          },
+          "initial_guide_bone_gap_u": 0.00013557094940776752,
+          "guide_travel_u": 0.016031227220654594,
+          "bone_travel_u": 0.016031339794940525,
+          "initial_guide_bone_gap_deg": 5.591369920103123e-06,
+          "final_guide_bone_gap_deg": 5.96840595958452e-06,
+          "world_rotation_increment_difference_deg": 5.4828607359757955e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_L",
+          "controller": "ik:281:9",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 2.292247805582063e-08
+          },
+          "angles_deg": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 1.4839037026766932
+          },
+          "initial_guide_bone_gap_u": 8.12613069029745e-08,
+          "guide_travel_u": 0.016031189294671688,
+          "bone_travel_u": 0.016031225162320167,
+          "initial_guide_bone_gap_deg": 1.4839028897446793,
+          "final_guide_bone_gap_deg": 1.4839037026766932,
+          "world_rotation_increment_difference_deg": 4.0830676756232905e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_R",
+          "controller": "ik:284:12",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 6.45823199950571e-05
+          },
+          "angles_deg": {
+            "guide": 6.973036147985805e-07,
+            "solver": 6.973036147985805e-07,
+            "effector": 1.4839039580677904
+          },
+          "initial_guide_bone_gap_u": 6.44810755277682e-05,
+          "guide_travel_u": 0.016031198626456893,
+          "bone_travel_u": 0.016031233009796607,
+          "initial_guide_bone_gap_deg": 1.4839020311196363,
+          "final_guide_bone_gap_deg": 1.4839036199379145,
+          "world_rotation_increment_difference_deg": 2.689429945712875e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_2",
+      "snapshots": {
+        "before": "p0_ik_2_before",
+        "result": "p0_ik_2",
+        "restore": "p0_ik_2_restored"
+      },
+      "frames": {
+        "before": 950374,
+        "result": 950465,
+        "restore": 950556
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": true,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_hand_L",
+          "controller": "ik:275:3",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 5.887837536523345e-05
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 5.887617521179187e-05,
+          "guide_travel_u": 0.0,
+          "bone_travel_u": 2.399999997348967e-09,
+          "initial_guide_bone_gap_deg": 2.5409169876613527e-06,
+          "final_guide_bone_gap_deg": 2.5409169876613527e-06,
+          "world_rotation_increment_difference_deg": 0.0,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_hand_R",
+          "controller": "ik:278:6",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.0001355700131447718
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 0.00013557094940776752,
+          "guide_travel_u": 0.0,
+          "bone_travel_u": 7.499999996052331e-09,
+          "initial_guide_bone_gap_deg": 5.591369920103123e-06,
+          "final_guide_bone_gap_deg": 5.591369920103123e-06,
+          "world_rotation_increment_difference_deg": 0.0,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_L",
+          "controller": "ik:281:9",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 1.4070284303728086e-07
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 8.12613069029745e-08,
+          "guide_travel_u": 0.0,
+          "bone_travel_u": 1.2036448827657325e-07,
+          "initial_guide_bone_gap_deg": 1.4839028897446793,
+          "final_guide_bone_gap_deg": 1.4839028897446793,
+          "world_rotation_increment_difference_deg": 0.0,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_R",
+          "controller": "ik:284:12",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 6.447224369266787e-05
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 6.44810755277682e-05,
+          "guide_travel_u": 0.0,
+          "bone_travel_u": 1.0662551297809174e-08,
+          "initial_guide_bone_gap_deg": 1.4839020311196363,
+          "final_guide_bone_gap_deg": 1.4839020311196363,
+          "world_rotation_increment_difference_deg": 0.0,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_3",
+      "snapshots": {
+        "before": "p0_ik_3_before",
+        "result": "p0_ik_3",
+        "restore": "p0_ik_3_restored"
+      },
+      "frames": {
+        "before": 950581,
+        "result": 950672,
+        "restore": 950763
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": false,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_hand_L",
+          "controller": "ik:275:3",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 2.6999999958032816e-08,
+            "solver": 2.6999999958032816e-08,
+            "effector": 5.8921843963053015e-05
+          },
+          "angles_deg": {
+            "guide": 4.69825416151992e-28,
+            "solver": 4.69825416151992e-28,
+            "effector": 5.055969826363748e-06
+          },
+          "initial_guide_bone_gap_u": 5.886459313550559e-05,
+          "guide_travel_u": 0.016031233015608264,
+          "bone_travel_u": 0.01603110682462384,
+          "initial_guide_bone_gap_deg": 4.494709771785004e-06,
+          "final_guide_bone_gap_deg": 5.055969826363748e-06,
+          "world_rotation_increment_difference_deg": 6.654894211200127e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_hand_R",
+          "controller": "ik:278:6",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 2.9000000012491256e-08,
+            "solver": 2.9000000012491256e-08,
+            "effector": 0.00013557952668447095
+          },
+          "angles_deg": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 1.9988044698010097e-06
+          },
+          "initial_guide_bone_gap_u": 0.00013556743194822633,
+          "guide_travel_u": 0.016031199955120905,
+          "bone_travel_u": 0.016031270568128135,
+          "initial_guide_bone_gap_deg": 1.926473242895737e-06,
+          "final_guide_bone_gap_deg": 1.9988044698010097e-06,
+          "world_rotation_increment_difference_deg": 1.0181784025624894e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_L",
+          "controller": "ik:281:9",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 4.903060263554534e-09,
+            "solver": 4.903060263554534e-09,
+            "effector": 2.6000000000192536e-08
+          },
+          "angles_deg": {
+            "guide": 2.9781423699283395e-07,
+            "solver": 2.9781423699283395e-07,
+            "effector": 1.4839022329222695
+          },
+          "initial_guide_bone_gap_u": 1.570866321477584e-07,
+          "guide_travel_u": 0.016031192338738662,
+          "bone_travel_u": 0.016031301052336737,
+          "initial_guide_bone_gap_deg": 1.4839010263177959,
+          "final_guide_bone_gap_deg": 1.4839019505111186,
+          "world_rotation_increment_difference_deg": 4.610890960375616e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_R",
+          "controller": "ik:284:12",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 4.200000000564863e-09,
+            "solver": 4.200000000564863e-09,
+            "effector": 6.451040459347553e-05
+          },
+          "angles_deg": {
+            "guide": 2.0265619715911286e-06,
+            "solver": 2.0265619715911286e-06,
+            "effector": 1.4839001039243205
+          },
+          "initial_guide_bone_gap_u": 6.450361452358111e-05,
+          "guide_travel_u": 0.016031194684143702,
+          "bone_travel_u": 0.016031187554332346,
+          "initial_guide_bone_gap_deg": 1.483902596291195,
+          "final_guide_bone_gap_deg": 1.483900006671204,
+          "world_rotation_increment_difference_deg": 2.920700918997412e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_4",
+      "snapshots": {
+        "before": "p0_ik_4_before",
+        "result": "p0_ik_4",
+        "restore": "p0_ik_4_restored"
+      },
+      "frames": {
+        "before": 950788,
+        "result": 950879,
+        "restore": 950970
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": false,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_hand_L",
+          "controller": "ik:275:3",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 5.897359309808753e-05
+          },
+          "angles_deg": {
+            "guide": 1.1516309560378063e-27,
+            "solver": 1.1516309560378063e-27,
+            "effector": 2.551055513522673e-06
+          },
+          "initial_guide_bone_gap_u": 5.887617521179187e-05,
+          "guide_travel_u": 0.01603123720120492,
+          "bone_travel_u": 0.016031142829676003,
+          "initial_guide_bone_gap_deg": 2.5409169876613527e-06,
+          "final_guide_bone_gap_deg": 2.551055513522673e-06,
+          "world_rotation_increment_difference_deg": 2.0482695748884917e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_hand_R",
+          "controller": "ik:278:6",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.0001356331479190066
+          },
+          "angles_deg": {
+            "guide": 1.2613403103041413e-17,
+            "solver": 1.2613403103041413e-17,
+            "effector": 5.9684059595722415e-06
+          },
+          "initial_guide_bone_gap_u": 0.00013557094940776752,
+          "guide_travel_u": 0.016031227220654594,
+          "bone_travel_u": 0.016031339794940525,
+          "initial_guide_bone_gap_deg": 5.591369920103123e-06,
+          "final_guide_bone_gap_deg": 5.96840595958452e-06,
+          "world_rotation_increment_difference_deg": 5.4828607359757955e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_L",
+          "controller": "ik:281:9",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 2.292247805582063e-08
+          },
+          "angles_deg": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 1.4839037026766932
+          },
+          "initial_guide_bone_gap_u": 8.12613069029745e-08,
+          "guide_travel_u": 0.016031189294671688,
+          "bone_travel_u": 0.016031225162320167,
+          "initial_guide_bone_gap_deg": 1.4839028897446793,
+          "final_guide_bone_gap_deg": 1.4839037026766932,
+          "world_rotation_increment_difference_deg": 4.0830676756232905e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_R",
+          "controller": "ik:284:12",
+          "writes": {
+            "pos": true,
+            "rot": true
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": 0.0
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 6.45823199950571e-05
+          },
+          "angles_deg": {
+            "guide": 6.973036147985805e-07,
+            "solver": 6.973036147985805e-07,
+            "effector": 1.4839039580677904
+          },
+          "initial_guide_bone_gap_u": 6.44810755277682e-05,
+          "guide_travel_u": 0.016031198626456893,
+          "bone_travel_u": 0.016031233009796607,
+          "initial_guide_bone_gap_deg": 1.4839020311196363,
+          "final_guide_bone_gap_deg": 1.4839036199379145,
+          "world_rotation_increment_difference_deg": 2.689429945712875e-06,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_5",
+      "snapshots": {
+        "before": "p0_ik_5_before",
+        "result": "p0_ik_5",
+        "restore": "p0_ik_5_restored"
+      },
+      "frames": {
+        "before": 950995,
+        "result": 951086,
+        "restore": 951177
+      },
+      "ik_enabled": false,
+      "final_ik_enabled": false,
+      "input_ok": false,
+      "target_ok": false,
+      "effector_ok": false,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_hand_L",
+          "controller": "ik:275:3",
+          "writes": {
+            "pos": false,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.016031286604889318,
+            "deg": 6.000000266556586
+          },
+          "position_u": {
+            "guide": 0.01603123720120492,
+            "solver": 0.01603123720120492,
+            "effector": 0.06251944409761831
+          },
+          "angles_deg": {
+            "guide": 6.000000733898888,
+            "solver": 6.000000733898888,
+            "effector": 6.000000947342301
+          },
+          "initial_guide_bone_gap_u": 0.06966484943733837,
+          "guide_travel_u": 0.0,
+          "bone_travel_u": 0.0,
+          "initial_guide_bone_gap_deg": 2.134434116510243e-07,
+          "final_guide_bone_gap_deg": 2.134434116510243e-07,
+          "world_rotation_increment_difference_deg": 0.0,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": false,
+          "target_ok": false,
+          "effector_ok": false,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_hand_R",
+          "controller": "ik:278:6",
+          "writes": {
+            "pos": false,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.01603129654169073,
+            "deg": 6.00000048
+          },
+          "position_u": {
+            "guide": 0.016031227220654594,
+            "solver": 0.016031227220654594,
+            "effector": 0.0625010153458673
+          },
+          "angles_deg": {
+            "guide": 6.000000947342301,
+            "solver": 6.000000947342301,
+            "effector": 6.000000947342301
+          },
+          "initial_guide_bone_gap_u": 0.06961209466552955,
+          "guide_travel_u": 0.0,
+          "bone_travel_u": 0.0,
+          "initial_guide_bone_gap_deg": 1.3749040439100986e-10,
+          "final_guide_bone_gap_deg": 1.3749040439100986e-10,
+          "world_rotation_increment_difference_deg": 0.0,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": false,
+          "target_ok": false,
+          "effector_ok": false,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_L",
+          "controller": "ik:281:9",
+          "writes": {
+            "pos": false,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.016031193261925474,
+            "deg": 6.000000478853511
+          },
+          "position_u": {
+            "guide": 0.016031189294671688,
+            "solver": 0.016031189294671688,
+            "effector": 0.03784138320561122
+          },
+          "angles_deg": {
+            "guide": 6.000000822798667,
+            "solver": 6.000000822798667,
+            "effector": 6.937326121532152
+          },
+          "initial_guide_bone_gap_u": 0.04988874705843832,
+          "guide_travel_u": 0.0,
+          "bone_travel_u": 0.0,
+          "initial_guide_bone_gap_deg": 3.4839027491840384,
+          "final_guide_bone_gap_deg": 3.4839027491840384,
+          "world_rotation_increment_difference_deg": 0.0,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": false,
+          "target_ok": false,
+          "effector_ok": false,
+          "restore_ok": true
+        },
+        {
+          "bone": "cf_j_leg03_R",
+          "controller": "ik:284:12",
+          "writes": {
+            "pos": false,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.016031193792142035,
+            "deg": 6.000001316459667
+          },
+          "position_u": {
+            "guide": 0.016031198626456893,
+            "solver": 0.016031198626456893,
+            "effector": 0.03784095673823542
+          },
+          "angles_deg": {
+            "guide": 6.0000010909418116,
+            "solver": 6.0000010909418116,
+            "effector": 6.937361434771312
+          },
+          "initial_guide_bone_gap_u": 0.049888766331525836,
+          "guide_travel_u": 0.0,
+          "bone_travel_u": 0.0,
+          "initial_guide_bone_gap_deg": 3.4839027534270555,
+          "final_guide_bone_gap_deg": 3.4839027534270555,
+          "world_rotation_increment_difference_deg": 0.0,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": false,
+          "target_ok": false,
+          "effector_ok": false,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_aux_272",
+      "snapshots": {
+        "before": "p0_ik_aux_272_before",
+        "result": "p0_ik_aux_272",
+        "restore": "p0_ik_aux_272_restored"
+      },
+      "frames": {
+        "before": 951197,
+        "result": 951288,
+        "restore": 951379
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": false,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_hips",
+          "controller": "ik:272:0",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.007633596845423188
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 0.0036465591132284095,
+          "guide_travel_u": 0.011180195914156508,
+          "bone_travel_u": 0.008201170440075166,
+          "initial_guide_bone_gap_deg": 0.47498819649048535,
+          "final_guide_bone_gap_deg": 2.721822698132415,
+          "world_rotation_increment_difference_deg": 2.31639867729704,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_aux_273",
+      "snapshots": {
+        "before": "p0_ik_aux_273_before",
+        "result": "p0_ik_aux_273",
+        "restore": "p0_ik_aux_273_restored"
+      },
+      "frames": {
+        "before": 951399,
+        "result": 951490,
+        "restore": 951581
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": false,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_arm00_L",
+          "controller": "ik:273:1",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.008049724348589736
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 0.009805024304740331,
+          "guide_travel_u": 0.011180239264863718,
+          "bone_travel_u": 0.007570564661388113,
+          "initial_guide_bone_gap_deg": 47.13777052734765,
+          "final_guide_bone_gap_deg": 43.057716127064786,
+          "world_rotation_increment_difference_deg": 4.293704361526442,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_aux_274",
+      "snapshots": {
+        "before": "p0_ik_aux_274_before",
+        "result": "p0_ik_aux_274",
+        "restore": "p0_ik_aux_274_restored"
+      },
+      "frames": {
+        "before": 951601,
+        "result": 951692,
+        "restore": 951783
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": false,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_forearm01_L",
+          "controller": "ik:274:2",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.07641676705282095
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 0.07330005105824527,
+          "guide_travel_u": 0.011180246152019353,
+          "bone_travel_u": 0.14750020328320176,
+          "initial_guide_bone_gap_deg": 45.94239143195799,
+          "final_guide_bone_gap_deg": 95.104844708951,
+          "world_rotation_increment_difference_deg": 135.88946091977823,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_aux_276",
+      "snapshots": {
+        "before": "p0_ik_aux_276_before",
+        "result": "p0_ik_aux_276",
+        "restore": "p0_ik_aux_276_restored"
+      },
+      "frames": {
+        "before": 951803,
+        "result": 951894,
+        "restore": 951985
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": true,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_arm00_R",
+          "controller": "ik:276:4",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.0016960933769437207
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 0.009863676486871734,
+          "guide_travel_u": 0.011180238728202613,
+          "bone_travel_u": 0.005858933239356683,
+          "initial_guide_bone_gap_deg": 48.28412171033743,
+          "final_guide_bone_gap_deg": 40.15639427991237,
+          "world_rotation_increment_difference_deg": 10.035990493926203,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": true,
+          "restore_ok": true
+        }
+      ]
+    },
+    {
+      "operation": "p0_ik_aux_277",
+      "snapshots": {
+        "before": "p0_ik_aux_277_before",
+        "result": "p0_ik_aux_277",
+        "restore": "p0_ik_aux_277_restored"
+      },
+      "frames": {
+        "before": 952005,
+        "result": 952096,
+        "restore": 952187
+      },
+      "ik_enabled": true,
+      "final_ik_enabled": true,
+      "input_ok": true,
+      "target_ok": true,
+      "effector_ok": false,
+      "restore_ok": true,
+      "observations": [
+        {
+          "bone": "cf_j_forearm01_R",
+          "controller": "ik:277:5",
+          "writes": {
+            "pos": true,
+            "rot": false
+          },
+          "raw_input_error": {
+            "position": 0.0,
+            "deg": null
+          },
+          "position_u": {
+            "guide": 0.0,
+            "solver": 0.0,
+            "effector": 0.07576979036293718
+          },
+          "angles_deg": {
+            "guide": null,
+            "solver": null,
+            "effector": null
+          },
+          "initial_guide_bone_gap_u": 0.07333437695098195,
+          "guide_travel_u": 0.0111802677075402,
+          "bone_travel_u": 0.15095885670919953,
+          "initial_guide_bone_gap_deg": 47.14583469083918,
+          "final_guide_bone_gap_deg": 101.05303344516899,
+          "world_rotation_increment_difference_deg": 143.2768052071187,
+          "restoration": {
+            "bone_u": 0.0,
+            "bone_deg": 0.0,
+            "raw_position": 0.0,
+            "raw_rotation_component_norm_deg": 0.0
+          },
+          "input_ok": true,
+          "target_ok": true,
+          "effector_ok": false,
+          "restore_ok": true
+        }
+      ]
+    }
+  ]
+}

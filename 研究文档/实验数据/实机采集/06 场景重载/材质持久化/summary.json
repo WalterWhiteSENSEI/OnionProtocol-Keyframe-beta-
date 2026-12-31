@@ -1,0 +1,57 @@
+{
+  "session": "2746a0d3150244a08b7efc85a831298b",
+  "sha256": "1006ac5d416fe9182bdfaf0889db89049b611f801786c00872104efd2f20c27d",
+  "property": "Cutoff",
+  "card": {
+    "sha256": "9a03974e6c0f72db3f4d42bfc79788dd87162bd501e34fd8643dcb2b5e470bad",
+    "bytes": 5359,
+    "frames": [
+      24770,
+      24823
+    ]
+  },
+  "frames": [
+    24762,
+    24770,
+    24823,
+    24831
+  ],
+  "target_values": [
+    0.5,
+    0.625,
+    0.625,
+    0.5
+  ],
+  "control_values": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "reloaded_records": [
+    {
+      "key": 0,
+      "material": "m_koi_stu_kihon01_02",
+      "property": "Cutoff",
+      "value": "0.625",
+      "original": "0.5"
+    }
+  ],
+  "target_persisted": true,
+  "control_untouched": true,
+  "restored": {
+    "frames": [
+      24754,
+      24778,
+      24839
+    ],
+    "camera_slots": 10,
+    "objects": 0,
+    "lights": 0,
+    "tracks": 0,
+    "selected": 0,
+    "clock": 0,
+    "duration": 10,
+    "playing": false
+  }
+}

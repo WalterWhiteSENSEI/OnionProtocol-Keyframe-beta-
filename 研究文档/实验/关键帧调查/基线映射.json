@@ -1,0 +1,5 @@
+{
+  "Replace": {
+    "internal/desktop/kkai_key_count_test.go": "../研究文档/实验/关键帧调查/kkai_key_count_test.go"
+  }
+}

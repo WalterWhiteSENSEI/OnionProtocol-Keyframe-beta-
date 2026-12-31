@@ -1,0 +1,113 @@
+{
+  "source": "\u7814\u7a76\u6587\u6863/\u5b9e\u9a8c\u6570\u636e/\u5b9e\u673a\u91c7\u96c6/04 \u7efc\u5408\u91c7\u96c6/sessions/030a551ab542400c80bd2ac6a1c33d48/evidence/projection.json",
+  "sha256": "a30b86182ced22f67ceb650df7957c791746d9f46bb5cce8caf88ed4bda4ece8",
+  "frames": 56,
+  "distinct": {
+    "snapshot_id": 56,
+    "frame_index": 56,
+    "camera_pose": 1,
+    "world_to_camera": 1,
+    "projection": 1,
+    "pixel_rect": 1,
+    "fov_deg": 1,
+    "orthographic": 1,
+    "near_u": 1,
+    "far_u": 1,
+    "bone_position_sets": 31
+  },
+  "overall": {
+    "points": 672,
+    "median_px": 0.00015620337170722172,
+    "p95_px": 0.00033094492692539246,
+    "max_px": 0.0004944213410078922,
+    "max_bone": "cf_j_hand_R",
+    "median_flipped_y_error_px": 476.65677320517045,
+    "max_viewport": 3.263632171796547e-07,
+    "max_screen_depth_u": 7.069150447236439e-07,
+    "max_viewport_depth_u": 7.069150447236439e-07,
+    "outside_xy": 108,
+    "behind": 0,
+    "outside_depth": 0
+  },
+  "worst": {
+    "snapshot_id": "p0_ik_aux_276",
+    "frame_index": 951894,
+    "native_bone_name": "cf_j_hand_R",
+    "u": 0.20973516171071616,
+    "v": 0.6097930952942167,
+    "x_px": 536.9220139794334,
+    "y_px": 878.102057223672,
+    "depth_u": 3.9702353122292457,
+    "observed_x_px": 536.922,
+    "observed_y_px": 878.101563,
+    "observed_depth_u": 3.970235,
+    "error_px": 0.0004944213410078922,
+    "flipped_y_error_px": 316.20362022367203,
+    "error_viewport": 3.263632171796547e-07,
+    "error_screen_depth_u": 3.1222924556928433e-07,
+    "error_viewport_depth_u": 3.1222924556928433e-07,
+    "outside_xy": false,
+    "behind": false,
+    "outside_depth": false
+  },
+  "frames_with_outside_xy": 55,
+  "outside_by_bone": {
+    "cf_j_leg03_R": 54,
+    "cf_j_leg03_L": 54
+  },
+  "below_bottom": 108,
+  "example": {
+    "snapshot_id": "master_baseline",
+    "frame_index": 947521,
+    "native_bone_name": "cf_j_hand_R",
+    "u": 0.19888224509862495,
+    "v": 0.6479414191640128,
+    "x_px": 509.1385474524799,
+    "y_px": 933.0356435961785,
+    "depth_u": 3.9501905397659787,
+    "observed_x_px": 509.138641,
+    "observed_y_px": 933.035461,
+    "observed_depth_u": 3.95019054,
+    "error_px": 0.00020516457515778926,
+    "flipped_y_error_px": 426.07110459617854,
+    "error_viewport": 1.247468373100036e-07,
+    "error_screen_depth_u": 2.3402124682547765e-10,
+    "error_viewport_depth_u": 2.3402124682547765e-10,
+    "outside_xy": false,
+    "behind": false,
+    "outside_depth": false,
+    "world_u": [
+      0.5761304,
+      2.54074025,
+      -0.0572425462
+    ],
+    "camera_xyzw": [
+      -0.8604477283678305,
+      0.23779374470489412,
+      -3.9501905397659787,
+      1.0
+    ],
+    "clip_xyzw": [
+      -2.378945013533965,
+      1.1687935888424732,
+      3.8306573626307503,
+      3.9501905397659787
+    ],
+    "ndc_xyz": [
+      -0.6022355098027501,
+      0.2958828383280256,
+      0.9697398958526416
+    ],
+    "pixel_rect": [
+      0,
+      0,
+      2560,
+      1440
+    ],
+    "observed_viewport": [
+      0.198882282,
+      0.6479413,
+      3.95019054
+    ]
+  }
+}

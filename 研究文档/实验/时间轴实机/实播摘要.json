@@ -1,0 +1,963 @@
+{
+  "单轨实播.jsonl": {
+    "session": "630955be488045b6bf244b0880d91d2f",
+    "sha256": "7f498efd3a3eb918fda0aea645371134189c1cc9403304eb1d485a741190c71a",
+    "single": {
+      "seek": {
+        "count": 7,
+        "max": {
+          "angle_deg": 0.005235041223928982,
+          "fk_u": 3.6545082073529786e-05
+        },
+        "peak_frame": 345,
+        "peak_clock": 0.375
+      },
+      "play": {
+        "count": 55,
+        "max": {
+          "angle_deg": 0.005361916906483879,
+          "fk_u": 3.753333813349429e-05
+        },
+        "peak_frame": 372,
+        "peak_clock": 0.399672985
+      },
+      "wraps": 1,
+      "first_frame": 349,
+      "last_frame": 403,
+      "clock_max_error_s": 1.7999999968321134e-07,
+      "wrist_restored_u": 0.0
+    },
+    "cleanup": true,
+    "camera": {
+      "points": 60,
+      "by_stage": {
+        "fixed": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        },
+        "zoom": {
+          "median_px": 4.460165787052658e-05,
+          "p95_px": 0.0001132507749984675,
+          "max_px": 0.00012098673967275069,
+          "outside": 2
+        },
+        "zoom_restore": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        },
+        "translate": {
+          "median_px": 0.00011170178398119251,
+          "p95_px": 0.00014527352140712797,
+          "max_px": 0.00014745529412441536,
+          "outside": 2
+        },
+        "translate_restore": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        }
+      },
+      "median_px": 0.00010152887568772259,
+      "p95_px": 0.00014252546908699934,
+      "max_px": 0.00014745529412441536,
+      "restored": true,
+      "behind": 0,
+      "outside": 10,
+      "fov_deg": [
+        23,
+        28,
+        23,
+        23,
+        23
+      ],
+      "wrist_px": [
+        [
+          833.6052,
+          734.5373
+        ],
+        [
+          915.740662,
+          731.862549
+        ],
+        [
+          833.6052,
+          734.5373
+        ],
+        [
+          915.6627,
+          734.5373
+        ],
+        [
+          833.6052,
+          734.5373
+        ]
+      ]
+    },
+    "ik": {
+      "leg_x": {
+        "frame": 526,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 1.7063210238457444e-07,
+          "solver": 1.7063210238457444e-07,
+          "effector": 4.804133363211216e-08
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 8.52537008597242e-07
+      },
+      "leg_y": {
+        "frame": 601,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 3.6770524818256077e-07,
+          "solver": 3.6770524818256077e-07,
+          "effector": 1.0747505431590238e-06
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 1.730469173613043e-06
+      },
+      "leg_z": {
+        "frame": 676,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 4.0161346323440803e-07,
+          "solver": 4.0161346323440803e-07,
+          "effector": 1.6458214772173707e-06
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 1.7799132471096679e-06
+      },
+      "arm_0": {
+        "frame": 826,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.00028298405093972587
+        },
+        "angle_deg": null,
+        "effector_met": true,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.0,
+        "restored": true
+      },
+      "arm_-1": {
+        "frame": 751,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.00945973582015255
+        },
+        "angle_deg": null,
+        "effector_met": false,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.009272881919758825,
+        "restored": true
+      },
+      "arm_1": {
+        "frame": 901,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.007345493226130143
+        },
+        "angle_deg": null,
+        "effector_met": false,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.007365796240459896,
+        "restored": true
+      }
+    },
+    "spine03": [
+      1,
+      0
+    ]
+  },
+  "双轨实播.jsonl": {
+    "session": "2dcc496e114f4928acaa51dc90c0cdce",
+    "sha256": "839ded815c3ba2383794fab75cbe63004450197f0fac663aadcb730c219be949",
+    "single": {
+      "seek": {
+        "count": 7,
+        "max": {
+          "angle_deg": 0.005235041223928982,
+          "fk_u": 3.6545082073529786e-05
+        },
+        "peak_frame": 346,
+        "peak_clock": 0.375
+      },
+      "play": {
+        "count": 54,
+        "max": {
+          "angle_deg": 0.005353215222112178,
+          "fk_u": 3.7516917038445816e-05
+        },
+        "peak_frame": 355,
+        "peak_clock": 0.100087166
+      },
+      "wraps": 1,
+      "first_frame": 350,
+      "last_frame": 403,
+      "clock_max_error_s": 4.0000000012252457e-07,
+      "wrist_restored_u": 0.0
+    },
+    "cleanup": true,
+    "camera": {
+      "points": 60,
+      "by_stage": {
+        "fixed": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        },
+        "zoom": {
+          "median_px": 4.460165787052658e-05,
+          "p95_px": 0.0001132507749984675,
+          "max_px": 0.00012098673967275069,
+          "outside": 2
+        },
+        "zoom_restore": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        },
+        "translate": {
+          "median_px": 0.00011170178398119251,
+          "p95_px": 0.00014527352140712797,
+          "max_px": 0.00014745529412441536,
+          "outside": 2
+        },
+        "translate_restore": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        }
+      },
+      "median_px": 0.00010152887568772259,
+      "p95_px": 0.00014252546908699934,
+      "max_px": 0.00014745529412441536,
+      "restored": true,
+      "behind": 0,
+      "outside": 10,
+      "fov_deg": [
+        23,
+        28,
+        23,
+        23,
+        23
+      ],
+      "wrist_px": [
+        [
+          833.6052,
+          734.5373
+        ],
+        [
+          915.740662,
+          731.862549
+        ],
+        [
+          833.6052,
+          734.5373
+        ],
+        [
+          915.6627,
+          734.5373
+        ],
+        [
+          833.6052,
+          734.5373
+        ]
+      ]
+    },
+    "ik": {
+      "leg_x": {
+        "frame": 615,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 1.7063210238457444e-07,
+          "solver": 1.7063210238457444e-07,
+          "effector": 4.804133363211216e-08
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 8.52537008597242e-07
+      },
+      "leg_y": {
+        "frame": 690,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 3.6770524818256077e-07,
+          "solver": 3.6770524818256077e-07,
+          "effector": 1.0747505431590238e-06
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 1.730469173613043e-06
+      },
+      "leg_z": {
+        "frame": 765,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 4.0161346323440803e-07,
+          "solver": 4.0161346323440803e-07,
+          "effector": 1.6458214772173707e-06
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 1.7799132471096679e-06
+      },
+      "arm_0": {
+        "frame": 915,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.00028298405093972587
+        },
+        "angle_deg": null,
+        "effector_met": true,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.0,
+        "restored": true
+      },
+      "arm_-1": {
+        "frame": 840,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.00945973582015255
+        },
+        "angle_deg": null,
+        "effector_met": false,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.009272881919758825,
+        "restored": true
+      },
+      "arm_1": {
+        "frame": 990,
+        "wait_frames": 45,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.007345493226130143
+        },
+        "angle_deg": null,
+        "effector_met": false,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.007365796240459896,
+        "restored": true
+      }
+    },
+    "spine03": [
+      1,
+      0
+    ],
+    "dual": {
+      "seek": {
+        "count": 17,
+        "max": {
+          "angle_deg": 2.2554237292411982e-05,
+          "fk_u": 1.8291517696914394e-07,
+          "elbow_fk_u": 9.093925912176761e-08,
+          "goal_u": 1.6338699656153246e-07
+        },
+        "peak_frame": 422,
+        "peak_clock": 0.0625
+      },
+      "play": {
+        "count": 61,
+        "max": {
+          "angle_deg": 0.00041447609313517963,
+          "fk_u": 1.5512079718820189e-06,
+          "elbow_fk_u": 1.7157033022018828e-07,
+          "goal_u": 0.001022965828661236
+        },
+        "peak_frame": 470,
+        "peak_clock": 0.532712936
+      },
+      "wraps": 0,
+      "first_frame": 439,
+      "last_frame": 499,
+      "clock_max_error_s": 4.700000000301685e-07,
+      "wrist_restored_u": 0.0,
+      "elbow_restored_deg": 9.814434e-10,
+      "exchange_us": 523,
+      "keys_per_track": 17,
+      "rejected_batch": "UNREACHABLE_OR_OUT_OF_RANGE",
+      "request_to_seen_ms": 33.23269999999923
+    }
+  },
+  "首次实播/observations.jsonl": {
+    "session": "cc554f4c39384f2d9625c884163195dc",
+    "sha256": "8db5e1f70a9c75ea9195a73d36ba125f938ba304cb2323cf93b2465b9c706e35",
+    "single": {
+      "seek": {
+        "count": 7,
+        "max": {
+          "angle_deg": 0.005235041223928982,
+          "fk_u": 3.6545082073529786e-05
+        },
+        "peak_frame": 345,
+        "peak_clock": 0.375
+      },
+      "play": {
+        "count": 55,
+        "max": {
+          "angle_deg": 0.005357139646278149,
+          "fk_u": 3.740131814260299e-05
+        },
+        "peak_frame": 372,
+        "peak_clock": 0.399870872
+      },
+      "wraps": 1,
+      "first_frame": 349,
+      "last_frame": 403,
+      "clock_max_error_s": 2.9999999995311555e-07,
+      "wrist_restored_u": 0.0
+    },
+    "cleanup": true,
+    "camera": {
+      "points": 60,
+      "by_stage": {
+        "fixed": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        },
+        "zoom": {
+          "median_px": 4.460165787052658e-05,
+          "p95_px": 0.0001132507749984675,
+          "max_px": 0.00012098673967275069,
+          "outside": 2
+        },
+        "zoom_restore": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        },
+        "translate": {
+          "median_px": 0.00011170178398119251,
+          "p95_px": 0.00014527352140712797,
+          "max_px": 0.00014745529412441536,
+          "outside": 2
+        },
+        "translate_restore": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        }
+      },
+      "median_px": 0.00010152887568772259,
+      "p95_px": 0.00014252546908699934,
+      "max_px": 0.00014745529412441536,
+      "restored": true,
+      "behind": 0,
+      "outside": 10,
+      "fov_deg": [
+        23,
+        28,
+        23,
+        23,
+        23
+      ],
+      "wrist_px": [
+        [
+          833.6052,
+          734.5373
+        ],
+        [
+          915.740662,
+          731.862549
+        ],
+        [
+          833.6052,
+          734.5373
+        ],
+        [
+          915.6627,
+          734.5373
+        ],
+        [
+          833.6052,
+          734.5373
+        ]
+      ]
+    },
+    "ik": {
+      "leg_x": {
+        "frame": 659,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 1.7063210238457444e-07,
+          "solver": 1.7063210238457444e-07,
+          "effector": 4.804133363211216e-08
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 8.52537008597242e-07
+      },
+      "leg_y": {
+        "frame": 779,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 3.6770524818256077e-07,
+          "solver": 3.6770524818256077e-07,
+          "effector": 1.0747505431590238e-06
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 1.730469173613043e-06
+      },
+      "leg_z": {
+        "frame": 899,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 4.0161346323440803e-07,
+          "solver": 4.0161346323440803e-07,
+          "effector": 1.6458214772173707e-06
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 1.7799132471096679e-06
+      },
+      "arm_0": {
+        "frame": 1019,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.00028298405093972587
+        },
+        "angle_deg": null,
+        "effector_met": true,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.0,
+        "restored": true
+      },
+      "arm_-1": {
+        "frame": 1139,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.00945973582015255
+        },
+        "angle_deg": null,
+        "effector_met": false,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.009272881919758825,
+        "restored": true
+      },
+      "arm_1": {
+        "frame": 1259,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.007345493226130143
+        },
+        "angle_deg": null,
+        "effector_met": false,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.007365796240459896,
+        "restored": true
+      }
+    },
+    "spine03": [
+      1,
+      0
+    ],
+    "dual": {
+      "seek": {
+        "count": 17,
+        "max": {
+          "angle_deg": 2.2554237292411982e-05,
+          "fk_u": 1.8291517696914394e-07,
+          "elbow_fk_u": 9.093925912176761e-08,
+          "goal_u": 1.6338699656153246e-07
+        },
+        "peak_frame": 421,
+        "peak_clock": 0.0625
+      },
+      "play": {
+        "count": 61,
+        "max": {
+          "angle_deg": 0.00041413077227932965,
+          "fk_u": 1.391514873070712e-06,
+          "elbow_fk_u": 1.6469725966002924e-07,
+          "goal_u": 0.0010227556303625423
+        },
+        "peak_frame": 469,
+        "peak_clock": 0.5327697
+      },
+      "wraps": 0,
+      "first_frame": 438,
+      "last_frame": 498,
+      "clock_max_error_s": 6.000000003503203e-07,
+      "wrist_restored_u": 0.0,
+      "elbow_restored_deg": 0.0,
+      "exchange_us": null,
+      "keys_per_track": 17,
+      "rejected_batch": "UNREACHABLE_OR_OUT_OF_RANGE",
+      "request_to_seen_ms": 16.368899999999798
+    }
+  },
+  "手臂对照/observations.jsonl": {
+    "session": "d4354c66c9164e8eafacb4dbf41fbb7c",
+    "sha256": "137b08fafd49cfd8795f1805622d16c8dbcf7a2cce15136e9de73a4f370631e4",
+    "single": {
+      "seek": {
+        "count": 7,
+        "max": {
+          "angle_deg": 0.005235041223928982,
+          "fk_u": 3.6545082073529786e-05
+        },
+        "peak_frame": 347,
+        "peak_clock": 0.375
+      },
+      "play": {
+        "count": 55,
+        "max": {
+          "angle_deg": 0.005359782272337349,
+          "fk_u": 3.754197300051969e-05
+        },
+        "peak_frame": 356,
+        "peak_clock": 0.100012779
+      },
+      "wraps": 1,
+      "first_frame": 351,
+      "last_frame": 405,
+      "clock_max_error_s": 3.8099999966068054e-07,
+      "wrist_restored_u": 0.0
+    },
+    "cleanup": true,
+    "camera": {
+      "points": 60,
+      "by_stage": {
+        "fixed": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        },
+        "zoom": {
+          "median_px": 4.460165787052658e-05,
+          "p95_px": 0.0001132507749984675,
+          "max_px": 0.00012098673967275069,
+          "outside": 2
+        },
+        "zoom_restore": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        },
+        "translate": {
+          "median_px": 0.00011170178398119251,
+          "p95_px": 0.00014527352140712797,
+          "max_px": 0.00014745529412441536,
+          "outside": 2
+        },
+        "translate_restore": {
+          "median_px": 0.00010725597067778396,
+          "p95_px": 0.00014163013518797164,
+          "max_px": 0.00014252546908699934,
+          "outside": 2
+        }
+      },
+      "median_px": 0.00010152887568772259,
+      "p95_px": 0.00014252546908699934,
+      "max_px": 0.00014745529412441536,
+      "restored": true,
+      "behind": 0,
+      "outside": 10,
+      "fov_deg": [
+        23,
+        28,
+        23,
+        23,
+        23
+      ],
+      "wrist_px": [
+        [
+          833.6052,
+          734.5373
+        ],
+        [
+          915.740662,
+          731.862549
+        ],
+        [
+          833.6052,
+          734.5373
+        ],
+        [
+          915.6627,
+          734.5373
+        ],
+        [
+          833.6052,
+          734.5373
+        ]
+      ]
+    },
+    "ik": {
+      "leg_x": {
+        "frame": 661,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 1.7063210238457444e-07,
+          "solver": 1.7063210238457444e-07,
+          "effector": 4.804133363211216e-08
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 8.52537008597242e-07
+      },
+      "leg_y": {
+        "frame": 781,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 3.6770524818256077e-07,
+          "solver": 3.6770524818256077e-07,
+          "effector": 1.0747505431590238e-06
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 1.730469173613043e-06
+      },
+      "leg_z": {
+        "frame": 901,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 3.0580305851916205e-06
+        },
+        "angle_deg": {
+          "guide": 4.0161346323440803e-07,
+          "solver": 4.0161346323440803e-07,
+          "effector": 1.6458214772173707e-06
+        },
+        "effector_met": true,
+        "initial_gap_u": 3.0580305851916205e-06,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "initial_angle_deg": 8.045234158062488e-07,
+        "delta_angle_deg": 1.7799132471096679e-06
+      },
+      "arm_0": {
+        "frame": 1021,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.00028298405093972587
+        },
+        "angle_deg": null,
+        "effector_met": true,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.0,
+        "restored": true,
+        "transverse": {
+          "guide_radius_u": 0.005191846833418352,
+          "elbow_radius_u": 0.004913949733081397,
+          "direction_error_deg": 0.311599692229076,
+          "wrist_gap_u": 6.0275156726743964e-05,
+          "wrist_guide_gap_u": 0.0
+        },
+        "wrist_delta_u": 0.0,
+        "wrist_target_delta_u": 0.0
+      },
+      "arm_-1": {
+        "frame": 1141,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.00945973582015255
+        },
+        "angle_deg": null,
+        "effector_met": false,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.009272881919758825,
+        "restored": true,
+        "transverse": {
+          "guide_radius_u": 0.012128852439953538,
+          "elbow_radius_u": 0.004913946242184133,
+          "direction_error_deg": 0.029749892867499475,
+          "wrist_gap_u": 6.028903287069548e-05,
+          "wrist_guide_gap_u": 0.0
+        },
+        "wrist_delta_u": 2.0500000003087493e-08,
+        "wrist_target_delta_u": 0.0
+      },
+      "arm_1": {
+        "frame": 1261,
+        "wait_frames": 90,
+        "position_u": {
+          "guide": 0.0,
+          "solver": 0.0,
+          "effector": 0.007345493226130143
+        },
+        "angle_deg": null,
+        "effector_met": false,
+        "initial_gap_u": 0.00028298405093972587,
+        "delta_residual_u": 0.007365796240459896,
+        "restored": true,
+        "transverse": {
+          "guide_radius_u": 0.009113513519575582,
+          "elbow_radius_u": 0.004913894608664407,
+          "direction_error_deg": 0.2529234530093678,
+          "wrist_gap_u": 6.0277593239559506e-05,
+          "wrist_guide_gap_u": 0.0
+        },
+        "wrist_delta_u": 3.6000000029623447e-09,
+        "wrist_target_delta_u": 0.0
+      }
+    },
+    "spine03": [
+      1,
+      0
+    ],
+    "dual": {
+      "seek": {
+        "count": 17,
+        "max": {
+          "angle_deg": 2.2554237292411982e-05,
+          "fk_u": 1.8291517696914394e-07,
+          "elbow_fk_u": 9.093925912176761e-08,
+          "goal_u": 1.6338699656153246e-07
+        },
+        "peak_frame": 423,
+        "peak_clock": 0.0625
+      },
+      "play": {
+        "count": 61,
+        "max": {
+          "angle_deg": 0.0004126536063946275,
+          "fk_u": 1.4754916965479262e-06,
+          "elbow_fk_u": 1.965666614905971e-07,
+          "goal_u": 0.0010225304830375809
+        },
+        "peak_frame": 471,
+        "peak_clock": 0.5328336
+      },
+      "wraps": 0,
+      "first_frame": 440,
+      "last_frame": 500,
+      "clock_max_error_s": 4.999999995147775e-07,
+      "wrist_restored_u": 0.0,
+      "elbow_restored_deg": 0.0,
+      "exchange_us": 477,
+      "keys_per_track": 17,
+      "rejected_batch": "UNREACHABLE_OR_OUT_OF_RANGE",
+      "request_to_seen_ms": 15.683199999999786
+    }
+  }
+}

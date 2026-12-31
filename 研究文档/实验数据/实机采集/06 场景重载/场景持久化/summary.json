@@ -1,0 +1,100 @@
+{
+  "session": "2dba448dcb2947eaa1cc9c52029b2197",
+  "sha256": "e71a09fe6d26e972808935c972124d5170534e0ce5d0e36e1dd4db7abdcdcc6e",
+  "card": {
+    "sha256": "7324657df90908902fec2909beaa382d41cd1f96023eaa3de0e597bdb3b1b0cf",
+    "bytes": 3904,
+    "frames": [
+      22602,
+      22653
+    ]
+  },
+  "frames": [
+    22602,
+    22653,
+    22659
+  ],
+  "cube_id": [
+    0,
+    0,
+    1
+  ],
+  "spot_id": 2,
+  "controllers_recreated": true,
+  "keys_before_after": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "light_component_before_after": [
+    -464632,
+    -465322
+  ],
+  "local_scale": [
+    0.800000131,
+    0.7999999,
+    0.8
+  ],
+  "world_scale": [
+    1,
+    1,
+    1
+  ],
+  "spotlight": {
+    "intensity": 1.375,
+    "range": 12.5,
+    "angle": 41,
+    "color": [
+      0.375,
+      0.625,
+      0.875,
+      1
+    ],
+    "enabled": false,
+    "shadow": false,
+    "shadows": "None"
+  },
+  "max_light_component_error": 0.0,
+  "max_guide_rotation_error_deg": 2.763433702108196e-06,
+  "max_transform_entry_error": 8.890000002814702e-08,
+  "max_reload_matrix_entry_delta": 0.0,
+  "follow_delta_u": {
+    "cube": [
+      0.07500000000000001,
+      -0.03499999999999992,
+      0.05499999430000001
+    ],
+    "spot": [
+      0.07499998800000002,
+      -0.03499996999999988,
+      0.055000033000000004
+    ],
+    "component": [
+      0.075000018,
+      -0.03500008999999982,
+      0.05499999999999994
+    ]
+  },
+  "max_follow_error_u": 9.178235106299871e-08,
+  "restored": {
+    "frames": [
+      22592,
+      22608,
+      22667
+    ],
+    "camera_slots": 10,
+    "objects": 0,
+    "lights": 0,
+    "tracks": 0,
+    "selected": 0,
+    "clock": 0,
+    "duration": 10,
+    "playing": false
+  },
+  "cleanup": true
+}
