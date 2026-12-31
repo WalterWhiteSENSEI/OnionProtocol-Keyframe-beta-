@@ -172,6 +172,11 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
 #endif
         haveClock = true;
 #if KKAI_SESSION
+        if (task == "rebind" && File.Exists(Path.Combine(directory, "draft.xml")))
+        {
+            foreach (var step in DesktopTrial()) yield return step;
+            yield break;
+        }
         bool joint = File.Exists(Path.Combine(directory, "joint"));
         if (joint && task == "rebind") PersistenceState("before");
         if (joint && (task == "scene" || task == "material"))

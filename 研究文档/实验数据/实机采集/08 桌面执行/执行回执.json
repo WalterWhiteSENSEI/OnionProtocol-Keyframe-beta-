@@ -1,0 +1,337 @@
+{
+  "mcp": {
+    "successes": 7,
+    "rejections": 10,
+    "protocol": "2025-11-25",
+    "tools": [
+      "kkai_draft",
+      "kkai_environment",
+      "kkai_execute",
+      "kkai_keys",
+      "kkai_layout",
+      "kkai_objects",
+      "kkai_scene",
+      "kkai_tracks",
+      "kkai_wrist"
+    ],
+    "exit": 0
+  },
+  "copy": {
+    "timelineSHA256": "81e0bfe30c05769831e9172e45f21f42c5c3962a544d15b98ee97576bc825ced",
+    "draftSHA256": "65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734",
+    "changes": [
+      {
+        "target": {
+          "track": 1,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 4,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 33,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 16,
+        "time": "0.5",
+        "before": [
+          "3.20927938E-07",
+          "0.101804011",
+          "0.00259789685",
+          "-0.994801044"
+        ],
+        "after": [
+          "4.202302e-07",
+          "0.10122562",
+          "0.0036740135",
+          "-0.9948568"
+        ]
+      },
+      {
+        "target": {
+          "track": 2,
+          "owner": "Timeline",
+          "model": "guideObjectRot",
+          "treeIndex": 4,
+          "parameters": {
+            "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+            "objectIndex": "0"
+          },
+          "enabled": true,
+          "keys": 33,
+          "domain": "character",
+          "channels": [
+            "valueX",
+            "valueY",
+            "valueZ",
+            "valueW"
+          ]
+        },
+        "key": 16,
+        "time": "0.5",
+        "before": [
+          "4.25055623E-06",
+          "-0.08668874",
+          "-0.2212975",
+          "-0.9713457"
+        ],
+        "after": [
+          "4.172325e-06",
+          "-0.08668627",
+          "-0.2213377",
+          "-0.9713368"
+        ]
+      }
+    ],
+    "request": {
+      "changes": [
+        {
+          "track": 1,
+          "key": 16,
+          "values": [
+            4.202302e-07,
+            0.101225622,
+            0.00367401354,
+            -0.9948568
+          ]
+        },
+        {
+          "track": 2,
+          "key": 16,
+          "values": [
+            4.172325e-06,
+            -0.08668627,
+            -0.2213377,
+            -0.9713368
+          ]
+        }
+      ]
+    }
+  },
+  "receipt": {
+    "batch": "desktop-KkaiBatch4dc0ae284b8c40fe9248c1e1289df27a-copy",
+    "camera": 26338,
+    "cardSHA256": "87ff6118df6cd5ff15de515f1a1dabce349eb8ef8625c5dcb4ac39d4fcb9d5bc",
+    "clean": true,
+    "draftSHA256": "65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734",
+    "edited": [
+      0.5184966,
+      1.34726894,
+      0.02722905
+    ],
+    "frames": 61,
+    "id": "copy",
+    "keys": 67,
+    "original": [
+      0.518249154,
+      1.34816468,
+      0.027697945
+    ],
+    "peerDrift": 0,
+    "pixel": [
+      578.543,
+      1220.9519,
+      2.628979
+    ],
+    "savedTimelineSHA256": "7aea7f9863c91f453748430664de7783dd4539ef85cebc7a77d3f2553a64fb36",
+    "session": "aa80924235ae45f6aa39073753b6ac98",
+    "sourceSHA256": "5820ca4798986d8aa1c57be41067794fec65a6cf8f623ea9e6faee5af0d19e38",
+    "studioMs": 5147,
+    "timelineSHA256": "81e0bfe30c05769831e9172e45f21f42c5c3962a544d15b98ee97576bc825ced"
+  },
+  "wrist": {
+    "delta": [
+      -0.026,
+      0.098,
+      0.06
+    ],
+    "pole": [
+      0,
+      -1,
+      0.4
+    ]
+  },
+  "embedded": {
+    "executions": [
+      {
+        "batch": "desktop-KkaiBatch4dc0ae284b8c40fe9248c1e1289df27a-copy",
+        "camera": 26338,
+        "cardSHA256": "87ff6118df6cd5ff15de515f1a1dabce349eb8ef8625c5dcb4ac39d4fcb9d5bc",
+        "clean": true,
+        "draftSHA256": "65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734",
+        "edited": [
+          0.5184966,
+          1.34726894,
+          0.02722905
+        ],
+        "frames": 61,
+        "id": "copy",
+        "keys": 67,
+        "original": [
+          0.518249154,
+          1.34816468,
+          0.027697945
+        ],
+        "peerDrift": 0,
+        "pixel": [
+          578.543,
+          1220.9519,
+          2.628979
+        ],
+        "savedTimelineSHA256": "7aea7f9863c91f453748430664de7783dd4539ef85cebc7a77d3f2553a64fb36",
+        "session": "aa80924235ae45f6aa39073753b6ac98",
+        "sourceSHA256": "5820ca4798986d8aa1c57be41067794fec65a6cf8f623ea9e6faee5af0d19e38",
+        "studioMs": 5147,
+        "timelineSHA256": "81e0bfe30c05769831e9172e45f21f42c5c3962a544d15b98ee97576bc825ced"
+      },
+      {
+        "batch": "desktop-KkaiBatch4dc0ae284b8c40fe9248c1e1289df27a-wrist",
+        "camera": 26338,
+        "cardSHA256": "992ba15b1e6ef8f80ee3b2c1f59f7aae8b9f1f43c4ca5c231db45b335569440a",
+        "clean": true,
+        "draftSHA256": "61f41b2269e802e6edc12547e2030085a2d62e611922dae14752245965f93e3a",
+        "edited": [
+          0.5209131,
+          1.34194875,
+          0.032138072
+        ],
+        "frames": 61,
+        "id": "wrist",
+        "keys": 67,
+        "original": [
+          0.518249154,
+          1.34816468,
+          0.027697945
+        ],
+        "peerDrift": 0,
+        "pixel": [
+          573.5428,
+          1214.06726,
+          2.624798
+        ],
+        "savedTimelineSHA256": "8f102165596419a1105bfa88f2f56c05f199688abc465ae56228fa46dc04f0fe",
+        "session": "f8ac5d3414b345a49f0dde1a5aa08f0c",
+        "sourceSHA256": "5820ca4798986d8aa1c57be41067794fec65a6cf8f623ea9e6faee5af0d19e38",
+        "studioMs": 5145,
+        "timelineSHA256": "81e0bfe30c05769831e9172e45f21f42c5c3962a544d15b98ee97576bc825ced"
+      }
+    ],
+    "answer": "收到工具回执",
+    "calls": [
+      "kkai_execute",
+      "kkai_wrist",
+      "kkai_execute"
+    ],
+    "drafts": [
+      {
+        "changes": [
+          {
+            "after": [
+              "-2.2332081e-07",
+              "-0.10321788",
+              "-0.0021531757",
+              "0.99465644"
+            ],
+            "before": [
+              "3.20927938E-07",
+              "0.101804011",
+              "0.00259789685",
+              "-0.994801044"
+            ],
+            "key": 16,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 33,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R",
+                "objectIndex": "0"
+              },
+              "track": 1,
+              "treeIndex": 4
+            },
+            "time": "0.5"
+          },
+          {
+            "after": [
+              "-3.984327e-06",
+              "0.08035121",
+              "0.20518225",
+              "0.9754199"
+            ],
+            "before": [
+              "4.25055623E-06",
+              "-0.08668874",
+              "-0.2212975",
+              "-0.9713457"
+            ],
+            "key": 16,
+            "target": {
+              "channels": [
+                "valueX",
+                "valueY",
+                "valueZ",
+                "valueW"
+              ],
+              "domain": "character",
+              "enabled": true,
+              "keys": 33,
+              "model": "guideObjectRot",
+              "owner": "Timeline",
+              "parameters": {
+                "guideObjectPath": "BodyTop/p_cf_body_bone/cf_j_root/cf_n_height/cf_j_hips/cf_j_spine01/cf_j_spine02/cf_j_spine03/cf_d_shoulder_R/cf_j_shoulder_R/cf_j_arm00_R/cf_j_forearm01_R",
+                "objectIndex": "0"
+              },
+              "track": 2,
+              "treeIndex": 4
+            },
+            "time": "0.5"
+          }
+        ],
+        "draftSHA256": "61f41b2269e802e6edc12547e2030085a2d62e611922dae14752245965f93e3a",
+        "request": {
+          "changes": [
+            {
+              "key": 16,
+              "track": 1,
+              "values": [
+                -2.233208056377536e-07,
+                -0.10321787560435552,
+                -0.002153175736291551,
+                0.994656440179182
+              ]
+            },
+            {
+              "key": 16,
+              "track": 2,
+              "values": [
+                -3.984327016292067e-06,
+                0.08035120920560086,
+                0.20518225969401394,
+                0.975419870348242
+              ]
+            }
+          ]
+        },
+        "timelineSHA256": "81e0bfe30c05769831e9172e45f21f42c5c3962a544d15b98ee97576bc825ced"
+      }
+    ],
+    "layouts": null
+  }
+}

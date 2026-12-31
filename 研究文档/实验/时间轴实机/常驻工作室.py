@@ -88,6 +88,14 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
+def probe_sources():
+    sources = [HERE / name for name in ("时间轴探针.cs", "重载探针.cs", "场景探针.cs",
+                                        "材质探针.cs", "体型探针.cs", "轨道重绑探针.cs", "桌面执行.cs")]
+    sources.extend(HERE.parent / label / (label + ".cs") for label, _ in CARDS.values())
+    sources.extend(HERE / (label + ".cs") for label in JOINT.values())
+    return sources
+
+
 def queue(tasks, out, persistence=False, joint=False, sync_ik=False):
     isolated()
     pid = running()
@@ -115,10 +123,7 @@ def queue(tasks, out, persistence=False, joint=False, sync_ik=False):
             raise FileExistsError(out / labels[task])
     batch = JOBS / (str(time.time_ns()) + "-" + uuid.uuid4().hex)
     batch.mkdir()
-    sources = [HERE / name for name in ("时间轴探针.cs", "重载探针.cs", "场景探针.cs",
-                                        "材质探针.cs", "体型探针.cs", "轨道重绑探针.cs")]
-    sources.extend(HERE.parent / label / (label + ".cs") for label, _ in CARDS.values())
-    sources.extend(HERE / (label + ".cs") for label in JOINT.values())
+    sources = probe_sources()
     # Mono may resolve two assemblies with identical names to the first loaded
     # version. Build with a unique assembly identity, keeping the host filename.
     identity = "KkaiBatch" + uuid.uuid4().hex

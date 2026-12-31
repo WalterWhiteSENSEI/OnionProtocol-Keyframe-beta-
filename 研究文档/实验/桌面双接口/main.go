@@ -4,12 +4,33 @@ package main
 
 import (
 	"context"
+	"encoding/json"
 	"fmt"
 	"onionprotocol-desktop/internal/desktop"
 	"os"
 )
 
 func main() {
+	if len(os.Args) == 3 && os.Args[1] == "--kkai-ask" {
+		app := &desktop.App{}
+		view, err := app.SceneAnalyze(os.Args[2])
+		var prompt string
+		if err == nil {
+			err = json.NewDecoder(os.Stdin).Decode(&prompt)
+		}
+		if err == nil {
+			var reply desktop.KKAIReply
+			reply, err = app.KKAIAsk(view.ID, prompt)
+			if err == nil {
+				err = json.NewEncoder(os.Stdout).Encode(reply)
+			}
+		}
+		if err != nil {
+			fmt.Fprintln(os.Stderr, err)
+			os.Exit(1)
+		}
+		return
+	}
 	if len(os.Args) > 1 && os.Args[1] == "--kkai-mcp" {
 		if len(os.Args) != 3 {
 			fmt.Fprintln(os.Stderr, "--kkai-mcp <scene.png>")

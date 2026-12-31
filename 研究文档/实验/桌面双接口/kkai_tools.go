@@ -39,7 +39,7 @@ func kkPage(offset, limit int) (int, error) {
 }
 
 func kkRegister[T any](server *mcp.Server, s *kkScene, name, desc string, run func(context.Context, T) (any, error)) {
-	tool := &mcp.Tool{Name: name, Description: desc, Annotations: &mcp.ToolAnnotations{ReadOnlyHint: true}}
+	tool := &mcp.Tool{Name: name, Description: desc, Annotations: &mcp.ToolAnnotations{ReadOnlyHint: name != "kkai_execute"}}
 	mcp.AddTool(server, tool, func(ctx context.Context, _ *mcp.CallToolRequest, in T) (*mcp.CallToolResult, any, error) {
 		if err := s.current(); err != nil {
 			return nil, nil, err
@@ -141,6 +141,7 @@ func (s *kkScene) tools() *mcp.Server {
 		draft, _, err := s.draft(ctx, in)
 		return draft, err
 	})
+	s.registerStudio(server)
 	return server
 }
 

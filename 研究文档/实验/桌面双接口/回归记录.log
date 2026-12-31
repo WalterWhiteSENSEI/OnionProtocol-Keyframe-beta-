@@ -1,14 +1,16 @@
 === RUN   TestCompletionStructuredLookupShadersAndSceneFolders
 --- PASS: TestCompletionStructuredLookupShadersAndSceneFolders (0.06s)
 === RUN   TestKKAIEmbedded
-    kkai_api_test.go:23: S01, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=1 draft=10019560169baee0ddb8c59c0535212e946ec59246e3793d0c1c24fe0617d80f
---- PASS: TestKKAIEmbedded (0.64s)
+    kkai_api_test.go:24: S01, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=1 draft=10019560169baee0ddb8c59c0535212e946ec59246e3793d0c1c24fe0617d80f
+--- PASS: TestKKAIEmbedded (0.70s)
 === RUN   TestKKAIArmCard
-    kkai_api_test.go:35: arm-card, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=2 draft=daedf8f9cc3c74f1ebe1f71183b397e3d6ad4a2131c83169d33b8521db5abf54
---- PASS: TestKKAIArmCard (0.19s)
+    kkai_api_test.go:36: arm-card, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=2 draft=daedf8f9cc3c74f1ebe1f71183b397e3d6ad4a2131c83169d33b8521db5abf54
+--- PASS: TestKKAIArmCard (0.20s)
 === RUN   TestKKAIJointCard
-    kkai_api_test.go:50: joint-card, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=2 draft=65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734
---- PASS: TestKKAIJointCard (0.19s)
+    kkai_api_test.go:51: joint-card, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=2 draft=65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734
+--- PASS: TestKKAIJointCard (0.20s)
+=== RUN   TestKKAIStudioReadback
+--- PASS: TestKKAIStudioReadback (0.58s)
 === RUN   TestKKAIKeyCount
     kkai_key_count_test.go:17: direct keys=3 counted=3 perTrack=1 previewTimes=1 classification=dynamic
 --- PASS: TestKKAIKeyCount (0.00s)
@@ -37,7 +39,7 @@
 === RUN   TestSceneObjectLabelsByDictionaryKey
 --- PASS: TestSceneObjectLabelsByDictionaryKey (0.00s)
 === RUN   TestSceneTimelineExportBeyondPreview
---- PASS: TestSceneTimelineExportBeyondPreview (0.29s)
+--- PASS: TestSceneTimelineExportBeyondPreview (0.24s)
 === RUN   TestSceneTrackBindingsAndSelection
 --- PASS: TestSceneTrackBindingsAndSelection (0.00s)
 === RUN   TestSceneWorkbenchPreviewsAndSelectedExtraction
@@ -53,4 +55,4 @@
 === RUN   TestShareSceneStructuralTimelineAndAutomaticPlayback
 --- PASS: TestShareSceneStructuralTimelineAndAutomaticPlayback (0.00s)
 PASS
-ok  	onionprotocol-desktop/internal/desktop	1.513s
+ok  	onionprotocol-desktop/internal/desktop	2.137s

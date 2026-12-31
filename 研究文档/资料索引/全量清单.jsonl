@@ -32148,32 +32148,32 @@
 {"path":"OnionProtocol-Keyframe-beta-/notices/depth/ThirdPartyNotices.txt","size":333022,"mtime_ns":1798698916885262500,"sha256":"e00f828e0a33de591a355ae6606d2625f5758da7d2c844db7821c9dd3e3647b6","scope":"indexed","id":"SRC-969674C41831"}
 {"path":"OnionProtocol-Keyframe-beta-/notices/model/LICENSE.txt","size":1102,"mtime_ns":1798698917090921400,"sha256":"df2a91696186fe58c92518a25d48bc59c8ee2edc7cac9ca6d19a5a0d599a2a05","scope":"indexed","id":"SRC-8692E35101D8"}
 {"path":"OnionProtocol-Keyframe-beta-/notices/modthumb/LICENSES.txt","size":23582,"mtime_ns":1798698917092920500,"sha256":"cb2839a4aa7b94bd41c035a42e2b7e3daf3c68d1e0111fb6289bcb950d520f7b","scope":"indexed","id":"SRC-4557D013220C"}
-{"path":"OnionProtocol-Keyframe-beta-/双接口研究/OnionProtocol.KKAI.exe","size":72551936,"mtime_ns":1798718329183878900,"sha256":"9d03bfa4d59955db11c662c6fed0bf34388f43852707fbe700e110302b1642fc","scope":"indexed","id":"SRC-45399215E10B"}
+{"path":"OnionProtocol-Keyframe-beta-/双接口研究/OnionProtocol.KKAI.exe","size":72622592,"mtime_ns":1798720917032114100,"sha256":"79550ac33f374f029d70a29103b92b86df79b0e9fc2e7bb9535215ad6bb02fba","scope":"indexed","id":"SRC-45399215E10B"}
 {"path":"研究文档/实验/桌面双接口/SDK-NOTICES.txt","size":9021,"mtime_ns":1798704840378812100,"sha256":"d9409e270f15e286a9d44d0abedbdaa46b59a6b9db47bbcc295e58cbc44a93f4","scope":"indexed","id":"SRC-485D94567B07"}
 {"path":"研究文档/实验/桌面双接口/ask.js","size":2659,"mtime_ns":1798704436382300500,"sha256":"fc2d8e26e99e3d7c7589df3d31ab44da8586d015440256b05b697fada5f057b6","scope":"indexed","id":"SRC-9C4289504CBE"}
 {"path":"研究文档/实验/桌面双接口/构建验证版.ps1","size":4800,"mtime_ns":1798718315720432600,"sha256":"8f5d6c959332caede55debf759e274cf8a8eb9c8fc2c9b7258607acc76a04a53","scope":"indexed","id":"SRC-E569FC003CD0"}
 {"path":"研究文档/实验/桌面双接口/kkai.mod","size":2218,"mtime_ns":1798704143725928000,"sha256":"1bb1c5fe2be475aed6d3691b93e2c234059d2cd7bdcb3f080633850e22b0d607","scope":"indexed","id":"SRC-7795C7A7E648"}
 {"path":"研究文档/实验/桌面双接口/kkai.sum","size":12557,"mtime_ns":1798704143725928000,"sha256":"cd3bc5c9684198cf745386fed705bed6a1a9736de310c4a213c1eb4ca3b8e4d3","scope":"indexed","id":"SRC-DC5CB123576F"}
-{"path":"研究文档/实验/桌面双接口/kkai_api.go","size":8492,"mtime_ns":1798704812560102600,"sha256":"84d592f6017663be313bcffa3d87a40418cfd229000e1629f712d4a4e6cfec54","scope":"indexed","id":"SRC-A69799090839"}
-{"path":"研究文档/实验/桌面双接口/kkai_api_test.go","size":6676,"mtime_ns":1798719914610432900,"sha256":"3ebcddbc56c86028c1f8ec0d4d3c2e8bd22a76da2fad438ac77c7fa180635b56","scope":"indexed","id":"SRC-C25A6EC565E1"}
+{"path":"研究文档/实验/桌面双接口/kkai_api.go","size":8742,"mtime_ns":1798720816545347800,"sha256":"131159d78536fca26e00c1cd5858c394d243dbae1db813e184ea36d729b645fb","scope":"indexed","id":"SRC-A69799090839"}
+{"path":"研究文档/实验/桌面双接口/kkai_api_test.go","size":9005,"mtime_ns":1798721066612412400,"sha256":"bdf46067d6df6e006fae9c7284784ed0badba58b7b021a95e7722b41a1d22013","scope":"indexed","id":"SRC-C25A6EC565E1"}
 {"path":"研究文档/实验/桌面双接口/kkai_draft.go","size":7095,"mtime_ns":1798704446118026500,"sha256":"4d41cfd779fd63205c26cbd600079474a88bb5497ebba9c6383f2e13e5d9669a","scope":"indexed","id":"SRC-627089561D78"}
 {"path":"研究文档/实验/桌面双接口/kkai_paths.go","size":13209,"mtime_ns":1798718328909542800,"sha256":"2cdfdea7a755e9183c6e133878339414044ea7ae9f4b223faa3c6e919d6a2784","scope":"indexed","id":"SRC-11C3811EF11C"}
 {"path":"研究文档/实验/桌面双接口/kkai_scene.go","size":12645,"mtime_ns":1798704812560102600,"sha256":"9cc27acf6ac6f35f93e0c68c6611f72d007bd91a173f1a66c45af50343912634","scope":"indexed","id":"SRC-5322E441ACB9"}
-{"path":"研究文档/实验/桌面双接口/kkai_tools.go","size":6002,"mtime_ns":1798713914457033000,"sha256":"d3ac206c30cbd41e033239804ae1cd4f999edca7892837994f4567e736b13b25","scope":"indexed","id":"SRC-377C0B83271E"}
-{"path":"研究文档/实验/桌面双接口/main.go","size":580,"mtime_ns":1798704446117405000,"sha256":"1bfd5ba16f69880b1e8f901f25d02c4a9728300652a30b61775fcc1fe1e88e96","scope":"indexed","id":"SRC-28F4172B1B2D"}
+{"path":"研究文档/实验/桌面双接口/kkai_tools.go","size":6046,"mtime_ns":1798720585335981000,"sha256":"47f70859867d6b2436a805a89ffe7751886e5b7d33e3d1834a36e48196d02dc8","scope":"indexed","id":"SRC-377C0B83271E"}
+{"path":"研究文档/实验/桌面双接口/main.go","size":1065,"mtime_ns":1798720585336981000,"sha256":"747e81cdc8cfacbdd9dc610d9b85df1cd3a44370205893fc293fa97b84e0d185","scope":"indexed","id":"SRC-28F4172B1B2D"}
 {"path":"研究文档/实验/桌面双接口/材质接口证据.txt","size":21760,"mtime_ns":1798704840371871800,"sha256":"34c6421aa5f741795648827dbd564708da05c1a916f4f2b08af54abef7121dde","scope":"indexed","id":"SRC-A8F694D215EC"}
 {"path":"研究文档/实验/桌面双接口/调查材质接口.ps1","size":1200,"mtime_ns":1798717889149406200,"sha256":"bc3ba1244ae5016f2c34d3e8843e18b2f30d7f6b13fb3a3e2e115e7f497d4c07","scope":"indexed","id":"SRC-2A28C79D5CAA"}
-{"path":"研究文档/实验/桌面双接口/overlay.json","size":1075,"mtime_ns":1798718328919049000,"sha256":"6d6a16152042bd77329e164080f493a2be2b7b6fab27d3fea2095aad21887f2e","scope":"indexed","id":"SRC-7DC9A3F8FD93"}
-{"path":"研究文档/实验/桌面双接口/回归记录.log","size":3207,"mtime_ns":1798720020394298200,"sha256":"6665047965228a5974441268ff6304f34cc9edb3d2d9687c416f9499618af08d","scope":"indexed","id":"SRC-8B1DAC2667F7"}
+{"path":"研究文档/实验/桌面双接口/overlay.json","size":1172,"mtime_ns":1798721074901078200,"sha256":"df6d7dcba7ca12417342fcfbce205058f97512aadf41eccde491459d4acd5c9a","scope":"indexed","id":"SRC-7DC9A3F8FD93"}
+{"path":"研究文档/实验/桌面双接口/回归记录.log","size":3283,"mtime_ns":1798721192292785200,"sha256":"f2e71cf3e40dce96264d71ff2577bbf1c33e60e38a08d22fc590dbf8c5b169a0","scope":"indexed","id":"SRC-8B1DAC2667F7"}
 {"path":"研究文档/实验/桌面双接口/scene.js","size":45641,"mtime_ns":1798718328918048900,"sha256":"1fd804ea0a9733abcd69522ba193aa391a9f6d740278ae0bf2c1b5efdf53fc6f","scope":"indexed","id":"SRC-675151B674D2"}
-{"path":"研究文档/实验/桌面双接口/双接口验证.json","size":25636,"mtime_ns":1798719999500099100,"sha256":"9ccc71400eb94be021c02c9da75f20be11c4d38c6489b58dc204014c0f5f5909","scope":"indexed","id":"SRC-F7BE22D11D9A"}
-{"path":"研究文档/实验/桌面双接口/校验双接口.py","size":17287,"mtime_ns":1798719914611433100,"sha256":"e7beeb0bc09630a43cc0fcdd5455b91f2188bde699019334c736e0b8c7956272","scope":"indexed","id":"SRC-F328EF41B55E"}
-{"path":"研究文档/实验/桌面双接口/双接口与整场景开发.md","size":13317,"mtime_ns":1798720093905666100,"sha256":"df4908dcc36835644fa4d4232f06672341fa6f70580524e77fb262e483273c32","scope":"indexed","id":"SRC-DDC0DE880705"}
+{"path":"研究文档/实验/桌面双接口/双接口验证.json","size":25636,"mtime_ns":1798721112094171400,"sha256":"90a3781a81ab761e61278b8f4fbde129152407cc374262fcebbe4ea18ca5bf4b","scope":"indexed","id":"SRC-F7BE22D11D9A"}
+{"path":"研究文档/实验/桌面双接口/校验双接口.py","size":17523,"mtime_ns":1798720907287207000,"sha256":"1b31ac4c3e5fdcfea6bc11ff745d7f8bad701cb65363419ff597badb4b7ac3cf","scope":"indexed","id":"SRC-F328EF41B55E"}
+{"path":"研究文档/实验/桌面双接口/双接口与整场景开发.md","size":15021,"mtime_ns":1798721192289891100,"sha256":"c712d0a4492393f4059471a6cbf96b43b498c38d4f38ebcabefe6c6228450824","scope":"indexed","id":"SRC-DDC0DE880705"}
 {"path":"研究文档/实验/右臂预览/右臂动作.onion.json","size":20955,"mtime_ns":1798700898443012600,"sha256":"57cb8cd46e911961c09e917c3b41beb9460f2524010abc77042b77aa6e0304ac","scope":"indexed","id":"SRC-827D377CB8F5"}
 {"path":"OnionProtocol-Keyframe-beta-/验证/OnionProtocol.SceneCheck.exe","size":70756352,"mtime_ns":1798700829508385200,"sha256":"b198a7e43ac9a96bb9a942dfd016326081ad591abfe1adc932c90f29ebd993a3","scope":"indexed","id":"SRC-1D44BFECEE40"}
 {"path":"研究文档/实验/右臂预览/核验右臂预览.mjs","size":7204,"mtime_ns":1798717889085570600,"sha256":"7da485b8b77b132088a34635e8a7c8f0806fb55d59bde05944a038e030718fd3","scope":"indexed","id":"SRC-DB4503898FAD"}
 {"path":"研究文档/实验/右臂预览/场景键优先.patch","size":656,"mtime_ns":1798700826144471700,"sha256":"d6efed9c687425f6b18218f1500d2f943a0d197d156ec16f480196701641d15b","scope":"indexed","id":"SRC-7D7A7E649C67"}
-{"path":"README.md","size":7375,"mtime_ns":1798720093904664900,"sha256":"0108ec1805111ea7b0a1df4dabb1c8a762e19cac381d0c656d02d658c23e3d45","scope":"indexed","id":"SRC-B33563055168"}
+{"path":"README.md","size":7600,"mtime_ns":1798721192288891300,"sha256":"b0bd6b12a36065372feebb0c5dcf2af91078138a07948dc02c46da1ee50c6dae","scope":"indexed","id":"SRC-B33563055168"}
 {"path":"研究文档/实验数据/数据/实机题库/标准答案.jsonl","size":248772,"mtime_ns":1795968101201218900,"sha256":"b2d1dbf704d9d0689679a2940c077ef429046735763f3eb6de495e0951383298","scope":"indexed","id":"SRC-A602FB354A6F"}
 {"path":"研究文档/实验数据/数据/实机题库/题目A.jsonl","size":8531577,"mtime_ns":1795968101362287300,"sha256":"6e6982cf75b18831343dff057907976eb5357088a80139de5cad7cb557fffcc2","scope":"indexed","id":"SRC-F193B0217E84"}
 {"path":"研究文档/实验数据/数据/实机题库/题目B.jsonl","size":8761292,"mtime_ns":1795968101521232400,"sha256":"5ffdaf5b1ba98e1a0aa4320fa7b67d2de99e103b466f77cc4f23ef06f974e916","scope":"indexed","id":"SRC-E8806770F649"}
@@ -32362,9 +32362,9 @@
 {"path":"研究文档/实验数据/数据/实验日志/EXP-001 参考系与坐标变换.txt","size":984,"mtime_ns":1798709230349512800,"sha256":"573f450cbaa64893214cc8cf713ee28f1bdc1dc8b2ddf898f7255cd41532b5fa","scope":"indexed","id":"SRC-DAD810091FF5"}
 {"path":"研究文档/实验数据/数据/实验日志/EXP-002 旋转表示.txt","size":783,"mtime_ns":1798709230350065400,"sha256":"17fa779f0794fca1c00014074553f7c92d8ac9a1eaf1ecb4120fe2c74cd6315a","scope":"indexed","id":"SRC-4FBD630ED832"}
 {"path":"研究文档/论文/第2.9节 从姿态到动作（独立草稿）.docx","size":114000,"mtime_ns":1798708565448162700,"sha256":"79240f48bbb0afc7277b5eb34388bc0a47ce3266155a34a75b83def0973a105d","scope":"indexed","id":"SRC-D24871A948DF"}
-{"path":"研究文档/开发记录/并行任务与对话提示词.md","size":6796,"mtime_ns":1798720093906679300,"sha256":"9013a0aa96494427651c14a2dcc91ad0355fdfd7890ef07bc19c934294caddb6","scope":"indexed","id":"SRC-7F705026ED03"}
+{"path":"研究文档/开发记录/并行任务与对话提示词.md","size":6827,"mtime_ns":1798721192290891600,"sha256":"2f168b038936fc9b1c1a0569bc4bd90e2d95b7925c6fc2bcbfc29206cadbcb48","scope":"indexed","id":"SRC-7F705026ED03"}
 {"path":"研究文档/实验/时间轴实机/播放预检.py","size":8681,"mtime_ns":1798717889046148700,"sha256":"dc2ccdf77763ec884071f443bd8fb09d748cb7982a7c8a7e0899d220d3a3e0d0","scope":"indexed","id":"SRC-378E920C81AC"}
-{"path":"研究文档/实验/时间轴实机/交接.md","size":23126,"mtime_ns":1798720093903657500,"sha256":"3d3180f8d0dee33eb270a801f3dea2edb608fc5da806cccbb0b9f8657c4aaf1d","scope":"indexed","id":"SRC-EF792C53264B"}
+{"path":"研究文档/实验/时间轴实机/交接.md","size":24754,"mtime_ns":1798721192289891100,"sha256":"2a75df0dde7db05dbabe402be7963df5ca7caf770c29b1571b357cafd8af7a53","scope":"indexed","id":"SRC-EF792C53264B"}
 {"path":"研究文档/实验/时间轴实机/播放预检.json","size":5438,"mtime_ns":1798718447418421000,"sha256":"496325f6ba14eb4d7e625313ef975cc0ca744ecfc24bdf99d7caef0cbf9484af","scope":"indexed","id":"SRC-2C948FAD4925"}
 {"path":"研究文档/实验/相机投影/复算投影.py","size":6330,"mtime_ns":1798718002951500000,"sha256":"b0bc6d9313015ac161b3b1e732f6a90331d7c6112ca4b3265e6abd51570c44ee","scope":"indexed","id":"SRC-5B58E415E1A0"}
 {"path":"研究文档/实验/相机投影/交接.md","size":4171,"mtime_ns":1798720093905666100,"sha256":"086be1ca4b32e07f339d3ccc7e41ac0425d8ffcd8406b8ce222d8a8959792149","scope":"indexed","id":"SRC-CABD21A3BD66"}
@@ -32374,16 +32374,16 @@
 {"path":"研究文档/实验/人体控制误差/复算控制误差.py","size":12494,"mtime_ns":1798718002951500000,"sha256":"40f398f005e82348d74d4b36fc33885f5b37c9a62d11c917a20365d1178c9d7c","scope":"indexed","id":"SRC-DE31DD70309B"}
 {"path":"研究文档/实验/人体控制误差/交接.md","size":6193,"mtime_ns":1798720093905666100,"sha256":"1ae416bb993dfa04204cbe9f41d462bd9317796ec529feae29f4c9744ecd89a1","scope":"indexed","id":"SRC-523F799092D8"}
 {"path":"研究文档/实验/人体控制误差/控制误差.json","size":81369,"mtime_ns":1798718449900436800,"sha256":"1d11cee63748494d15ac176fc9eb893f48540c4d99557cc63c12c889d8463d4c","scope":"indexed","id":"SRC-D2FBD373DE3B"}
-{"path":"研究文档/论文/成果与图源/成果表.csv","size":30955,"mtime_ns":1798720120359414300,"sha256":"e1ddf1572b24fe09db0450ebe49dd94d33f57ebf8a96f5ed02e51a9ec5cd4f25","scope":"indexed","id":"SRC-2AFAB8F3020B"}
+{"path":"研究文档/论文/成果与图源/成果表.csv","size":32340,"mtime_ns":1798721192292785200,"sha256":"fb11311cca316f2c2546d6e295d2861f516d1c95bba82e89550458ab1b3e5b7e","scope":"indexed","id":"SRC-2AFAB8F3020B"}
 {"path":"研究文档/论文/成果与图源/图表来源.csv","size":38417,"mtime_ns":1798718060290921300,"sha256":"d0555baed3a830c95409af947bff80adda4360c9517602bb1e6113d8df14921a","scope":"indexed","id":"SRC-9705D190A292"}
-{"path":"研究文档/论文/成果与图源/交接.md","size":6408,"mtime_ns":1798720093905666100,"sha256":"609762ce28b61f0191d8b78a4cd331b5dcfe2769dceb65ddfbd88002a9cbff1e","scope":"indexed","id":"SRC-0F174CD2AC14"}
+{"path":"研究文档/论文/成果与图源/交接.md","size":6754,"mtime_ns":1798721192290891600,"sha256":"1ba8ee5055edac307c1c59bf202f18275b561f46e9de603e4258590a22a9f418","scope":"indexed","id":"SRC-0F174CD2AC14"}
 {"path":"研究文档/实验/求解器性能/对比求解耗时.py","size":12153,"mtime_ns":1798717889068177200,"sha256":"880959a5256bfa93b58e36f302ce1ae4ccf6bc24aba4ce74ab64c12961874507","scope":"indexed","id":"SRC-C78243CA95B3"}
 {"path":"研究文档/实验/求解器性能/正向运动学.cpp","size":2804,"mtime_ns":1798710617858967500,"sha256":"4060500472768654f122fd9b186d692c8f4bca9dd36a922645daf8aafec34560","scope":"indexed","id":"SRC-150464B3CCE1"}
 {"path":"研究文档/实验/求解器性能/耗时结果.json","size":7431,"mtime_ns":1798711107883355600,"sha256":"50b486b78e53ca51e0b63bb736f66b815c4072537cc03cdb584e1bf9cd1a1fbc","scope":"indexed","id":"SRC-916D89849632"}
 {"path":"研究文档/实验/时间轴实机/手臂逆解.cpp","size":6432,"mtime_ns":1798713344751698800,"sha256":"fc7005e37298269f20a0289b1fe84ae6b4637da78567f6e3591ecd62293a1162","scope":"indexed","id":"SRC-1B8F5C4A7C08"}
 {"path":"研究文档/实验/时间轴实机/轨迹转发.go","size":5192,"mtime_ns":1798713366229258300,"sha256":"20a9cf8b51f77fccc049fd9759d90f0d5cd2e594b55255eb9fabcd82a1d6dba9","scope":"indexed","id":"SRC-C517087FD427"}
 {"path":"研究文档/实验/时间轴实机/单次工作室.py","size":9244,"mtime_ns":1798718256295916500,"sha256":"a2cefdf8028f9f0ee7bc36b23787f48ce0c53cc6c2317352c858e064985c574c","scope":"indexed","id":"SRC-EF19E6577A9C"}
-{"path":"研究文档/实验/时间轴实机/时间轴探针.cs","size":30419,"mtime_ns":1798719694280268800,"sha256":"08c06d9e9a130d2ad2db7425771faf6f0e82a48f7a3bf4e6753f62e7ff3ddff9","scope":"indexed","id":"SRC-BE1B36083B05"}
+{"path":"研究文档/实验/时间轴实机/时间轴探针.cs","size":30615,"mtime_ns":1798720530371240600,"sha256":"628c0980a0fbde60caddcc45243257df25d1aef0596de2ae9f94c9f769cbf125","scope":"indexed","id":"SRC-BE1B36083B05"}
 {"path":"研究文档/实验/时间轴实机/校验实播.py","size":17144,"mtime_ns":1798717889049143500,"sha256":"3de1c3ba0cc0650683a4db18cfd7e2602c41bf3a8a300764173f9f9dfa531c10","scope":"indexed","id":"SRC-EEE1DD4CDBE4"}
 {"path":"研究文档/实验/时间轴实机/单轨实播.jsonl","size":85931,"mtime_ns":1798712186390879100,"sha256":"7f498efd3a3eb918fda0aea645371134189c1cc9403304eb1d485a741190c71a","scope":"indexed","id":"SRC-4B9E1202B5E3"}
 {"path":"研究文档/实验/时间轴实机/双轨实播.jsonl","size":150264,"mtime_ns":1798712369792279500,"sha256":"839ded815c3ba2383794fab75cbe63004450197f0fac663aadcb730c219be949","scope":"indexed","id":"SRC-8BD1BFD6EE2B"}
@@ -32403,9 +32403,9 @@
 {"path":"研究文档/实验/时间轴实机/草稿另存/draft.xml","size":17261,"mtime_ns":1798714124851852800,"sha256":"daedf8f9cc3c74f1ebe1f71183b397e3d6ad4a2131c83169d33b8521db5abf54","scope":"indexed","id":"SRC-5FDC6EF85B7F"}
 {"path":"研究文档/实验/时间轴实机/草稿另存/observations.jsonl","size":111321,"mtime_ns":1798714140301340400,"sha256":"0db757d4ab703ca7636ea32028d474209bbac5455dd5dbff15d6d1f74159795f","scope":"indexed","id":"SRC-A62B84B73DAC"}
 {"path":"研究文档/实验/时间轴实机/草稿另存/edited.png","size":370552,"mtime_ns":1798714138673111400,"sha256":"62add39898b09ede305eb472372213dc464b7f2834d41d71658331f2f639bded","scope":"indexed","id":"SRC-8AC043B21E1C"}
-{"path":"agentreadme.md","scope":"indexed","id":"SRC-60651965FE8B","size":9590,"mtime_ns":1798720093904664900,"sha256":"c1065258cd86a1c629162e356cf3fd90a540a155cede0c48a2008a71950751a2"}
+{"path":"agentreadme.md","scope":"indexed","id":"SRC-60651965FE8B","size":9727,"mtime_ns":1798721192288891300,"sha256":"e410782bbfbc00ca795d11407394def83e50f76c00906cad508d20fa263c00f7"}
 {"path":"研究文档/实验/时间轴实机/常驻宿主.cs","scope":"indexed","id":"SRC-A97AD1C3B3EA","size":3319,"mtime_ns":1798715810641070500,"sha256":"6d7ecf357978247ba20f5d5f1efdb49131fcfbd5d1d2aa59557c4054c528ab9c"}
-{"path":"研究文档/实验/时间轴实机/常驻工作室.py","scope":"indexed","id":"SRC-B86221942DDE","size":11564,"mtime_ns":1798719694279764800,"sha256":"24c0338e9023149881c207beb4aac2b2a790170a042c424c7f0bf338d7b10f5e"}
+{"path":"研究文档/实验/时间轴实机/常驻工作室.py","scope":"indexed","id":"SRC-B86221942DDE","size":11655,"mtime_ns":1798720530371723800,"sha256":"047a8f8c12424a7ad3499bd991fc6daa8f215f45bf01af1287f795c58234e051"}
 {"path":"研究文档/实验/时间轴实机/场景探针.cs","scope":"indexed","id":"SRC-CC46837ADB0C","size":12584,"mtime_ns":1798715875644067500,"sha256":"28822a378326c1ee29166cbf95813e43b3a7a6de625b99cf586ffbec890a5fdc"}
 {"path":"研究文档/实验/时间轴实机/校验镜头与层级.py","scope":"indexed","id":"SRC-79C4DF9E882B","size":13743,"mtime_ns":1798717889048143600,"sha256":"f825fee1450af980d0050fea99d80e18003af6a39de6ff69bb871fd5dc620a36"}
 {"path":"研究文档/实验/时间轴实机/材质探针.cs","scope":"indexed","id":"SRC-CA0DB9ED1F59","size":4596,"mtime_ns":1798715891637148100,"sha256":"acc2635f9084ecc38d90087d73ac5cea78e84eb462234e6c53b82a1c0a4b1bf8"}
@@ -32457,3 +32457,14 @@
 {"path":"研究文档/实验数据/实机采集/07 联合标定/贴图恢复/summary.json","scope":"indexed","id":"SRC-D46933D7D729","size":272,"mtime_ns":1798719829478719100,"sha256":"99013da72dbf6ad9da587cb96d6181effad15df1c39b0d674e8e10028daf6df3"}
 {"path":"研究文档/实验数据/实机采集/07 联合标定/骨点同步/observations.jsonl","scope":"indexed","id":"SRC-4B2AF671A015","size":136048,"mtime_ns":1798719771104357500,"sha256":"b66fecefc261b77782c26159bfaad15ed0930d1b9f02ee8b7122d600c1223ef0"}
 {"path":"研究文档/实验数据/实机采集/07 联合标定/骨点同步/summary.json","scope":"indexed","id":"SRC-ACA12B6E2A74","size":19441,"mtime_ns":1798719829489947800,"sha256":"938eea8c1919af6bd453fd20e6222695a50c19576be682b4e3f8b13e1dddf461"}
+{"path":"研究文档/实验/时间轴实机/桌面执行.cs","scope":"indexed","id":"SRC-778171ECE1FF","size":8349,"mtime_ns":1798720775543294000,"sha256":"105495f59023e78fc443c78bd3c2ea1c1f0ef833a23b896a8616a04c0b3908fc"}
+{"path":"研究文档/实验/桌面双接口/kkai_studio.go","scope":"indexed","id":"SRC-AD2B9F45B207","size":15562,"mtime_ns":1798720907285713900,"sha256":"a975d5b8208af59a61a0eaf663941bf0cd9ce46de1bb51442b24b5156ed80f35"}
+{"path":"研究文档/实验/桌面双接口/执行联合卡.py","scope":"indexed","id":"SRC-2F72670FF393","size":8940,"mtime_ns":1798720907287711300,"sha256":"2a47327f25f612547651555ef472e46908d884914ddbd81a78713298f4e0583f"}
+{"path":"研究文档/实验/桌面双接口/校验桌面执行.py","scope":"indexed","id":"SRC-D2B5FD20B867","size":11013,"mtime_ns":1798721040786087000,"sha256":"66d2b198f7e5a2fc4065716fe6c91e020fda873d61086248ddae72be43ecc61e"}
+{"path":"研究文档/实验数据/实机采集/08 桌面执行/summary.json","scope":"indexed","id":"SRC-DC80F6C39736","size":722,"mtime_ns":1798721120439831000,"sha256":"f8bde5e4f9a8a5428d27833c2143eacd87775eb3035385cb6259dcec19c889ba"}
+{"path":"研究文档/实验数据/实机采集/08 桌面执行/中途取消/observations.jsonl","scope":"indexed","id":"SRC-4EB8C654C1BE","size":27591,"mtime_ns":1798720955182461700,"sha256":"65d14fa5b56425a019473cb09d68459d7f8f073a094374ade05cefe726a724b1"}
+{"path":"研究文档/实验数据/实机采集/08 桌面执行/内置调用/edited.png","scope":"indexed","id":"SRC-55E842ABBB47","size":376327,"mtime_ns":1798720950722495300,"sha256":"992ba15b1e6ef8f80ee3b2c1f59f7aae8b9f1f43c4ca5c231db45b335569440a"}
+{"path":"研究文档/实验数据/实机采集/08 桌面执行/内置调用/observations.jsonl","scope":"indexed","id":"SRC-3E0BBC0AC800","size":68897,"mtime_ns":1798720950721491600,"sha256":"7ff6347755eb760e839004e4f6ae9fa1fef3fa5b34afa803ab57c27c83981c36"}
+{"path":"研究文档/实验数据/实机采集/08 桌面执行/外部调用/edited.png","scope":"indexed","id":"SRC-1CD7B38DEB43","size":376322,"mtime_ns":1798720944162320300,"sha256":"87ff6118df6cd5ff15de515f1a1dabce349eb8ef8625c5dcb4ac39d4fcb9d5bc"}
+{"path":"研究文档/实验数据/实机采集/08 桌面执行/外部调用/observations.jsonl","scope":"indexed","id":"SRC-6343F980F891","size":68823,"mtime_ns":1798720944162320300,"sha256":"eba7206a787a9d7ea26cbf64022600d295a3027863765b188880cb65beb1eff6"}
+{"path":"研究文档/实验数据/实机采集/08 桌面执行/执行回执.json","scope":"indexed","id":"SRC-781CC05D6B71","size":9199,"mtime_ns":1798720955359521100,"sha256":"66314556804407023e15f9ba3ef31974d76ec8f023ffe5c1c08cf1a04c24a7e8"}

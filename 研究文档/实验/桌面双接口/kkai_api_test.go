@@ -9,6 +9,7 @@ import (
 	"os"
 	"path/filepath"
 	"slices"
+	"strings"
 	"sync/atomic"
 	"testing"
 )
@@ -183,5 +184,69 @@ func testEmbeddedDraft(t *testing.T, source string, tc embeddedCase) {
 	}
 	if _, err = app.KKAIAsk(view.ID, "fixture"); err == nil || rounds.Load() != 3 {
 		t.Fatal("accepted changed source")
+	}
+}
+
+// Replay the real mixed snapshots, where tracks can be an array or a count.
+// This test needs neither the Studio installation nor an HTTP provider.
+func TestKKAIStudioReadback(t *testing.T) {
+	base := filepath.Join("..", "..", "..", "研究文档", "实验数据", "实机采集")
+	app := &App{}
+	if _, err := app.SceneAnalyze(filepath.Join(base, "07 联合标定", "多人物整场景", "联合场景.png")); err != nil {
+		t.Fatal(err)
+	}
+	ctx := context.Background()
+	scene, err := newKKScene(ctx, app.scene.result)
+	if err != nil {
+		t.Fatal(err)
+	}
+	dir := filepath.Join(base, "08 桌面执行")
+	read := func(name string) []byte {
+		t.Helper()
+		data, err := os.ReadFile(filepath.Join(dir, name))
+		if err != nil {
+			t.Fatal(err)
+		}
+		return data
+	}
+	var report struct {
+		Copy kkDraft
+		Receipt struct{ Batch, CardSHA256 string }
+	}
+	if err := json.Unmarshal(read("执行回执.json"), &report); err != nil {
+		t.Fatal(err)
+	}
+	draft, _, err := scene.draft(ctx, report.Copy.Request)
+	if err != nil {
+		t.Fatal(err)
+	}
+	folder := filepath.Join(t.TempDir(), report.Receipt.Batch, "rebind")
+	if err := os.MkdirAll(folder, 0700); err != nil {
+		t.Fatal(err)
+	}
+	log := read(filepath.Join("外部调用", "observations.jsonl"))
+	var run kkStudio
+	if err := json.Unmarshal(bytes.SplitN(log, []byte{'\n'}, 2)[0], &run); err != nil {
+		t.Fatal(err)
+	}
+	write := func(name string, data []byte) {
+		t.Helper()
+		if err := os.WriteFile(filepath.Join(folder, name), data, 0600); err != nil {
+			t.Fatal(err)
+		}
+	}
+	write("observations.jsonl", log)
+	write("edited.png", read(filepath.Join("外部调用", "edited.png")))
+	got, err := run.readback(ctx, scene, draft, folder)
+	if err != nil || got["keys"] != 67 || got["cardSHA256"] != report.Receipt.CardSHA256 {
+		t.Fatal("recorded receipt rejected", err)
+	}
+	// A different valid save, with its own matching card hash, must still
+	// fail the per-person, per-key check against the requested changes.
+	other := read(filepath.Join("内置调用", "edited.png"))
+	write("edited.png", other)
+	write("observations.jsonl", bytes.ReplaceAll(log, []byte(report.Receipt.CardSHA256), []byte(kkHash(other))))
+	if _, err := run.readback(ctx, scene, draft, folder); err == nil || !strings.Contains(err.Error(), "第 16 键不符") {
+		t.Fatal("expected a key mismatch", err)
 	}
 }

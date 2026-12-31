@@ -1,0 +1,30 @@
+{
+  "外部调用": {
+    "keys": 67,
+    "changed": 2,
+    "clean": true,
+    "frames": 61,
+    "max_angle_deg": 6.77241479411581e-05,
+    "max_fk_u": 1.6981948429667435e-07,
+    "max_pixel_px": 0.0002565943332576538,
+    "peer_drift_u": 0.0,
+    "midpoint_change_u": 0.0010408852922109263
+  },
+  "内置调用": {
+    "keys": 67,
+    "changed": 2,
+    "clean": true,
+    "frames": 61,
+    "max_angle_deg": 6.667265248110135e-05,
+    "max_fk_u": 1.2920588325747705e-07,
+    "max_pixel_px": 0.0002310071510831986,
+    "peer_drift_u": 0.0,
+    "midpoint_change_u": 0.008090063153767379,
+    "goal_error_u": 6.603973647935632e-08
+  },
+  "中途取消": {
+    "partial_frames": 8,
+    "clean": true,
+    "saved": false
+  }
+}

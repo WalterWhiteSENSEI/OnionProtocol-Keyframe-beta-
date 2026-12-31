@@ -79,10 +79,10 @@ def check_draft(raw, draft):
 
 
 @contextmanager
-def session(path, record):
+def session(path, record, *, studio=False):
     proc = subprocess.Popen([str(exe), '--kkai-mcp', str(path)], stdin=subprocess.PIPE,
                             stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    timer = threading.Timer(75, proc.kill)
+    timer = threading.Timer(240 if studio else 75, proc.kill)
     timer.start()
     counter = 0
 
@@ -113,6 +113,11 @@ def session(path, record):
         record['successes'] += 1
         return result['result']['structuredContent']
 
+    if studio:
+        def cancel():
+            rpc('notifications/cancelled', dict(requestId=counter, reason='研究任务取消测试'), True)
+        call.cancel = cancel
+
     try:
         init = rpc('initialize', dict(protocolVersion='2025-11-25', capabilities={},
                                       clientInfo=dict(name='kkai-check', version='1')))
@@ -120,7 +125,7 @@ def session(path, record):
         rpc('notifications/initialized', {}, True)
         tools = rpc('tools/list', {})['result']['tools']
         record['tools'] = [t['name'] for t in tools]
-        assert len(tools) == 7
+        assert len(tools) == (9 if studio else 7)
         yield call
     finally:
         proc.stdin.close()
