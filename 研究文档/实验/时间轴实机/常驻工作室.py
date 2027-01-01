@@ -126,8 +126,9 @@ def digest(path):
 
 def probe_sources():
     sources = [HERE / name for name in ("时间轴探针.cs", "重载探针.cs", "场景探针.cs",
-                                        "材质探针.cs", "体型探针.cs", "轨道重绑探针.cs", "桌面执行.cs",
-                                        "双预设混合轨.cs")]
+                                        "材质探针.cs", "体型探针.cs", "轨道重绑探针.cs", "桌面执行.cs", "腕轨执行.cs",
+                                        "双预设混合轨.cs", "批采调度.cs", "批采身体.cs", "批采接触.cs", "批采定位.cs",
+                                        "批采全身.cs", "批采下肢.cs", "批采交互.cs", "批采原生求解.cs")]
     sources.extend(HERE.parent / label / (label + ".cs") for label, _ in CARDS.values())
     sources.extend(HERE / (label + ".cs") for label in JOINT.values())
     return sources
@@ -154,10 +155,19 @@ STUDIES = {
     "reload-both-male": ("body", "骨长交接"),
     "reload-male": ("body", "骨长交接"),
     **{f"{trial}-{scale}-{preset}": ("body", "骨长交接")
-       for trial in ("protected", "rescue", "auto", "adapt", "bilateral")
+       for trial in ("protected", "rescue", "auto", "adapt", "bilateral", "selective")
        for scale in ("plain", "short", "long") for preset in ("play", "male")},
+    **{f"selective-{scale}-raised{side}-{preset}": ("body", "骨长交接")
+       for scale in ("plain", "short", "long")
+       for side in ("left", "right") for preset in ("play", "male")},
     "conflict-play": ("body", "腕轨冲突"),
     "conflict-male": ("body", "腕轨冲突"),
+    "duo-play": ("body", "腕轨冲突"),
+    "duo-male": ("body", "腕轨冲突"),
+    "wrist-outfit": ("scene", "遮挡面积"),
+    "uv-single-reload": ("material", "队列重载"),
+    "wrist-shadow": ("scene", "遮挡面积"),
+    "uv-submesh-reload": ("material", "队列重载"),
     "rollback-play": ("body", "腕轨冲突"),
     "rollback-male": ("body", "腕轨冲突"),
     "uv-submeshes": ("material", "队列重载"),
@@ -259,7 +269,7 @@ def queue(tasks, out, persistence=False, joint=False, sync_ik=False, lighting_me
         labels[task] = label
         markers[task] = study
     reload_pose = markers.get("body") in ("reload-play", "reload-male", "reload-both-play", "reload-both-male")
-    protected = markers.get("body", "").startswith(("protected-", "rescue-", "auto-", "adapt-", "bilateral-"))
+    protected = markers.get("body", "").startswith(("protected-", "rescue-", "auto-", "adapt-", "bilateral-", "selective-"))
     if protected and ("-plain-" in markers["body"]) == ("BepInEx/plugins/KKABMX.dll" in PROFILES[WORK][1]):
         raise ValueError("Use plain without ABMX and short/long with ABMX")
     reload_pose = reload_pose or protected
@@ -362,7 +372,7 @@ def queue(tasks, out, persistence=False, joint=False, sync_ik=False, lighting_me
         for task in tasks:
             target = out / labels[task]
             shutil.copyfile(batch / task / "observations.jsonl", target / "observations.jsonl")
-            if task == "material" and (lighting_me or queue_cards or markers.get("material") in ("uv-reload", "uv-donor")):
+            if task == "material" and (lighting_me or queue_cards or markers.get("material") in ("uv-reload", "uv-donor", "uv-submesh-reload", "uv-single-reload")):
                 cards = ("队列切换.png", "队列还原.png") if queue_cards else ("贴图改动.png", "贴图还原.png")
                 for name in cards:
                     card = batch / task / name

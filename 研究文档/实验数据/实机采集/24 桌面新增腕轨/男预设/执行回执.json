@@ -1,0 +1,276 @@
+{
+  "mcp": {
+    "successes": 10,
+    "rejections": 5,
+    "protocol": "2025-11-25",
+    "tools": [
+      "kkai_add_wrists",
+      "kkai_draft",
+      "kkai_environment",
+      "kkai_keys",
+      "kkai_layout",
+      "kkai_objects",
+      "kkai_preflight",
+      "kkai_scene",
+      "kkai_tracks"
+    ],
+    "exit": 0
+  },
+  "embedded": {
+    "executions": [
+      {
+        "added": 1,
+        "batch": "desktop-KkaiBatch12773887da884a4e89b25e7fa53736aa-copy",
+        "cardSHA256": "be35053e03ec9172382c50e958fb3664fe2dc1e1bc748caa05b62572e526c39e",
+        "clean": true,
+        "clock": 0.25,
+        "draftSHA256": "71581438ddb83a100a14c7f8e514a2e8e8c4c876020e7167e89bad6a4e3841c1",
+        "frames": 61,
+        "id": "copy",
+        "keys": 9,
+        "removed": 0,
+        "restored": false,
+        "savedTimelineSHA256": "c89a60f327fd7749892baca61e3401f75fd78c86666ec878df1ae9cc5a3c1c8b",
+        "session": "4b655d9f37624000a3466ead09d94266",
+        "sourceSHA256": "75fae61052f2881b902743c4d810db222c8d49c6a0dc05c8fe5719bc1e1e7437",
+        "status": "saved",
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      {
+        "added": 2,
+        "batch": "desktop-KkaiBatch12773887da884a4e89b25e7fa53736aa-pair",
+        "cardSHA256": "477015f5d6d0ab960f47f5ae370b703c4dfd04587b0db837ea4efa237e407361",
+        "clean": true,
+        "clock": 0.25,
+        "draftSHA256": "27f22cf790f47f5f1494baa59c8b63bacfa344f998fc93de92fb0bd2a008e4aa",
+        "frames": 61,
+        "id": "pair",
+        "keys": 12,
+        "removed": 0,
+        "restored": false,
+        "savedTimelineSHA256": "ebef02d2301980848a6cb36451395586eb131d7cb779ee64a94c8e1b76113cc6",
+        "session": "3782a379f82c4eae99224637b6e8044a",
+        "sourceSHA256": "75fae61052f2881b902743c4d810db222c8d49c6a0dc05c8fe5719bc1e1e7437",
+        "status": "saved",
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      }
+    ],
+    "answer": "收到工具回执",
+    "calls": [
+      "kkai_add_wrists",
+      "kkai_add_wrists"
+    ],
+    "drafts": null,
+    "layouts": null
+  },
+  "scene": {
+    "draftTracks": {
+      "character": 2
+    },
+    "durationSeconds": 10,
+    "environmentComplete": true,
+    "keys": 6,
+    "mode": "offline",
+    "objectTypes": {
+      "Character / 角色": 2
+    },
+    "objects": 2,
+    "sceneVersion": "1.0.4.2",
+    "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df",
+    "tracks": 2,
+    "tracksPerDomain": {
+      "character": 2
+    }
+  },
+  "jobs": {
+    "copy": {
+      "request": {
+        "id": "copy",
+        "targets": [
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": 8
+          }
+        ]
+      },
+      "receipt": {
+        "added": 1,
+        "batch": "desktop-KkaiBatch12773887da884a4e89b25e7fa53736aa-copy",
+        "cardSHA256": "be35053e03ec9172382c50e958fb3664fe2dc1e1bc748caa05b62572e526c39e",
+        "clean": true,
+        "clock": 0.25,
+        "draftSHA256": "71581438ddb83a100a14c7f8e514a2e8e8c4c876020e7167e89bad6a4e3841c1",
+        "frames": 61,
+        "id": "copy",
+        "keys": 9,
+        "removed": 0,
+        "restored": false,
+        "savedTimelineSHA256": "c89a60f327fd7749892baca61e3401f75fd78c86666ec878df1ae9cc5a3c1c8b",
+        "session": "4b655d9f37624000a3466ead09d94266",
+        "sourceSHA256": "75fae61052f2881b902743c4d810db222c8d49c6a0dc05c8fe5719bc1e1e7437",
+        "status": "saved",
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "logSHA256": "115b516af8aceb6cd0ddc0b8d4250cac87fa51b51a2fabc453a3033712e3eb21"
+    },
+    "pair": {
+      "request": {
+        "id": "pair",
+        "targets": [
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": 8
+          },
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": -6
+          }
+        ]
+      },
+      "receipt": {
+        "added": 2,
+        "batch": "desktop-KkaiBatch12773887da884a4e89b25e7fa53736aa-pair",
+        "cardSHA256": "477015f5d6d0ab960f47f5ae370b703c4dfd04587b0db837ea4efa237e407361",
+        "clean": true,
+        "clock": 0.25,
+        "draftSHA256": "27f22cf790f47f5f1494baa59c8b63bacfa344f998fc93de92fb0bd2a008e4aa",
+        "frames": 61,
+        "id": "pair",
+        "keys": 12,
+        "removed": 0,
+        "restored": false,
+        "savedTimelineSHA256": "ebef02d2301980848a6cb36451395586eb131d7cb779ee64a94c8e1b76113cc6",
+        "session": "3782a379f82c4eae99224637b6e8044a",
+        "sourceSHA256": "75fae61052f2881b902743c4d810db222c8d49c6a0dc05c8fe5719bc1e1e7437",
+        "status": "saved",
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "logSHA256": "49e1a4db48d669e9c8623368aed2f2144dc111f164e8153ee8b98ba4ee4295c8"
+    },
+    "conflict": {
+      "request": {
+        "id": "conflict",
+        "targets": [
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": 8
+          },
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "degrees": 4
+          }
+        ]
+      },
+      "receipt": {
+        "added": 1,
+        "batch": "desktop-KkaiBatch12773887da884a4e89b25e7fa53736aa-conflict",
+        "clean": true,
+        "clock": 0.25,
+        "conflict": {
+          "dictKey": 0,
+          "guideObjectPath": "cf_t_hand_L(work)",
+          "degrees": 4
+        },
+        "draftSHA256": "a2ef522b85b63f0529a7e85d3fec0c341bbe84879722ad5833751c57ab360716",
+        "frames": 0,
+        "id": "conflict",
+        "removed": 1,
+        "restored": true,
+        "session": "691d25a0aefc430e8f60fa84b76b4283",
+        "sourceSHA256": "75fae61052f2881b902743c4d810db222c8d49c6a0dc05c8fe5719bc1e1e7437",
+        "status": "rolled_back",
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "logSHA256": "87440e7d1b4a304163879c50c1dea2828b799f8340bd26fda15a95ae44591fd9"
+    },
+    "cancel": {
+      "request": {
+        "id": "cancel",
+        "targets": [
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": 8
+          },
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": -6
+          }
+        ]
+      },
+      "receipt": {
+        "added": 2,
+        "batch": "desktop-KkaiBatch12773887da884a4e89b25e7fa53736aa-cancel",
+        "clean": true,
+        "clock": 0.25,
+        "draftSHA256": "27f22cf790f47f5f1494baa59c8b63bacfa344f998fc93de92fb0bd2a008e4aa",
+        "frames": 1,
+        "id": "cancel",
+        "removed": 2,
+        "restored": true,
+        "session": "50434f9d6c1046a7bc7f3e7ad3f6480b",
+        "sourceSHA256": "75fae61052f2881b902743c4d810db222c8d49c6a0dc05c8fe5719bc1e1e7437",
+        "status": "cancelled",
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "logSHA256": "362fd486cce1c3669bc83cca651c9cd371ef05575a1a3037e3fd9ba9f70fb129"
+    },
+    "retry": {
+      "request": {
+        "id": "retry",
+        "targets": [
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": 8
+          },
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": -6
+          }
+        ]
+      },
+      "receipt": {
+        "added": 2,
+        "batch": "desktop-KkaiBatch12773887da884a4e89b25e7fa53736aa-retry",
+        "cardSHA256": "112b8cbcfc9b63cefb9c0e14122bee341964613e4d08a8044187ecb1a138a1ae",
+        "clean": true,
+        "clock": 0.25,
+        "draftSHA256": "27f22cf790f47f5f1494baa59c8b63bacfa344f998fc93de92fb0bd2a008e4aa",
+        "frames": 61,
+        "id": "retry",
+        "keys": 12,
+        "removed": 0,
+        "restored": false,
+        "savedTimelineSHA256": "ebef02d2301980848a6cb36451395586eb131d7cb779ee64a94c8e1b76113cc6",
+        "session": "d1058be3a02a4c41bdd8d250a4f30f03",
+        "sourceSHA256": "75fae61052f2881b902743c4d810db222c8d49c6a0dc05c8fe5719bc1e1e7437",
+        "status": "saved",
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "logSHA256": "44c3b3d340df7112a77baaf72ea52abefbb170dd5cbf7725ddf0940b49f5d2da"
+    }
+  },
+  "otherCard": {
+    "protocol": "2025-11-25",
+    "tools": [
+      "kkai_draft",
+      "kkai_environment",
+      "kkai_keys",
+      "kkai_layout",
+      "kkai_objects",
+      "kkai_preflight",
+      "kkai_scene",
+      "kkai_tracks"
+    ],
+    "exit": 0
+  },
+  "sourceUnchanged": true
+}

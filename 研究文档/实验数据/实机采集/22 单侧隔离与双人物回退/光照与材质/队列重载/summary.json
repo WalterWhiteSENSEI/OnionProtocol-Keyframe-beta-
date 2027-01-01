@@ -1,0 +1,49 @@
+{
+  "session": "0de8cadcf33d43f29136f2f85d00a4a7",
+  "sha256": "ce7abb8791336c746da6b8409227e7f15931a7cfcb3eb3a417f4d5c41d77b7d4",
+  "cleanup": true,
+  "profile": "精简",
+  "asset": "p_koi_stu_con08_00",
+  "cards": {
+    "贴图改动.png": {
+      "sha256": "1ea4ea1be36e97b099fec85c97f6d4f7dc72ac96f104f350274ecd9780a92648",
+      "bytes": 4207,
+      "frames": [
+        693,
+        746
+      ]
+    },
+    "贴图还原.png": {
+      "sha256": "a27ab9cccc4a34f4af04dbd3250cba585ffbe9cfe07d0f2937a0663dd6b6494d",
+      "bytes": 3959,
+      "frames": [
+        762,
+        815
+      ]
+    }
+  },
+  "generations": 3,
+  "existing_slots": [
+    0,
+    2
+  ],
+  "test_slot": 1,
+  "records_by_stage": {
+    "initial": 0,
+    "existing": 1,
+    "changed": 2,
+    "reloaded": 2,
+    "removed": 1,
+    "repaired": 1,
+    "verified": 1,
+    "undo": 0,
+    "final": 0
+  },
+  "existing_override_persisted": true,
+  "removed_still_bound": true,
+  "restored_after_reload": true,
+  "source": "reloaded_peer_matching_slot",
+  "original_uv_restored": true,
+  "control_unchanged": true,
+  "remaining_records": 0
+}

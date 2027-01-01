@@ -1,0 +1,163 @@
+{
+  "sourceSHA256": "6a88cbf7245424a72731ea5f709f6d2448a4c0a69cbb824c2ea87939ae495506",
+  "toleranceDeg": 0.01,
+  "jobs": {
+    "cancel": {
+      "status": "cancelled",
+      "frames": 30,
+      "added": 1,
+      "removed": 1,
+      "pausedSeconds": 0.25,
+      "maxStepSeconds": 0.019989013,
+      "lastPlaybackSeconds": 0.500091553,
+      "nearPeakSeconds": 0.500091553,
+      "hands": {
+        "0_R": {
+          "axis": "x",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006261322271922645,
+            "target": 0.0006260141146423792,
+            "bone": 0.0006277189638430739
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          },
+          "nearPeakDeg": {
+            "input": 8.0,
+            "target": 7.99999917440177,
+            "bone": 7.999998375051663
+          }
+        },
+        "0_L": {
+          "axis": "z",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006257722271915672,
+            "target": 0.0006255907635782753,
+            "bone": 0.0006258796944702038
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          },
+          "nearPeakDeg": {
+            "input": 7.9999980000000015,
+            "target": 7.999997539734246,
+            "bone": 7.999996888153485
+          }
+        },
+        "136_R": {
+          "axis": "x",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 0.0002798491704046044,
+            "target": 0.0002795486806175568,
+            "bone": 0.000279787275195292
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          },
+          "nearPeakDeg": {
+            "input": -5.999999999999998,
+            "target": -6.0000109374757775,
+            "bone": -6.000011001468986
+          }
+        },
+        "136_L": {
+          "axis": "z",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 0.00026319161160306455,
+            "target": 0.000252253166520186,
+            "bone": 0.00025305281111482903
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          },
+          "nearPeakDeg": {
+            "input": -5.999999999999998,
+            "target": -6.0000109374757775,
+            "bone": -6.000011482093912
+          }
+        }
+      }
+    },
+    "retry": {
+      "status": "saved",
+      "frames": 60,
+      "added": 1,
+      "removed": 0,
+      "pausedSeconds": 0.25,
+      "maxStepSeconds": 0.019134521000000015,
+      "lastPlaybackSeconds": 1.00003052,
+      "nearPeakSeconds": 0.5013733,
+      "hands": {
+        "0_R": {
+          "axis": "x",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006262878701148466,
+            "target": 0.0006264744208154349,
+            "bone": 0.0006270121960708643
+          },
+          "nearPeakDeg": {
+            "input": 7.999819760000001,
+            "target": 7.999820094013524,
+            "bone": 7.999820391475785
+          }
+        },
+        "0_L": {
+          "axis": "z",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006252878701148533,
+            "target": 0.0006254591585071499,
+            "bone": 0.0006261130433758147
+          },
+          "nearPeakDeg": {
+            "input": 7.999819760000001,
+            "target": 7.999820094013524,
+            "bone": 7.999819408138912
+          }
+        },
+        "136_R": {
+          "axis": "x",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 0.00027735245794881897,
+            "target": 0.0002703597772491138,
+            "bone": 0.0002703597775744586
+          },
+          "nearPeakDeg": {
+            "input": -5.999878000000023,
+            "target": -5.999874340591367,
+            "bone": -5.999874584085096
+          }
+        },
+        "136_L": {
+          "axis": "z",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 0.00027735245794881897,
+            "target": 0.0002703597772491138,
+            "bone": 0.0002699097627680386
+          },
+          "nearPeakDeg": {
+            "input": -5.999878000000023,
+            "target": -5.999874340591367,
+            "bone": -5.999874705309213
+          }
+        }
+      }
+    }
+  },
+  "frames": 90
+}

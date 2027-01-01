@@ -48,11 +48,18 @@ BILATERAL_ANGLES = {
     "auto_pair_drop_left": (.55, .50), "auto_pair_retry": (.55, .50),
     "auto_pair_drop_right": (-.50, -.535), "auto_pair_retry_nn": (-.50, -.535),
 }
-FEEDBACK_POLICIES = ADAPT_ANGLES.keys() | BILATERAL_ANGLES.keys()
+SELECTIVE_ANGLES = {
+    "auto_pair_pass": BILATERAL_ANGLES["auto_pair_pass"],
+    "auto_only_rp": (.55, -.52), "auto_only_rn": (-.50, -.52),
+    "auto_only_lp": (.47, .50), "auto_only_ln": (.47, -.535),
+}
+PAIR_ANGLES = {**BILATERAL_ANGLES, **SELECTIVE_ANGLES}
+FEEDBACK_POLICIES = ADAPT_ANGLES.keys() | PAIR_ANGLES.keys()
 TRACK_POLICIES = {"protected": PROTECTED_POLICIES, "rescue": RESCUE_POLICIES,
-                  "auto": tuple(AUTO_ANGLES), "adapt": tuple(ADAPT_ANGLES), "bilateral": tuple(BILATERAL_ANGLES)}
+                  "auto": tuple(AUTO_ANGLES), "adapt": tuple(ADAPT_ANGLES), "bilateral": tuple(BILATERAL_ANGLES),
+                  "selective": tuple(SELECTIVE_ANGLES)}
 RELOAD_ANGLES = {"edge": .5, "edge_left": .5, "fine": .47, "fine_left": .47, "hint_left": .5, **ADAPT_ANGLES}
-RELOAD_GROUPS = dict.fromkeys((*RELOAD_BOTH, *RELOAD_ANGLES, *BILATERAL_ANGLES), 30)
+RELOAD_GROUPS = dict.fromkeys((*RELOAD_BOTH, *RELOAD_ANGLES, *PAIR_ANGLES), 30)
 ANGLE_GROUPS = {**MIRRORED, **RELOAD_GROUPS}
 
 
@@ -203,9 +210,11 @@ def check_pose(reference, bend, policy, fk, *others):
     if policy == "reload_base":
         left = fk["left_bend_deg"]
         expected[[0, 1, 3, 4], 1] += [6., -12., -.5 * left, left]
-    elif policy in RELOAD_ANGLES or policy in BILATERAL_ANGLES:
-        if policy in BILATERAL_ANGLES:
-            changes = zip((0, 3), BILATERAL_ANGLES[policy], strict=True)
+        if "raised_wrist" in fk:
+            expected[[0, 3], 2] += [15., -10.]
+    elif policy in RELOAD_ANGLES or policy in PAIR_ANGLES:
+        if policy in PAIR_ANGLES:
+            changes = zip((0, 3), PAIR_ANGLES[policy], strict=True)
         else:
             changes = [(3 if policy.endswith("_left") else 0, RELOAD_ANGLES[policy])]
         for shoulder, degrees in changes:
@@ -373,13 +382,13 @@ def check_adjustment(events, policy, samples, fk, copied, returned, adjustment):
         require(returned["joints"][index]["raw_pos"] == original["raw_pos"], "肩输入未还原")
 
 
-def wrist_track(track, registration, copied):
-    hand = copied["joints"][5]
+def wrist_track(track, registration, copied, wrist):
+    hand = copied["joints"][wrist]
     require(registration["frame"] == track["frame"] == copied["frame"] and
             registration["actor"] == copied["actor"] and registration["owner"] == "Timeline" and
             registration["model"] == "guideObjectRot" and registration["tracks"] == copied["tracks"] + 1 and
             registration["guide"] == track["guide"] == hand["ik_key"] and registration["hash"] == track["hash"],
-            "左腕 IK 旋转轨绑定错误")
+            "腕部 IK 旋转轨绑定错误")
     angles = np.asarray(hand["raw_rot"])
     return interpolator(track, [0, .5], [angles, angles + [0, 0, 6]])
 
@@ -406,10 +415,10 @@ def auto_goal(fk, pose, index):
     return index, point, axis, twist, degrees, goal
 
 
-def check_auto_hint(events, group, gates, policy, trigger, gate_angles):
+def check_auto_hint(events, group, gates, policy, trigger, gate_angles, wrist):
     fk, copied, *samples, _ = group
     records = [r for r in events if r["event"] == "auto_hint"]
-    bilateral = policy in BILATERAL_ANGLES
+    bilateral = policy in PAIR_ANGLES
     expected = []
     if trigger is not None:
         angles = gate_angles[trigger]
@@ -453,7 +462,7 @@ def check_auto_hint(events, group, gates, policy, trigger, gate_angles):
     if records:
         result.update(wait=trigger + 1, peak_before_deg=max(gate_angles[trigger]),
                       peak_after_deg=max(gate_angles[trigger + 1]))
-    # 当帧预检之后才写入，下一帧起验证实际目标，腕轨仅可改动左手旋转。
+    # 当帧预检之后才写入，下一帧起验证实际目标，腕轨仅可改动所选手腕旋转。
     drift = {1: 0., 4: 0.}
     inputs = [j["raw_pos"] for j in copied["joints"]]
     targets = [j["world"]["p"] for j in fk["joints"]]
@@ -464,7 +473,7 @@ def check_auto_hint(events, group, gates, policy, trigger, gate_angles):
                 targets[elbow] = goal
         for j, (original, actual) in enumerate(zip(copied["joints"], pose["joints"], strict=True)):
             require(actual["raw_pos"] == inputs[j] and
-                    ((j == 5 and pose["stage"] == "play") or actual["raw_rot"] == original["raw_rot"]),
+                    ((j == wrist and pose["stage"] == "play") or actual["raw_rot"] == original["raw_rot"]),
                     "自动调肘前后出现意外 IK 输入")
             if j in (1, 4):
                 drift[j] = max(drift[j], distance(targets[j], actual["guide"]["p"]),
@@ -480,8 +489,50 @@ def check_auto_hint(events, group, gates, policy, trigger, gate_angles):
     return result
 
 
+def check_isolation(case, group, gate_angles, wrist_side):
+    """以预检写入前的同一帧为参照，核对未调肘的手臂。"""
+    _, copied, *samples, returned = group
+    feedback = case["feedback"]
+    changed = {item["index"] for item in feedback["corrections"]}
+    start = feedback.get("wait", len(gate_angles)) - 1
+    result = {}
+    for side, index in (("right", 0), ("left", 3)):
+        if index in changed:
+            continue
+        elbow = copied["joints"][index + 1]
+        controls = [pose["joints"][index + 1] for pose in (*samples, returned)]
+        input_u = max(distance(elbow["raw_pos"], j["raw_pos"]) for j in controls)
+        input_deg = max(distance(elbow["raw_rot"], j["raw_rot"]) for j in controls)
+        guide = max(distance(elbow["guide"]["p"], j["guide"]["p"]) for j in controls)
+        solver = max(distance(elbow["solver"]["p"], j["solver"]["p"]) for j in controls)
+        require(input_u == input_deg == 0 and max(guide, solver) < 2e-7,
+                "未调肘一侧的 IK 输入或目标发生变化")
+        arm = slice(index, index + 3)
+        reference = samples[start]["joints"][arm]
+        position, rotation, wrist = 0., 0., 0.
+        for i, pose in enumerate(samples[start + 1:], start=start + 1):
+            delta = gap(reference, pose["joints"][arm])
+            position = max(position, *delta["position_u"])
+            if side == wrist_side and pose["stage"] == "play":
+                # 播放侧腕跟随旋转轨，肩肘仍与预检姿态逐帧比较。
+                wrist = max(wrist, case[side]["samples"][i]["wrist_track_error_deg"]["bone"])
+                rotation = max(rotation, *delta["angle_deg"][:2])
+            else:
+                rotation = max(rotation, *delta["angle_deg"])
+        require(position <= POSITION_U and max(rotation, wrist) <= ANGLE_DEG,
+                "未调肘一侧骨点变化或腕部跟轨误差超限")
+        peaks = [max(angles[arm]) for angles in gate_angles]
+        result[side] = dict(input_u=input_u, input_deg=input_deg, guide_u=guide, solver_u=solver,
+                            max_position_u=position, max_angle_deg=rotation, max_wrist_error_deg=wrist,
+                            peak_before_deg=peaks[start], peak_after_deg=peaks[start + 1] if start + 1 < len(peaks) else None,
+                            peak_last_deg=peaks[-1])
+    return result
+
+
 def playback_case(rows, group, reference, mode, bend, policy, existing_tracks=0):
     fk, copied, *samples, returned = group
+    wrist = reference.get("raised_wrist", 5)
+    wrist_side = "right" if wrist == 2 else "left"
     events = [r for r in rows[1:] if fk["frame"] <= r["frame"] <= returned["frame"]]
     track = one(events, "event", "bone_track")
     launch = one(events, "event", "bone_launch")
@@ -500,7 +551,7 @@ def playback_case(rows, group, reference, mode, bend, policy, existing_tracks=0)
             all(r["tracks"] == existing_tracks and r["duration"] == initial["duration"]
                 for r in [fk, copied, stop, returned])
             and stop["frame"] == samples[-1]["frame"] and stop["selection"] and
-            stop["hand"] == copied["joints"][5]["raw_rot"], "开播前时钟变化或停止后未复原")
+            stop["hand"] == copied["joints"][wrist]["raw_rot"], "开播前时钟变化或停止后未复原")
     require(all(r["tracks"] == existing_tracks + 1 and r["duration"] == duration for r in samples) and
             (not played if launch["timeout"] else len(played) >= 15 and played[-1]["clock"] >= .5),
             "未覆盖连续播放或超时后仍播放")
@@ -513,7 +564,7 @@ def playback_case(rows, group, reference, mode, bend, policy, existing_tracks=0)
         restored = case[side]["returned"]
         require(max(restored["position_u"]) <= POSITION_U and max(restored["angle_deg"]) <= ANGLE_DEG,
                 "实播后 FK 骨点未恢复")
-    curve = wrist_track(track, one(events, "event", "registered"), copied)
+    curve = wrist_track(track, one(events, "event", "registered"), copied, wrist)
     previous = launch["clock"]
     clock_errors = []
     passed = []
@@ -550,8 +601,8 @@ def playback_case(rows, group, reference, mode, bend, policy, existing_tracks=0)
                     if trigger is None and met and ANGLE_DEG < max(angles) <= .7 and i < 14:
                         trigger = i
             else:
-                # The left wrist follows the moving track once the clock starts.
-                angles[-1] = angle(curve(min(pose["clock"], .5)).as_quat(), pose["joints"][5]["world"]["q"])
+                # The selected wrist follows the moving track once the clock starts.
+                angles[wrist] = angle(curve(min(pose["clock"], .5)).as_quat(), pose["joints"][wrist]["world"]["q"])
             met = met and max(angles) <= ANGLE_DEG
         for side in ("left", "right"):
             case[side]["samples"][i]["both_arms_met"] = met
@@ -560,7 +611,7 @@ def playback_case(rows, group, reference, mode, bend, policy, existing_tracks=0)
                     and gate["passed"] == met == (i + 1 == delay and not launch["timeout"]), "前置判定或开播时刻错误")
             continue
         t = pose["clock"]
-        if policy in BILATERAL_ANGLES:
+        if policy in PAIR_ANGLES:
             # Unity Time.time 的 JSON 数字支持单精度往返，先还原时间戳再计算帧间时差。
             elapsed = float(np.float32(pose["time"]) - np.float32(launch["time"]))
         else:
@@ -569,9 +620,9 @@ def playback_case(rows, group, reference, mode, bend, policy, existing_tracks=0)
         require(pose["playing"] and previous < t < duration and clock_errors[-1] < .001,
                 "播放时钟未连续推进")
         previous = t
-        hand = pose["joints"][5]
+        hand = pose["joints"][wrist]
         expected = curve(min(t, .5)).as_quat()
-        sample = case["left"]["samples"][i]
+        sample = case[wrist_side]["samples"][i]
         sample["wrist_track_error_deg"] = dict(input=angle(expected, guide_rotation(hand["raw_rot"]).as_quat()),
                                               guide=angle(expected, hand["guide"]["q"]),
                                               target=angle(expected, hand["solver"]["q"]),
@@ -580,17 +631,22 @@ def playback_case(rows, group, reference, mode, bend, policy, existing_tracks=0)
     if strict:
         check_adjustment(events, policy, samples, fk, copied, returned, adjustment)
     if policy in FEEDBACK_POLICIES:
-        case["feedback"] = check_auto_hint(events, group, gates, policy, trigger, gate_angles)
-    errors = [s["wrist_track_error_deg"] for s in case["left"]["samples"][delay:]]
+        case["feedback"] = check_auto_hint(events, group, gates, policy, trigger, gate_angles, wrist)
+        if rows[0]["study"].startswith("selective-"):
+            case["isolation"] = check_isolation(case, group, gate_angles, wrist_side)
+    errors = [s["wrist_track_error_deg"] for s in case[wrist_side]["samples"][delay:]]
     maxima = {key: max(r[key] for r in errors) for key in errors[0]} if errors else None
     first = next((i + 1 for i, ok in enumerate(passed) if ok), None)
-    travel = case["left"]["samples"][-1]["fk_delta"]["angle_deg"][2] if played else None
+    travel = case[wrist_side]["samples"][-1]["fk_delta"]["angle_deg"][2] if played else None
     driven = bool(played) and max(maxima.values()) <= ANGLE_DEG and abs(travel - 6) <= ANGLE_DEG
     case["playback"] = dict(policy=policy, delay=delay, timeout=launch["timeout"], frames=len(played),
                             end_clock=previous, first_ready_frame=first,
                             failed_frames=[i + 1 for i, ok in enumerate(passed) if not ok],
                             max_clock_error_s=max(clock_errors, default=None), max_track_error_deg=maxima,
                             wrist_travel_deg=travel, wrist_driven=driven, restored=True)
+    if "raised_wrist" in reference:
+        case["playback"]["wrist_side"] = wrist_side
+        require(not played or (driven and all(passed)), "非中立肩位实播中腕轨或双臂误差超限")
     return case
 
 
@@ -775,6 +831,26 @@ def check_elbow_hint(rows, group, base):
                 final_bone_error_u=distance(goal, samples[-1]["world"]["p"]), reset_error_u=reset_error)
 
 
+def check_raised_shoulders(record, base, neutral):
+    joints = base["joints"]
+    hand = joints[base["raised_wrist"]]
+    require((record["mode"], record["frame"], record["actor"]) == (base["mode"], base["frame"], base["actor"])
+            and (record["right_z"], record["left_z"]) == (15., -10.)
+            and (record["wrist"], record["guide"]) == (hand["bone"], hand["ik_key"])
+            and record["right_input"] == joints[0]["input"] and record["left_input"] == joints[3]["input"],
+            "抬肩起姿、驱动腕或绑定回执不符")
+    result = dict(wrist=hand["bone"], guide=hand["ik_key"])
+    for name, index in (("right", 0), ("left", 3)):
+        shoulder, elbow, wrist = joints[index:index + 3]
+        origin = neutral["joints"][index:index + 3]
+        rise = [joint["world"]["p"][1] - old["world"]["p"][1]
+                for joint, old in zip((elbow, wrist), origin[1:], strict=True)]
+        require(rise[1] > rise[0] > 0, "抬肩后肘腕世界高度未增加")
+        result[name] = dict(z_deg=record[name + "_z"], elbow_rise_u=rise[0], wrist_rise_u=rise[1],
+                            local_delta_deg=angle(origin[0]["local_q"], shoulder["local_q"]))
+    return result
+
+
 def reload_study(rows):
     build, start = rows[:2]
     profile = build["profile"]
@@ -790,8 +866,14 @@ def reload_study(rows):
     bindings = [r for r in rows if r["event"] == "binding"]
     study = build["study"].rsplit("-", 1)[0]
     protocol, _, scale = study.partition("-")
+    scale, _, variant = scale.partition("-")
+    raised = [r for r in rows if r["event"] == "raised_shoulders"]
+    raised_wrist = {"raisedleft": 5, "raisedright": 2}.get(variant)
+    require((not variant and not raised) or
+            (protocol == "selective" and raised_wrist is not None and len(raised) == 2),
+            "非中立肩位分组或回执数量错误")
     rescue = protocol == "rescue"
-    automatic = protocol in ("auto", "adapt", "bilateral")
+    automatic = protocol in ("auto", "adapt", "bilateral", "selective")
     protected = protocol in TRACK_POLICIES
     existing_tracks = int(protected)
     if protected:
@@ -829,6 +911,7 @@ def reload_study(rows):
     require([r["event"] for r in rows if r["event"] in lifecycle] == lifecycle, "重载、绑定、预判或复位顺序不符")
     cases, predictions, restorations, bases = [], [], [], []
     endpoints, hints = {}, {}
+    elevations = {}
     index = 1
     for actor, binding in zip(actors, bindings, strict=True):
         mode = actor["mode"]
@@ -846,6 +929,9 @@ def reload_study(rows):
                 binding["initial"] == shoulder["input"] and
                 len({j[k] for j in base["joints"] for k in ("fk_key", "ik_key")}) == 12,
                 "非对称起姿或重绑对象不符")
+        if raised_wrist is not None:
+            base["raised_wrist"] = raised_wrist
+            elevations[mode] = check_raised_shoulders(raised[len(bases) - 1], base, neutral)
         check_pose(neutral, 0, "reload_base", base)
         begin = index - 1 if mode == "original" else index
         index += 1
@@ -899,8 +985,8 @@ def reload_study(rows):
             controls = {}
             previews = (p for p in group if p["stage"] == "preview")
             for policy, preview in zip(policies, previews, strict=True):
-                if policy in BILATERAL_ANGLES:
-                    key = BILATERAL_ANGLES[policy]
+                if policy in PAIR_ANGLES:
+                    key = PAIR_ANGLES[policy]
                 else:
                     key = (policy.endswith("_left"), ADAPT_ANGLES[policy])
                 repeat = preview["joints"]
@@ -934,6 +1020,8 @@ def reload_study(rows):
     if protected:
         result["length"] = protected_lengths(rows, neutral, bases, scale)
         result["protected_track"] = protected_camera(rows, poses)
+    if elevations:
+        result["raised_shoulders"] = elevations
     if rescue:
         result["hints"] = hints
     return result

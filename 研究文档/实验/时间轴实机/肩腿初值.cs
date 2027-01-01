@@ -11,6 +11,9 @@ using static KkaiReadOnlyCapture;
 public sealed partial class TimelineProbe
 {
     string protectedStudy;
+    bool RaisedShoulders => protectedStudy != null &&
+        (protectedStudy.Contains("-raisedleft-") || protectedStudy.Contains("-raisedright-"));
+    int PlaybackWrist => protectedStudy != null && protectedStudy.Contains("-raisedright-") ? 2 : 5;
     Timeline.Interpolable protectedTrack, originalTrack;
     int BaseTracks { get { return protectedTrack == null ? 0 : 1; } }
 
@@ -310,14 +313,14 @@ public sealed partial class TimelineProbe
     IEnumerable<object> BonePlay(string mode, int bend, string policy, OCIChar.IKInfo[] arms,
                                  Vector3[] fk, Quaternion[] orientations)
     {
-        var hand = arms[5].guideObject;
+        var hand = arms[PlaybackWrist].guideObject;
         var initialRot = hand.changeAmount.rot;
         var shoulders = new[] { 0, 3 };
         var initialPos = shoulders.Select(i => arms[i].guideObject.changeAmount.pos).ToArray();
         bool corrected = false;
         var previous = GuideObjectManager.Instance.selectObject;
         if (!hand.enableRot || registry.Count != BaseTracks || Clock.isPlaying || Clock.playbackTime != startTime)
-            throw new InvalidOperationException("Unexpected left wrist or Timeline state");
+            throw new InvalidOperationException("Unexpected wrist or Timeline state");
         try
         {
             GuideObjectManager.Instance.selectObject = hand;
@@ -400,7 +403,7 @@ public sealed partial class TimelineProbe
         finally
         {
             if (Clock.isPlaying) Clock.Stop();
-            // This track owns the left IK wrist only. Keep the per-trial right FK pose.
+            // Restore only the selected IK wrist and the trial's temporary track.
             RestoreTimeline(protectedTrack);
             hand.changeAmount.rot = initialRot;
             if (policy == "feedback")
@@ -674,6 +677,10 @@ public sealed partial class TimelineProbe
     {
         switch (policy)
         {
+            case "auto_only_rp": return new Vector2(.55f, -.52f);
+            case "auto_only_rn": return new Vector2(-.50f, -.52f);
+            case "auto_only_lp": return new Vector2(.47f, .50f);
+            case "auto_only_ln": return new Vector2(.47f, -.535f);
             case "auto_pair_pass": return new Vector2(.47f, -.52f);
             case "auto_pair_pn": return new Vector2(.55f, -.535f);
             case "auto_pair_np": return new Vector2(-.50f, .50f);
@@ -701,6 +708,7 @@ public sealed partial class TimelineProbe
         var fk = arms.Select(t => Bone(t.boneObject.name).guideObject.changeAmount).ToArray();
         bool protect = protectedStudy != null;
         float leftAngle = protect ? 12f : 42f;
+        const float rightRaise = 15f, leftRaise = -10f;
         CheckCameraTrack(mode, "bound");
         Write("reload_actor", "mode", mode, "actor", actor.objectInfo.dicKey,
               "instance", actor.charInfo.GetInstanceID(), "sex", (int)actor.charInfo.sex);
@@ -716,10 +724,20 @@ public sealed partial class TimelineProbe
             fk[1].rot -= Vector3.up * 12;
             fk[3].rot -= Vector3.up * (leftAngle * .5f);
             fk[4].rot += Vector3.up * leftAngle;
+            if (RaisedShoulders)
+            {
+                fk[0].rot += Vector3.forward * rightRaise;
+                fk[3].rot += Vector3.forward * leftRaise;
+            }
         }
         for (int i = 0; i < 30; ++i) yield return null;
         yield return end;
         if (protect) ProtectedLength(mode, arms[4].boneObject, false);
+        if (RaisedShoulders)
+            Write("raised_shoulders", "mode", mode, "actor", actor.objectInfo.dicKey,
+                "right_z", rightRaise, "left_z", leftRaise, "right_input", Vec(fk[0].rot),
+                "left_input", Vec(fk[3].rot), "wrist", arms[PlaybackWrist].boneObject.name,
+                "guide", arms[PlaybackWrist].guideObject.dicKey);
         BonePose(mode, 0, "before", protect && mode == "original" ? 75 : 30, arms);
         var baseline = fk.Select(g => g.rot).ToArray();
         var groups = actor.oiCharInfo.activeIK.ToArray();
@@ -741,6 +759,9 @@ public sealed partial class TimelineProbe
             policies = new List<string> { "auto_pass", "auto_pos_left", "auto_neg_left", "auto_pos",
                                           "auto_neg", "auto_drop_left", "auto_retry_left" };
         if (extended) policies.AddRange(new[] { "auto_outer_left", "auto_outer" });
+        bool selective = protect && protectedStudy.StartsWith("selective-", StringComparison.Ordinal);
+        if (selective)
+            policies = new List<string> { "auto_pair_pass", "auto_only_rp", "auto_only_rn", "auto_only_lp", "auto_only_ln" };
         bool bilateral = protect && protectedStudy.StartsWith("bilateral-", StringComparison.Ordinal);
         if (bilateral)
             policies = new List<string> { "auto_pair_pass", "auto_pair_pp", "auto_pair_pn", "auto_pair_np",
@@ -751,7 +772,7 @@ public sealed partial class TimelineProbe
             {
                 bool feedback = policy.StartsWith("auto_", StringComparison.Ordinal);
                 bool left = policy.EndsWith("_left", StringComparison.Ordinal);
-                if (bilateral)
+                if (bilateral || selective)
                 {
                     var angles = PairAngles(policy);
                     var rightChange = Vector3.up * 12 - HingeDelta(angles.x);
@@ -895,7 +916,7 @@ public sealed partial class TimelineProbe
     }
 
     // A batch may fail after keys have already been added. Only undo its own registrations.
-    void AddRotationBatch(params GuideObject[] targets)
+    void AddRotationBatch(Action<string> sample, params GuideObject[] targets)
     {
         var selection = GuideObjectManager.Instance;
         var prior = selection.selectObject;
@@ -905,6 +926,7 @@ public sealed partial class TimelineProbe
             foreach (var target in targets)
             {
                 selection.selectObject = target;
+                if (sample != null) sample("request");
                 var track = Register(target);
                 AddPoseKeys(track);
                 Write("batch_added", "guide", target.dicKey, "hash", track.GetHashCode(),
@@ -915,6 +937,7 @@ public sealed partial class TimelineProbe
         {
             for (int i = owned.Count - 1; i >= boundary; --i)
             {
+                if (sample != null) sample("removing");
                 RemoveOwnedTrack(owned[i]);
                 owned.RemoveAt(i);
             }
@@ -937,14 +960,7 @@ public sealed partial class TimelineProbe
             throw new IOException("Both IK wrists must be active");
         var selection = GuideObjectManager.Instance;
         selection.selectObject = left.guideObject;
-        if (existing == null)
-        {
-            existing = Register(left.guideObject);
-            var initialRot = left.guideObject.changeAmount.rot;
-            AddPoseKeys(existing);
-            existing.keyframes[.5f] = new Timeline.Keyframe(Quaternion.Euler(initialRot + 8f * Vector3.forward),
-                existing, AnimationCurve.EaseInOut(0, 0, 1, 1));
-        }
+        if (existing == null) existing = AddLeftCurve(8f);
         WristCheckpoint(mode, "before", existing, left);
         foreach (bool enabled in new[] { true, false })
         {
@@ -955,7 +971,7 @@ public sealed partial class TimelineProbe
             if (batch) selection.selectObject = right.guideObject;
             try
             {
-                if (batch) AddRotationBatch(right.guideObject, left.guideObject);
+                if (batch) AddRotationBatch(null, right.guideObject, left.guideObject);
                 else Register(left.guideObject);
             }
             catch (RotationConflict)
@@ -1006,58 +1022,193 @@ public sealed partial class TimelineProbe
         WristCheckpoint(mode, "stopped", existing, left);
     }
 
+    bool DuoStudy
+    {
+        get { return File.Exists(Path.Combine(directory, "duo-play")) ||
+                     File.Exists(Path.Combine(directory, "duo-male")); }
+    }
+
+    static OCIChar.IKInfo WristOf(OCIChar person, int index)
+    {
+        return person.listIKTarget.Single(a => a != null && a.boneObject && a.boneObject.name == Limbs[index]);
+    }
+
+    Timeline.Interpolable AddLeftCurve(float peak)
+    {
+        var hand = WristOf(actor, 5).guideObject;
+        GuideObjectManager.Instance.selectObject = hand;
+        var track = Register(hand);
+        var initialRot = hand.changeAmount.rot;
+        AddPoseKeys(track);
+        track.keyframes[.5f] = new Timeline.Keyframe(Quaternion.Euler(initialRot + peak * Vector3.forward),
+            track, AnimationCurve.EaseInOut(0, 0, 1, 1));
+        return track;
+    }
+
+    static void EnableWristIK(OCIChar person)
+    {
+        foreach (var target in person.listIKTarget)
+            if (target != null && target.boneObject && target.guideObject) target.CopyBone();
+        person.ActiveKinematicMode(OICharInfo.KinematicMode.FK, false, false);
+        var groups = ActiveGroups("arms_legs");
+        for (int i = 0; i < person.oiCharInfo.activeIK.Length; ++i)
+            person.oiCharInfo.activeIK[i] = ((int)groups & (1 << i)) != 0;
+        person.ActiveKinematicMode(OICharInfo.KinematicMode.IK, true, false);
+    }
+
+    object WristState(OCIChar person, OCIChar.IKInfo wrist, Timeline.Interpolable track, bool keys)
+    {
+        return Record("actor", person.objectInfo.dicKey, "person", person.charInfo.GetInstanceID(),
+            "root", Vec(person.guideObject.changeAmount.pos), "guide", wrist.guideObject.dicKey,
+            "bone", wrist.boneObject.name, "instance", wrist.boneObject.GetInstanceID(),
+            "bound", ReferenceEquals(track.oci, person) && ReferenceEquals(track.parameter, wrist.guideObject),
+            "same", ReferenceEquals(registry[track.GetHashCode()], track) && owned.Any(x => ReferenceEquals(x, track)),
+            "enabled", track.enabled, "hash", track.GetHashCode(), "keys", keys ? Keys(track) : null,
+            "input", Vec(wrist.guideObject.changeAmount.rot), "target", Quat(wrist.targetObject.rotation),
+            "rotation", Quat(wrist.boneObject.rotation));
+    }
+
+    IEnumerable<object> DuoConflict(string mode)
+    {
+        var left = WristOf(actor, 5);
+        var right = WristOf(actor, 2);
+        var watch = WristOf(peer, 5);
+        var primary = registry.Values.Single(x => ReferenceEquals(x.oci, actor));
+        var observer = registry.Values.Single(x => ReferenceEquals(x.oci, peer));
+        var selection = GuideObjectManager.Instance;
+        Action<string> sample = stage => Write("duo_sample", "mode", mode, "stage", stage,
+            "clock", Clock.playbackTime, "playing", Clock.isPlaying, "duration", Clock.duration,
+            "tracks", registry.Count, "owned", owned.Count, "selected", selection.selectObject == right.guideObject,
+            "right", right.guideObject.dicKey, "input", Vec(right.guideObject.changeAmount.rot),
+            "bone", Quat(right.boneObject.rotation), "primary", WristState(actor, left, primary, stage != "play"),
+            "observer", WristState(peer, watch, observer, stage != "play"));
+        Clock.Seek(.25f);
+        for (int i = 0; i < 5; ++i) yield return null;
+        yield return end;
+        selection.selectObject = right.guideObject;
+        sample("paused");
+        foreach (bool enabled in new[] { true, false })
+        {
+            primary.enabled = enabled;
+            sample("before");
+            bool rejected = false;
+            try { AddRotationBatch(sample, right.guideObject, left.guideObject); }
+            catch (RotationConflict) { rejected = true; }
+            if (!rejected) throw new IOException("Duplicate wrist accepted");
+            sample("rollback");
+            primary.enabled = true;
+            yield return null;
+            yield return end;
+            sample("next");
+        }
+        AddRotationBatch(sample, right.guideObject);
+        var retry = owned.Last();
+        RemoveOwnedTrack(retry);
+        owned.RemoveAt(owned.Count - 1);
+        sample("retried");
+        selection.selectObject = null;
+        Clock.Seek(0f);
+        for (int i = 0; i < 5; ++i) yield return null;
+        yield return end;
+        sample("zero");
+        Clock.Play();
+        float limit = Time.realtimeSinceStartup + 10;
+        do
+        {
+            yield return null;
+            yield return end;
+            if (!Clock.isPlaying || Time.realtimeSinceStartup > limit)
+                throw new IOException("Duo playback stalled");
+            sample("play");
+        } while (Clock.playbackTime < 1);
+        Clock.Stop();
+        Clock.Seek(startTime);
+        for (int i = 0; i < 10; ++i) yield return null;
+        yield return end;
+        sample("stopped");
+    }
+
     IEnumerable<object> WristConflictTrial()
     {
         var app = App.Instance;
-        foreach (var target in actor.listIKTarget)
-            if (target != null && target.boneObject && target.guideObject) target.CopyBone();
-        actor.ActiveKinematicMode(OICharInfo.KinematicMode.FK, false, false);
-        var groups = ActiveGroups("arms_legs");
-        for (int i = 0; i < actor.oiCharInfo.activeIK.Length; ++i)
-            actor.oiCharInfo.activeIK[i] = ((int)groups & (1 << i)) != 0;
-        actor.ActiveKinematicMode(OICharInfo.KinematicMode.IK, true, false);
+        bool duo = DuoStudy;
+        if (duo)
+        {
+            bool male = actor.charInfo.sex == 0;
+            var card = Path.Combine(directory, male ? "UserData/chara/male/kkai_probe.png" : "UserData/chara/female/kkai_probe.png");
+            var source = actor;
+            peer = source;
+            actor = male ? (OCIChar)AddObjectMale.Add(card) : AddObjectFemale.Add(card);
+            app.treeNodeCtrl.SelectSingle(actor.treeNodeObject, true);
+            for (int i = 0; i < 45; ++i) yield return null;
+            actor.guideObject.changeAmount.pos = Vector3.right * 1.25f;
+            EnableBody();
+            for (int i = 0; i < 45; ++i) yield return null;
+            yield return end;
+            EnableWristIK(actor);
+            for (int i = 0; i < 30; ++i) yield return null;
+            yield return end;
+            AddLeftCurve(-6f);
+            peer = actor;
+            actor = source;
+            app.treeNodeCtrl.SelectSingle(actor.treeNodeObject, true);
+        }
+        EnableWristIK(actor);
         for (int i = 0; i < 30; ++i) yield return null;
         yield return end;
-        foreach (var step in CheckWristConflict("original", null)) yield return step;
-        var original = registry.Values.Single();
+        if (duo) AddLeftCurve(8f);
+        var first = duo ? DuoConflict("original") : CheckWristConflict("original", null);
+        foreach (var step in first) yield return step;
+        var original = registry.Values.Single(x => ReferenceEquals(x.oci, actor));
         var path = Path.Combine(directory, "已有腕轨.png");
         actor.OnSavePreprocessing();
+        if (duo) peer.OnSavePreprocessing();
         app.sceneInfo.cameraSaveData = app.cameraCtrl.Export();
         if (File.Exists(path) || !app.sceneInfo.Save(path)) throw new IOException("Wrist card save failed");
         CardReceipt("saved", path);
         var oldActor = actor;
+        var oldPeer = peer;
         haveShoulder = false;
         RestoreTimeline();
+        if (duo)
+        {
+            app.treeNodeCtrl.SelectSingle(null, true);
+            App.DeleteNode(peer.treeNodeObject);
+            peer = null;
+        }
         app.treeNodeCtrl.SelectSingle(null, true);
         App.DeleteNode(actor.treeNodeObject);
         actor = null;
         for (int i = 0; i < 10; ++i) yield return null;
         yield return end;
-        if (oldActor.charInfo || app.dicObjectCtrl.Count != 0 || registry.Count != 0)
+        if (oldActor.charInfo || (duo && oldPeer.charInfo) || app.dicObjectCtrl.Count != 0 || registry.Count != 0)
             throw new IOException("Wrist scene not cleared");
         Write("wrist_clear", "objects", app.dicObjectCtrl.Count, "tracks", registry.Count);
         if (!app.LoadScene(path)) throw new IOException("Wrist card load failed");
         for (int i = 0; i < 90; ++i) yield return null;
         yield return end;
-        actor = app.dicObjectCtrl.Values.OfType<OCIChar>().Single();
+        var people = app.dicObjectCtrl.Values.OfType<OCIChar>().ToArray();
+        actor = people.Single(x => !duo || x.guideObject.changeAmount.pos.x < .5f);
+        if (duo) peer = people.Single(x => x != actor);
         registry = (Dictionary<int, Timeline.Interpolable>)typeof(Clock)
             .GetField("_interpolables", Private).GetValue(clock);
         owned.AddRange(registry.Values);
-        var loaded = registry.Values.Single();
+        var loaded = registry.Values.Single(x => ReferenceEquals(x.oci, actor));
         if (ReferenceEquals(original, loaded)) throw new IOException("Stale wrist track");
         app.treeNodeCtrl.SelectSingle(actor.treeNodeObject, true);
         CardReceipt("loaded", path);
         // Let Timeline see the recreated tree selection before registering a second guide.
         for (int i = 0; i < 5; ++i) yield return null;
         yield return end;
-        foreach (var step in CheckWristConflict("reloaded", loaded)) yield return step;
+        var second = duo ? DuoConflict("reloaded") : CheckWristConflict("reloaded", loaded);
+        foreach (var step in second) yield return step;
     }
 
     IEnumerable<object> InitialPoseTrial()
     {
         if (ChaFileDefine.cf_bodyshapename[HeightIndex] != "\u8eab\u9577")
             throw new InvalidOperationException("Unexpected height axis");
-        if (RollbackStudy || File.Exists(Path.Combine(directory, "conflict-play")) || File.Exists(Path.Combine(directory, "conflict-male")))
+        if (DuoStudy || RollbackStudy || File.Exists(Path.Combine(directory, "conflict-play")) || File.Exists(Path.Combine(directory, "conflict-male")))
         {
             foreach (var step in WristConflictTrial()) yield return step;
             yield break;

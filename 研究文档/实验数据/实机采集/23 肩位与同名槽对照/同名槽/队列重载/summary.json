@@ -1,0 +1,55 @@
+{
+  "session": "6176b6ac4ad54c8087a4b57cee0368ee",
+  "sha256": "0d6ef47724ac6a2d371d7326aeef155611c0c4d2952d8bc543cd15ca1fdc62e4",
+  "cleanup": true,
+  "profile": "ABMX",
+  "asset": "p_koi_stu_con08_00",
+  "cards": {
+    "贴图改动.png": {
+      "sha256": "9f91597f0bc8d84a2985fb60ff31424a74d3104e0b9542b16132dad140e5cc71",
+      "bytes": 4199,
+      "frames": [
+        18616,
+        18669
+      ]
+    },
+    "贴图还原.png": {
+      "sha256": "e85db3966f9f60188ecfe5bff864cb9e851377deaa8f66aa2838570eec9c2f51",
+      "bytes": 3693,
+      "frames": [
+        18709,
+        18762
+      ]
+    }
+  },
+  "generations": 3,
+  "targets": {
+    "left": 0,
+    "right": 2
+  },
+  "records_by_stage": {
+    "initial": 0,
+    "existing": 1,
+    "changed": 2,
+    "reloaded": 0,
+    "renamed": 0,
+    "rebound": 2,
+    "left_removed": 1,
+    "removed": 0,
+    "repaired": 0,
+    "verified": 0
+  },
+  "native_reload_applied": false,
+  "rename_only_applied": false,
+  "replay_source": "KKEx.MaterialEditor",
+  "embedded_png_sha256": [
+    "e52da5173582b9fdd20a3928d6cf0c95dfc2550d1e254fb7e5e271b54874efee",
+    "07bc5033acb1489b24459baa568f91c4da94e323a745b5a8cc23a467b6e84ded"
+  ],
+  "single_slot_replayed": true,
+  "control_slots_unchanged": true,
+  "removed_still_bound": true,
+  "source": "reloaded_opposite_matching_slot",
+  "restored_after_reload": true,
+  "remaining_records": 0
+}

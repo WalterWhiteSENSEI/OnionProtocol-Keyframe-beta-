@@ -536,8 +536,8 @@ def character_light_metrics(actor, before, frames, results, mode):
 def ambient_expected(before, phase):
     character = dict(before["character"], enabled=not phase.startswith("off_"))
     expected = dict(before, character=character)
-    if phase in ("shadow_off", "shadow_on"):
-        shadow = phase == "shadow_on"
+    if phase in ("shadow_off", "shadow_on") or phase.startswith(("none_", "soft_")):
+        shadow = phase == "shadow_on" or phase.startswith("soft_")
         character.update(shadows="Soft" if shadow else "None", studio=dict(character["studio"], shadow=shadow))
     elif phase.endswith(("_black", "_gray")):
         color = [0, 0, 0, 1] if phase.endswith("_black") else [.5, .5, .5, 1]
@@ -548,9 +548,125 @@ def ambient_expected(before, phase):
     return expected
 
 
-def ambient_lighting(rows, frames):
-    header = one(rows, "event", "wrist_ambient")
-    restore = one(rows, "event", "ambient_restore")
+def check_shadow_geometry(rows, frames, lamps, actor, light, results):
+    samples = [r for r in rows if r["event"] == "shadow_geometry"]
+    require(len(samples) == len(frames) and one(rows, "event", "shadow_restore")["caster_destroyed"],
+            "投影体缺少几何记录或清场后仍残留")
+    base = samples[0]["caster"]
+    layer = frames[0]["block"]["layer"]
+    require(base["mode"] == "ShadowsOnly" and base["active"] and base["receive"]
+            and base["material"] == lamps[0]["reference_material"] and 0 < base["strength"] <= 1
+            and base["box"]["layer"] == layer and base["box"]["renderer"] != actor["block"]
+            and all(base["box"]["renderer"] != item["id"] for item in actor["skins"]),
+            "投影体、接收体或阴影强度不符")
+    axes = np.array(light["world"])[:3, :3]
+    eye = np.linalg.inv(frames[0]["control"]["view"])[:3, 3]
+    wrist = np.array(actor["wrist"])
+    target = frames[2]["block"]
+    midpoint = (wrist+target["center"])/2
+    width = actor["width_u"]
+    side = distance(wrist, target["center"]) + 8*width
+    require(np.allclose(axes.T @ axes, np.eye(3), atol=1e-5, rtol=0)
+            and distance(axes[:, 2], base["forward"]) < 1e-5
+            and distance(eye, wrist) < base["distance"]
+            and distance(target["center"], eye+.9*(wrist-eye)) < 1e-5,
+            "角色灯光轴、阴影距离或参照位置不符")
+    signs = np.array([[1 if i & bit else -1 for bit in (1, 2, 4)] for i in range(8)])
+    offsets = (signs * [side, side, width] / 2) @ axes.T
+    # 在平行光坐标系检查投影体是否同时覆盖腕骨中心与整块漫反射参照。
+    receivers = np.vstack([wrist, target["corners"]])
+    for row, lamp, geom in zip(frames, lamps, samples, strict=True):
+        phase = lamp["phase"]
+        miss = "_miss" in phase
+        hit = "_hit" in phase
+        state = geom["caster"]
+        box = state["box"]
+        require(geom["frame"] == row["frame"] and geom["stage"] == row["stage"] and geom["phase"] == phase
+                and state == dict(base, enabled=hit or miss, box=box)
+                and box["renderer"] == base["box"]["renderer"] and box["layer"] == layer,
+                "投影体身份、帧序、开关或阴影参数变化")
+        center = midpoint - side*axes[:, 2] + (2*side if miss else 0)*axes[:, 0]
+        require(distance(box["center"], center) < 1e-5
+                and np.allclose(box["corners"], center+offsets, atol=1e-5, rtol=0),
+                "投影体尺寸、旋转或位置不符")
+        local = (receivers-box["center"]) @ axes
+        inside = np.abs(local[:, :2]).max(axis=1) < side/2
+        require(np.all(local[:, 2] > width/2) and np.all(inside == (not miss)),
+                "投影体未在光源侧或投影范围不符")
+        results[phase].update(caster_enabled=state["enabled"], ray_hit=bool(state["enabled"] and inside.all()))
+    return dict(caster=base["box"]["renderer"], caster_side_u=side, shadow_strength=base["strength"],
+                shadow_distance_u=base["distance"], shadow_resolution=base["resolution"], caster_destroyed=True)
+
+
+def outfit_lighting(rows, frames, lamps, actor, phases):
+    info = one(rows, "event", "wrist_outfit")
+    samples = [r for r in rows if r["event"] == "outfit_material"]
+    require(info["actor"] == actor["actor"] and info["category"] == 109 and info["slot"] == 4
+            and info["id"] == min(k for k in info["choices"] if k > 0)
+            and info["slots"] and len(samples) == len(phases), "手套类别、选择或采样不符")
+    skins = {item["id"]: item["layer"] for item in actor["skins"]}
+    for slot in info["slots"]:
+        require(slot["enabled"] and slot["active"] and slot["layer"] == skins.get(slot["renderer"])
+                and len(slot["materials"]) == slot["submeshes"] > 0,
+                "手套蒙皮、子网格或原始材质不符")
+    first = samples[0]
+    flat_id = first["flat_slots"][0]["materials"][0]["id"]
+    diffuse_id = lamps[0]["reference_material"]
+    require(flat_id != diffuse_id and all(m["id"] not in (flat_id, diffuse_id)
+            for slot in info["slots"] for m in slot["materials"]), "对照材质与原材质身份冲突")
+    images = {}
+    for phase, row, sample in zip(phases, frames[::4], samples, strict=True):
+        require(sample["phase"] == phase and sample["frame"] == row["frame"]
+                and sample["native_slots"] == sample["restored_slots"] == info["slots"]
+                and sample["color"] == lamps[0]["reference_color"] and sample["tag_color"] == [1, 1, 1, 1],
+                "手套记录跨帧、材质颜色不符或未恢复")
+        for key, shader, material in (("flat_slots", "Unlit/Color", flat_id),
+                                      ("diffuse_slots", "Legacy Shaders/Diffuse", diffuse_id)):
+            require(sample[key] == first[key] and len(sample[key]) == len(info["slots"]), "手套对照槽位漂移")
+            for slot, original in zip(sample[key], info["slots"], strict=True):
+                require(slot == dict(original, materials=slot["materials"])
+                        and len(slot["materials"]) == slot["submeshes"]
+                        and all(m["id"] == material and m["shader"] == shader for m in slot["materials"]),
+                        "手套几何或替代材质不符")
+        pixels = {"native": classify_rgb(row["black"])[2]}
+        for name in ("hidden", "diffuse", "flat", "white_tag", "restored"):
+            pixels[name] = wrist_camera(dict(row, black=sample[name]), row, "black", actor["width_u"])[0]
+        require(np.abs(pixels["native"]-pixels["restored"]).max() <= 8, "手套复原图像漂移")
+        images[phase] = pixels
+    # 双色标记取同一手套网格的完整覆盖像素，隐藏对照排除原材质透明区域。
+    base = images["native"]
+    tagged = (base["white_tag"]-base["flat"]).min(axis=2) > 100
+    interior = tagged & (base["white_tag"].min(axis=2) == 255)
+    support = interior.copy()
+    modes = ("native", "diffuse", "flat")
+    for row, image in zip(frames[::4], images.values(), strict=True):
+        mask = (image["white_tag"]-image["flat"]).min(axis=2) > 100
+        require(np.array_equal(mask, tagged) and np.array_equal(mask & (image["white_tag"].min(axis=2) == 255), interior),
+                "手套标记范围变化")
+        support &= np.abs(classify_rgb(row["white"])[2]-image["native"]).max(axis=2) <= 8
+        support &= np.abs(image["native"]-image["hidden"]).max(axis=2) > 8
+        for key in modes:
+            support &= image[key].max(axis=2) < 255
+    require(support.sum() >= 16, "手套缺少共同可测像素")
+    luma = {key: {phase: luma8(image[key][support]) for phase, image in images.items()} for key in modes}
+    require(np.ptp(list(luma["flat"].values())) <= 1, "手套无光材质随光照漂移")
+    for start, end in (("native", "restored"), ("none_clear", "none_hit"), ("soft_clear", "soft_miss"),
+                       ("soft_miss", "soft_miss_return"), ("soft_hit", "soft_hit_return")):
+        require(all(abs(luma[k][start]-luma[k][end]) <= 1 for k in modes), "手套材料对照或复测超差")
+    require(luma["diffuse"]["soft_clear"] > luma["diffuse"]["off_clear"]+1
+            and luma["diffuse"]["soft_miss"] > luma["diffuse"]["soft_hit"]+1,
+            "手套漫反射直接光或阴影正对照不足")
+    return dict(id=info["id"], name=info["name"], slots=info["slots"], tagged_px=int(tagged.sum()),
+                interior_px=int(interior.sum()), common_unclipped_px=int(support.sum()), luma=luma,
+                light_gain={k: v["soft_clear"]-v["off_clear"] for k, v in luma.items()},
+                shadow_delta={k: v["soft_hit"]-v["soft_miss"] for k, v in luma.items()},
+                restored=True)
+
+
+def ambient_lighting(rows, frames, shadow=False):
+    mode = "shadow" if shadow else "ambient"
+    header = one(rows, "event", "wrist_"+mode)
+    restore = one(rows, "event", mode+"_restore")
     actor = one(rows, "event", "occlusion_character")
     before = header["before"]
     light = before["character"]
@@ -566,9 +682,18 @@ def ambient_lighting(rows, frames):
                             atol=1e-6, rtol=0), "阴影开关或全局阴影颜色初值不符")
     require(header["frame"] < frames[0]["frame"] and restore["frame"] > frames[-1]["frame"]
             and restore["after"] == before, "清场后角色光、环境或阴影未恢复")
-    lamps = [r for r in rows if r["event"] == "ambient_lamp"]
-    phases = ["native", "shadow_off", "shadow_on", "shade_zero", "shade_full", "on_black",
-              "on_gray", "off_black", "off_gray", "off_zero", "off_full", "restored"]
+    lamps = [r for r in rows if r["event"] == mode+"_lamp"]
+    outfit = any(r["event"] == "wrist_outfit" for r in rows)
+    require(outfit == (rows[0].get("study") == "wrist-outfit") and (not outfit or shadow),
+            "着装实验与采集类型不符")
+    if shadow:
+        phases = ["native", "none_clear", "none_hit", "soft_clear", "soft_miss", "soft_hit",
+                  "soft_miss_return", "soft_hit_return", "restored"]
+        if outfit:
+            phases.insert(1, "off_clear")
+    else:
+        phases = ["native", "shadow_off", "shadow_on", "shade_zero", "shade_full", "on_black",
+                  "on_gray", "off_black", "off_gray", "off_zero", "off_full", "restored"]
     order = ["open", "partial", "blocked", "reopen"]
     require(len(lamps) == len(frames) == len(order)*len(phases)
             and [r["stage"] for r in frames] == order*len(phases)
@@ -600,14 +725,29 @@ def ambient_lighting(rows, frames):
         results[phase] = dict(enabled=expected["character"]["enabled"], shadows=expected["character"]["shadows"],
                               shadow_depth=expected["shadow_depth"], ambient_mode=expected["ambient_mode"],
                               ambient=expected["ambient"], stages=result["stages"])
-    require(abs(reference["native"]-reference["restored"]) <= 1
-            and reference["on_gray"] > reference["on_black"] and reference["off_gray"] > reference["off_black"],
-            "漫反射对照未响应环境色或未恢复")
-    summary = character_light_metrics(actor, light, frames, results, "wrist_ambient")
+    require(abs(reference["native"]-reference["restored"]) <= 1, "漫反射对照未恢复")
+    summary = character_light_metrics(actor, light, frames, results, "wrist_"+mode)
     common = summary["common_unclipped_luma"]
+    if shadow:
+        summary.update(check_shadow_geometry(rows, frames, lamps, actor, light, results))
+        if outfit:
+            summary.update(mode="wrist_outfit", outfit=outfit_lighting(rows, frames, lamps, actor, phases))
+        for start, end in (("none_clear", "none_hit"), ("soft_clear", "soft_miss"),
+                           ("soft_miss", "soft_miss_return"), ("soft_hit", "soft_hit_return")):
+            require(abs(reference[start]-reference[end]) <= 1 and abs(common[start]-common[end]) <= 1
+                    and np.max(np.abs(clear[start]-clear[end])) <= 8, "阴影空白对照或重复采样超差")
+        require(max(reference["soft_hit"], reference["soft_hit_return"]) + 1 <
+                min(reference["soft_miss"], reference["soft_miss_return"], reference["soft_clear"]),
+                "软阴影未在漫反射参照上形成可复测的正对照")
+        pairs = (("none_clear", "none_hit"), ("soft_clear", "soft_miss"), ("soft_miss", "soft_hit"),
+                 ("soft_miss_return", "soft_hit_return"), ("none_hit", "soft_hit"))
+    else:
+        require(reference["on_gray"] > reference["on_black"] and reference["off_gray"] > reference["off_black"],
+                "漫反射对照未响应环境色")
+        pairs = (("shadow_off", "shadow_on"), ("shade_zero", "shade_full"), ("off_zero", "off_full"),
+                 ("on_black", "on_gray"), ("off_black", "off_gray"))
     comparisons = {}
-    for start, end in (("shadow_off", "shadow_on"), ("shade_zero", "shade_full"), ("off_zero", "off_full"),
-                       ("on_black", "on_gray"), ("off_black", "off_gray")):
+    for start, end in pairs:
         comparisons[start+"_to_"+end] = dict(common_luma_delta=common[end]-common[start],
             reference_luma_delta=reference[end]-reference[start],
             max_clear_channel_change=int(np.abs(clear[end]-clear[start]).max()),
@@ -726,10 +866,12 @@ def occlusion_study(rows):
     character = any(r["event"] == "occlusion_character" for r in rows)
     moving = any(r["event"] == "occlusion_motion" for r in rows)
     require(not (character and moving), "遮挡试验类型冲突")
-    if any(r["event"] == "wrist_ambient" for r in rows):
-        require(character and not any(r["event"] in ("wrist_sweep", "wrist_light", "wrist_character_light")
-                                      for r in rows), "环境与腕部实验冲突")
-        return ambient_lighting(rows, frames)
+    environment = [r for r in rows if r["event"] in ("wrist_ambient", "wrist_shadow")]
+    if environment:
+        require(character and len(environment) == 1
+                and not any(r["event"] in ("wrist_sweep", "wrist_light", "wrist_character_light")
+                            for r in rows), "环境与腕部实验冲突")
+        return ambient_lighting(rows, frames, shadow=environment[0]["event"] == "wrist_shadow")
     if any(r["event"] == "wrist_character_light" for r in rows):
         require(character and not any(r["event"] in ("wrist_sweep", "wrist_light") for r in rows),
                 "角色光与腕部实验冲突")

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Reflection;
+using MessagePack;
 using Studio;
 using UnityEngine;
 using App = Studio.Studio;
@@ -634,15 +635,252 @@ public sealed partial class TimelineProbe
             editor.RemoveMaterialTextureScale(key, m, "MainTex", true);
     }
 
-    IEnumerable<object> SubmeshTrial()
+    const string CableBundle = "studio/00.unity3d";
+    const string CableAsset = "p_koi_stu_con08_00";
+
+    static void AddCablePair(List<OCIItem> items)
     {
-        const string bundle = "studio/00.unity3d";
-        const string asset = "p_koi_stu_con08_00";
         var entry = (from collection in Studio.Info.Instance.dicItemLoadInfo
                      from category in collection.Value
                      from item in category.Value
-                     where item.Value.bundlePath == bundle && item.Value.fileName == asset
+                     where item.Value.bundlePath == CableBundle && item.Value.fileName == CableAsset
                      select new { Group = collection.Key, Category = category.Key, No = item.Key }).Single();
+        for (int i = 0; i < 2; ++i)
+        {
+            var item = AddObjectItem.Add(entry.Group, entry.Category, entry.No);
+            if (item == null) throw new InvalidOperationException("Native three-slot item unavailable");
+            items.Add(item);
+            item.guideObject.changeAmount.pos = new Vector3(i == 0 ? -2 : 2, 1, 0);
+        }
+    }
+
+    Slot[] CableSlots(List<OCIItem> items, string stage)
+    {
+        var slots = items.OrderBy(item => item.guideObject.transformTarget.position.x).SelectMany(Slots).ToArray();
+        var renderer = slots[0].renderer;
+        var mesh = renderer.GetComponent<MeshFilter>().sharedMesh;
+        var native = renderer.sharedMaterials;
+        if (slots.Length != 6 || native.Length != 3 || mesh.subMeshCount != 3 ||
+            slots.Any(s => !s.material.HasProperty("_MainTex") || !CurrentTexture(s)) ||
+            slots.Take(3).Any(s => s.renderer != renderer || slots.Skip(3).Any(p => p.material == s.material)))
+            throw new InvalidOperationException("Expected two independent three-submesh items");
+        Write("uv_submeshes", "stage", stage, "bundle", CableBundle, "asset", CableAsset,
+            "resource", CubeResource(slots[0].item), "mesh", mesh.name, "mesh_id", mesh.GetInstanceID(),
+            "renderer", renderer.GetInstanceID(),
+            "indices", Enumerable.Range(0, mesh.subMeshCount).Select(j => (int)mesh.GetIndexCount(j)).ToArray(),
+            "materials", native.Select(m => m.GetInstanceID()).ToArray());
+        return slots;
+    }
+
+    static void ClearCableEdits(Editor editor, List<OCIItem> items)
+    {
+        if (!editor) return;
+        foreach (var slot in items.Where(item => item.objectItem).SelectMany(Slots))
+            UndoSubmesh(editor, slot);
+    }
+
+    void RestoreCableTexture(Editor editor, Slot[] slots, int index, float[] reference)
+    {
+        var target = slots[index];
+        var peer = slots[(index + 3) % 6];
+        var source = CurrentTexture(peer);
+        int key = target.item.objectInfo.dicKey;
+        if (target.index != index % 3 || peer.index != target.index || target.material.name != peer.material.name ||
+            !CubeResource(target.item).SequenceEqual(CubeResource(peer.item)) ||
+            target.renderer.sharedMaterials[target.index] != target.material ||
+            editor.GetMaterialTexture(key, target.material, "MainTex") ||
+            editor.GetMaterialTexture(peer.item.objectInfo.dicKey, peer.material, "MainTex") ||
+            !TextureSignature(source).SequenceEqual(reference))
+            throw new InvalidOperationException("Invalid reloaded submesh texture source or destination");
+        Write("uv_submesh_source", "index", target.index, "key", key, "material", target.material.GetInstanceID(),
+            "source_key", peer.item.objectInfo.dicKey, "source_renderer", peer.renderer.GetInstanceID(),
+            "source_material", peer.material.GetInstanceID(), "texture", TextureSample(source));
+        target.material.SetTexture("_MainTex", source);
+    }
+
+    static byte[] RedCablePattern()
+    {
+        var red = new Texture2D(8, 8, TextureFormat.RGBA32, false);
+        try
+        {
+            red.SetPixels(Enumerable.Repeat(Color.red, 64).ToArray());
+            red.Apply();
+            return red.EncodeToPNG();
+        }
+        finally { UnityEngine.Object.Destroy(red); }
+    }
+
+    static void ApplyCablePattern(Editor editor, Slot slot, byte[] bytes, bool red)
+    {
+        int key = slot.item.objectInfo.dicKey;
+        if (red)
+        {
+            editor.SetMaterialTextureOffset(key, slot.material, "MainTex", new Vector2(-.375f, .25f), true);
+            editor.SetMaterialTextureScale(key, slot.material, "MainTex", new Vector2(.5f, 1.25f), true);
+        }
+        else SetUv(editor, slot);
+        editor.SetMaterialTexture(key, slot.material, "MainTex", bytes);
+    }
+
+    static void SeparateCableSlots(Slot[] slots, float[][] reference)
+    {
+        // Left slot 0 and right slot 2 each have a pristine same-index donor on the opposite item.
+        if (slots.Select(s => s.material.GetInstanceID()).Distinct().Count() != 6)
+            throw new InvalidOperationException("Cannot rename shared instances independently");
+        for (int j = 0; j < slots.Length; ++j)
+        {
+            var s = slots[j];
+            string name = j % 3 == 1 ? "m_koi_stu_con01_00" : "m_koi_stu_con00_00";
+            if (s.index != j % 3 || !CubeResource(s.item).SequenceEqual(new[] { 5, 24, 258 }) ||
+                s.item.guideObject.transformTarget.position != new Vector3(j < 3 ? -2 : 2, 1, 0) ||
+                s.material.name.Replace(" (Instance)", "") != name ||
+                !TextureSignature(CurrentTexture(s)).SequenceEqual(reference[s.index]) ||
+                s.material.GetTextureOffset("_MainTex") != Vector2.zero ||
+                s.material.GetTextureScale("_MainTex") != Vector2.one)
+                throw new InvalidOperationException("Unexpected cable binding at " + j);
+        }
+        slots[0].material.name = "KKAI_Submesh_0";
+        slots[5].material.name = "KKAI_Submesh_2";
+    }
+
+    void ReplayCableCard(string path, Editor editor, Slot[] slots)
+    {
+        // Read the saved KKEx v3 block itself, after native loading and a rename-only control.
+        var card = File.ReadAllBytes(path);
+        int start = Enumerable.Range(0, card.Length - 12).Single(i =>
+            card[i] == 4 && card[i + 1] == 'K' && card[i + 2] == 'K' && card[i + 3] == 'E' && card[i + 4] == 'x' &&
+            BitConverter.ToInt32(card, i + 5) == 3 && BitConverter.ToInt32(card, i + 9) == card.Length - i - 13);
+        var data = MessagePackSerializer.Deserialize<Dictionary<string, object[]>>(card.Skip(start + 13).ToArray());
+        var plugin = data["com.deathweasel.bepinex.materialeditor"];
+        var fields = (System.Collections.IDictionary)plugin[1];
+        var textures = MessagePackSerializer.Deserialize<Dictionary<int, byte[]>>((byte[])fields["TextureDictionary"]);
+        var records = MessagePackSerializer.Deserialize<List<Editor.MaterialTextureProperty>>(
+            (byte[])fields["MaterialTexturePropertyList"]);
+        if (textures.Count != 2 || records.Count != 2 || TextureRecordList(editor).Count != 0)
+            throw new InvalidOperationException("Expected two card edits and no active ME edits");
+        foreach (int j in new[] { 0, 5 })
+        {
+            var slot = slots[j];
+            int key = slot.item.objectInfo.dicKey;
+            var m = slot.material;
+            var record = records.Single(r => r.ID == key && r.MaterialName == m.name && r.Property == "MainTex");
+            if (record.OffsetOriginal != m.GetTextureOffset("_MainTex") ||
+                record.ScaleOriginal != m.GetTextureScale("_MainTex"))
+                throw new InvalidOperationException("Saved UV baseline differs from the live slot");
+            var png = textures[record.TexID.Value];
+            using (var hash = System.Security.Cryptography.SHA256.Create())
+                Write("uv_single_rebind", "index", slot.index, "key", key, "material", m.GetInstanceID(),
+                    "name", record.MaterialName, "tex_id", record.TexID, "offset", UvPair(record.Offset),
+                    "scale", UvPair(record.Scale), "source", Path.GetFileName(path), "bytes", png.Length,
+                    "sha256", BitConverter.ToString(hash.ComputeHash(png)).Replace("-", "").ToLowerInvariant());
+            editor.SetMaterialTextureOffset(key, m, record.Property, record.Offset.Value, true);
+            editor.SetMaterialTextureScale(key, m, record.Property, record.Scale.Value, true);
+            editor.SetMaterialTexture(key, m, record.Property, png);
+        }
+    }
+
+    IEnumerable<object> SubmeshReloadTrial(bool single = false)
+    {
+        var app = App.Instance;
+        var editor = UnityEngine.Object.FindObjectOfType<Editor>();
+        var edited = Path.Combine(directory, "贴图改动.png");
+        var restored = Path.Combine(directory, "贴图还原.png");
+        if (!editor || TextureRecordList(editor).Count != 0 || app.dicObjectCtrl.Count != 0 ||
+            app.sceneInfo.dicObject.Count != 0 || File.Exists(edited) || File.Exists(restored))
+            throw new InvalidOperationException("Expected an empty scene and two fresh submesh card paths");
+        var view = app.cameraCtrl.Export();
+        var saved = app.sceneInfo.cameraSaveData;
+        var cameras = (ViewData[])app.sceneInfo.cameraData.Clone();
+        var items = new List<OCIItem>();
+        PersistenceState("before");
+        try
+        {
+            AddCablePair(items);
+            for (int i = 0; i < 8; ++i) yield return null;
+            yield return end;
+            var slots = CableSlots(items, "initial");
+            var reference = slots.Take(3).Select(s => TextureSignature(CurrentTexture(s))).ToArray();
+            UvState("initial", editor, slots);
+            if (single) SeparateCableSlots(slots, reference);
+            ApplyCablePattern(editor, slots[0], Pattern(), false);
+            for (int i = 0; i < 8; ++i) yield return null;
+            yield return end;
+            UvState("existing", editor, slots);
+            ApplyCablePattern(editor, slots[single ? 5 : 1], RedCablePattern(), true);
+            for (int i = 0; i < 8; ++i) yield return null;
+            yield return end;
+            UvState("changed", editor, slots);
+            foreach (var phase in new[] { "edited", "restored" })
+            {
+                bool first = phase == "edited";
+                slots = null;
+                foreach (var step in ReloadMaterialCard(first ? edited : restored, phase, items,
+                    () => ClearCableEdits(editor, items), () => TextureRecordList(editor).Count)) yield return step;
+                editor = UnityEngine.Object.FindObjectOfType<Editor>();
+                string stage = first ? "reloaded" : "verified";
+                slots = CableSlots(items, stage);
+                UvState(stage, editor, slots);
+                if (single)
+                {
+                    if (!first) break;
+                    SeparateCableSlots(slots, reference);
+                    for (int i = 0; i < 8; ++i) yield return null;
+                    yield return end;
+                    UvState("renamed", editor, slots);
+                    ReplayCableCard(edited, editor, slots);
+                    for (int i = 0; i < 8; ++i) yield return null;
+                    yield return end;
+                    UvState("rebound", editor, slots);
+                    UndoSubmesh(editor, slots[0]);
+                    for (int i = 0; i < 8; ++i) yield return null;
+                    yield return end;
+                    UvState("left_removed", editor, slots);
+                    UndoSubmesh(editor, slots[5]);
+                    slots[0].material.name = slots[3].material.name;
+                    slots[5].material.name = slots[2].material.name;
+                    for (int i = 0; i < 8; ++i) yield return null;
+                    yield return end;
+                    UvState("removed", editor, slots);
+                    RestoreCableTexture(editor, slots, 0, reference[0]);
+                    RestoreCableTexture(editor, slots, 5, reference[2]);
+                    for (int i = 0; i < 8; ++i) yield return null;
+                    yield return end;
+                    UvState("repaired", editor, slots);
+                    continue;
+                }
+                // The second card retains the original 0/2 edit. Undo it only after verifying that card.
+                UndoSubmesh(editor, slots[first ? 1 : 0]);
+                for (int i = 0; i < 8; ++i) yield return null;
+                yield return end;
+                UvState(first ? "removed" : "undo", editor, slots);
+                foreach (int index in first ? new[] { 1 } : new[] { 0, 2 })
+                    RestoreCableTexture(editor, slots, index, reference[index]);
+                for (int i = 0; i < 8; ++i) yield return null;
+                yield return end;
+                UvState(first ? "repaired" : "final", editor, slots);
+            }
+        }
+        finally
+        {
+            try { ClearCableEdits(editor, items); }
+            finally
+            {
+                DeleteMaterialCubes(items);
+                app.sceneInfo.cameraSaveData = saved;
+                app.sceneInfo.cameraData = cameras;
+                app.cameraCtrl.Import(view);
+                RestoreTrack();
+            }
+        }
+        for (int i = 0; i < 8; ++i) yield return null;
+        yield return end;
+        PersistenceState("restore");
+        Write("texture_cleanup", "records", TextureRecords(editor));
+        if (TextureRecordList(editor).Count != 0) throw new InvalidOperationException("ME submesh records survived cleanup");
+    }
+
+    IEnumerable<object> SubmeshTrial()
+    {
         var app = App.Instance;
         var editor = UnityEngine.Object.FindObjectOfType<Editor>();
         if (!editor || TextureRecordList(editor).Count != 0 || app.dicObjectCtrl.Count != 0 ||
@@ -651,29 +889,14 @@ public sealed partial class TimelineProbe
         var items = new List<OCIItem>();
         try
         {
-            for (int i = 0; i < 2; ++i)
-            {
-                var item = AddObjectItem.Add(entry.Group, entry.Category, entry.No);
-                if (item == null) throw new InvalidOperationException("Native three-slot item unavailable");
-                items.Add(item);
-                item.guideObject.changeAmount.pos = new Vector3(i == 0 ? -2 : 2, 1, 0);
-            }
+            AddCablePair(items);
             for (int i = 0; i < 8; ++i) yield return null;
             yield return end;
-            var slots = items.SelectMany(Slots).ToArray();
+            var slots = CableSlots(items, "initial");
             var renderer = slots[0].renderer;
-            var mesh = renderer.GetComponent<MeshFilter>().sharedMesh;
             var native = renderer.sharedMaterials;
-            if (slots.Length != 6 || native.Length != 3 || mesh.subMeshCount != 3 ||
-                slots.Any(s => !s.material.HasProperty("_MainTex") || !CurrentTexture(s)) ||
-                slots.Take(3).Any(s => s.renderer != renderer || slots.Skip(3).Any(p => p.material == s.material)))
-                throw new InvalidOperationException("Expected two independent three-submesh items");
             var textures = slots.Take(3).Select(CurrentTexture).ToArray();
-            int key = items[0].objectInfo.dicKey;
-            Write("uv_submeshes", "bundle", bundle, "asset", asset, "resource", CubeResource(items[0]),
-                "mesh", mesh.name, "mesh_id", mesh.GetInstanceID(), "renderer", renderer.GetInstanceID(),
-                "indices", Enumerable.Range(0, mesh.subMeshCount).Select(j => (int)mesh.GetIndexCount(j)).ToArray(),
-                "materials", native.Select(m => m.GetInstanceID()).ToArray());
+            int key = slots[0].item.objectInfo.dicKey;
             UvState("initial", editor, slots);
             // First measure the native name match. Then isolate each slot of the original mesh.
             foreach (var pass in new[] { "native", "slot0", "slot1", "slot2" })
@@ -950,6 +1173,16 @@ public sealed partial class TimelineProbe
 
     IEnumerable<object> TextureRestoreTrial()
     {
+        if (File.Exists(Path.Combine(directory, "uv-single-reload")))
+        {
+            foreach (var step in SubmeshReloadTrial(true)) yield return step;
+            yield break;
+        }
+        if (File.Exists(Path.Combine(directory, "uv-submesh-reload")))
+        {
+            foreach (var step in SubmeshReloadTrial()) yield return step;
+            yield break;
+        }
         if (File.Exists(Path.Combine(directory, "uv-submeshes")))
         {
             foreach (var step in SubmeshTrial()) yield return step;

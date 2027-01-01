@@ -414,7 +414,115 @@ def texture_reload(rows, path):
                 control_unchanged=True, restored_after_reload=True, remaining_records=0)
 
 
+def check_wrist_keys(track, middle):
+    keys = track["keys"]
+    require([k["t"] for k in keys] == [0, .5, 1], "腕轨键时刻异常")
+    for key, z in zip(keys, [0, middle, 0], strict=True):
+        expected_q = Rotation.from_euler("z", z, degrees=True).as_quat()
+        require(key["curve"] == [[0, 0, 0, 0], [1, 1, 0, 0]] and
+                abs(np.linalg.norm(key["q"]) - 1) < 1e-6 and angle(expected_q, key["q"]) < .001,
+                "腕轨角度或切线改变")
+
+def duo_conflict(rows, path):
+    build = rows[0]
+    preset = one(rows, "event", "preset")
+    initial = one(rows, "event", "scene")
+    clear = one(rows, "event", "wrist_clear")
+    saved, loaded = events(rows, "persistence_card")
+    expected = {"duo-male": "ill_Default_Male", "duo-play": "ill_Default_Female"}
+    require(expected[build["study"]] == preset["name"] and initial["clock"] == initial["tracks"] ==
+            clear["objects"] == clear["tracks"] == 0 and saved["frame"] < clear["frame"] < loaded["frame"],
+            "双人物预设、清场或重载异常")
+    samples = events(rows, "duo_sample")
+    additions = events(rows, "batch_added")
+    requests = events(rows, "register_request")
+    registered = events(rows, "registered")
+    require(len(additions) == 6 and len(requests) == len(registered) == 8, "双人物注册数异常")
+    setup = ["register_request", "registered"]
+    append = ["request", *setup, "batch_added"]
+    attempt = ["before", *append, "request", "removing", "rollback", "next"]
+    cycle = ["paused", *attempt, *attempt, *append, "retried", "zero", "stopped"]
+    order = [*setup, *setup, *cycle, "persistence_card", "wrist_clear", "persistence_card", *cycle]
+    actual = [r["stage"] if r["event"] == "duo_sample" else r["event"] for r in rows
+              if r["event"] in (*setup, "batch_added", "persistence_card", "wrist_clear", "duo_sample")]
+    require([stage for stage in actual if stage != "play"] == order, "冲突和撤回事件顺序异常")
+    first = samples[0]
+    require(first["primary"]["actor"] == preset["key"], "主角绑定异常")
+    for i, (request, reg) in enumerate(zip(requests, registered, strict=True)):
+        target = (first["observer"], first["primary"])[i] if i < 2 else additions[i-2]
+        require(request["selected"] and request["guide"] == reg["guide"] == target["guide"] and
+                reg["owner"] == "Timeline" and reg["model"] == "guideObjectRot" and
+                request["frame"] == reg["frame"] and reg["hash"] == target["hash"] and
+                reg["tracks"] == min(i+1, 3), "注册身份或时间不符")
+        if i < 2:
+            require(reg["actor"] == target["actor"], "原轨人物错误")
+    runs = {}
+    identity = ("actor", "person", "instance", "guide", "hash")
+    for i, mode in enumerate(("original", "reloaded")):
+        group = [x for x in samples if x["mode"] == mode]
+        base = group[0]
+        primary, observer = base["primary"], base["observer"]
+        require(all(primary[k] != observer[k] for k in identity) and
+                base["right"] not in (primary["guide"], observer["guide"]), "同名腕轨重复绑定")
+        if i:
+            for k in ("person", "instance"):
+                require({primary[k], observer[k]}.isdisjoint({first["primary"][k], first["observer"][k]}),
+                        "读卡沿用旧实例")
+            require(base["frame"] == loaded["frame"] + 10, "重载后尚未完成绑定")
+        else:
+            require(group[-1]["frame"] == saved["frame"], "存卡时刻错误")
+        for j in range(3):
+            n = i * 3 + j
+            added, reg = additions[n], registered[n+2]
+            require(added["guide"] == base["right"] and added["bound"] and added["tracks"] == 3 and
+                    reg["actor"] == primary["actor"] and added["frame"] == reg["frame"] == base["frame"] + j and
+                    added["hash"] not in (primary["hash"], observer["hash"]), "新增右腕误绑")
+            check_wrist_keys(added, 0)
+        paused = group[:15]
+        require(len(group) >= 32 and group[15]["stage"] == "zero" and group[-1]["stage"] == "stopped" and
+                group[15]["frame"] == base["frame"] + 7, "暂停、归零或停止采样缺失")
+        for j, x in enumerate(paused):
+            during = j in (3, 4, 9, 10)
+            require(x["clock"] == .25 and not x["playing"] and x["selected"] == (not during) and
+                    x["tracks"] == x["owned"] == (3 if during else 2) and
+                    x["primary"]["enabled"] == (not 7 <= j <= 11) and
+                    x["frame"] == base["frame"] + int(j >= 6) + int(j >= 12), "回退过程改变暂停状态")
+        frames = group[16:-1]
+        times = np.array([x["clock"] for x in frames])
+        require(all(x["stage"] == "play" and x["playing"] for x in frames) and
+                [x["frame"] for x in frames] == list(range(group[15]["frame"]+1, group[-1]["frame"]-9)) and
+                times[0] > 0 and times[-2] < 1 <= times[-1] and np.all(np.diff(times) > 0) and
+                np.max(np.diff(np.r_[0., times])) < .1, "双轨实播中断")
+        require(all(x["clock"] == 0 and not x["playing"] for x in (group[15], group[-1])) and
+                all(x["owned"] == x["tracks"] == 2 and x["primary"]["enabled"] for x in group[15:]),
+                "重试后未复原双轨")
+        require(all(x["right"] == base["right"] and x["duration"] == initial["duration"] and
+                    distance(x["input"], [0, 0, 0]) < .001 and angle(x["bone"], [0, 0, 0, 1]) < .01
+                    for x in group), "右腕残留或时长改变")
+        u = np.maximum(0, 1 - np.abs(2 * np.array([x["clock"] for x in group]) - 1))
+        errors = {}
+        for role, peak, root_x in (("primary", 8, 0), ("observer", -6, 1.25)):
+            arm = [x[role] for x in group]
+            check_wrist_keys(arm[0], peak)
+            require(all(w["bound"] and w["same"] and w["bone"] == "cf_j_hand_L" and
+                        (role == "primary" or w["enabled"]) and distance(w["root"], [root_x, 0, 0]) < .001 and
+                        all(w[k] == arm[0][k] for k in identity) and
+                        w["keys"] == (None if x["playing"] else first[role]["keys"])
+                        for w, x in zip(arm, group, strict=True)), "人物身份或原轨键、切线异常")
+            predicted = Rotation.from_euler("z", (peak*u*u*(3-2*u))[:, None], degrees=True)
+            angles = [guide_rotation([w["input"] for w in arm])]
+            angles.extend(Rotation.from_quat([w[k] for w in arm]) for k in ("target", "rotation"))
+            errors[role] = max(float(np.degrees((predicted.inv()*value).magnitude()).max()) for value in angles)
+        require(max(errors.values()) < .01, "暂停或播放时腕轨角差异常")
+        runs[mode] = dict(frames=len(frames), rolled_back=2, paused_samples=len(paused), max_error_deg=errors)
+    require(sum(v["frames"] + 17 for v in runs.values()) == len(samples), "双人物样本归组异常")
+    return dict(profile=build["profile"], preset=preset["name"], runs=runs, preserved=True,
+                card=card_audit([saved, loaded], path, "已有腕轨.png"))
+
+
 def wrist_conflict(rows, path):
+    if rows[0]["study"].startswith("duo-"):
+        return duo_conflict(rows, path)
     build = rows[0]
     preset = one(rows, "event", "preset")
     scene = one(rows, "event", "scene")
@@ -459,18 +567,9 @@ def wrist_conflict(rows, path):
                 reg["model"] == "guideObjectRot" and reg["owner"] == "Timeline" and
                 reg["frame"] == request["frame"] == target["frame"], "新增轨道的绑定对象异常")
 
-    def check_keys(track, middle):
-        keys = track["keys"]
-        require([k["t"] for k in keys] == [0, .5, 1], "腕轨键时刻异常")
-        for key, z in zip(keys, [0, middle, 0], strict=True):
-            expected_q = Rotation.from_euler("z", z, degrees=True).as_quat()
-            require(key["curve"] == [[0, 0, 0, 0], [1, 1, 0, 0]] and
-                    abs(np.linalg.norm(key["q"]) - 1) < 1e-6 and angle(expected_q, key["q"]) < .001,
-                    "腕轨角度或切线改变")
-
     runs = {}
     all_frames = events(rows, "wrist_frame")
-    check_keys(markers[0], 8)
+    check_wrist_keys(markers[0], 8)
     for i, mode in enumerate(("original", "reloaded")):
         group = markers[5*i:5*i+5]
         first = group[0]
@@ -493,7 +592,7 @@ def wrist_conflict(rows, path):
                         added["hash"] == peer["hash"] and reg["actor"] == first["actor"] and
                         added["frame"] == undo["frame"] == first["frame"],
                         "批量首轨注册或回退顺序不符")
-                check_keys(added, 0)
+                check_wrist_keys(added, 0)
                 require(undo["mode"] == mode and undo["enabled"] is enabled and undo["selected"] and
                         undo["owned"] == undo["tracks"] == 1 and undo["original"] and
                         undo["clock"] == 0 and undo["duration"] == scene["duration"] and not undo["playing"] and
@@ -504,7 +603,7 @@ def wrist_conflict(rows, path):
         require(peer["mode"] == mode and peer["guide"] != first["guide"] and peer["hash"] != first["hash"] and
                 peer["frame"] == first["frame"] and peer["tracks"] == 2 and peer["bone"] == "cf_j_hand_R" and
                 registrations[offset + (2 if rollback else 0)]["actor"] == first["actor"], "不同目标的同模型轨道误判")
-        check_keys(peer, 0)
+        check_wrist_keys(peer, 0)
         frames = [x for x in all_frames if x["mode"] == mode]
         times = np.array([x["clock"] for x in frames])
         require(len(frames) >= 15 and all(x["tracks"] == 1 for x in frames) and
@@ -551,7 +650,7 @@ def audit(path):
     elif build["experiment"] == "骨长交接":
         sys.path.insert(0, str(HERE.parent / "人体控制误差"))
         from 校验骨长交接 import bone_study
-        protected = (build.get("study") or "").startswith(("protected-", "rescue-", "auto-", "adapt-", "bilateral-"))
+        protected = (build.get("study") or "").startswith(("protected-", "rescue-", "auto-", "adapt-", "bilateral-", "selective-"))
         if protected or build.get("study") in ("reload-play", "reload-male", "reload-both-play", "reload-both-male"):
             from 校验骨长交接 import reload_study
             result = reload_study(rows)

@@ -1,0 +1,107 @@
+{
+  "mode": "offline_simulation",
+  "log": "研究文档/实验数据/实机采集/23 肩位与同名槽对照/同名槽/队列重载/observations.jsonl",
+  "sha256": "0d6ef47724ac6a2d371d7326aeef155611c0c4d2952d8bc543cd15ca1fdc62e4",
+  "cards": {
+    "贴图改动.png": {
+      "sha256": "9f91597f0bc8d84a2985fb60ff31424a74d3104e0b9542b16132dad140e5cc71",
+      "bytes": 4199,
+      "frames": [
+        18616,
+        18669
+      ]
+    },
+    "贴图还原.png": {
+      "sha256": "e85db3966f9f60188ecfe5bff864cb9e851377deaa8f66aa2838570eec9c2f51",
+      "bytes": 3693,
+      "frames": [
+        18709,
+        18762
+      ]
+    }
+  },
+  "expected": {
+    "-1292538": {
+      "old_key": 0,
+      "slot": 0,
+      "png": "e52da5173582b9fdd20a3928d6cf0c95dfc2550d1e254fb7e5e271b54874efee",
+      "offset": [
+        0.125,
+        -0.25
+      ],
+      "scale": [
+        1.5,
+        0.75
+      ]
+    },
+    "-1292268": {
+      "old_key": 1,
+      "slot": 2,
+      "png": "07bc5033acb1489b24459baa568f91c4da94e323a745b5a8cc23a467b6e84ded",
+      "offset": [
+        -0.375,
+        0.25
+      ],
+      "scale": [
+        0.5,
+        1.25
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case": "identity",
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "reversed_order": false,
+      "edited": 2,
+      "unchanged": 4
+    },
+    {
+      "case": "swap",
+      "mapping": {
+        "0": 1,
+        "1": 0
+      },
+      "reversed_order": false,
+      "edited": 2,
+      "unchanged": 4
+    },
+    {
+      "case": "reverse",
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "reversed_order": true,
+      "edited": 2,
+      "unchanged": 4
+    },
+    {
+      "case": "sparse_reverse",
+      "mapping": {
+        "0": 41,
+        "1": 7
+      },
+      "reversed_order": true,
+      "edited": 2,
+      "unchanged": 4
+    }
+  ],
+  "rejected": {
+    "name_only": "缺少完整的旧键到新键映射",
+    "incomplete": "缺少完整的旧键到新键映射",
+    "collision": "目标对象键重复、缺失或无效",
+    "stale_key": "目标对象键重复、缺失或无效",
+    "duplicate_slot": "槽号缺失或同一槽存在多个候选",
+    "no_slot": "缺少明确的对象键或槽号",
+    "duplicate_edit": "重复写入同一材质",
+    "wrong_pair": "与实测重放的目标实例、PNG 或 UV 不一致",
+    "wrong_slot_same_name": "与实测重放的目标实例、PNG 或 UV 不一致",
+    "wrong_png": "与实测重放的目标实例、PNG 或 UV 不一致",
+    "wrong_uv": "与实测重放的目标实例、PNG 或 UV 不一致"
+  },
+  "limitation": "错误但完整的一一映射需另有实测真值才能识别，真实导入重排与跨进程仍待验证。"
+}

@@ -1,0 +1,186 @@
+{
+  "mcp": {
+    "successes": 7,
+    "rejections": 1,
+    "protocol": "2025-11-25",
+    "tools": [
+      "kkai_add_wrists",
+      "kkai_draft",
+      "kkai_environment",
+      "kkai_keys",
+      "kkai_layout",
+      "kkai_objects",
+      "kkai_preflight",
+      "kkai_scene",
+      "kkai_tracks"
+    ],
+    "exit": 0
+  },
+  "embedded": {
+    "executions": [
+      {
+        "added": 1,
+        "batch": "desktop-KkaiBatchcf58288b236341c5b9ba1d7ff2262082-retry",
+        "cardSHA256": "24d77252ea67edad61af18c51eeccef678414cebabaa81c8c84f652433d34d9a",
+        "clean": true,
+        "clock": 0.25,
+        "draftSHA256": "360315092793cee70d05fba15e045f67f91e055e06f93d672e927d1863ac4686",
+        "frames": 60,
+        "id": "retry",
+        "keys": 12,
+        "removed": 0,
+        "restored": false,
+        "savedTimelineSHA256": "ebef02d2301980848a6cb36451395586eb131d7cb779ee64a94c8e1b76113cc6",
+        "session": "6a99c942358641819695e6f085cb47bd",
+        "sourceSHA256": "6a88cbf7245424a72731ea5f709f6d2448a4c0a69cbb824c2ea87939ae495506",
+        "status": "saved",
+        "timelineSHA256": "c89a60f327fd7749892baca61e3401f75fd78c86666ec878df1ae9cc5a3c1c8b"
+      }
+    ],
+    "answer": "收到工具回执",
+    "calls": [
+      "kkai_add_wrists"
+    ],
+    "drafts": null,
+    "layouts": null
+  },
+  "scene": {
+    "draftTracks": {
+      "character": 3
+    },
+    "durationSeconds": 10,
+    "environmentComplete": true,
+    "keys": 9,
+    "mode": "offline",
+    "objectTypes": {
+      "Character / 角色": 2
+    },
+    "objects": 2,
+    "sceneVersion": "1.0.4.2",
+    "timelineSHA256": "c89a60f327fd7749892baca61e3401f75fd78c86666ec878df1ae9cc5a3c1c8b",
+    "tracks": 3,
+    "tracksPerDomain": {
+      "character": 3
+    }
+  },
+  "jobs": {
+    "cancel": {
+      "request": {
+        "id": "cancel",
+        "targets": [
+          {
+            "dictKey": 136,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": -6
+          }
+        ]
+      },
+      "receipt": {
+        "added": 1,
+        "batch": "desktop-KkaiBatchcf58288b236341c5b9ba1d7ff2262082-cancel",
+        "clean": true,
+        "clock": 0.25,
+        "draftSHA256": "360315092793cee70d05fba15e045f67f91e055e06f93d672e927d1863ac4686",
+        "frames": 30,
+        "id": "cancel",
+        "removed": 1,
+        "restored": true,
+        "session": "82750978824e4697b1b485e44089388d",
+        "sourceSHA256": "6a88cbf7245424a72731ea5f709f6d2448a4c0a69cbb824c2ea87939ae495506",
+        "status": "cancelled",
+        "timelineSHA256": "c89a60f327fd7749892baca61e3401f75fd78c86666ec878df1ae9cc5a3c1c8b"
+      },
+      "logSHA256": "73ac8bd34073a2ca8d3a1aebfb295acdc7c4383cd8662a4bd4cedce9ad5ded5b"
+    },
+    "retry": {
+      "request": {
+        "id": "retry",
+        "targets": [
+          {
+            "dictKey": 136,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "degrees": -6
+          }
+        ]
+      },
+      "receipt": {
+        "added": 1,
+        "batch": "desktop-KkaiBatchcf58288b236341c5b9ba1d7ff2262082-retry",
+        "cardSHA256": "24d77252ea67edad61af18c51eeccef678414cebabaa81c8c84f652433d34d9a",
+        "clean": true,
+        "clock": 0.25,
+        "draftSHA256": "360315092793cee70d05fba15e045f67f91e055e06f93d672e927d1863ac4686",
+        "frames": 60,
+        "id": "retry",
+        "keys": 12,
+        "removed": 0,
+        "restored": false,
+        "savedTimelineSHA256": "ebef02d2301980848a6cb36451395586eb131d7cb779ee64a94c8e1b76113cc6",
+        "session": "6a99c942358641819695e6f085cb47bd",
+        "sourceSHA256": "6a88cbf7245424a72731ea5f709f6d2448a4c0a69cbb824c2ea87939ae495506",
+        "status": "saved",
+        "timelineSHA256": "c89a60f327fd7749892baca61e3401f75fd78c86666ec878df1ae9cc5a3c1c8b"
+      },
+      "logSHA256": "28e0d4810b9df77810f26619c481cd6180de98e23913b2790843b4f20f22447f"
+    }
+  },
+  "otherCard": {
+    "successes": 2,
+    "rejections": 0,
+    "protocol": "2025-11-25",
+    "tools": [
+      "kkai_draft",
+      "kkai_environment",
+      "kkai_keys",
+      "kkai_layout",
+      "kkai_objects",
+      "kkai_preflight",
+      "kkai_scene",
+      "kkai_tracks"
+    ],
+    "scene": {
+      "draftTracks": {
+        "character": 4
+      },
+      "durationSeconds": 10,
+      "environmentComplete": true,
+      "keys": 12,
+      "mode": "offline",
+      "objectTypes": {
+        "Character / 角色": 2
+      },
+      "objects": 2,
+      "sceneVersion": "1.0.4.2",
+      "timelineSHA256": "ebef02d2301980848a6cb36451395586eb131d7cb779ee64a94c8e1b76113cc6",
+      "tracks": 4,
+      "tracksPerDomain": {
+        "character": 4
+      }
+    },
+    "preflight": {
+      "canAddAll": false,
+      "checks": [
+        {
+          "dictKey": 0,
+          "guideObjectPath": "cf_t_hand_R(work)",
+          "existingTracks": [
+            2
+          ],
+          "blocked": "已有旋转轨"
+        },
+        {
+          "dictKey": 136,
+          "guideObjectPath": "cf_t_hand_R(work)",
+          "existingTracks": [
+            3
+          ],
+          "blocked": "已有旋转轨"
+        }
+      ],
+      "mode": "offline",
+      "timelineSHA256": "ebef02d2301980848a6cb36451395586eb131d7cb779ee64a94c8e1b76113cc6"
+    },
+    "exit": 0
+  },
+  "sourceUnchanged": true
+}

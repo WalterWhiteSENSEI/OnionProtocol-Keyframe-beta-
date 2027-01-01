@@ -506,6 +506,7 @@ public sealed partial class TimelineProbe
         readonly Color initialColor;
         readonly LightShadows initialShadows;
         readonly Quaternion initialRotation;
+        public Light Source { get { return lamp; } }
 
         public CharacterLamp()
         {
@@ -644,7 +645,65 @@ public sealed partial class TimelineProbe
         }
     }
 
-    IEnumerable<object> CharacterOcclusion(bool sweep, bool lighting, bool characterLight, bool ambient)
+    static object ShadowState(Renderer caster, Renderer receiver, Light lamp)
+    {
+        return Record("box", BoxRecord(caster), "mode", caster.shadowCastingMode.ToString(),
+            "enabled", caster.enabled, "active", caster.gameObject.activeInHierarchy,
+            "material", caster.sharedMaterial.GetInstanceID(), "receive", receiver.receiveShadows,
+            "forward", Vec(lamp.transform.forward), "strength", lamp.shadowStrength, "bias", lamp.shadowBias,
+            "normal_bias", lamp.shadowNormalBias, "distance", QualitySettings.shadowDistance,
+            "cascades", QualitySettings.shadowCascades, "resolution", QualitySettings.shadowResolution.ToString());
+    }
+
+    static object OutfitSlots(SkinnedMeshRenderer[] gloves)
+    {
+        return gloves.Select(r => Record("renderer", r.GetInstanceID(), "name", r.name,
+            "layer", r.gameObject.layer, "active", r.gameObject.activeInHierarchy, "enabled", r.enabled,
+            "receive", r.receiveShadows, "mesh", r.sharedMesh.GetInstanceID(), "submeshes", r.sharedMesh.subMeshCount,
+            "materials", r.sharedMaterials.Select(m => Record("id", m.GetInstanceID(),
+                "name", m.name, "shader", m.shader.name)).ToArray())).ToArray();
+    }
+
+    void SampleGlove(string phase, SkinnedMeshRenderer[] gloves, Material diffuse, Material flat,
+                     AreaMeter control, Transform joint, float width, Renderer block)
+    {
+        var originals = gloves.Select(r => r.sharedMaterials).ToArray();
+        var native = OutfitSlots(gloves);
+        object hidden, diffuseRead, flatRead, whiteRead, diffuseSlots, flatSlots;
+        try
+        {
+            foreach (var r in gloves) r.enabled = false;
+            hidden = control.ReadWrist(joint, width, block, true);
+            foreach (var r in gloves)
+            {
+                r.enabled = true;
+                r.sharedMaterials = Enumerable.Repeat(diffuse, r.sharedMaterials.Length).ToArray();
+            }
+            diffuseSlots = OutfitSlots(gloves);
+            diffuseRead = control.ReadWrist(joint, width, block, true);
+            foreach (var r in gloves) r.sharedMaterials = Enumerable.Repeat(flat, r.sharedMaterials.Length).ToArray();
+            flatSlots = OutfitSlots(gloves);
+            flat.color = diffuse.color;
+            flatRead = control.ReadWrist(joint, width, block, true);
+            flat.color = Color.white;
+            whiteRead = control.ReadWrist(joint, width, block, true);
+        }
+        finally
+        {
+            for (int i = 0; i < gloves.Length; ++i)
+            {
+                gloves[i].sharedMaterials = originals[i];
+                gloves[i].enabled = true;
+            }
+        }
+        var restored = control.ReadWrist(joint, width, block, true);
+        Write("outfit_material", "phase", phase, "native_slots", native, "diffuse_slots", diffuseSlots,
+            "flat_slots", flatSlots, "restored_slots", OutfitSlots(gloves), "hidden", hidden,
+            "diffuse", diffuseRead, "flat", flatRead, "white_tag", whiteRead, "restored", restored,
+            "color", SceneColor(diffuse.color), "tag_color", SceneColor(flat.color));
+    }
+
+    IEnumerable<object> CharacterOcclusion(bool sweep, bool lighting, bool characterLight, bool ambient, bool shadow, bool outfit)
     {
         const string preset = "ill_Default_Female";
         const string bundle = "custom/presets_f_00.unity3d";
@@ -665,6 +724,10 @@ public sealed partial class TimelineProbe
         int[] masks = null;
         CharacterLamp characterLamp = null;
         WristAmbient environment = null;
+        GameObject shadowBox = null;
+        Renderer caster = null;
+        SkinnedMeshRenderer[] gloves = null;
+        Material gloveFlat = null;
         Camera.onPostRender += main.Observe;
         Camera.onPostRender += control.Observe;
         try
@@ -675,10 +738,10 @@ public sealed partial class TimelineProbe
                 Write("wrist_character_light", "before", characterLamp.State(),
                     "color_space", QualitySettings.activeColorSpace.ToString(), "srgb", buffer.sRGB);
             }
-            if (ambient)
+            if (ambient || shadow)
             {
                 environment = new WristAmbient();
-                Write("wrist_ambient", "before", environment.State(),
+                Write(shadow ? "wrist_shadow" : "wrist_ambient", "before", environment.State(),
                     "color_space", QualitySettings.activeColorSpace.ToString(), "srgb", buffer.sRGB);
             }
             var file = new ChaFileControl();
@@ -689,6 +752,23 @@ public sealed partial class TimelineProbe
             actor = AddObjectFemale.Add(card);
             app.treeNodeCtrl.SelectSingle(actor.treeNodeObject, true);
             for (int frame = 0; frame < 45; ++frame) yield return null;
+            if (outfit)
+            {
+                // ChangeClothesGlovesAsync uses the co_gloves category and slot 4 on the disposable preset.
+                var cha = actor.charInfo;
+                var options = cha.lstCtrl.GetCategoryInfo(ChaListDefine.CategoryNo.co_gloves);
+                int id = options.Keys.Where(k => k > 0).Min();
+                cha.ChangeClothesGloves(id, true);
+                cha.SetClothesState(4, 0, true);
+                for (int frame = 0; frame < 30; ++frame) yield return null;
+                if (!cha.objClothes[4] || cha.infoClothes[4] == null || cha.infoClothes[4].Id != id)
+                    throw new IOException("Glove selection did not bind");
+                gloves = cha.objClothes[4].GetComponentsInChildren<SkinnedMeshRenderer>().Where(r => r.enabled).ToArray();
+                if (gloves.Length == 0) throw new IOException("Missing active glove mesh");
+                Write("wrist_outfit", "actor", actor.objectInfo.dicKey, "slot", 4,
+                    "category", (int)ChaListDefine.CategoryNo.co_gloves, "id", id, "name", cha.infoClothes[4].Name,
+                    "choices", options.Keys.OrderBy(k => k).ToArray(), "slots", OutfitSlots(gloves));
+            }
             EnableBody();
             for (int frame = 0; frame < 45; ++frame) yield return null;
             yield return end;
@@ -729,7 +809,7 @@ public sealed partial class TimelineProbe
                 "arm", Vec(elbowNode.position), "wrist", Vec(joint.position), "width_u", width,
                 "block", block.GetInstanceID(), "color", SceneColor(front.color), "shader", flat.name);
             // The closer foreground also serves as a diffuse reference within the light cone.
-            float fraction = lighting || characterLight || ambient ? .90f : .55f;
+            float fraction = lighting || characterLight || environment != null ? .90f : .55f;
             var change = sceneCube.guideObject.changeAmount;
             change.scale *= fraction * width * 1.6f / block.bounds.size.y;
             for (int frame = 0; frame < 5; ++frame) yield return null;
@@ -746,11 +826,33 @@ public sealed partial class TimelineProbe
             if (ambient)
                 phases = new[] { "native", "shadow_off", "shadow_on", "shade_zero", "shade_full",
                                  "on_black", "on_gray", "off_black", "off_gray", "off_zero", "off_full", "restored" };
-            if (lighting || ambient)
+            if (lighting || environment != null)
             {
                 var shader = Shader.Find("Legacy Shaders/Diffuse");
                 if (!shader || !shader.isSupported) throw new IOException("Diffuse wrist reference unavailable");
                 diffuse = new Material(shader) { color = new Color(.32f, .32f, .32f) };
+            }
+            if (shadow)
+            {
+                phases = new[] { "native", "none_clear", "none_hit", "soft_clear", "soft_miss", "soft_hit",
+                                 "soft_miss_return", "soft_hit_return", "restored" };
+                if (outfit)
+                {
+                    gloveFlat = new Material(flat);
+                    phases = phases.Take(1).Concat(new[] { "off_clear" }).Concat(phases.Skip(1)).ToArray();
+                }
+                // A separate, non-visible caster spans the wrist and the nearer diffuse reference.
+                shadowBox = GameObject.CreatePrimitive(PrimitiveType.Cube);
+                shadowBox.name = "KKAI wrist shadow caster";
+                shadowBox.GetComponent<Collider>().enabled = false;
+                shadowBox.layer = block.gameObject.layer;
+                caster = shadowBox.GetComponent<Renderer>();
+                caster.enabled = false;
+                caster.sharedMaterial = diffuse;
+                caster.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.ShadowsOnly;
+                caster.receiveShadows = false;
+                block.receiveShadows = true;
+                block.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
             }
             if (lighting)
             {
@@ -787,7 +889,7 @@ public sealed partial class TimelineProbe
                 for (int frame = 0; frame < 5; ++frame) yield return null;
                 yield return end;
             }
-            int count = lighting || characterLight || ambient ? phases.Length * stages.Length : sweep ? 44 : stages.Length;
+            int count = lighting || characterLight || environment != null ? phases.Length * stages.Length : sweep ? 44 : stages.Length;
             for (int i = 0; i < count; ++i)
             {
                 string stage;
@@ -817,6 +919,25 @@ public sealed partial class TimelineProbe
                     stage = stages[i % stages.Length];
                     if (characterLight && stage == "open") characterLamp.Apply(phases[i / stages.Length]);
                     if (ambient && stage == "open") environment.Apply(phases[i / stages.Length]);
+                    if (shadow && stage == "open")
+                    {
+                        string phase = phases[i / stages.Length];
+                        if (phase == "native" || phase == "restored") environment.Apply(phase);
+                        else if (phase == "off_clear")
+                        {
+                            environment.Restore();
+                            environment.Character.Apply("off");
+                        }
+                        else environment.Apply(phase.StartsWith("none_", StringComparison.Ordinal) ? "shadow_off" : "shadow_on");
+                        var light = environment.Character.Source.transform;
+                        float side = (1f - fraction) * ray.magnitude + 8f * width;
+                        var midpoint = joint.position - (.5f * (1f - fraction)) * ray;
+                        shadowBox.transform.rotation = light.rotation;
+                        shadowBox.transform.localScale = new Vector3(side, side, width);
+                        shadowBox.transform.position = midpoint - side * light.forward
+                            + (phase.Contains("_miss") ? 2f * side : 0f) * light.right;
+                        caster.enabled = phase.Contains("_hit") || phase.Contains("_miss");
+                    }
                     if (lighting)
                     {
                         string phase = phases[i / stages.Length];
@@ -835,6 +956,8 @@ public sealed partial class TimelineProbe
                 {
                     block.enabled = false;
                     black = control.ReadWrist(joint, width, block, true);
+                    if (outfit && stage == "open")
+                        SampleGlove(phases[i / stages.Length], gloves, diffuse, gloveFlat, control, joint, width, block);
                     meter.backgroundColor = Color.white;
                     white = control.ReadWrist(joint, width, block, true);
                 }
@@ -843,7 +966,7 @@ public sealed partial class TimelineProbe
                     block.enabled = true;
                     meter.backgroundColor = Color.black;
                 }
-                if (lighting || ambient)
+                if (lighting || environment != null)
                 {
                     string phase = phases[i / stages.Length];
                     if (lighting) SceneLight(phase + "_" + stage);
@@ -857,9 +980,12 @@ public sealed partial class TimelineProbe
                         }
                         finally { block.sharedMaterial = front; }
                     }
-                    if (ambient)
+                    if (environment != null)
                     {
-                        Write("ambient_lamp", "phase", phase, "stage", stage, "state", environment.State(),
+                        if (shadow)
+                            Write("shadow_geometry", "phase", phase, "stage", stage,
+                                "caster", ShadowState(caster, block, environment.Character.Source));
+                        Write(shadow ? "shadow_lamp" : "ambient_lamp", "phase", phase, "stage", stage, "state", environment.State(),
                             "reference", reference, "reference_shader", diffuse.shader.name,
                             "reference_color", SceneColor(diffuse.color), "reference_material", diffuse.GetInstanceID(),
                             "front_material", block.sharedMaterial.GetInstanceID());
@@ -893,6 +1019,8 @@ public sealed partial class TimelineProbe
             meter.targetTexture = null;
             RenderTexture.ReleaseTemporary(buffer);
             UnityEngine.Object.Destroy(rig);
+            if (shadowBox) UnityEngine.Object.Destroy(shadowBox);
+            if (gloveFlat) UnityEngine.Object.Destroy(gloveFlat);
             if (front) UnityEngine.Object.Destroy(front);
             if (diffuse) UnityEngine.Object.Destroy(diffuse);
             if (masks != null && sceneSpot.light) sceneSpot.light.cullingMask = nativeMask;
@@ -911,6 +1039,7 @@ public sealed partial class TimelineProbe
         yield return end;
         if (characterLight) Write("character_lamp_restore", "after", characterLamp.State());
         if (ambient) Write("ambient_restore", "after", environment.State());
+        if (shadow) Write("shadow_restore", "after", environment.State(), "caster_destroyed", !shadowBox);
         SceneState("scene_restore");
     }
 
@@ -920,11 +1049,14 @@ public sealed partial class TimelineProbe
         bool lighting = File.Exists(Path.Combine(directory, "wrist-light"));
         bool characterLight = File.Exists(Path.Combine(directory, "wrist-character-light"));
         bool ambient = File.Exists(Path.Combine(directory, "wrist-ambient"));
-        if (new[] { sweep, lighting, characterLight, ambient }.Count(v => v) > 1)
+        bool shadow = File.Exists(Path.Combine(directory, "wrist-shadow"));
+        bool outfit = File.Exists(Path.Combine(directory, "wrist-outfit"));
+        if (new[] { sweep, lighting, characterLight, ambient, shadow, outfit }.Count(v => v) > 1)
             throw new IOException("Conflicting wrist studies");
-        if (sweep || lighting || characterLight || ambient || File.Exists(Path.Combine(directory, "character-occlusion")))
+        shadow |= outfit;
+        if (sweep || lighting || characterLight || ambient || shadow || File.Exists(Path.Combine(directory, "character-occlusion")))
         {
-            foreach (var step in CharacterOcclusion(sweep, lighting, characterLight, ambient)) yield return step;
+            foreach (var step in CharacterOcclusion(sweep, lighting, characterLight, ambient, shadow, outfit)) yield return step;
             yield break;
         }
         bool moving = File.Exists(Path.Combine(directory, "moving-occlusion"));

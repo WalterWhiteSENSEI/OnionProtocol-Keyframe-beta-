@@ -1,0 +1,36 @@
+{
+  "session": "c8caa13439574cf283e8cda26ecb0e9a",
+  "sha256": "f307744e160e8200575a8913b02e07320242b4726e2e3e41935f2e19c6a8fbff",
+  "cleanup": true,
+  "profile": "骨骼插件与Az",
+  "preset": "ill_Default_Male",
+  "runs": {
+    "original": {
+      "frames": 60,
+      "rolled_back": 2,
+      "paused_samples": 15,
+      "max_error_deg": {
+        "primary": 0.0006257574950278803,
+        "observer": 0.0002771319378229946
+      }
+    },
+    "reloaded": {
+      "frames": 61,
+      "rolled_back": 2,
+      "paused_samples": 15,
+      "max_error_deg": {
+        "primary": 0.0006252655385897019,
+        "observer": 0.0002842594542360531
+      }
+    }
+  },
+  "preserved": true,
+  "card": {
+    "sha256": "df3c671f397b3e1b5641ade7989551219fcda60b6399e5839b2340f50df8c5de",
+    "bytes": 424319,
+    "frames": [
+      8402,
+      8502
+    ]
+  }
+}

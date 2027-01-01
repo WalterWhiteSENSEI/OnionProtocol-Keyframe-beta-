@@ -1,4 +1,5 @@
 """核对 ME 队列、贴图 UV 的跨重载还原及 ShaderSwapper 对照。"""
+import hashlib
 from pathlib import Path
 import sys
 
@@ -11,26 +12,15 @@ from 校验场景持久化 import card_audit, check_cleanup
 PLUS = "xukmi/MainItemStudioAlphaPlus"
 
 
-def uv_submeshes_study(rows):
-    from 校验联合实验 import pattern
-
-    require(rows[0]["profile"] == "精简" and rows[0]["sha256"]["KK_MaterialEditor.dll"] == ME_SHA256,
+def cable_binding(rows, fixture, state, profile="精简"):
+    require(rows[0]["profile"] == profile and rows[0]["sha256"]["KK_MaterialEditor.dll"] == ME_SHA256,
             "多子网格 ME 环境不符")
-    fixture, = [r for r in rows if r["event"] == "uv_submeshes"]
     require(fixture["bundle"] == "studio/00.unity3d" and fixture["asset"] == "p_koi_stu_con08_00" and
             fixture["mesh"] == "o_koi_stu_con08_00" and fixture["indices"] == [582, 21, 6] and
             fixture["resource"] == [5, 24, 258] and fixture["mesh_id"],
             "原生资源或三子网格索引不符")
-    modes = "native slot0 slot1 slot2"
-    passes = stages(rows, "uv_submesh_pass", modes)
-    restored = stages(rows, "uv_submesh_restore", modes)
-    steps = ("before", "changed", "removed", "repaired", "restored")
-    order = [mode + "_" + step for mode in passes for step in steps]
-    states = stages(rows, "uv_state", " ".join(["initial", *order]))
-    initial = states["initial"]
-    slots = initial["slots"]
-    require(len(slots) == 6 and not initial["records"] and initial["frame"] == fixture["frame"],
-            "原生材质初值不符")
+    slots = state["slots"]
+    require(len(slots) == 6 and state["frame"] == fixture["frame"], "原生材质数量或采样时刻不符")
     materials = [s["appearance"] for s in slots]
     ids = [m["instance"] for m in materials]
     names = [m["name"].replace(" (Instance)", "") for m in materials]
@@ -46,12 +36,216 @@ def uv_submeshes_study(rows):
         require(slots[0][field] != slots[3][field] and
                 [s[field] for s in slots] == [slots[0][field]] * 3 + [slots[3][field]] * 3,
                 "原生道具或渲染器绑定异常")
+    return materials, ids, names, keys
+
+
+def cable_initial(rows, fixture, initial, profile="精简"):
+    from 校验联合实验 import pattern
+
+    slots = initial["slots"]
+    materials, ids, names, keys = cable_binding(rows, fixture, initial, profile)
+    require(not initial["records"], "原生材质初始已有 ME 覆盖")
     textures = [m["texture"] for m in materials]
     require(all(m["texture"] and not pattern(m["texture"]) and m["me_texture"] is None for m in materials) and
             textures[:3] == textures[3:] and textures[0] == textures[2] and textures[0]["id"] != textures[1]["id"] and
             all(s["offset"] == [0, 0] and s["scale"] == [1, 1] and
                 all(s[k] is None for k in ("me_offset", "me_offset_original", "me_scale", "me_scale_original"))
                 for s in slots), "原生材质或 UV 已有覆盖")
+    return materials, ids, names, keys, textures
+
+
+def cable_reload(rows, path):
+    from 校验联合实验 import pattern
+
+    states = stages(rows, "uv_state", "initial existing changed reloaded removed repaired verified undo final")
+    fixtures = stages(rows, "uv_submeshes", "initial reloaded verified")
+    cards = queue_cards(rows, path, states, uv=True)
+    initial = states["initial"]
+    _, _, names, _, originals = cable_initial(rows, fixtures["initial"], initial)
+    uv = [dict(offset=[.125, -.25], scale=[1.5, .75], offset_original=[0, 0], scale_original=[1, 1]),
+          dict(offset=[-.375, .25], scale=[.5, 1.25], offset_original=[0, 0], scale_original=[1, 1])]
+    instances = []
+    bindings = []
+    previous = rows[1]["frame"]
+    for stage, state in states.items():
+        slots = state["slots"]
+        require(previous < state["frame"], stage + " 多槽重载帧序错误")
+        previous = state["frame"]
+        if stage in fixtures:
+            _, ids, _, keys = cable_binding(rows, fixtures[stage], state)
+            instances.extend(ids)
+            bindings.extend([slots[0], slots[3]])
+            baseline = []
+            for j, (base, slot) in enumerate(zip(initial["slots"], slots, strict=True)):
+                reference = slots[3 + j % 3]["appearance"]["texture"]
+                require(reference == dict(originals[j], id=reference["id"]), stage + " 旁观原图签名不符")
+                baseline.append(uv_rebind(base, slot, reference))
+            edits = {}
+        if stage in ("existing", "reloaded", "verified"):
+            green_blue = slots[0]["appearance"]["texture"]
+            require(pattern(green_blue), stage + " 槽 0/2 的原有覆盖不符")
+        if stage in ("changed", "reloaded"):
+            red = slots[1]["appearance"]["texture"]
+            require(red == dict(id=red["id"], size=[8, 8], left=[1, 0, 0, 1], right=[1, 0, 0, 1])
+                    and red["id"] != green_blue["id"], stage + " 槽 1 红色测试图不符")
+        shared = stage not in ("initial", "undo", "final")
+        middle = stage in ("changed", "reloaded")
+        active = [i for i, enabled in enumerate((shared, middle)) if enabled]
+        records = {r["material"]: r for r in state["records"]}
+        require(len(records) == len(state["records"]) == len(active) and
+                set(records) == {names[i] for i in active}, stage + " ME 覆盖材料或数量不符")
+        for index in active:
+            record = records[names[index]]
+            tex_id = edits.setdefault(index, record["tex_id"])
+            require(type(tex_id) is int and record == dict(key=keys[0], material=names[index],
+                    property="MainTex", tex_id=tex_id, **uv[index]), stage + " ME 记录或 UV 底值变化")
+        require(len(set(edits.values())) == len(edits), stage + " 两张不同贴图共用 TexID")
+        for j, (base, actual) in enumerate(zip(baseline, slots, strict=True)):
+            expected = base.copy()
+            index = j % 2
+            if j < 3 and index in active:
+                texture = green_blue if index == 0 else red
+                expected["appearance"] = dict(base["appearance"], texture=texture, me_texture=texture)
+                expected.update(offset=uv[index]["offset"], scale=uv[index]["scale"])
+                expected.update({"me_" + k: v for k, v in uv[index].items()})
+            elif (stage == "removed" and j == 1) or (stage == "undo" and j in (0, 2)):
+                expected["appearance"] = dict(base["appearance"], texture=red if j == 1 else green_blue)
+            require(actual == expected, f"{stage} 第 {j} 个原生槽的贴图、UV、绑定或旁观状态错误")
+    require(len(set(instances)) == 18 and all(len({s[k] for s in bindings}) == 6 for k in ("object", "renderer")),
+            "两次读取未重建三代对象与材质")
+    sources = [r for r in rows if r["event"] == "uv_submesh_source"]
+    for source, index in zip(sources, (1, 0, 2), strict=True):
+        removed, repaired = ("removed", "repaired") if index == 1 else ("undo", "final")
+        target, peer = (states[removed]["slots"][j] for j in (index, index + 3))
+        require(source["frame"] == states[removed]["frame"] and source["index"] == index and
+                source["key"] == target["appearance"]["key"] and source["material"] == target["appearance"]["instance"]
+                and source["source_key"] == peer["appearance"]["key"] and source["source_renderer"] == peer["renderer"]
+                and source["source_material"] == peer["appearance"]["instance"] and
+                source["texture"] == peer["appearance"]["texture"] == states[repaired]["slots"][index]["appearance"]["texture"],
+                "修复来源不是当前加载的同资源同槽原图")
+    require(states["final"]["frame"] < next(r for r in rows if r["event"] == "texture_cleanup")["frame"],
+            "多槽恢复后的清场时序不符")
+    return dict(profile=rows[0]["profile"], asset=fixtures["initial"]["asset"], cards=cards, generations=3,
+                existing_slots=[0, 2], test_slot=1, records_by_stage={k: len(r["records"]) for k, r in states.items()},
+                existing_override_persisted=True, removed_still_bound=True, restored_after_reload=True,
+                source="reloaded_peer_matching_slot", original_uv_restored=True, control_unchanged=True, remaining_records=0)
+
+
+def single_cable_reload(rows, path):
+    from 校验联合实验 import pattern
+
+    require(rows[0].get("study") == "uv-single-reload" and "KKABMX.dll" in rows[0]["sha256"],
+            "单槽实验标记或 ABMX 缺失")
+    states = stages(rows, "uv_state",
+                    "initial existing changed reloaded renamed rebound left_removed removed repaired verified")
+    fixtures = stages(rows, "uv_submeshes", "initial reloaded verified")
+    cards = queue_cards(rows, path, states, uv=True)
+    names = {0: "KKAI_Submesh_0", 5: "KKAI_Submesh_2"}
+    edits = {0: dict(offset=[.125, -.25], scale=[1.5, .75]), 5: dict(offset=[-.375, .25], scale=[.5, 1.25])}
+    active = {"existing": (0,), "changed": (0, 5), "rebound": (0, 5), "left_removed": (5,)}
+    instances, bindings = [], []
+    previous = rows[1]["frame"]
+    for stage, state in states.items():
+        require(previous < state["frame"], stage + " 单槽重载帧序错误")
+        previous = state["frame"]
+        slots = state["slots"]
+        if stage in fixtures:
+            _, ids, _, keys, textures = cable_initial(rows, fixtures[stage], state, "ABMX")
+            instances.extend(ids)
+            bindings.extend((slots[0], slots[3]))
+            if stage == "initial":
+                originals = textures
+            for j, slot in enumerate(slots):
+                require(slot["position"] == ([-2, 1, 0] if j < 3 else [2, 1, 0]) and
+                        textures[j] == dict(originals[j], id=textures[j]["id"]) and textures[j]["id"] and
+                        slot == uv_rebind(states["initial"]["slots"][j], slot, textures[j]),
+                        stage + " 重建后的原图、材质或位置不符")
+            base = slots
+            edited, tex_ids = {}, {}
+        enabled = active.get(stage, ())
+        records = {r.get("material"): r for r in state["records"]}
+        require(len(state["records"]) == len(enabled) and set(records) == {names[j] for j in enabled},
+                stage + " 单槽 ME 记录数量或目标错误")
+        for j in enabled:
+            record = records[names[j]]
+            tex_id = tex_ids.setdefault(j, record["tex_id"])
+            texture = edited.setdefault(j, slots[j]["appearance"]["texture"])
+            require(type(tex_id) is int and record == dict(key=keys[j], material=names[j], property="MainTex",
+                    tex_id=tex_id, offset_original=[0, 0], scale_original=[1, 1], **edits[j]),
+                    stage + " 单槽纹理记录或 UV 底值错误")
+            require(texture["id"] and texture["id"] not in {t["id"] for t in textures} and
+                    (pattern(texture) if j == 0 else texture == dict(id=texture["id"], size=[8, 8],
+                     left=[1, 0, 0, 1], right=[1, 0, 0, 1])), stage + " 单槽测试贴图错误")
+        require(len(set(tex_ids.values())) == len({t["id"] for t in edited.values()}) == len(edited),
+                stage + " 不同贴图共用了纹理编号")
+        for j, (original, slot) in enumerate(zip(base, slots, strict=True)):
+            appearance = original["appearance"].copy()
+            expected = dict(original, appearance=appearance)
+            if j in names and stage in ("existing", "changed", "renamed", "rebound", "left_removed"):
+                appearance["name"] = names[j]
+            if j in enabled:
+                appearance.update(texture=edited[j], me_texture=edited[j])
+                expected.update(**edits[j], me_offset=edits[j]["offset"], me_scale=edits[j]["scale"],
+                                me_offset_original=[0, 0], me_scale_original=[1, 1])
+            elif (j == 0 and stage == "left_removed") or (j in names and stage == "removed"):
+                appearance["texture"] = edited[j]
+            require(slot == expected, f"{stage} 第 {j} 个槽的绑定、材质、实际贴图或 UV 不符")
+    require(len(set(instances)) == 18 and all(len({s[k] for s in bindings}) == 6 for k in ("object", "renderer")),
+            "两次读卡未重建三代材质、对象与渲染器")
+    clears = {r["stage"]: r["frame"] for r in rows if r["event"] == "persistence_state"}
+    require(states["reloaded"]["frame"] - clears["edited_cleared"] >= 45 and
+            states["verified"]["frame"] - clears["restored_cleared"] >= 45 and
+            states["renamed"]["frame"] - states["reloaded"]["frame"] >= 8 and
+            states["verified"]["frame"] < next(r for r in rows if r["event"] == "texture_cleanup")["frame"],
+            "改名对照或还原后的清场时序不符")
+    changed = path.with_name("贴图改动.png").read_bytes()
+    restored = path.with_name("贴图还原.png").read_bytes()
+    replay = [r for r in rows if r["event"] == "uv_single_rebind"]
+    sources = [r for r in rows if r["event"] == "uv_submesh_source"]
+    for j, event, source in zip(names, replay, sources, strict=True):
+        saved, = [r for r in states["changed"]["records"] if r["material"] == names[j]]
+        target = states["renamed"]["slots"][j]["appearance"]
+        peer = states["removed"]["slots"][(j + 3) % 6]
+        require(event["frame"] == states["renamed"]["frame"] and event["index"] == target["slot"] and
+                event["key"] == saved["key"] == target["key"] and event["material"] == target["instance"] and
+                event["name"] == saved["material"] and event["tex_id"] == saved["tex_id"] and
+                event["offset"] == saved["offset"] and event["scale"] == saved["scale"] and
+                event["source"] == "贴图改动.png", "重放未绑定到首卡的同一对象与独立槽")
+        # 此夹具的两张小 PNG 在 MessagePack 中是正整数 TexID 后接 bin8。
+        require(0 < event["bytes"] < 256 and 0 <= event["tex_id"] < 128, "贴图字节数或编号错误")
+        header = bytes([event["tex_id"], 0xc4, event["bytes"]]) + b"\x89PNG\r\n\x1a\n"
+        offset = changed.find(header) + 3
+        png = changed[offset:offset + event["bytes"]]
+        require(changed.count(header) == 1 and hashlib.sha256(png).hexdigest() == event["sha256"] and
+                changed.count(names[j].encode()) == 1 and names[j].encode() not in restored and png not in restored,
+                "首卡内嵌贴图哈希、临时名或还原卡清理不符")
+        require(source["frame"] == states["removed"]["frame"] and source["index"] == target["slot"] and
+                source["key"] == target["key"] and source["material"] == target["instance"] and
+                source["source_key"] == peer["appearance"]["key"] and source["source_renderer"] == peer["renderer"] and
+                source["source_material"] == peer["appearance"]["instance"] and
+                source["texture"] == peer["appearance"]["texture"] ==
+                states["repaired"]["slots"][j]["appearance"]["texture"], "还原未使用重载后对侧同槽原图")
+    return dict(profile=rows[0]["profile"], asset=fixtures["initial"]["asset"], cards=cards, generations=3,
+                targets={"left": 0, "right": 2}, records_by_stage={k: len(r["records"]) for k, r in states.items()},
+                native_reload_applied=False, rename_only_applied=False, replay_source="KKEx.MaterialEditor",
+                embedded_png_sha256=[r["sha256"] for r in replay], single_slot_replayed=True,
+                control_slots_unchanged=True, removed_still_bound=True, source="reloaded_opposite_matching_slot",
+                restored_after_reload=True, remaining_records=0)
+
+
+def uv_submeshes_study(rows):
+    from 校验联合实验 import pattern
+
+    fixture, = [r for r in rows if r["event"] == "uv_submeshes"]
+    modes = "native slot0 slot1 slot2"
+    passes = stages(rows, "uv_submesh_pass", modes)
+    restored = stages(rows, "uv_submesh_restore", modes)
+    steps = ("before", "changed", "removed", "repaired", "restored")
+    order = [mode + "_" + step for mode in passes for step in steps]
+    states = stages(rows, "uv_state", " ".join(["initial", *order]))
+    initial = states["initial"]
+    slots = initial["slots"]
+    materials, ids, names, keys, textures = cable_initial(rows, fixture, initial)
     results = {}
     previous = initial["frame"]
     for mode, index, affected in (("native", 0, [0, 2]), ("slot0", 0, [0]), ("slot1", 1, [1]), ("slot2", 2, [2])):
@@ -453,7 +647,11 @@ def queue_cards(rows, path, states, uv=False):
 
 def queue_study(rows, path):
     build = rows[0]
+    if build.get("study") == "uv-single-reload" or any(r["event"] == "uv_single_rebind" for r in rows):
+        return single_cable_reload(rows, path)
     if any(r["event"] == "uv_submeshes" for r in rows):
+        if any(r["event"] == "persistence_card" for r in rows):
+            return cable_reload(rows, path)
         return uv_submeshes_study(rows)
     if any(r["event"] == "uv_slots" for r in rows):
         return uv_slots_study(rows)

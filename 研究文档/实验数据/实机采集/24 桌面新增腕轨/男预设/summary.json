@@ -1,0 +1,347 @@
+{
+  "sourceSHA256": "75fae61052f2881b902743c4d810db222c8d49c6a0dc05c8fe5719bc1e1e7437",
+  "toleranceDeg": 0.01,
+  "jobs": {
+    "cancel": {
+      "status": "cancelled",
+      "frames": 1,
+      "added": 2,
+      "removed": 2,
+      "pausedSeconds": 0.25,
+      "maxStepSeconds": 0.0171508789,
+      "lastPlaybackSeconds": 0.0171508789,
+      "nearPeakSeconds": null,
+      "hands": {
+        "0_R": {
+          "axis": "x",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 2.2172633351568017e-05,
+            "target": 2.2173720284288942e-05,
+            "bone": 2.2207066936242006e-05
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          }
+        },
+        "0_L": {
+          "axis": "z",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 2.2178233351567985e-05,
+            "target": 2.2178762312598832e-05,
+            "bone": 2.21803350350081e-05
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          }
+        },
+        "139_R": {
+          "axis": "x",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 5.327149968028726e-06,
+            "target": 4.441982214851945e-06,
+            "bone": 4.5520631220339015e-06
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          }
+        },
+        "139_L": {
+          "axis": "z",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 5.327149968028726e-06,
+            "target": 4.441982214851945e-06,
+            "bone": 4.455551652598607e-06
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          }
+        }
+      }
+    },
+    "pair": {
+      "status": "saved",
+      "frames": 61,
+      "added": 2,
+      "removed": 0,
+      "pausedSeconds": 0.25,
+      "maxStepSeconds": 0.018310555000000006,
+      "lastPlaybackSeconds": 1.01669312,
+      "nearPeakSeconds": 0.5013733,
+      "hands": {
+        "0_R": {
+          "axis": "x",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006266575501066823,
+            "target": 0.0006262646621679084,
+            "bone": 0.0006262152740990599
+          },
+          "nearPeakDeg": {
+            "input": 7.999819760000001,
+            "target": 7.999820094013524,
+            "bone": 7.999819590434155
+          }
+        },
+        "0_L": {
+          "axis": "z",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006257028520315645,
+            "target": 0.0006257107075291167,
+            "bone": 0.0006255647547394663
+          },
+          "nearPeakDeg": {
+            "input": 7.999819760000001,
+            "target": 7.999820094013524,
+            "bone": 7.999822333932418
+          }
+        },
+        "139_R": {
+          "axis": "x",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 0.00027693807126536775,
+            "target": 0.0002867319296152081,
+            "bone": 0.0002860716067775606
+          },
+          "nearPeakDeg": {
+            "input": -5.999878000000023,
+            "target": -5.999874340591367,
+            "bone": -5.999873984371803
+          }
+        },
+        "139_L": {
+          "axis": "z",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 0.00027693807126536775,
+            "target": 0.0002867319296152081,
+            "bone": 0.0002866592937814592
+          },
+          "nearPeakDeg": {
+            "input": -5.999878000000023,
+            "target": -5.999874340591367,
+            "bone": -5.9998750074928235
+          }
+        }
+      }
+    },
+    "retry": {
+      "status": "saved",
+      "frames": 61,
+      "added": 2,
+      "removed": 0,
+      "pausedSeconds": 0.25,
+      "maxStepSeconds": 0.018096900000000082,
+      "lastPlaybackSeconds": 1.01437378,
+      "nearPeakSeconds": 0.4979248,
+      "hands": {
+        "0_R": {
+          "axis": "x",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006257579936185795,
+            "target": 0.0006256400634782759,
+            "bone": 0.0006263140065142038
+          },
+          "nearPeakDeg": {
+            "input": 7.999588490000001,
+            "target": 7.999588828781596,
+            "bone": 7.999588337238066
+          }
+        },
+        "0_L": {
+          "axis": "z",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006254675501068734,
+            "target": 0.0006253909407678925,
+            "bone": 0.0006260508525780314
+          },
+          "nearPeakDeg": {
+            "input": 7.999586580000001,
+            "target": 7.999587194113579,
+            "bone": 7.999589832058683
+          }
+        },
+        "139_R": {
+          "axis": "x",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 0.0002761349725953538,
+            "target": 0.000283837604703868,
+            "bone": 0.0002835871958878509
+          },
+          "nearPeakDeg": {
+            "input": -5.999700000000033,
+            "target": -5.999709919603177,
+            "bone": -5.999709686096793
+          }
+        },
+        "139_L": {
+          "axis": "z",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 0.0002761349725953538,
+            "target": 0.000283837604703868,
+            "bone": 0.00028269550696751725
+          },
+          "nearPeakDeg": {
+            "input": -5.999700000000033,
+            "target": -5.999709919603177,
+            "bone": -5.9997108854906545
+          }
+        }
+      }
+    },
+    "copy": {
+      "status": "saved",
+      "frames": 61,
+      "added": 1,
+      "removed": 0,
+      "pausedSeconds": 0.25,
+      "maxStepSeconds": 0.018280027000000004,
+      "lastPlaybackSeconds": 1.01580811,
+      "nearPeakSeconds": 0.499176025,
+      "hands": {
+        "0_R": {
+          "axis": "x",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006253156379538615,
+            "target": 0.0006252762089267837,
+            "bone": 0.000626402260429556
+          },
+          "nearPeakDeg": {
+            "input": 7.999936,
+            "target": 7.999936302571569,
+            "bone": 7.999937149938504
+          }
+        },
+        "0_L": {
+          "axis": "z",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0006252563451941425,
+            "target": 0.0006253171023142351,
+            "bone": 0.0006250008392092439
+          },
+          "nearPeakDeg": {
+            "input": 7.999934999999999,
+            "target": 7.9999351594473405,
+            "bone": 7.999937630050661
+          }
+        },
+        "139_R": {
+          "axis": "x",
+          "requestedPeakDeg": 0,
+          "maxErrorDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 1.9651460896492627e-07
+          },
+          "nearPeakDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 1.959083035927778e-07
+          }
+        },
+        "139_L": {
+          "axis": "z",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 0.0002841528579379521,
+            "target": 0.00027954535335661016,
+            "bone": 0.00027924824256099257
+          },
+          "nearPeakDeg": {
+            "input": -5.999938999999984,
+            "target": -5.9999284795635175,
+            "bone": -5.999929089246056
+          }
+        }
+      }
+    },
+    "conflict": {
+      "status": "conflict",
+      "frames": 0,
+      "added": 1,
+      "removed": 1,
+      "pausedSeconds": 0.25,
+      "maxStepSeconds": null,
+      "lastPlaybackSeconds": null,
+      "nearPeakSeconds": null,
+      "hands": {
+        "0_R": {
+          "axis": "x",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 2.38115849566429e-08
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          }
+        },
+        "0_L": {
+          "axis": "z",
+          "requestedPeakDeg": 8,
+          "maxErrorDeg": {
+            "input": 4.79999999067228e-07,
+            "target": 8.234944094619369e-07,
+            "bone": 8.36409229123014e-07
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          }
+        },
+        "139_R": {
+          "axis": "x",
+          "requestedPeakDeg": 0,
+          "maxErrorDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 1.9651460896492627e-07
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          }
+        },
+        "139_L": {
+          "axis": "z",
+          "requestedPeakDeg": -6,
+          "maxErrorDeg": {
+            "input": 3.1010408144269294e-14,
+            "target": 3.759605508628667e-07,
+            "bone": 1.9399027776210252e-07
+          },
+          "rollbackDeltaDeg": {
+            "input": 0.0,
+            "target": 0.0,
+            "bone": 0.0
+          }
+        }
+      }
+    }
+  },
+  "frames": 184
+}

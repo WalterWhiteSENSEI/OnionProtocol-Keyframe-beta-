@@ -1,0 +1,36 @@
+{
+  "session": "f42f059e035c4949aef765060a058fb5",
+  "sha256": "5965a4e3af0ebeb76e18db292f2c40e6b13c1b7ec15bce649fe85458b0dc1d2b",
+  "cleanup": true,
+  "profile": "ABMX",
+  "preset": "ill_Default_Male",
+  "runs": {
+    "original": {
+      "frames": 61,
+      "rolled_back": 2,
+      "paused_samples": 15,
+      "max_error_deg": {
+        "primary": 0.0006254887976726167,
+        "observer": 0.0002773524579372895
+      }
+    },
+    "reloaded": {
+      "frames": 61,
+      "rolled_back": 2,
+      "paused_samples": 15,
+      "max_error_deg": {
+        "primary": 0.0006262988895705631,
+        "observer": 0.000273949153259975
+      }
+    }
+  },
+  "preserved": true,
+  "card": {
+    "sha256": "7fd039579b82d623c7debb4ec816f3e8f6b5f97f58675f117607aed1ec6ce398",
+    "bytes": 422304,
+    "frames": [
+      8398,
+      8498
+    ]
+  }
+}

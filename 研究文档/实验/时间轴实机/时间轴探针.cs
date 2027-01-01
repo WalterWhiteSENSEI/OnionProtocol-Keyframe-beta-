@@ -173,6 +173,11 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
 #endif
         haveClock = true;
 #if KKAI_SESSION
+        if (task == "body" && File.Exists(Path.Combine(directory, "bulk.txt")))
+        {
+            foreach (var step in BulkTrial()) yield return step;
+            yield break;
+        }
         if (task == "rebind" && File.Exists(Path.Combine(directory, "make-pair")))
         {
             foreach (var step in MakePair()) yield return step;
@@ -180,7 +185,8 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
         }
         if (task == "rebind" && File.Exists(Path.Combine(directory, "draft.xml")))
         {
-            foreach (var step in DesktopTrial()) yield return step;
+            bool wrists = File.Exists(Path.Combine(directory, "add-wrists"));
+            foreach (var step in wrists ? WristTrial() : DesktopTrial()) yield return step;
             yield break;
         }
         bool joint = File.Exists(Path.Combine(directory, "joint"));
@@ -209,7 +215,7 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
 #if KKAI_SESSION
         protectedStudy = Directory.GetFiles(directory, "protected-*").Concat(Directory.GetFiles(directory, "rescue-*"))
             .Concat(Directory.GetFiles(directory, "auto-*")).Concat(Directory.GetFiles(directory, "adapt-*"))
-            .Concat(Directory.GetFiles(directory, "bilateral-*"))
+            .Concat(Directory.GetFiles(directory, "bilateral-*")).Concat(Directory.GetFiles(directory, "selective-*"))
             .Select(Path.GetFileName).SingleOrDefault();
 #endif
         bool male = File.Exists(Path.Combine(directory, "oblique-male")) ||
@@ -218,6 +224,7 @@ public sealed partial class TimelineProbe : BaseUnityPlugin
                     File.Exists(Path.Combine(directory, "reload-both-male")) ||
                     File.Exists(Path.Combine(directory, "conflict-male")) ||
                     File.Exists(Path.Combine(directory, "rollback-male")) ||
+                    File.Exists(Path.Combine(directory, "duo-male")) ||
                     File.Exists(Path.Combine(directory, "guard-male"));
 #if KKAI_SESSION
         if (protectedStudy != null) male = protectedStudy.EndsWith("-male", StringComparison.Ordinal);
