@@ -70,7 +70,8 @@ def prepare(cxx, *, pair=None):
         compiler.result()
     files = [*sources, HOST, WORK / ME, WORK / "CharaStudio.exe", WORK / "BepInEx/plugins/Timeline.dll",
              WORK / "CharaStudio_Data/Managed/Assembly-CSharp.dll", folder / "Recorder.cs", probe, cpp,
-             folder / "arm.exe", exe, here / "kkai_studio.go", Path(__file__), evidence]
+             folder / "arm.exe", exe, here / "kkai_studio.go", Path(__file__), evidence,
+             here / "kkai_tools.go", here / "kkai_guard.go", here / "kkai_preflight.go", here / "kkai_rollback.go"]
     if pair:
         files.extend([here / "执行双预设.py", here / "kkai_motion.go", here / "kkai_api.go", here / "kkai_draft.go"])
     save(folder / "run.json", dict(pid=pid, assembly=identity, **calibration,
@@ -98,7 +99,7 @@ def embedded(prior):
     return reply
 
 
-def ask_fixture(source, prompt, steps):
+def ask_fixture(source, prompt, steps, *, studio=True, tool_count=None):
     # Pass the previous tool result back into the next request, including its exact digests.
     class Model(BaseHTTPRequestHandler):
         def log_message(self, *args):
@@ -106,7 +107,7 @@ def ask_fixture(source, prompt, steps):
 
         def do_POST(self):
             body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
-            assert len(body["tools"]) == 9 and "Authorization" not in self.headers
+            assert len(body["tools"]) == (tool_count if tool_count is not None else (11 if studio else 9)) and "Authorization" not in self.headers
             replies = [m["content"] for m in body["messages"] if m["role"] == "tool"]
             msg = dict(role="assistant", content="")
             step = steps(replies)

@@ -1,0 +1,39 @@
+{
+  "desktopSHA256": "1bc2eb4cde0373b46cba5d168156644d7f4e2994f066cb5ae29886fd928141af",
+  "solverSHA256": "b020f0b176fdba970e2b0da86a54f20e66c03173388c625314b03e36bca66080",
+  "sceneSHA256": "fd0fa0d0ee42a612c64367443b66e317fdb398520587422aafd2506d1b2fb798",
+  "protocol": "2025-11-25",
+  "readOnlyTools": [
+    "kkai_draft",
+    "kkai_environment",
+    "kkai_fullbody",
+    "kkai_keys",
+    "kkai_layout",
+    "kkai_objects",
+    "kkai_preflight",
+    "kkai_scene",
+    "kkai_tracks"
+  ],
+  "httpGroups": 96,
+  "tracks": 1248,
+  "keys": 6240,
+  "residualValues": 864,
+  "comparedAgainst": "全身求解.py → same C++ executable",
+  "parallelClients": 4,
+  "firstDraftEqual": [
+    "streamable-http",
+    "stdio",
+    "embedded-fixture"
+  ],
+  "rejected": [
+    "missing token config",
+    "invalid port",
+    "empty bearer",
+    "wrong bearer",
+    "origin",
+    "host",
+    "studio write",
+    "incomplete pose",
+    "turn out of range"
+  ]
+}

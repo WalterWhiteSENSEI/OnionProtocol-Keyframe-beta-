@@ -274,7 +274,7 @@
       "dict_key": "120"
     }
   ],
-  "exeSHA256": "89e553b162d46c74f04a7e00e9e5f48bb698cf717289ea0033c2c560d66e36b2",
+  "exeSHA256": "1bc2eb4cde0373b46cba5d168156644d7f4e2994f066cb5ae29886fd928141af",
   "tests": [
     {
       "scene": "S01",
@@ -348,9 +348,11 @@
       "tools": [
         "kkai_draft",
         "kkai_environment",
+        "kkai_fullbody",
         "kkai_keys",
         "kkai_layout",
         "kkai_objects",
+        "kkai_preflight",
         "kkai_scene",
         "kkai_tracks"
       ],
@@ -419,9 +421,11 @@
       "tools": [
         "kkai_draft",
         "kkai_environment",
+        "kkai_fullbody",
         "kkai_keys",
         "kkai_layout",
         "kkai_objects",
+        "kkai_preflight",
         "kkai_scene",
         "kkai_tracks"
       ],
@@ -484,9 +488,11 @@
       "tools": [
         "kkai_draft",
         "kkai_environment",
+        "kkai_fullbody",
         "kkai_keys",
         "kkai_layout",
         "kkai_objects",
+        "kkai_preflight",
         "kkai_scene",
         "kkai_tracks"
       ],
@@ -594,9 +600,11 @@
       "tools": [
         "kkai_draft",
         "kkai_environment",
+        "kkai_fullbody",
         "kkai_keys",
         "kkai_layout",
         "kkai_objects",
+        "kkai_preflight",
         "kkai_scene",
         "kkai_tracks"
       ],
@@ -643,9 +651,11 @@
       "tools": [
         "kkai_draft",
         "kkai_environment",
+        "kkai_fullbody",
         "kkai_keys",
         "kkai_layout",
         "kkai_objects",
+        "kkai_preflight",
         "kkai_scene",
         "kkai_tracks"
       ],
@@ -760,9 +770,11 @@
       "tools": [
         "kkai_draft",
         "kkai_environment",
+        "kkai_fullbody",
         "kkai_keys",
         "kkai_layout",
         "kkai_objects",
+        "kkai_preflight",
         "kkai_scene",
         "kkai_tracks"
       ],
@@ -830,9 +842,11 @@
       "tools": [
         "kkai_draft",
         "kkai_environment",
+        "kkai_fullbody",
         "kkai_keys",
         "kkai_layout",
         "kkai_objects",
+        "kkai_preflight",
         "kkai_scene",
         "kkai_tracks"
       ],
@@ -896,9 +910,11 @@
       "tools": [
         "kkai_draft",
         "kkai_environment",
+        "kkai_fullbody",
         "kkai_keys",
         "kkai_layout",
         "kkai_objects",
+        "kkai_preflight",
         "kkai_scene",
         "kkai_tracks"
       ],
@@ -946,9 +962,11 @@
     "tools": [
       "kkai_draft",
       "kkai_environment",
+      "kkai_fullbody",
       "kkai_keys",
       "kkai_layout",
       "kkai_objects",
+      "kkai_preflight",
       "kkai_scene",
       "kkai_tracks"
     ],
@@ -1006,9 +1024,11 @@
     "tools": [
       "kkai_draft",
       "kkai_environment",
+      "kkai_fullbody",
       "kkai_keys",
       "kkai_layout",
       "kkai_objects",
+      "kkai_preflight",
       "kkai_scene",
       "kkai_tracks"
     ],
@@ -1063,5 +1083,463 @@
     ],
     "exit": 0,
     "sourceUnchanged": true
-  }
+  },
+  "preflight": [
+    {
+      "card": "22 单侧隔离与双人物回退/双人物回退/女预设/ABMX/腕轨冲突/已有腕轨.png",
+      "result": {
+        "canAddAll": false,
+        "checks": [
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "existingTracks": []
+          },
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              1
+            ],
+            "blocked": "已有旋转轨"
+          },
+          {
+            "dictKey": 136,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              0
+            ],
+            "blocked": "已有旋转轨"
+          }
+        ],
+        "mode": "offline",
+        "recordedRollback": {
+          "cardSHA256": "29a2fe649f80d148248ca4f9a6724b0db34663dd1d34d9dd22384f888c86ffd9",
+          "pausedSamples": 30,
+          "rolledBack": 4,
+          "session": "787497c681344a1a86c17e1287ac62aa"
+        },
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "embeddedCalls": [
+        "kkai_preflight"
+      ],
+      "sameEmbeddedResult": true,
+      "sourceUnchanged": true,
+      "successes": 6,
+      "rejections": 5,
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_fullbody",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_preflight",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "exit": 0
+    },
+    {
+      "card": "22 单侧隔离与双人物回退/双人物回退/女预设/ABMX与FKIK/腕轨冲突/已有腕轨.png",
+      "result": {
+        "canAddAll": false,
+        "checks": [
+          {
+            "dictKey": 136,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "existingTracks": []
+          },
+          {
+            "dictKey": 136,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              0
+            ],
+            "blocked": "已有旋转轨"
+          },
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              1
+            ],
+            "blocked": "已有旋转轨"
+          }
+        ],
+        "mode": "offline",
+        "recordedRollback": {
+          "cardSHA256": "458329c02839a48d3b5c60aea627e3f35688ad4150f16cf55a126dac85525fab",
+          "pausedSamples": 30,
+          "rolledBack": 4,
+          "session": "109e90eadf194798b2150fed39b13299"
+        },
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "embeddedCalls": [
+        "kkai_preflight"
+      ],
+      "sameEmbeddedResult": true,
+      "sourceUnchanged": true,
+      "successes": 6,
+      "rejections": 5,
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_fullbody",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_preflight",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "exit": 0
+    },
+    {
+      "card": "22 单侧隔离与双人物回退/双人物回退/女预设/精简/腕轨冲突/已有腕轨.png",
+      "result": {
+        "canAddAll": false,
+        "checks": [
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "existingTracks": []
+          },
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              1
+            ],
+            "blocked": "已有旋转轨"
+          },
+          {
+            "dictKey": 136,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              0
+            ],
+            "blocked": "已有旋转轨"
+          }
+        ],
+        "mode": "offline",
+        "recordedRollback": {
+          "cardSHA256": "a1df014d0461eef60cd7ab357db5c82ff03de5e46c5e91dcd0ed2c41ced9ed9e",
+          "pausedSamples": 30,
+          "rolledBack": 4,
+          "session": "7e408570c9444839b5b267ddb10b11c5"
+        },
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "embeddedCalls": [
+        "kkai_preflight"
+      ],
+      "sameEmbeddedResult": true,
+      "sourceUnchanged": true,
+      "successes": 6,
+      "rejections": 5,
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_fullbody",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_preflight",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "exit": 0
+    },
+    {
+      "card": "22 单侧隔离与双人物回退/双人物回退/女预设/骨骼插件与Az/腕轨冲突/已有腕轨.png",
+      "result": {
+        "canAddAll": false,
+        "checks": [
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "existingTracks": []
+          },
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              1
+            ],
+            "blocked": "已有旋转轨"
+          },
+          {
+            "dictKey": 136,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              0
+            ],
+            "blocked": "已有旋转轨"
+          }
+        ],
+        "mode": "offline",
+        "recordedRollback": {
+          "cardSHA256": "550be14643ef8166844fa3e41af1ae3716c376aa56a49bfdb68841aee8b14ae0",
+          "pausedSamples": 30,
+          "rolledBack": 4,
+          "session": "a666a6e5fd66428ea5f5051e7b740e48"
+        },
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "embeddedCalls": [
+        "kkai_preflight"
+      ],
+      "sameEmbeddedResult": true,
+      "sourceUnchanged": true,
+      "successes": 6,
+      "rejections": 5,
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_fullbody",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_preflight",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "exit": 0
+    },
+    {
+      "card": "22 单侧隔离与双人物回退/双人物回退/男预设/ABMX/腕轨冲突/已有腕轨.png",
+      "result": {
+        "canAddAll": false,
+        "checks": [
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "existingTracks": []
+          },
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              0
+            ],
+            "blocked": "已有旋转轨"
+          },
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              1
+            ],
+            "blocked": "已有旋转轨"
+          }
+        ],
+        "mode": "offline",
+        "recordedRollback": {
+          "cardSHA256": "7fd039579b82d623c7debb4ec816f3e8f6b5f97f58675f117607aed1ec6ce398",
+          "pausedSamples": 30,
+          "rolledBack": 4,
+          "session": "f42f059e035c4949aef765060a058fb5"
+        },
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "embeddedCalls": [
+        "kkai_preflight"
+      ],
+      "sameEmbeddedResult": true,
+      "sourceUnchanged": true,
+      "successes": 6,
+      "rejections": 5,
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_fullbody",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_preflight",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "exit": 0
+    },
+    {
+      "card": "22 单侧隔离与双人物回退/双人物回退/男预设/ABMX与FKIK/腕轨冲突/已有腕轨.png",
+      "result": {
+        "canAddAll": false,
+        "checks": [
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "existingTracks": []
+          },
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              1
+            ],
+            "blocked": "已有旋转轨"
+          },
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              0
+            ],
+            "blocked": "已有旋转轨"
+          }
+        ],
+        "mode": "offline",
+        "recordedRollback": {
+          "cardSHA256": "d5c31f21338246ae2389444cee24cbf1008224c9d4781fd68ffef255adce20d7",
+          "pausedSamples": 30,
+          "rolledBack": 4,
+          "session": "4fadc0dbf0e64855b1c37f2a900b58a0"
+        },
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "embeddedCalls": [
+        "kkai_preflight"
+      ],
+      "sameEmbeddedResult": true,
+      "sourceUnchanged": true,
+      "successes": 6,
+      "rejections": 5,
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_fullbody",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_preflight",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "exit": 0
+    },
+    {
+      "card": "22 单侧隔离与双人物回退/双人物回退/男预设/精简/腕轨冲突/已有腕轨.png",
+      "result": {
+        "canAddAll": false,
+        "checks": [
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "existingTracks": []
+          },
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              0
+            ],
+            "blocked": "已有旋转轨"
+          },
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              1
+            ],
+            "blocked": "已有旋转轨"
+          }
+        ],
+        "mode": "offline",
+        "recordedRollback": {
+          "cardSHA256": "75fae61052f2881b902743c4d810db222c8d49c6a0dc05c8fe5719bc1e1e7437",
+          "pausedSamples": 30,
+          "rolledBack": 4,
+          "session": "c531b9bc777e4f119312a8303ea7c84b"
+        },
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "embeddedCalls": [
+        "kkai_preflight"
+      ],
+      "sameEmbeddedResult": true,
+      "sourceUnchanged": true,
+      "successes": 6,
+      "rejections": 5,
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_fullbody",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_preflight",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "exit": 0
+    },
+    {
+      "card": "22 单侧隔离与双人物回退/双人物回退/男预设/骨骼插件与Az/腕轨冲突/已有腕轨.png",
+      "result": {
+        "canAddAll": false,
+        "checks": [
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_R(work)",
+            "existingTracks": []
+          },
+          {
+            "dictKey": 139,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              0
+            ],
+            "blocked": "已有旋转轨"
+          },
+          {
+            "dictKey": 0,
+            "guideObjectPath": "cf_t_hand_L(work)",
+            "existingTracks": [
+              1
+            ],
+            "blocked": "已有旋转轨"
+          }
+        ],
+        "mode": "offline",
+        "recordedRollback": {
+          "cardSHA256": "df3c671f397b3e1b5641ade7989551219fcda60b6399e5839b2340f50df8c5de",
+          "pausedSamples": 30,
+          "rolledBack": 4,
+          "session": "c8caa13439574cf283e8cda26ecb0e9a"
+        },
+        "timelineSHA256": "45f62d7a6adfc37c6d823ef03972657c6c3546369d5213987cfd8b431ae254df"
+      },
+      "embeddedCalls": [
+        "kkai_preflight"
+      ],
+      "sameEmbeddedResult": true,
+      "sourceUnchanged": true,
+      "successes": 6,
+      "rejections": 5,
+      "protocol": "2025-11-25",
+      "tools": [
+        "kkai_draft",
+        "kkai_environment",
+        "kkai_fullbody",
+        "kkai_keys",
+        "kkai_layout",
+        "kkai_objects",
+        "kkai_preflight",
+        "kkai_scene",
+        "kkai_tracks"
+      ],
+      "exit": 0
+    }
+  ]
 }

@@ -2,28 +2,532 @@
 --- PASS: TestCompletionStructuredLookupShadersAndSceneFolders (0.06s)
 === RUN   TestKKAIEmbedded
     kkai_api_test.go:24: S01, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=1 draft=10019560169baee0ddb8c59c0535212e946ec59246e3793d0c1c24fe0617d80f
---- PASS: TestKKAIEmbedded (0.68s)
+--- PASS: TestKKAIEmbedded (0.63s)
 === RUN   TestKKAIArmCard
     kkai_api_test.go:36: arm-card, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=2 draft=daedf8f9cc3c74f1ebe1f71183b397e3d6ad4a2131c83169d33b8521db5abf54
---- PASS: TestKKAIArmCard (0.19s)
+--- PASS: TestKKAIArmCard (0.20s)
 === RUN   TestKKAIJointCard
     kkai_api_test.go:51: joint-card, HTTP rounds=3 tools=[kkai_scene kkai_keys kkai_draft] edits=2 draft=65d299276131fdae3037663863c653e3f6517bbbdb8dcc3a11e428cd8a0f7734
---- PASS: TestKKAIJointCard (0.23s)
+--- PASS: TestKKAIJointCard (0.19s)
 === RUN   TestKKAIStudioReadback
---- PASS: TestKKAIStudioReadback (0.74s)
+--- PASS: TestKKAIStudioReadback (0.56s)
 === RUN   TestKKAIPairReadback
---- PASS: TestKKAIPairReadback (0.39s)
+--- PASS: TestKKAIPairReadback (0.40s)
 === RUN   TestKKAIMotionTimesAndCurves
---- PASS: TestKKAIMotionTimesAndCurves (0.39s)
+--- PASS: TestKKAIMotionTimesAndCurves (0.42s)
 === RUN   TestKKAIFollowCamera
---- PASS: TestKKAIFollowCamera (0.62s)
+--- PASS: TestKKAIFollowCamera (0.74s)
+=== RUN   TestKKAIFullBodyInput
+--- PASS: TestKKAIFullBodyInput (0.00s)
+=== RUN   TestKKAIFullBodyWire
+--- PASS: TestKKAIFullBodyWire (0.00s)
+=== RUN   TestKKAIFullBodyBridge
+--- PASS: TestKKAIFullBodyBridge (0.00s)
+=== RUN   TestKKAIGuardRealDualPersonCards
+=== RUN   TestKKAIGuardRealDualPersonCards/女预设/精简
+    kkai_guard_test.go:121: keys=[0 136] sameName="春野 千佳" path="cf_t_hand_L(work)" want=map[0:[1] 136:[0]]
+=== RUN   TestKKAIGuardRealDualPersonCards/女预设/ABMX
+    kkai_guard_test.go:121: keys=[0 136] sameName="春野 千佳" path="cf_t_hand_L(work)" want=map[0:[1] 136:[0]]
+=== RUN   TestKKAIGuardRealDualPersonCards/女预设/ABMX与FKIK
+    kkai_guard_test.go:121: keys=[136 0] sameName="春野 千佳" path="cf_t_hand_L(work)" want=map[0:[1] 136:[0]]
+=== RUN   TestKKAIGuardRealDualPersonCards/女预设/骨骼插件与Az
+    kkai_guard_test.go:121: keys=[0 136] sameName="春野 千佳" path="cf_t_hand_L(work)" want=map[0:[1] 136:[0]]
+=== RUN   TestKKAIGuardRealDualPersonCards/男预设/精简
+    kkai_guard_test.go:121: keys=[139 0] sameName="柏木 壮亮" path="cf_t_hand_L(work)" want=map[0:[1] 139:[0]]
+=== RUN   TestKKAIGuardRealDualPersonCards/男预设/ABMX
+    kkai_guard_test.go:121: keys=[139 0] sameName="柏木 壮亮" path="cf_t_hand_L(work)" want=map[0:[1] 139:[0]]
+=== RUN   TestKKAIGuardRealDualPersonCards/男预设/ABMX与FKIK
+    kkai_guard_test.go:121: keys=[0 139] sameName="柏木 壮亮" path="cf_t_hand_L(work)" want=map[0:[1] 139:[0]]
+=== RUN   TestKKAIGuardRealDualPersonCards/男预设/骨骼插件与Az
+    kkai_guard_test.go:121: keys=[139 0] sameName="柏木 壮亮" path="cf_t_hand_L(work)" want=map[0:[1] 139:[0]]
+--- PASS: TestKKAIGuardRealDualPersonCards (1.72s)
+    --- PASS: TestKKAIGuardRealDualPersonCards/女预设/精简 (0.22s)
+    --- PASS: TestKKAIGuardRealDualPersonCards/女预设/ABMX (0.19s)
+    --- PASS: TestKKAIGuardRealDualPersonCards/女预设/ABMX与FKIK (0.17s)
+    --- PASS: TestKKAIGuardRealDualPersonCards/女预设/骨骼插件与Az (0.19s)
+    --- PASS: TestKKAIGuardRealDualPersonCards/男预设/精简 (0.23s)
+    --- PASS: TestKKAIGuardRealDualPersonCards/男预设/ABMX (0.24s)
+    --- PASS: TestKKAIGuardRealDualPersonCards/男预设/ABMX与FKIK (0.22s)
+    --- PASS: TestKKAIGuardRealDualPersonCards/男预设/骨骼插件与Az (0.25s)
+=== RUN   TestKKAIGuardSynthetic
+=== RUN   TestKKAIGuardSynthetic/空输入与非nil空切片
+=== RUN   TestKKAIGuardSynthetic/同名异人
+=== RUN   TestKKAIGuardSynthetic/异侧路径
+=== RUN   TestKKAIGuardSynthetic/禁用与受阻仍返回
+=== RUN   TestKKAIGuardSynthetic/重复轨按原顺序
+=== RUN   TestKKAIGuardSynthetic/空Target与无效Target
+=== RUN   TestKKAIGuardSynthetic/模型或路径不匹配
+=== RUN   TestKKAIGuardSynthetic/不要求Owner为Timeline
+=== RUN   TestKKAIGuardSynthetic/返回切片下标而非TrackIndex
+=== RUN   TestKKAIGuardSynthetic/nil参数映射与无冲突
+--- PASS: TestKKAIGuardSynthetic (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/空输入与非nil空切片 (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/同名异人 (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/异侧路径 (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/禁用与受阻仍返回 (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/重复轨按原顺序 (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/空Target与无效Target (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/模型或路径不匹配 (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/不要求Owner为Timeline (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/返回切片下标而非TrackIndex (0.00s)
+    --- PASS: TestKKAIGuardSynthetic/nil参数映射与无冲突 (0.00s)
+=== RUN   TestKKAIGuardIgnoresDisplayNameAndTreeIndex
+--- PASS: TestKKAIGuardIgnoresDisplayNameAndTreeIndex (0.00s)
 === RUN   TestKKAIKeyCount
     kkai_key_count_test.go:17: direct keys=3 counted=3 perTrack=1 previewTimes=1 classification=dynamic
 --- PASS: TestKKAIKeyCount (0.00s)
+=== RUN   TestKKAIPreflightProtectsOriginal
+--- PASS: TestKKAIPreflightProtectsOriginal (0.18s)
+=== RUN   TestKKAIRollbackReceiptReal
+=== RUN   TestKKAIRollbackReceiptReal/女预设-ABMX
+=== RUN   TestKKAIRollbackReceiptReal/女预设-ABMX与FKIK
+=== RUN   TestKKAIRollbackReceiptReal/女预设-精简
+=== RUN   TestKKAIRollbackReceiptReal/女预设-骨骼插件与Az
+=== RUN   TestKKAIRollbackReceiptReal/男预设-ABMX
+=== RUN   TestKKAIRollbackReceiptReal/男预设-ABMX与FKIK
+=== RUN   TestKKAIRollbackReceiptReal/男预设-精简
+=== RUN   TestKKAIRollbackReceiptReal/男预设-骨骼插件与Az
+--- PASS: TestKKAIRollbackReceiptReal (0.15s)
+    --- PASS: TestKKAIRollbackReceiptReal/女预设-ABMX (0.02s)
+    --- PASS: TestKKAIRollbackReceiptReal/女预设-ABMX与FKIK (0.02s)
+    --- PASS: TestKKAIRollbackReceiptReal/女预设-精简 (0.02s)
+    --- PASS: TestKKAIRollbackReceiptReal/女预设-骨骼插件与Az (0.02s)
+    --- PASS: TestKKAIRollbackReceiptReal/男预设-ABMX (0.02s)
+    --- PASS: TestKKAIRollbackReceiptReal/男预设-ABMX与FKIK (0.02s)
+    --- PASS: TestKKAIRollbackReceiptReal/男预设-精简 (0.02s)
+    --- PASS: TestKKAIRollbackReceiptReal/男预设-骨骼插件与Az (0.02s)
+=== RUN   TestKKAIRollbackReceiptRejects
+=== RUN   TestKKAIRollbackReceiptRejects/女预设-ABMX
+    kkai_rollback_test.go:105: 错卡: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:106: 保存卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:109: 重载卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:112: 会话篡改: 第 12 行会话不一致
+    kkai_rollback_test.go:115: 暂停时刻篡改: original 第 1 个暂停样本状态异常
+    kkai_rollback_test.go:118: 回退轨道数篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:121: 人物实例篡改: original primary 人物身份或原轨键异常
+    kkai_rollback_test.go:124: 主轨启用状态篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:127: 腕轨键篡改: original 新增腕轨: 键旋转未归一化
+    kkai_rollback_test.go:132: 腕轨切线篡改: original 新增腕轨: 键时刻或切线异常
+    kkai_rollback_test.go:137: 回退阶段篡改: 回退事件顺序异常
+    kkai_rollback_test.go:140: 请求绑定篡改: 第 1 次轨道注册身份或时间不符
+    kkai_rollback_test.go:143: 清场残留: 工作室清理失败
+    kkai_rollback_test.go:146: 缺少清场字段: 回执第 189 行 cleanup: 缺少字段 empty
+    kkai_rollback_test.go:149: 缺少暂停字段: 回执第 12 行 duo_sample: 缺少字段 selected
+    kkai_rollback_test.go:152: 缺少人物字段: 回执第 12 行 duo_sample: primary 缺少字段 root
+    kkai_rollback_test.go:155: 缺少腕轨键字段: 回执第 17 行 batch_added: 第 1 个键缺少 q
+    kkai_rollback_test.go:159: 大小写变体会话: 回执第 12 行 duo_sample: 字段 Session 大小写或折叠异常
+    kkai_rollback_test.go:160: 大小写变体暂停时刻: 回执第 12 行 duo_sample: 字段 Clock 大小写或折叠异常
+    kkai_rollback_test.go:161: 大小写变体暂停轨道: 回执第 12 行 duo_sample: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:162: 大小写变体清场轨道: 回执第 189 行 cleanup: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:163: 大小写变体人物实例: 回执第 12 行 duo_sample: primary: 字段 Instance 大小写或折叠异常
+    kkai_rollback_test.go:164: 大小写变体隐藏回退: 回执第 21 行 duo_sample: 字段 Event 大小写或折叠异常
+    kkai_rollback_test.go:165: Unicode折叠会话: 回执第 12 行 duo_sample: 字段 ſession 大小写或折叠异常
+    kkai_rollback_test.go:171: Unicode折叠暂停轨道: 回执第 12 行 duo_sample: 字段 trackſ 大小写或折叠异常
+    kkai_rollback_test.go:177: Unicode折叠人物实例: 回执第 12 行 duo_sample: primary: 字段 inſtance 大小写或折叠异常
+    kkai_rollback_test.go:183: 重复小写键: 回执第 12 行: 字段 session 重复
+    kkai_rollback_test.go:184: 四元数多余分量: 回执第 17 行 batch_added: 第 1 个键 q: 元素数量为 5，应为 4
+    kkai_rollback_test.go:189: 根位置多余分量: 回执第 12 行 duo_sample: primary root: 元素数量为 4，应为 3
+    kkai_rollback_test.go:193: 输入缺少分量: 回执第 12 行 duo_sample: input: 元素数量为 2，应为 3
+    kkai_rollback_test.go:199: target多余分量: 回执第 12 行 duo_sample: primary target: 元素数量为 5，应为 4
+    kkai_rollback_test.go:199: rotation多余分量: 回执第 12 行 duo_sample: primary rotation: 元素数量为 5，应为 4
+    kkai_rollback_test.go:204: 切线多余行: 第 17 行 batch_added: 字段无效: 曲线必须为 2×4
+    kkai_rollback_test.go:211: 空root分量: 回执第 12 行 duo_sample: primary root: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空target分量: 回执第 12 行 duo_sample: primary target: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空rotation分量: 回执第 12 行 duo_sample: primary rotation: 第 1 个元素为空
+    kkai_rollback_test.go:216: 空输入分量: 回执第 12 行 duo_sample: input: 第 1 个元素为空
+    kkai_rollback_test.go:220: 空四元数分量: 回执第 17 行 batch_added: 第 1 个键 q: 第 3 个元素为空
+    kkai_rollback_test.go:224: 空切线分量: 第 17 行 batch_added: 字段无效: 第 1 行曲线: 第 1 个元素为空
+    kkai_rollback_test.go:228: 缺少build profile: 回执第 1 行 build: 缺少字段 profile
+    kkai_rollback_test.go:231: 跨段键符号翻转: reloaded primary 人物身份或原轨键异常
+    kkai_rollback_test.go:251: 判例篡改: 双人物预设、程序集或任务异常
+    kkai_rollback_test.go:254: 中间行置空: 回执第 96 行: 应为 JSON 对象
+    kkai_rollback_test.go:257: 缺少完成: 回执缺少 build、start 或 complete
+    kkai_rollback_test.go:261: 截断字节: 回执第 190 行: unexpected EOF
+=== RUN   TestKKAIRollbackReceiptRejects/女预设-ABMX与FKIK
+    kkai_rollback_test.go:105: 错卡: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:106: 保存卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:109: 重载卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:112: 会话篡改: 第 12 行会话不一致
+    kkai_rollback_test.go:115: 暂停时刻篡改: original 第 1 个暂停样本状态异常
+    kkai_rollback_test.go:118: 回退轨道数篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:121: 人物实例篡改: original primary 人物身份或原轨键异常
+    kkai_rollback_test.go:124: 主轨启用状态篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:127: 腕轨键篡改: original 新增腕轨: 键旋转未归一化
+    kkai_rollback_test.go:132: 腕轨切线篡改: original 新增腕轨: 键时刻或切线异常
+    kkai_rollback_test.go:137: 回退阶段篡改: 回退事件顺序异常
+    kkai_rollback_test.go:140: 请求绑定篡改: 第 1 次轨道注册身份或时间不符
+    kkai_rollback_test.go:143: 清场残留: 工作室清理失败
+    kkai_rollback_test.go:146: 缺少清场字段: 回执第 189 行 cleanup: 缺少字段 empty
+    kkai_rollback_test.go:149: 缺少暂停字段: 回执第 12 行 duo_sample: 缺少字段 selected
+    kkai_rollback_test.go:152: 缺少人物字段: 回执第 12 行 duo_sample: primary 缺少字段 root
+    kkai_rollback_test.go:155: 缺少腕轨键字段: 回执第 17 行 batch_added: 第 1 个键缺少 q
+    kkai_rollback_test.go:159: 大小写变体会话: 回执第 12 行 duo_sample: 字段 Session 大小写或折叠异常
+    kkai_rollback_test.go:160: 大小写变体暂停时刻: 回执第 12 行 duo_sample: 字段 Clock 大小写或折叠异常
+    kkai_rollback_test.go:161: 大小写变体暂停轨道: 回执第 12 行 duo_sample: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:162: 大小写变体清场轨道: 回执第 189 行 cleanup: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:163: 大小写变体人物实例: 回执第 12 行 duo_sample: primary: 字段 Instance 大小写或折叠异常
+    kkai_rollback_test.go:164: 大小写变体隐藏回退: 回执第 21 行 duo_sample: 字段 Event 大小写或折叠异常
+    kkai_rollback_test.go:165: Unicode折叠会话: 回执第 12 行 duo_sample: 字段 ſession 大小写或折叠异常
+    kkai_rollback_test.go:171: Unicode折叠暂停轨道: 回执第 12 行 duo_sample: 字段 trackſ 大小写或折叠异常
+    kkai_rollback_test.go:177: Unicode折叠人物实例: 回执第 12 行 duo_sample: primary: 字段 inſtance 大小写或折叠异常
+    kkai_rollback_test.go:183: 重复小写键: 回执第 12 行: 字段 session 重复
+    kkai_rollback_test.go:184: 四元数多余分量: 回执第 17 行 batch_added: 第 1 个键 q: 元素数量为 5，应为 4
+    kkai_rollback_test.go:189: 根位置多余分量: 回执第 12 行 duo_sample: primary root: 元素数量为 4，应为 3
+    kkai_rollback_test.go:193: 输入缺少分量: 回执第 12 行 duo_sample: input: 元素数量为 2，应为 3
+    kkai_rollback_test.go:199: target多余分量: 回执第 12 行 duo_sample: primary target: 元素数量为 5，应为 4
+    kkai_rollback_test.go:199: rotation多余分量: 回执第 12 行 duo_sample: primary rotation: 元素数量为 5，应为 4
+    kkai_rollback_test.go:204: 切线多余行: 第 17 行 batch_added: 字段无效: 曲线必须为 2×4
+    kkai_rollback_test.go:211: 空root分量: 回执第 12 行 duo_sample: primary root: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空target分量: 回执第 12 行 duo_sample: primary target: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空rotation分量: 回执第 12 行 duo_sample: primary rotation: 第 1 个元素为空
+    kkai_rollback_test.go:216: 空输入分量: 回执第 12 行 duo_sample: input: 第 1 个元素为空
+    kkai_rollback_test.go:220: 空四元数分量: 回执第 17 行 batch_added: 第 1 个键 q: 第 3 个元素为空
+    kkai_rollback_test.go:224: 空切线分量: 第 17 行 batch_added: 字段无效: 第 1 行曲线: 第 1 个元素为空
+    kkai_rollback_test.go:228: 缺少build profile: 回执第 1 行 build: 缺少字段 profile
+    kkai_rollback_test.go:231: 跨段键符号翻转: reloaded primary 人物身份或原轨键异常
+    kkai_rollback_test.go:251: 判例篡改: 双人物预设、程序集或任务异常
+    kkai_rollback_test.go:254: 中间行置空: 回执第 96 行: 应为 JSON 对象
+    kkai_rollback_test.go:257: 缺少完成: 回执缺少 build、start 或 complete
+    kkai_rollback_test.go:261: 截断字节: 回执第 190 行: unexpected EOF
+=== RUN   TestKKAIRollbackReceiptRejects/女预设-精简
+    kkai_rollback_test.go:105: 错卡: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:106: 保存卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:109: 重载卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:112: 会话篡改: 第 12 行会话不一致
+    kkai_rollback_test.go:115: 暂停时刻篡改: original 第 1 个暂停样本状态异常
+    kkai_rollback_test.go:118: 回退轨道数篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:121: 人物实例篡改: original primary 人物身份或原轨键异常
+    kkai_rollback_test.go:124: 主轨启用状态篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:127: 腕轨键篡改: original 新增腕轨: 键旋转未归一化
+    kkai_rollback_test.go:132: 腕轨切线篡改: original 新增腕轨: 键时刻或切线异常
+    kkai_rollback_test.go:137: 回退阶段篡改: 回退事件顺序异常
+    kkai_rollback_test.go:140: 请求绑定篡改: 第 1 次轨道注册身份或时间不符
+    kkai_rollback_test.go:143: 清场残留: 工作室清理失败
+    kkai_rollback_test.go:146: 缺少清场字段: 回执第 189 行 cleanup: 缺少字段 empty
+    kkai_rollback_test.go:149: 缺少暂停字段: 回执第 12 行 duo_sample: 缺少字段 selected
+    kkai_rollback_test.go:152: 缺少人物字段: 回执第 12 行 duo_sample: primary 缺少字段 root
+    kkai_rollback_test.go:155: 缺少腕轨键字段: 回执第 17 行 batch_added: 第 1 个键缺少 q
+    kkai_rollback_test.go:159: 大小写变体会话: 回执第 12 行 duo_sample: 字段 Session 大小写或折叠异常
+    kkai_rollback_test.go:160: 大小写变体暂停时刻: 回执第 12 行 duo_sample: 字段 Clock 大小写或折叠异常
+    kkai_rollback_test.go:161: 大小写变体暂停轨道: 回执第 12 行 duo_sample: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:162: 大小写变体清场轨道: 回执第 189 行 cleanup: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:163: 大小写变体人物实例: 回执第 12 行 duo_sample: primary: 字段 Instance 大小写或折叠异常
+    kkai_rollback_test.go:164: 大小写变体隐藏回退: 回执第 21 行 duo_sample: 字段 Event 大小写或折叠异常
+    kkai_rollback_test.go:165: Unicode折叠会话: 回执第 12 行 duo_sample: 字段 ſession 大小写或折叠异常
+    kkai_rollback_test.go:171: Unicode折叠暂停轨道: 回执第 12 行 duo_sample: 字段 trackſ 大小写或折叠异常
+    kkai_rollback_test.go:177: Unicode折叠人物实例: 回执第 12 行 duo_sample: primary: 字段 inſtance 大小写或折叠异常
+    kkai_rollback_test.go:183: 重复小写键: 回执第 12 行: 字段 session 重复
+    kkai_rollback_test.go:184: 四元数多余分量: 回执第 17 行 batch_added: 第 1 个键 q: 元素数量为 5，应为 4
+    kkai_rollback_test.go:189: 根位置多余分量: 回执第 12 行 duo_sample: primary root: 元素数量为 4，应为 3
+    kkai_rollback_test.go:193: 输入缺少分量: 回执第 12 行 duo_sample: input: 元素数量为 2，应为 3
+    kkai_rollback_test.go:199: target多余分量: 回执第 12 行 duo_sample: primary target: 元素数量为 5，应为 4
+    kkai_rollback_test.go:199: rotation多余分量: 回执第 12 行 duo_sample: primary rotation: 元素数量为 5，应为 4
+    kkai_rollback_test.go:204: 切线多余行: 第 17 行 batch_added: 字段无效: 曲线必须为 2×4
+    kkai_rollback_test.go:211: 空root分量: 回执第 12 行 duo_sample: primary root: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空target分量: 回执第 12 行 duo_sample: primary target: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空rotation分量: 回执第 12 行 duo_sample: primary rotation: 第 1 个元素为空
+    kkai_rollback_test.go:216: 空输入分量: 回执第 12 行 duo_sample: input: 第 1 个元素为空
+    kkai_rollback_test.go:220: 空四元数分量: 回执第 17 行 batch_added: 第 1 个键 q: 第 3 个元素为空
+    kkai_rollback_test.go:224: 空切线分量: 第 17 行 batch_added: 字段无效: 第 1 行曲线: 第 1 个元素为空
+    kkai_rollback_test.go:228: 缺少build profile: 回执第 1 行 build: 缺少字段 profile
+    kkai_rollback_test.go:231: 跨段键符号翻转: reloaded primary 人物身份或原轨键异常
+    kkai_rollback_test.go:251: 判例篡改: 双人物预设、程序集或任务异常
+    kkai_rollback_test.go:254: 中间行置空: 回执第 96 行: 应为 JSON 对象
+    kkai_rollback_test.go:257: 缺少完成: 回执缺少 build、start 或 complete
+    kkai_rollback_test.go:261: 截断字节: 回执第 190 行: EOF
+=== RUN   TestKKAIRollbackReceiptRejects/女预设-骨骼插件与Az
+    kkai_rollback_test.go:105: 错卡: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:106: 保存卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:109: 重载卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:112: 会话篡改: 第 12 行会话不一致
+    kkai_rollback_test.go:115: 暂停时刻篡改: original 第 1 个暂停样本状态异常
+    kkai_rollback_test.go:118: 回退轨道数篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:121: 人物实例篡改: original primary 人物身份或原轨键异常
+    kkai_rollback_test.go:124: 主轨启用状态篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:127: 腕轨键篡改: original 新增腕轨: 键旋转未归一化
+    kkai_rollback_test.go:132: 腕轨切线篡改: original 新增腕轨: 键时刻或切线异常
+    kkai_rollback_test.go:137: 回退阶段篡改: 回退事件顺序异常
+    kkai_rollback_test.go:140: 请求绑定篡改: 第 1 次轨道注册身份或时间不符
+    kkai_rollback_test.go:143: 清场残留: 工作室清理失败
+    kkai_rollback_test.go:146: 缺少清场字段: 回执第 189 行 cleanup: 缺少字段 empty
+    kkai_rollback_test.go:149: 缺少暂停字段: 回执第 12 行 duo_sample: 缺少字段 selected
+    kkai_rollback_test.go:152: 缺少人物字段: 回执第 12 行 duo_sample: primary 缺少字段 root
+    kkai_rollback_test.go:155: 缺少腕轨键字段: 回执第 17 行 batch_added: 第 1 个键缺少 q
+    kkai_rollback_test.go:159: 大小写变体会话: 回执第 12 行 duo_sample: 字段 Session 大小写或折叠异常
+    kkai_rollback_test.go:160: 大小写变体暂停时刻: 回执第 12 行 duo_sample: 字段 Clock 大小写或折叠异常
+    kkai_rollback_test.go:161: 大小写变体暂停轨道: 回执第 12 行 duo_sample: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:162: 大小写变体清场轨道: 回执第 189 行 cleanup: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:163: 大小写变体人物实例: 回执第 12 行 duo_sample: primary: 字段 Instance 大小写或折叠异常
+    kkai_rollback_test.go:164: 大小写变体隐藏回退: 回执第 21 行 duo_sample: 字段 Event 大小写或折叠异常
+    kkai_rollback_test.go:165: Unicode折叠会话: 回执第 12 行 duo_sample: 字段 ſession 大小写或折叠异常
+    kkai_rollback_test.go:171: Unicode折叠暂停轨道: 回执第 12 行 duo_sample: 字段 trackſ 大小写或折叠异常
+    kkai_rollback_test.go:177: Unicode折叠人物实例: 回执第 12 行 duo_sample: primary: 字段 inſtance 大小写或折叠异常
+    kkai_rollback_test.go:183: 重复小写键: 回执第 12 行: 字段 session 重复
+    kkai_rollback_test.go:184: 四元数多余分量: 回执第 17 行 batch_added: 第 1 个键 q: 元素数量为 5，应为 4
+    kkai_rollback_test.go:189: 根位置多余分量: 回执第 12 行 duo_sample: primary root: 元素数量为 4，应为 3
+    kkai_rollback_test.go:193: 输入缺少分量: 回执第 12 行 duo_sample: input: 元素数量为 2，应为 3
+    kkai_rollback_test.go:199: target多余分量: 回执第 12 行 duo_sample: primary target: 元素数量为 5，应为 4
+    kkai_rollback_test.go:199: rotation多余分量: 回执第 12 行 duo_sample: primary rotation: 元素数量为 5，应为 4
+    kkai_rollback_test.go:204: 切线多余行: 第 17 行 batch_added: 字段无效: 曲线必须为 2×4
+    kkai_rollback_test.go:211: 空root分量: 回执第 12 行 duo_sample: primary root: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空target分量: 回执第 12 行 duo_sample: primary target: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空rotation分量: 回执第 12 行 duo_sample: primary rotation: 第 1 个元素为空
+    kkai_rollback_test.go:216: 空输入分量: 回执第 12 行 duo_sample: input: 第 1 个元素为空
+    kkai_rollback_test.go:220: 空四元数分量: 回执第 17 行 batch_added: 第 1 个键 q: 第 3 个元素为空
+    kkai_rollback_test.go:224: 空切线分量: 第 17 行 batch_added: 字段无效: 第 1 行曲线: 第 1 个元素为空
+    kkai_rollback_test.go:228: 缺少build profile: 回执第 1 行 build: 缺少字段 profile
+    kkai_rollback_test.go:231: 跨段键符号翻转: reloaded primary 人物身份或原轨键异常
+    kkai_rollback_test.go:251: 判例篡改: 双人物预设、程序集或任务异常
+    kkai_rollback_test.go:254: 中间行置空: 回执第 96 行: 应为 JSON 对象
+    kkai_rollback_test.go:257: 缺少完成: 回执缺少 build、start 或 complete
+    kkai_rollback_test.go:261: 截断字节: 回执第 190 行: unexpected EOF
+=== RUN   TestKKAIRollbackReceiptRejects/男预设-ABMX
+    kkai_rollback_test.go:105: 错卡: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:106: 保存卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:109: 重载卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:112: 会话篡改: 第 12 行会话不一致
+    kkai_rollback_test.go:115: 暂停时刻篡改: original 第 1 个暂停样本状态异常
+    kkai_rollback_test.go:118: 回退轨道数篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:121: 人物实例篡改: original primary 人物身份或原轨键异常
+    kkai_rollback_test.go:124: 主轨启用状态篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:127: 腕轨键篡改: original 新增腕轨: 键旋转未归一化
+    kkai_rollback_test.go:132: 腕轨切线篡改: original 新增腕轨: 键时刻或切线异常
+    kkai_rollback_test.go:137: 回退阶段篡改: 回退事件顺序异常
+    kkai_rollback_test.go:140: 请求绑定篡改: 第 1 次轨道注册身份或时间不符
+    kkai_rollback_test.go:143: 清场残留: 工作室清理失败
+    kkai_rollback_test.go:146: 缺少清场字段: 回执第 189 行 cleanup: 缺少字段 empty
+    kkai_rollback_test.go:149: 缺少暂停字段: 回执第 12 行 duo_sample: 缺少字段 selected
+    kkai_rollback_test.go:152: 缺少人物字段: 回执第 12 行 duo_sample: primary 缺少字段 root
+    kkai_rollback_test.go:155: 缺少腕轨键字段: 回执第 17 行 batch_added: 第 1 个键缺少 q
+    kkai_rollback_test.go:159: 大小写变体会话: 回执第 12 行 duo_sample: 字段 Session 大小写或折叠异常
+    kkai_rollback_test.go:160: 大小写变体暂停时刻: 回执第 12 行 duo_sample: 字段 Clock 大小写或折叠异常
+    kkai_rollback_test.go:161: 大小写变体暂停轨道: 回执第 12 行 duo_sample: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:162: 大小写变体清场轨道: 回执第 189 行 cleanup: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:163: 大小写变体人物实例: 回执第 12 行 duo_sample: primary: 字段 Instance 大小写或折叠异常
+    kkai_rollback_test.go:164: 大小写变体隐藏回退: 回执第 21 行 duo_sample: 字段 Event 大小写或折叠异常
+    kkai_rollback_test.go:165: Unicode折叠会话: 回执第 12 行 duo_sample: 字段 ſession 大小写或折叠异常
+    kkai_rollback_test.go:171: Unicode折叠暂停轨道: 回执第 12 行 duo_sample: 字段 trackſ 大小写或折叠异常
+    kkai_rollback_test.go:177: Unicode折叠人物实例: 回执第 12 行 duo_sample: primary: 字段 inſtance 大小写或折叠异常
+    kkai_rollback_test.go:183: 重复小写键: 回执第 12 行: 字段 session 重复
+    kkai_rollback_test.go:184: 四元数多余分量: 回执第 17 行 batch_added: 第 1 个键 q: 元素数量为 5，应为 4
+    kkai_rollback_test.go:189: 根位置多余分量: 回执第 12 行 duo_sample: primary root: 元素数量为 4，应为 3
+    kkai_rollback_test.go:193: 输入缺少分量: 回执第 12 行 duo_sample: input: 元素数量为 2，应为 3
+    kkai_rollback_test.go:199: target多余分量: 回执第 12 行 duo_sample: primary target: 元素数量为 5，应为 4
+    kkai_rollback_test.go:199: rotation多余分量: 回执第 12 行 duo_sample: primary rotation: 元素数量为 5，应为 4
+    kkai_rollback_test.go:204: 切线多余行: 第 17 行 batch_added: 字段无效: 曲线必须为 2×4
+    kkai_rollback_test.go:211: 空root分量: 回执第 12 行 duo_sample: primary root: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空target分量: 回执第 12 行 duo_sample: primary target: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空rotation分量: 回执第 12 行 duo_sample: primary rotation: 第 1 个元素为空
+    kkai_rollback_test.go:216: 空输入分量: 回执第 12 行 duo_sample: input: 第 1 个元素为空
+    kkai_rollback_test.go:220: 空四元数分量: 回执第 17 行 batch_added: 第 1 个键 q: 第 3 个元素为空
+    kkai_rollback_test.go:224: 空切线分量: 第 17 行 batch_added: 字段无效: 第 1 行曲线: 第 1 个元素为空
+    kkai_rollback_test.go:228: 缺少build profile: 回执第 1 行 build: 缺少字段 profile
+    kkai_rollback_test.go:231: 跨段键符号翻转: reloaded primary 人物身份或原轨键异常
+    kkai_rollback_test.go:251: 判例篡改: 双人物预设、程序集或任务异常
+    kkai_rollback_test.go:254: 中间行置空: 回执第 96 行: 应为 JSON 对象
+    kkai_rollback_test.go:257: 缺少完成: 回执缺少 build、start 或 complete
+    kkai_rollback_test.go:261: 截断字节: 回执第 190 行: unexpected EOF
+=== RUN   TestKKAIRollbackReceiptRejects/男预设-ABMX与FKIK
+    kkai_rollback_test.go:105: 错卡: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:106: 保存卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:109: 重载卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:112: 会话篡改: 第 12 行会话不一致
+    kkai_rollback_test.go:115: 暂停时刻篡改: original 第 1 个暂停样本状态异常
+    kkai_rollback_test.go:118: 回退轨道数篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:121: 人物实例篡改: original primary 人物身份或原轨键异常
+    kkai_rollback_test.go:124: 主轨启用状态篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:127: 腕轨键篡改: original 新增腕轨: 键旋转未归一化
+    kkai_rollback_test.go:132: 腕轨切线篡改: original 新增腕轨: 键时刻或切线异常
+    kkai_rollback_test.go:137: 回退阶段篡改: 回退事件顺序异常
+    kkai_rollback_test.go:140: 请求绑定篡改: 第 1 次轨道注册身份或时间不符
+    kkai_rollback_test.go:143: 清场残留: 工作室清理失败
+    kkai_rollback_test.go:146: 缺少清场字段: 回执第 189 行 cleanup: 缺少字段 empty
+    kkai_rollback_test.go:149: 缺少暂停字段: 回执第 12 行 duo_sample: 缺少字段 selected
+    kkai_rollback_test.go:152: 缺少人物字段: 回执第 12 行 duo_sample: primary 缺少字段 root
+    kkai_rollback_test.go:155: 缺少腕轨键字段: 回执第 17 行 batch_added: 第 1 个键缺少 q
+    kkai_rollback_test.go:159: 大小写变体会话: 回执第 12 行 duo_sample: 字段 Session 大小写或折叠异常
+    kkai_rollback_test.go:160: 大小写变体暂停时刻: 回执第 12 行 duo_sample: 字段 Clock 大小写或折叠异常
+    kkai_rollback_test.go:161: 大小写变体暂停轨道: 回执第 12 行 duo_sample: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:162: 大小写变体清场轨道: 回执第 189 行 cleanup: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:163: 大小写变体人物实例: 回执第 12 行 duo_sample: primary: 字段 Instance 大小写或折叠异常
+    kkai_rollback_test.go:164: 大小写变体隐藏回退: 回执第 21 行 duo_sample: 字段 Event 大小写或折叠异常
+    kkai_rollback_test.go:165: Unicode折叠会话: 回执第 12 行 duo_sample: 字段 ſession 大小写或折叠异常
+    kkai_rollback_test.go:171: Unicode折叠暂停轨道: 回执第 12 行 duo_sample: 字段 trackſ 大小写或折叠异常
+    kkai_rollback_test.go:177: Unicode折叠人物实例: 回执第 12 行 duo_sample: primary: 字段 inſtance 大小写或折叠异常
+    kkai_rollback_test.go:183: 重复小写键: 回执第 12 行: 字段 session 重复
+    kkai_rollback_test.go:184: 四元数多余分量: 回执第 17 行 batch_added: 第 1 个键 q: 元素数量为 5，应为 4
+    kkai_rollback_test.go:189: 根位置多余分量: 回执第 12 行 duo_sample: primary root: 元素数量为 4，应为 3
+    kkai_rollback_test.go:193: 输入缺少分量: 回执第 12 行 duo_sample: input: 元素数量为 2，应为 3
+    kkai_rollback_test.go:199: target多余分量: 回执第 12 行 duo_sample: primary target: 元素数量为 5，应为 4
+    kkai_rollback_test.go:199: rotation多余分量: 回执第 12 行 duo_sample: primary rotation: 元素数量为 5，应为 4
+    kkai_rollback_test.go:204: 切线多余行: 第 17 行 batch_added: 字段无效: 曲线必须为 2×4
+    kkai_rollback_test.go:211: 空root分量: 回执第 12 行 duo_sample: primary root: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空target分量: 回执第 12 行 duo_sample: primary target: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空rotation分量: 回执第 12 行 duo_sample: primary rotation: 第 1 个元素为空
+    kkai_rollback_test.go:216: 空输入分量: 回执第 12 行 duo_sample: input: 第 1 个元素为空
+    kkai_rollback_test.go:220: 空四元数分量: 回执第 17 行 batch_added: 第 1 个键 q: 第 3 个元素为空
+    kkai_rollback_test.go:224: 空切线分量: 第 17 行 batch_added: 字段无效: 第 1 行曲线: 第 1 个元素为空
+    kkai_rollback_test.go:228: 缺少build profile: 回执第 1 行 build: 缺少字段 profile
+    kkai_rollback_test.go:231: 跨段键符号翻转: reloaded primary 人物身份或原轨键异常
+    kkai_rollback_test.go:251: 判例篡改: 双人物预设、程序集或任务异常
+    kkai_rollback_test.go:254: 中间行置空: 回执第 96 行: 应为 JSON 对象
+    kkai_rollback_test.go:257: 缺少完成: 回执缺少 build、start 或 complete
+    kkai_rollback_test.go:261: 截断字节: 回执第 190 行: unexpected EOF
+=== RUN   TestKKAIRollbackReceiptRejects/男预设-精简
+    kkai_rollback_test.go:105: 错卡: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:106: 保存卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:109: 重载卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:112: 会话篡改: 第 12 行会话不一致
+    kkai_rollback_test.go:115: 暂停时刻篡改: original 第 1 个暂停样本状态异常
+    kkai_rollback_test.go:118: 回退轨道数篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:121: 人物实例篡改: original primary 人物身份或原轨键异常
+    kkai_rollback_test.go:124: 主轨启用状态篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:127: 腕轨键篡改: original 新增腕轨: 键旋转未归一化
+    kkai_rollback_test.go:132: 腕轨切线篡改: original 新增腕轨: 键时刻或切线异常
+    kkai_rollback_test.go:137: 回退阶段篡改: 回退事件顺序异常
+    kkai_rollback_test.go:140: 请求绑定篡改: 第 1 次轨道注册身份或时间不符
+    kkai_rollback_test.go:143: 清场残留: 工作室清理失败
+    kkai_rollback_test.go:146: 缺少清场字段: 回执第 189 行 cleanup: 缺少字段 empty
+    kkai_rollback_test.go:149: 缺少暂停字段: 回执第 12 行 duo_sample: 缺少字段 selected
+    kkai_rollback_test.go:152: 缺少人物字段: 回执第 12 行 duo_sample: primary 缺少字段 root
+    kkai_rollback_test.go:155: 缺少腕轨键字段: 回执第 17 行 batch_added: 第 1 个键缺少 q
+    kkai_rollback_test.go:159: 大小写变体会话: 回执第 12 行 duo_sample: 字段 Session 大小写或折叠异常
+    kkai_rollback_test.go:160: 大小写变体暂停时刻: 回执第 12 行 duo_sample: 字段 Clock 大小写或折叠异常
+    kkai_rollback_test.go:161: 大小写变体暂停轨道: 回执第 12 行 duo_sample: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:162: 大小写变体清场轨道: 回执第 189 行 cleanup: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:163: 大小写变体人物实例: 回执第 12 行 duo_sample: primary: 字段 Instance 大小写或折叠异常
+    kkai_rollback_test.go:164: 大小写变体隐藏回退: 回执第 21 行 duo_sample: 字段 Event 大小写或折叠异常
+    kkai_rollback_test.go:165: Unicode折叠会话: 回执第 12 行 duo_sample: 字段 ſession 大小写或折叠异常
+    kkai_rollback_test.go:171: Unicode折叠暂停轨道: 回执第 12 行 duo_sample: 字段 trackſ 大小写或折叠异常
+    kkai_rollback_test.go:177: Unicode折叠人物实例: 回执第 12 行 duo_sample: primary: 字段 inſtance 大小写或折叠异常
+    kkai_rollback_test.go:183: 重复小写键: 回执第 12 行: 字段 session 重复
+    kkai_rollback_test.go:184: 四元数多余分量: 回执第 17 行 batch_added: 第 1 个键 q: 元素数量为 5，应为 4
+    kkai_rollback_test.go:189: 根位置多余分量: 回执第 12 行 duo_sample: primary root: 元素数量为 4，应为 3
+    kkai_rollback_test.go:193: 输入缺少分量: 回执第 12 行 duo_sample: input: 元素数量为 2，应为 3
+    kkai_rollback_test.go:199: target多余分量: 回执第 12 行 duo_sample: primary target: 元素数量为 5，应为 4
+    kkai_rollback_test.go:199: rotation多余分量: 回执第 12 行 duo_sample: primary rotation: 元素数量为 5，应为 4
+    kkai_rollback_test.go:204: 切线多余行: 第 17 行 batch_added: 字段无效: 曲线必须为 2×4
+    kkai_rollback_test.go:211: 空root分量: 回执第 12 行 duo_sample: primary root: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空target分量: 回执第 12 行 duo_sample: primary target: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空rotation分量: 回执第 12 行 duo_sample: primary rotation: 第 1 个元素为空
+    kkai_rollback_test.go:216: 空输入分量: 回执第 12 行 duo_sample: input: 第 1 个元素为空
+    kkai_rollback_test.go:220: 空四元数分量: 回执第 17 行 batch_added: 第 1 个键 q: 第 3 个元素为空
+    kkai_rollback_test.go:224: 空切线分量: 第 17 行 batch_added: 字段无效: 第 1 行曲线: 第 1 个元素为空
+    kkai_rollback_test.go:228: 缺少build profile: 回执第 1 行 build: 缺少字段 profile
+    kkai_rollback_test.go:231: 跨段键符号翻转: reloaded primary 人物身份或原轨键异常
+    kkai_rollback_test.go:251: 判例篡改: 双人物预设、程序集或任务异常
+    kkai_rollback_test.go:254: 中间行置空: 回执第 96 行: 应为 JSON 对象
+    kkai_rollback_test.go:257: 缺少完成: 回执缺少 build、start 或 complete
+    kkai_rollback_test.go:261: 截断字节: 回执第 190 行: unexpected EOF
+=== RUN   TestKKAIRollbackReceiptRejects/男预设-骨骼插件与Az
+    kkai_rollback_test.go:105: 错卡: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:106: 保存卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:109: 重载卡哈希篡改: 卡片保存、重载或 SHA-256 不符
+    kkai_rollback_test.go:112: 会话篡改: 第 12 行会话不一致
+    kkai_rollback_test.go:115: 暂停时刻篡改: original 第 1 个暂停样本状态异常
+    kkai_rollback_test.go:118: 回退轨道数篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:121: 人物实例篡改: original primary 人物身份或原轨键异常
+    kkai_rollback_test.go:124: 主轨启用状态篡改: original 第 5 个暂停样本状态异常
+    kkai_rollback_test.go:127: 腕轨键篡改: original 新增腕轨: 键旋转未归一化
+    kkai_rollback_test.go:132: 腕轨切线篡改: original 新增腕轨: 键时刻或切线异常
+    kkai_rollback_test.go:137: 回退阶段篡改: 回退事件顺序异常
+    kkai_rollback_test.go:140: 请求绑定篡改: 第 1 次轨道注册身份或时间不符
+    kkai_rollback_test.go:143: 清场残留: 工作室清理失败
+    kkai_rollback_test.go:146: 缺少清场字段: 回执第 188 行 cleanup: 缺少字段 empty
+    kkai_rollback_test.go:149: 缺少暂停字段: 回执第 12 行 duo_sample: 缺少字段 selected
+    kkai_rollback_test.go:152: 缺少人物字段: 回执第 12 行 duo_sample: primary 缺少字段 root
+    kkai_rollback_test.go:155: 缺少腕轨键字段: 回执第 17 行 batch_added: 第 1 个键缺少 q
+    kkai_rollback_test.go:159: 大小写变体会话: 回执第 12 行 duo_sample: 字段 Session 大小写或折叠异常
+    kkai_rollback_test.go:160: 大小写变体暂停时刻: 回执第 12 行 duo_sample: 字段 Clock 大小写或折叠异常
+    kkai_rollback_test.go:161: 大小写变体暂停轨道: 回执第 12 行 duo_sample: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:162: 大小写变体清场轨道: 回执第 188 行 cleanup: 字段 Tracks 大小写或折叠异常
+    kkai_rollback_test.go:163: 大小写变体人物实例: 回执第 12 行 duo_sample: primary: 字段 Instance 大小写或折叠异常
+    kkai_rollback_test.go:164: 大小写变体隐藏回退: 回执第 21 行 duo_sample: 字段 Event 大小写或折叠异常
+    kkai_rollback_test.go:165: Unicode折叠会话: 回执第 12 行 duo_sample: 字段 ſession 大小写或折叠异常
+    kkai_rollback_test.go:171: Unicode折叠暂停轨道: 回执第 12 行 duo_sample: 字段 trackſ 大小写或折叠异常
+    kkai_rollback_test.go:177: Unicode折叠人物实例: 回执第 12 行 duo_sample: primary: 字段 inſtance 大小写或折叠异常
+    kkai_rollback_test.go:183: 重复小写键: 回执第 12 行: 字段 session 重复
+    kkai_rollback_test.go:184: 四元数多余分量: 回执第 17 行 batch_added: 第 1 个键 q: 元素数量为 5，应为 4
+    kkai_rollback_test.go:189: 根位置多余分量: 回执第 12 行 duo_sample: primary root: 元素数量为 4，应为 3
+    kkai_rollback_test.go:193: 输入缺少分量: 回执第 12 行 duo_sample: input: 元素数量为 2，应为 3
+    kkai_rollback_test.go:199: target多余分量: 回执第 12 行 duo_sample: primary target: 元素数量为 5，应为 4
+    kkai_rollback_test.go:199: rotation多余分量: 回执第 12 行 duo_sample: primary rotation: 元素数量为 5，应为 4
+    kkai_rollback_test.go:204: 切线多余行: 第 17 行 batch_added: 字段无效: 曲线必须为 2×4
+    kkai_rollback_test.go:211: 空root分量: 回执第 12 行 duo_sample: primary root: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空target分量: 回执第 12 行 duo_sample: primary target: 第 1 个元素为空
+    kkai_rollback_test.go:211: 空rotation分量: 回执第 12 行 duo_sample: primary rotation: 第 1 个元素为空
+    kkai_rollback_test.go:216: 空输入分量: 回执第 12 行 duo_sample: input: 第 1 个元素为空
+    kkai_rollback_test.go:220: 空四元数分量: 回执第 17 行 batch_added: 第 1 个键 q: 第 3 个元素为空
+    kkai_rollback_test.go:224: 空切线分量: 第 17 行 batch_added: 字段无效: 第 1 行曲线: 第 1 个元素为空
+    kkai_rollback_test.go:228: 缺少build profile: 回执第 1 行 build: 缺少字段 profile
+    kkai_rollback_test.go:231: 跨段键符号翻转: reloaded primary 人物身份或原轨键异常
+    kkai_rollback_test.go:251: 判例篡改: 双人物预设、程序集或任务异常
+    kkai_rollback_test.go:254: 中间行置空: 回执第 95 行: 应为 JSON 对象
+    kkai_rollback_test.go:257: 缺少完成: 回执缺少 build、start 或 complete
+    kkai_rollback_test.go:261: 截断字节: 回执第 189 行: unexpected EOF
+--- PASS: TestKKAIRollbackReceiptRejects (4.71s)
+    --- PASS: TestKKAIRollbackReceiptRejects/女预设-ABMX (0.57s)
+    --- PASS: TestKKAIRollbackReceiptRejects/女预设-ABMX与FKIK (0.62s)
+    --- PASS: TestKKAIRollbackReceiptRejects/女预设-精简 (0.63s)
+    --- PASS: TestKKAIRollbackReceiptRejects/女预设-骨骼插件与Az (0.59s)
+    --- PASS: TestKKAIRollbackReceiptRejects/男预设-ABMX (0.57s)
+    --- PASS: TestKKAIRollbackReceiptRejects/男预设-ABMX与FKIK (0.57s)
+    --- PASS: TestKKAIRollbackReceiptRejects/男预设-精简 (0.57s)
+    --- PASS: TestKKAIRollbackReceiptRejects/男预设-骨骼插件与Az (0.58s)
+=== RUN   TestKKAIRollbackReceiptBadInput
+--- PASS: TestKKAIRollbackReceiptBadInput (0.00s)
+=== RUN   TestKKAIWristSaved
+=== RUN   TestKKAIWristSaved/enabled_changed
+=== RUN   TestKKAIWristSaved/missing_parameters
+=== RUN   TestKKAIWristSaved/old_keys_swapped
+=== RUN   TestKKAIWristSaved/wrong_person
+=== RUN   TestKKAIWristSaved/duplicate
+=== RUN   TestKKAIWristSaved/missing
+=== RUN   TestKKAIWristSaved/world_axis
+=== RUN   TestKKAIWristSaved/old_curve_changed
+--- PASS: TestKKAIWristSaved (0.19s)
+    --- PASS: TestKKAIWristSaved/enabled_changed (0.00s)
+    --- PASS: TestKKAIWristSaved/missing_parameters (0.00s)
+    --- PASS: TestKKAIWristSaved/old_keys_swapped (0.00s)
+    --- PASS: TestKKAIWristSaved/wrong_person (0.00s)
+    --- PASS: TestKKAIWristSaved/duplicate (0.00s)
+    --- PASS: TestKKAIWristSaved/missing (0.00s)
+    --- PASS: TestKKAIWristSaved/world_axis (0.00s)
+    --- PASS: TestKKAIWristSaved/old_curve_changed (0.00s)
+=== RUN   TestKKAIWristReceipt
+=== RUN   TestKKAIWristReceipt/cancel
+=== RUN   TestKKAIWristReceipt/retry
+=== RUN   TestKKAIWristReceipt/copy
+=== RUN   TestKKAIWristReceipt/pair
+=== RUN   TestKKAIWristReceipt/conflict
+--- PASS: TestKKAIWristReceipt (0.74s)
+    --- PASS: TestKKAIWristReceipt/cancel (0.00s)
+    --- PASS: TestKKAIWristReceipt/retry (0.19s)
+    --- PASS: TestKKAIWristReceipt/copy (0.18s)
+    --- PASS: TestKKAIWristReceipt/pair (0.19s)
+    --- PASS: TestKKAIWristReceipt/conflict (0.00s)
+=== RUN   TestKKAIWristDraftCards
+=== RUN   TestKKAIWristDraftCards/女预设-ABMX
+=== RUN   TestKKAIWristDraftCards/女预设-ABMX与FKIK
+=== RUN   TestKKAIWristDraftCards/女预设-精简
+=== RUN   TestKKAIWristDraftCards/女预设-骨骼插件与Az
+=== RUN   TestKKAIWristDraftCards/男预设-ABMX
+=== RUN   TestKKAIWristDraftCards/男预设-ABMX与FKIK
+=== RUN   TestKKAIWristDraftCards/男预设-精简
+=== RUN   TestKKAIWristDraftCards/男预设-骨骼插件与Az
+--- PASS: TestKKAIWristDraftCards (1.62s)
+    --- PASS: TestKKAIWristDraftCards/女预设-ABMX (0.18s)
+    --- PASS: TestKKAIWristDraftCards/女预设-ABMX与FKIK (0.18s)
+    --- PASS: TestKKAIWristDraftCards/女预设-精简 (0.20s)
+    --- PASS: TestKKAIWristDraftCards/女预设-骨骼插件与Az (0.18s)
+    --- PASS: TestKKAIWristDraftCards/男预设-ABMX (0.23s)
+    --- PASS: TestKKAIWristDraftCards/男预设-ABMX与FKIK (0.22s)
+    --- PASS: TestKKAIWristDraftCards/男预设-精简 (0.22s)
+    --- PASS: TestKKAIWristDraftCards/男预设-骨骼插件与Az (0.21s)
 === RUN   TestModCardDependenciesMatchV2SceneRules
 --- PASS: TestModCardDependenciesMatchV2SceneRules (0.00s)
 === RUN   TestModCardDependenciesStreamLargeScene
---- PASS: TestModCardDependenciesStreamLargeScene (0.06s)
+--- PASS: TestModCardDependenciesStreamLargeScene (0.05s)
 === RUN   TestCompletionSceneSkipsOversizedTexture
 --- PASS: TestCompletionSceneSkipsOversizedTexture (0.00s)
 === RUN   TestCompletionSceneAcrossWindows
@@ -31,7 +535,7 @@
 === RUN   TestCompletionSceneBoundsAndCancellation
 --- PASS: TestCompletionSceneBoundsAndCancellation (0.00s)
 === RUN   TestCompletionSceneCacheRechecksChangedCard
---- PASS: TestCompletionSceneCacheRechecksChangedCard (0.03s)
+--- PASS: TestCompletionSceneCacheRechecksChangedCard (0.02s)
 === RUN   TestSceneDigest
 --- PASS: TestSceneDigest (0.00s)
 === RUN   TestSceneCacheAdmissionAndStop
@@ -61,4 +565,4 @@
 === RUN   TestShareSceneStructuralTimelineAndAutomaticPlayback
 --- PASS: TestShareSceneStructuralTimelineAndAutomaticPlayback (0.00s)
 PASS
-ok  	onionprotocol-desktop/internal/desktop	3.681s
+ok  	onionprotocol-desktop/internal/desktop	12.886s

@@ -55,6 +55,7 @@ type kkShotExecution struct {
 type kkStudio struct {
 	Camera       *kkCamera
 	PairSource   string
+	WristSource  string
 	Rigs         []kkRig
 	PID          int
 	Assembly     string
@@ -95,7 +96,11 @@ func (s *kkScene) studioRun() (kkStudio, bool) {
 	if err != nil || json.Unmarshal(raw, &run) != nil || run.PID <= 0 || !regexp.MustCompile("^KkaiBatch[a-f0-9]{32}$").MatchString(run.Assembly) {
 		return kkStudio{}, false
 	}
-	if run.PairSource != "" {
+	if run.WristSource != "" {
+		if run.PairSource != "" || len(s.conflicts) != 0 {
+			return kkStudio{}, false
+		}
+	} else if run.PairSource != "" {
 		tracks := 5
 		if run.Camera != nil {
 			tracks = 7
@@ -116,6 +121,12 @@ func (s *kkScene) studioRun() (kkStudio, bool) {
 func (s *kkScene) registerStudio(server *mcp.Server) {
 	run, ok := s.studioRun()
 	if !ok {
+		return
+	}
+	if run.WristSource != "" {
+		kkRegister(server, s, "kkai_add_wrists", "仅当明确要求执行时，在隔离工作室按人物 dictKey 新增 IK 腕轨。guideObjectPath 取 cf_t_hand_R(work) 或 cf_t_hand_L(work)，degrees 指定局部 X 轴偏转，非零且绝对值不超过30度。0、0.5、1秒三键，冲突整批撤回。同一 id 仅复读相同请求，重试请换 id。", func(ctx context.Context, in kkWristRequest) (any, error) {
+			return run.addWrists(ctx, s, in)
+		})
 		return
 	}
 	if run.PairSource != "" {
@@ -156,6 +167,9 @@ func (s *kkScene) registerStudio(server *mcp.Server) {
 }
 
 func (run kkStudio) sourceHash() string {
+	if run.WristSource != "" {
+		return run.WristSource
+	}
 	if run.PairSource != "" {
 		return run.PairSource
 	}
@@ -169,7 +183,7 @@ func (run kkStudio) source(s *kkScene) ([]byte, error) {
 	}
 	data, err := os.ReadFile(s.info.Path)
 	if err != nil || kkHash(data) != run.sourceHash() {
-		return nil, errors.New("需要原始联合标定卡")
+		return nil, errors.New("场景卡与准备工作室时的来源不一致")
 	}
 	return data, nil
 }
@@ -307,47 +321,63 @@ func (run kkStudio) execute(ctx context.Context, s *kkScene, in kkExecution) (kk
 	if err = ctx.Err(); err != nil {
 		return nil, err
 	}
+	folder, err := run.submit(ctx, s, in.ID, card, xml, draft.Source, draft.Output, draft.Motion)
+	if err != nil {
+		return nil, err
+	}
+	result, err := run.readback(ctx, s, draft, folder)
+	if err != nil {
+		return nil, err
+	}
+	result["id"] = in.ID
+	result["batch"] = filepath.Base(filepath.Dir(folder))
+	return result, nil
+}
+
+func (run kkStudio) submit(ctx context.Context, s *kkScene, id string, card, xml []byte, sourceHash, outputHash string, motion *kkShot) (string, error) {
 	// Bind a caller-supplied id to one draft in this prepared run. The queue
 	// becomes visible only after the request and all input files are complete.
-	batch := "desktop-" + run.Assembly + "-" + in.ID
+	batch := "desktop-" + run.Assembly + "-" + id
 	root := filepath.Join(filepath.Dir(run.dir), "jobs", batch)
 	folder := filepath.Join(root, "rebind")
-	if _, err = os.Stat(root); err == nil {
+	if _, err := os.Stat(root); err == nil {
 		prior, e := os.ReadFile(filepath.Join(folder, "draft.xml"))
 		if e != nil || !bytes.Equal(prior, xml) {
-			return nil, errors.New("同一 id 已用于其他草稿或任务仍在准备")
+			return "", errors.New("同一 id 已用于其他草稿或任务仍在准备")
 		}
 		if _, e = os.Stat(root + ".done"); e != nil {
-			return nil, errors.New("已有任务未完成，请稍后用原 id 查询")
+			return "", errors.New("已有任务未完成，请稍后用原 id 查询")
 		}
 	} else if !os.IsNotExist(err) {
-		return nil, err
+		return "", err
 	} else {
 		probe, err := os.ReadFile(filepath.Join(run.dir, "probe.dll"))
 		if err != nil || kkHash(probe) != run.SHA256["probe.dll"] {
-			return nil, errors.New("探针校验失败")
+			return "", errors.New("探针校验失败")
 		}
 		tmp, err := os.MkdirTemp(filepath.Dir(root), ".preparing-")
 		if err != nil {
-			return nil, err
+			return "", err
 		}
 		defer os.RemoveAll(tmp)
 		if err = os.Mkdir(filepath.Join(tmp, "rebind"), 0700); err != nil {
-			return nil, err
+			return "", err
 		}
 		build, err := json.Marshal(kkObject{"event": "build", "pid": run.PID, "assembly": run.Assembly, "hashes": run.SHA256,
-			"task": "rebind", "batch": batch, "source": run.sourceHash(), "timelineSHA256": draft.Source, "draftSHA256": draft.Output})
+			"task": "rebind", "batch": batch, "source": run.sourceHash(), "timelineSHA256": sourceHash, "draftSHA256": outputHash})
 		if err != nil {
-			return nil, err
+			return "", err
 		}
 		inputs := map[string][]byte{
 			"probe.dll": probe, "tasks.txt": []byte("rebind"), "rebind/source.png": card,
 			"rebind/draft.xml": xml, "rebind/observations.jsonl": append(build, '\n'),
 		}
-		if run.PairSource != "" {
+		if run.WristSource != "" {
+			inputs["rebind/add-wrists"] = nil
+		} else if run.PairSource != "" {
 			inputs["rebind/pair"] = nil
-			if draft.Motion != nil {
-				inputs["rebind/motion"] = []byte(singleText(draft.Motion.Peak))
+			if motion != nil {
+				inputs["rebind/motion"] = []byte(singleText(motion.Peak))
 				if run.Camera != nil {
 					inputs["rebind/follow"] = nil
 				}
@@ -355,23 +385,23 @@ func (run kkStudio) execute(ctx context.Context, s *kkScene, in kkExecution) (kk
 		}
 		for name, data := range inputs {
 			if err = os.WriteFile(filepath.Join(tmp, name), data, 0600); err != nil {
-				return nil, err
+				return "", err
 			}
 		}
 		if err = s.current(); err != nil {
-			return nil, err
+			return "", err
 		}
 		if err = ctx.Err(); err != nil {
-			return nil, err
+			return "", err
 		}
 		if err = os.Rename(tmp, root); err != nil {
-			return nil, errors.New("任务目录发布失败，请用原 id 重试")
+			return "", errors.New("任务目录发布失败，请用原 id 重试")
 		}
 		if err = os.WriteFile(root+".ready", nil, 0600); err != nil {
 			if moveErr := os.Rename(root, tmp); moveErr != nil {
-				return nil, errors.Join(err, moveErr)
+				return "", errors.Join(err, moveErr)
 			}
-			return nil, err
+			return "", err
 		}
 		ctx, cancel := context.WithTimeout(ctx, 90*time.Second)
 		defer cancel()
@@ -382,25 +412,19 @@ func (run kkStudio) execute(ctx context.Context, s *kkScene, in kkExecution) (kk
 				break
 			}
 			if _, e := os.Stat(root + ".interrupted"); e == nil {
-				return nil, errors.New("工作室重启，任务中断")
+				return "", errors.New("工作室重启，任务中断")
 			}
 			select {
 			case <-ctx.Done():
 				if err := os.WriteFile(filepath.Join(folder, "cancel"), nil, 0600); err != nil {
-					return nil, err
+					return "", err
 				}
-				return nil, ctx.Err()
+				return "", ctx.Err()
 			case <-ticker.C:
 			}
 		}
 	}
-	result, err := run.readback(ctx, s, draft, folder)
-	if err != nil {
-		return nil, err
-	}
-	result["id"] = in.ID
-	result["batch"] = batch
-	return result, nil
+	return folder, nil
 }
 
 // A saved card may enumerate the same tracks in a different order.
@@ -650,21 +674,7 @@ func (run kkStudio) readback(ctx context.Context, s *kkScene, draft kkDraft, fol
 		frames < 3 || prev.Clock < 1 || prev.Clock >= 1.25 || (run.PairSource == "" && drift > 1e-5) {
 		return nil, errors.New("实机回执不完整或旁观人物漂移")
 	}
-	path := filepath.Join(folder, "edited.png")
-	data, err := os.ReadFile(path)
-	if err != nil || kkHash(data) != cardHash {
-		return nil, errors.New("另存卡校验失败")
-	}
-	app := &App{}
-	view, err := app.SceneAnalyze(path)
-	if err != nil {
-		return nil, err
-	}
-	info, err := app.sceneResult(view.ID)
-	if err != nil {
-		return nil, err
-	}
-	saved, err := newKKScene(ctx, info)
+	saved, err := readStudioCard(ctx, folder, cardHash)
 	if err != nil {
 		return nil, err
 	}
@@ -700,4 +710,22 @@ func (run kkStudio) readback(ctx context.Context, s *kkScene, draft kkDraft, fol
 		result["fov"] = edited.FOV
 	}
 	return result, nil
+}
+
+func readStudioCard(ctx context.Context, folder, cardHash string) (*kkScene, error) {
+	path := filepath.Join(folder, "edited.png")
+	data, err := os.ReadFile(path)
+	if err != nil || kkHash(data) != cardHash {
+		return nil, errors.New("另存卡校验失败")
+	}
+	app := &App{}
+	view, err := app.SceneAnalyze(path)
+	if err != nil {
+		return nil, err
+	}
+	info, err := app.sceneResult(view.ID)
+	if err != nil {
+		return nil, err
+	}
+	return newKKScene(ctx, info)
 }

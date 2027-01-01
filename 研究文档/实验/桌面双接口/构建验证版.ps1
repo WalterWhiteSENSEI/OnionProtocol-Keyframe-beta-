@@ -46,8 +46,11 @@ foreach ($file in Get-ChildItem -LiteralPath $PSScriptRoot -Filter 'kkai_*.go') 
 }
 Add-Overlay 'internal/desktop/kkai_key_count_test.go' 'kkai_key_count_test.go' $study
 Add-Overlay 'main.go' 'main.go'
-$frontend = Get-Content -Raw -Encoding utf8 -LiteralPath (Join-Path $study 'scene-preview.js')
-$hook = '    report.value = result.report;'
+$frontend = Get-Content -Raw -Encoding utf8 -LiteralPath (Join-Path $source 'frontend/scene.js')
+$preview = 'canExport && (data.interpolable_count > rows.length || rows.some('
+if ($frontend.Split($preview).Count -ne 2) { throw '请重新核对关键帧预览' }
+$frontend = $frontend.Replace($preview, 'canExport && (last > scale || data.interpolable_count > rows.length || rows.some(')
+$hook = '    window.onionI18n.present(report, () => window.onionReportText(raw));'
 if ($frontend.Split($hook).Count -ne 2) { throw '请重新核对分析报告入口' }
 $addon = Get-Content -Raw -Encoding utf8 -LiteralPath (Join-Path $PSScriptRoot 'ask.js')
 $frontend.Replace($hook, $hook + [Environment]::NewLine + $addon) | Set-Content -LiteralPath (Join-Path $PSScriptRoot 'scene.js') -Encoding utf8
@@ -78,6 +81,11 @@ try {
         $out = Join-Path $dest '双接口研究'
         New-Item -ItemType Directory -Force -Path $out | Out-Null
         $binary = Join-Path $out 'OnionProtocol.KKAI.exe'
+        $native = Join-Path (Split-Path $PSScriptRoot) '时间轴实机/全身求解.cpp'
+        & g++ -std=c++14 -O3 -Wall -Wextra -Werror -static $native -o (Join-Path $out 'kkai-fullbody.exe')
+        if ($LASTEXITCODE -ne 0) { throw "C++ exit $LASTEXITCODE" }
+        & $go build -mod=readonly -buildvcs=false -tags 'desktop,production' -ldflags '-s -w -H windowsgui' -o (Join-Path $dest 'OnionProtocol.V3.exe') .
+        if ($LASTEXITCODE -ne 0) { throw "Upstream Go exit $LASTEXITCODE" }
         & $go build @flags -tags 'desktop,production' -ldflags '-s -w -H windowsgui' -o $binary .
     }
     if ($LASTEXITCODE -ne 0) { throw "Go exit $LASTEXITCODE" }

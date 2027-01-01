@@ -79,7 +79,7 @@ def check_draft(raw, draft):
 
 
 @contextmanager
-def session(path, record, *, studio=False):
+def session(path, record, *, studio=False, tool_count=None):
     proc = subprocess.Popen([str(exe), '--kkai-mcp', str(path)], stdin=subprocess.PIPE,
                             stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     timer = threading.Timer(240 if studio else 75, proc.kill)
@@ -125,7 +125,7 @@ def session(path, record, *, studio=False):
         rpc('notifications/initialized', {}, True)
         tools = rpc('tools/list', {})['result']['tools']
         record['tools'] = [t['name'] for t in tools]
-        assert len(tools) == (9 if studio else 7)
+        assert len(tools) == (tool_count if tool_count is not None else (11 if studio else 9))
         yield call
     finally:
         proc.stdin.close()
@@ -345,9 +345,12 @@ if __name__ == '__main__':
         'S41': [[edit(40,[0.6,0.7,1,1])]],
         'S63': [[edit(130,[0.75])]],
     }
+    from 校验轨道预检 import verify_all
     report=coverage()
     report['exeSHA256']=digest(exe)
     report['tests']=[validate(code,batches) for code,batches in cases.items()]
     report['armCard'] = validate_arm_card()
     report['jointCard'] = validate_joint_card()
+    report['preflight'] = verify_all()
+    print('preflight, 8 dual-entry cards OK', flush=True)
     (here/'双接口验证.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

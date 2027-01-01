@@ -80,6 +80,9 @@ func (s *kkScene) prepare(ctx context.Context, edit kkEdit) (kkChange, error) {
 	if t.Reason != "" {
 		return change, errors.New(t.Reason)
 	}
+	if err := s.checkRotationTrack(t); err != nil {
+		return change, err
+	}
 	if edit.Key < 0 || edit.Key >= t.Keys || len(edit.Values) != len(t.Channels) || len(t.Channels) == 0 {
 		return change, errors.New("键号或通道数量错误")
 	}

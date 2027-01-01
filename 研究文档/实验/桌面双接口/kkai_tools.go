@@ -39,7 +39,7 @@ func kkPage(offset, limit int) (int, error) {
 }
 
 func kkRegister[T any](server *mcp.Server, s *kkScene, name, desc string, run func(context.Context, T) (any, error)) {
-	tool := &mcp.Tool{Name: name, Description: desc, Annotations: &mcp.ToolAnnotations{ReadOnlyHint: name != "kkai_execute"}}
+	tool := &mcp.Tool{Name: name, Description: desc, Annotations: &mcp.ToolAnnotations{ReadOnlyHint: name != "kkai_execute" && name != "kkai_add_wrists"}}
 	mcp.AddTool(server, tool, func(ctx context.Context, _ *mcp.CallToolRequest, in T) (*mcp.CallToolResult, any, error) {
 		if err := s.current(); err != nil {
 			return nil, nil, err
@@ -60,6 +60,10 @@ func kkRegister[T any](server *mcp.Server, s *kkScene, name, desc string, run fu
 }
 
 func (s *kkScene) tools() *mcp.Server {
+	return s.toolServer(true)
+}
+
+func (s *kkScene) toolServer(allowStudio bool) *mcp.Server {
 	// The tool set is fixed before Connect. An initial list-changed timer
 	// can otherwise attempt to notify a short-lived session after stdin EOF.
 	options := &mcp.ServerOptions{Capabilities: &mcp.ServerCapabilities{
@@ -134,6 +138,9 @@ func (s *kkScene) tools() *mcp.Server {
 		}
 		return result, nil
 	})
+	kkRegister(server, s, "kkai_preflight", "只读预检一批新增人物旋转轨。targets 每项用人物 dictKey 和完整 guideObjectPath。canAddAll 要求全批路径可用且无原轨。includeRollback 可选，读取本卡已配置的历史回退记录，和当前请求分开报告。", func(_ context.Context, in kkPreflight) (any, error) {
+		return s.preflight(in)
+	})
 	kkRegister(server, s, "kkai_layout", "规划已存在道具的同父级移动 move 或复制 copy。使用 treeIndex 和原卡语义的三维 position、rotation、scale。仅返回 JSON 布局提案。", func(_ context.Context, in kkLayout) (any, error) {
 		return s.layout(in)
 	})
@@ -141,25 +148,32 @@ func (s *kkScene) tools() *mcp.Server {
 		draft, _, err := s.draft(ctx, in)
 		return draft, err
 	})
-	s.registerStudio(server)
+	kkRegister(server, s, "kkai_fullbody", "只读全身草稿。pose 必须是 13 个实测 IK 世界 XYZ，顺序为髋、左肩肘腕、右肩肘腕、左髋膝踝、右髋膝踝。left/right 为相对各自初始肩的世界向量（单位臂长），turn ±60 度，drop 0 至 0.4 倍腿长。返回 13 轨各 5 键世界增量及残差，不写卡。", kkSolveFullBody)
+	if allowStudio {
+		s.registerStudio(server)
+	}
 	return server
 }
 
 // Each stdio process receives a single user-selected scene at startup.
 // Tool arguments have no file path or network endpoint field.
 func RunKKAIMCP(ctx context.Context, path string) error {
-	app := &App{}
-	view, err := app.SceneAnalyze(path)
-	if err != nil {
-		return fmt.Errorf("读取场景卡失败：%w", err)
-	}
-	info, err := app.sceneResult(view.ID)
-	if err != nil {
-		return err
-	}
-	s, err := newKKScene(ctx, info)
+	s, err := kkLoadScene(ctx, path)
 	if err != nil {
 		return err
 	}
 	return s.tools().Run(ctx, &mcp.StdioTransport{})
+}
+
+func kkLoadScene(ctx context.Context, path string) (*kkScene, error) {
+	app := &App{}
+	view, err := app.SceneAnalyze(path)
+	if err != nil {
+		return nil, fmt.Errorf("读取场景卡失败：%w", err)
+	}
+	info, err := app.sceneResult(view.ID)
+	if err != nil {
+		return nil, err
+	}
+	return newKKScene(ctx, info)
 }

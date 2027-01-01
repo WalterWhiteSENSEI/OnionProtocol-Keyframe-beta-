@@ -90,7 +90,7 @@ func testEmbeddedDraft(t *testing.T, source string, tc embeddedCase) {
 		if r.Method != "POST" || r.URL.Path != "/v1/chat/completions" || r.Header.Get("Authorization") != "Bearer local-fixture" {
 			t.Error("unexpected model request")
 		}
-		if json.NewDecoder(r.Body).Decode(&data) != nil || len(data.Tools) != 7 || data.Model != "fixture" || len(data.Messages) < 2 {
+		if json.NewDecoder(r.Body).Decode(&data) != nil || len(data.Tools) != 9 || data.Model != "fixture" || len(data.Messages) < 2 {
 			t.Error("missing tools, model or messages")
 			w.WriteHeader(400)
 			return

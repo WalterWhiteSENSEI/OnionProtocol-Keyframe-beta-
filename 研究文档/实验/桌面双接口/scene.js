@@ -38,7 +38,7 @@
     element.setAttribute("aria-hidden", "true");
     element.innerHTML = icon(element.dataset.sceneIcon);
   });
-  const text = value => window.onionModuleText?.(value) || value;
+  const {text, t, bind} = window.onionI18n;
   const escape = value => String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]);
   const details = () => result?.details;
   const characters = () => details()?.characters || [];
@@ -368,7 +368,7 @@
     const panel = get("scene-overview");
     const info = details();
     if (!info) { panel.innerHTML = awaiting("layers"); return; }
-    const warnings = (info.warnings || []).map(escape).join("&#10;");
+    const warnings = (info.warnings || []).map(line => escape(window.onionReportText(line))).join("&#10;");
     const note = warnings ? '<p class="scene-warning">' + warnings + '</p>' : "";
     if (!info.isScene) {
       panel.innerHTML = empty("scene", "未识别为场景卡", "请确认文件是 KK/KKS Studio 保存的场景卡 PNG。") + note;
@@ -390,7 +390,7 @@
         '<div class="scene-tree-scroll" id="scene-object-tree"></div>' : '<p class="scene-note">未展开 Studio 对象树。</p>') +
       (guids.length ? '<details class="scene-disclosure"><summary>查看角色 Mod 依赖线索</summary><ul class="scene-mono" data-onion-literal>' +
         guids.map(guid => '<li>' + escape(guid) + '</li>').join("") + '</ul>' +
-        (info.modCount > guids.length ? '<p class="scene-note">仅显示前 ' + guids.length + ' 条线索。</p>' : '') + '</details>' : '') +
+        (info.modCount > guids.length ? '<p class="scene-note">' + escape(t("scenes.hints_limit",{count:guids.length},"仅显示前 {count} 条线索。")) + '</p>' : '') + '</details>' : '') +
       environment + note;
     if (objects.length) mountObjectTree(objects);
   }
@@ -480,7 +480,7 @@
         const keys = duration > 0 && times.length ? times.map(at =>
           '<span aria-hidden="true" class="scene-keyframe" data-time="' + at + '"></span>').join("") :
           '<span class="scene-mono">' + row.keyframes + '</span>';
-        return trackLabel(row, index, objects) + '<div class="scene-track-lane" title="' + row.keyframes + ' 个关键帧">' + keys + '</div>';
+        return trackLabel(row, index, objects) + '<div class="scene-track-lane" title="' + escape(t("scenes.keyframes", {count:row.keyframes}, "关键帧：{count}")) + '">' + keys + '</div>';
       }).join("");
       for (const keyframe of plot.querySelectorAll(".scene-keyframe")) {
         keyframe.style.left = Math.min(99.5, Math.max(.5, Number(keyframe.dataset.time) / duration * 100)) + "%";
@@ -546,7 +546,7 @@
     }
     const hasDuration = data.duration_known && data.duration_seconds > 0;
     const scale = hasTimes ? (hasDuration ? data.duration_seconds : last) : 0;
-    const warnings = [data.parse_error, ...(data.warnings || [])].filter(Boolean).map(escape).join("&#10;");
+    const warnings = [data.parse_error, ...(data.warnings || [])].filter(Boolean).map(line => escape(window.onionReportText(line))).join("&#10;");
     const canExport = data.timeline_present && !data.parse_error && data.interpolable_count > 0;
     panel.innerHTML = '<div class="scene-panel-head"><h2>Timeline 动画信息</h2><div class="scene-actions"><span class="scene-tag">' +
       classification[data.classification] + '</span>' + (canExport ?
@@ -607,7 +607,7 @@
     if (!cards.length) { panel.innerHTML = empty("people", "没有可提取的内嵌角色", "分析结果未发现可提取的角色卡。"); return; }
     const first = characterPage * pageSize;
     const last = Math.min(first + pageSize, cards.length);
-    panel.innerHTML = '<div class="scene-panel-head"><h2>内嵌角色</h2><span class="scene-note scene-tabular">' + cards.length + ' 张</span></div>' +
+    panel.innerHTML = '<div class="scene-panel-head"><h2>内嵌角色</h2><span class="scene-note scene-tabular">' + escape(t("scenes.card_count", {count:cards.length}, "{count} 张")) + '</span></div>' +
       '<div class="scene-character-scroll"><ul class="scene-character-list">' +
       cards.slice(first, last).map((card, index) => {
         const at = first + index;
@@ -666,18 +666,19 @@
     for (const box of get("scene-characters").querySelectorAll("[data-scene-check]")) {
       box.checked = checked.has(Number(box.dataset.sceneCheck));
     }
-    get("scene-extract-label").textContent = checked.size ? "提取所选（" + checked.size + "）" : "提取全部（" + count + "）";
+    if (checked.size) bind(get("scene-extract-label"), "scenes.extract_selected", {count:checked.size}, "提取所选（{count}）");
+    else bind(get("scene-extract-label"), "scenes.extract_all", {count}, "提取全部（{count}）");
   }
 
   function confirmExtraction(direct) {
     const count = checked.size || characters().length;
     pendingExtraction = {source, id: result?.id, indices: [...checked], direct};
-    get("scene-extract-note").textContent = direct ? "读取当前场景并提取其中的全部角色卡。" : "将提取 " + count + " 张角色卡为 PNG。";
+    get("scene-extract-note").textContent = direct ? "读取当前场景并提取其中的全部角色卡。" : t("scenes.extract_note", {count}, "将提取 {count} 张角色卡为 PNG。");
     const files = get("scene-extract-files");
     const selected = checked.size ? pendingExtraction.indices.map(at => characters()[at]) : characters();
     files.hidden = !selected.length;
     files.innerHTML = selected.slice(0, 10).map(card => '<li data-onion-literal>' + escape(card.name) + '</li>').join("") +
-      (count > 10 ? '<li>另有 ' + (count - 10) + ' 张角色卡</li>' : "");
+      (count > 10 ? '<li>' + escape(t("scenes.more_cards", {count:count-10}, "另有 {count} 张角色卡")) + '</li>' : "");
     extractDialog.returnValue = "";
     extractDialog.showModal();
   }
@@ -690,59 +691,154 @@
       '<button type="button" id="scene-export" class="scene-button" data-scene-operation>' + symbol("download") +
       '导出场景 JSON</button></div></div><textarea class="scene-report scene-mono" id="scene-report" aria-labelledby="scene-report-title" spellcheck="false" readonly></textarea>';
     const report = get("scene-report");
-    report.value = result.report;
-    if (api?.KKAIAsk && details()?.isScene) {
+    const raw = result.report;
+    window.onionI18n.present(report, () => window.onionReportText(raw));
+    if (typeof api?.KKAIAsk === "function" && details()?.isScene) {
+      // Overlay-only labels. Prefer upstream catalog entries if they become available.
+      const messages = {
+        "zh-CN": {
+          preflight: "轨道预检", execution: "工作室执行回执",
+          title: "KKAI 场景助手（验证版）", question: "场景问题", ask: "提问",
+          note: "问题和查询到的场景数据会发给已配置的模型。每次提问都从原卡开始。",
+          example: "哪些镜头有视角关键帧？", querying: "正在查询场景…", failed: "场景查询失败",
+          answer: "模型回答", layout: "布局提案", draft: "关键帧草稿", fullBody: "全身动作草稿",
+          save: "另存为 XML", saved: "草稿已导出", saveFailed: "草稿导出失败"
+        },
+        "zh-TW": {
+          preflight: "軌道預檢", execution: "工作室執行結果",
+          title: "KKAI 場景助手（驗證版）", question: "場景問題", ask: "提問",
+          note: "問題與查詢到的場景資料會傳送給已設定的模型。每次提問都從原卡開始。",
+          example: "哪些鏡頭有視角關鍵影格？", querying: "正在查詢場景…", failed: "場景查詢失敗",
+          answer: "模型回答", layout: "配置提案", draft: "關鍵影格草稿", fullBody: "全身動作草稿",
+          save: "另存為 XML", saved: "已匯出草稿", saveFailed: "草稿匯出失敗"
+        },
+        "en-US": {
+          preflight: "Track preflight", execution: "Studio execution result",
+          title: "KKAI scene assistant (preview)", question: "Scene question", ask: "Ask",
+          note: "Your question and retrieved scene data go to the configured model. Each question starts from the original card.",
+          example: "Which cameras have field of view keyframes?", querying: "Checking the scene…", failed: "Scene query failed",
+          answer: "Model response", layout: "Layout proposal", draft: "Keyframe draft", fullBody: "Full-body motion draft",
+          save: "Save as XML", saved: "Draft exported", saveFailed: "Draft export failed"
+        },
+        "ja-JP": {
+          preflight: "トラックの事前確認", execution: "スタジオの実行結果",
+          title: "KKAI シーンアシスタント（検証版）", question: "シーンへの質問", ask: "質問する",
+          note: "質問と取得したシーンデータは設定済みのモデルに送信されます。毎回元のカードを参照します。",
+          example: "画角のキーフレームがあるカメラは？", querying: "シーンを確認中…", failed: "シーンの照会に失敗しました",
+          answer: "モデルの回答", layout: "配置案", draft: "キーフレーム案", fullBody: "全身モーション案",
+          save: "XML で保存", saved: "書き出しました", saveFailed: "書き出しに失敗しました"
+        },
+        "ko-KR": {
+          preflight: "트랙 사전 확인", execution: "스튜디오 실행 결과",
+          title: "KKAI 장면 도우미 (시험판)", question: "장면 질문", ask: "질문하기",
+          note: "질문과 조회한 장면 데이터는 설정된 모델로 전송됩니다. 질문할 때마다 원본 카드를 사용합니다.",
+          example: "어떤 카메라에 화각 키프레임이 있나요?", querying: "장면 확인 중…", failed: "장면 조회 실패",
+          answer: "모델 답변", layout: "배치 제안", draft: "키프레임 초안", fullBody: "전신 동작 초안",
+          save: "XML로 저장", saved: "초안을 내보냈습니다", saveFailed: "초안 내보내기 실패"
+        },
+        "ru-RU": {
+          preflight: "Проверка дорожек", execution: "Результат выполнения в студии",
+          title: "Помощник KKAI по сценам (тестовая версия)", question: "Вопрос о сцене", ask: "Спросить",
+          note: "Вопрос и полученные данные сцены отправляются настроенной модели. Каждый запрос использует исходную карточку.",
+          example: "У каких камер есть ключевые кадры угла обзора?", querying: "Проверяем сцену…", failed: "Ошибка запроса сцены",
+          answer: "Ответ модели", layout: "Вариант расстановки", draft: "Черновик ключевых кадров", fullBody: "Черновик движения всего тела",
+          save: "Сохранить как XML", saved: "Черновик экспортирован", saveFailed: "Ошибка экспорта черновика"
+        }
+      };
+      const label = key => t("scenes.kkai." + key, {}, (messages[document.documentElement.lang] || messages["en-US"])[key]);
+      const {present} = window.onionI18n;
+      const scene = result;
       const section = document.createElement("details");
       section.className = "scene-disclosure";
-      section.innerHTML = '<summary>KKAI 场景助手（验证版）</summary>' +
-        '<p class="scene-note">提问和查询到的场景数据会发送给已配置的模型。每次提问从原卡开始。</p>' +
-        '<form class="scene-tree-tools"><input type="text" aria-label="场景问题" placeholder="例如，哪些镜头有视角关键帧？" required>' +
-        '<button type="submit" class="scene-button" data-scene-operation>提问</button></form>' +
-        '<div data-onion-literal aria-live="polite"></div>';
+      section.innerHTML = '<summary></summary><p class="scene-note"></p>' +
+        '<form class="scene-tree-tools"><input type="text" required>' +
+        '<button type="submit" class="scene-button" data-scene-operation></button></form>' +
+        '<div aria-live="polite"></div>';
       panel.append(section);
       const form = section.querySelector("form");
       const input = form.querySelector("input");
       const output = section.querySelector("[aria-live]");
-      const sceneId = result.id;
-      function showValue(value, label) {
+      const current = () => scene === result && section.isConnected && !pendingBrowser;
+      // present refreshes on locale changes, preserving the question, selection and pending task.
+      present(section.querySelector("summary"), () => {
+        input.setAttribute("aria-label", label("question"));
+        input.placeholder = label("example");
+        return label("title");
+      });
+      present(section.querySelector("p"), () => label("note"));
+      present(form.querySelector("button"), () => label("ask"));
+
+      function showValue(value, key) {
+        const field = document.createElement("label");
+        const caption = document.createElement("span");
+        caption.className = "scene-note";
+        present(caption, () => label(key));
         const area = document.createElement("textarea");
         area.className = "scene-report scene-mono";
-        area.setAttribute("aria-label", label);
+        area.dataset.onionLiteral = "";
         area.readOnly = true;
         area.value = value;
-        output.append(area);
+        field.append(caption, area);
+        output.append(field);
       }
+
+      function showDraft(draft) {
+        const rawDraft = JSON.stringify(draft);
+        showValue(JSON.stringify(draft, null, 2), "draft");
+        if (typeof api.KKAIExportDraft !== "function") return;
+        const save = document.createElement("button");
+        save.type = "button";
+        save.className = "scene-button";
+        save.dataset.sceneOperation = "";
+        save.innerHTML = symbol("download") + "<span></span>";
+        present(save.lastElementChild, () => label("save"));
+        save.addEventListener("click", () => {
+          if (!current() || !save.isConnected || busy) return;
+          void run(async () => {
+            try {
+              const path = await api.KKAIExportDraft(scene.id, rawDraft);
+              if (path && current()) showDialog(label("saved"), path);
+            } catch (error) {
+              if (current()) throw error;
+            }
+          }, label("saveFailed"));
+        });
+        output.append(save);
+      }
+
       form.addEventListener("submit", event => {
         event.preventDefault();
         const prompt = input.value.trim();
-        if (!prompt || busy) return;
+        if (!prompt || busy || !current()) return;
         void run(async () => {
-          output.textContent = "正在查询场景…";
+          const status = document.createElement("span");
+          present(status, () => label("querying"));
+          output.replaceChildren(status);
           try {
-            const reply = await api.KKAIAsk(sceneId, prompt);
-            if (sceneId !== result?.id) return;
+            const reply = await api.KKAIAsk(scene.id, prompt);
+            if (!current()) return;
             output.replaceChildren();
-            showValue(reply.answer, "模型回答");
-            for (const layout of reply.layouts || []) {
-              showValue(JSON.stringify(layout, null, 2), "布局提案");
-            }
-            for (const draft of reply.drafts || []) {
-              showValue(JSON.stringify(draft, null, 2), "关键帧草稿");
-              const save = document.createElement("button");
-              save.type = "button";
-              save.className = "scene-button";
-              save.dataset.sceneOperation = "";
-              save.textContent = "另存这份草稿为 XML";
-              save.addEventListener("click", () => void run(async () => {
-                const path = await api.KKAIExportDraft(sceneId, JSON.stringify(draft));
-                if (path) showDialog("已导出草稿", path);
-              }, "草稿导出失败"));
-              output.append(save);
+            if (reply.answer) showValue(reply.answer, "answer");
+            for (const check of reply.preflights || []) showValue(JSON.stringify(check, null, 2), "preflight");
+            for (const receipt of reply.executions || []) showValue(JSON.stringify(receipt, null, 2), "execution");
+            for (const layout of reply.layouts || []) showValue(JSON.stringify(layout, null, 2), "layout");
+            for (const draft of reply.drafts || []) showDraft(draft);
+            for (const motion of reply.fullBody || []) showValue(JSON.stringify(motion, null, 2), "fullBody");
+            if (!output.hasChildNodes()) {
+              present(status, () => label("failed"));
+              output.append(status);
             }
           } catch (error) {
-            output.textContent = error?.message || String(error);
+            if (!current()) return;
+            const detail = document.createElement("span");
+            detail.dataset.onionLiteral = "";
+            detail.textContent = " · " + (error?.message || String(error));
+            present(status, () => label("failed"));
+            output.replaceChildren(status, detail);
+          } finally {
+            if (!current()) status.remove();
           }
-        }, "场景查询失败");
+        }, label("failed"));
       });
     }
 
@@ -804,7 +900,7 @@
     const files = output.files || [];
     if (!files.length) { notify(output.warning || "未发现可提取的内嵌角色卡。", "warning"); return; }
     const count = files.length;
-    const caption = text("已提取 " + count + " 张角色卡。");
+    const caption = t("scenes.extract_done",{count},"已提取 {count} 张角色卡。");
     showDialog("提取完成", [caption, output.folder, output.warning].filter(Boolean).join("\n"));
     notify([caption, output.warning].filter(Boolean).join(" "), output.warning ? "warning" : "");
     try { await api.ShareOpenFolder(output.folder); }
