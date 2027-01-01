@@ -2,24 +2,36 @@
   <img src="frontend/assets/onion.png" width="68" height="68" alt="">
 </p>
 
-<h1 align="center">洋葱协议</h1>
+<h1 align="center">洋葱协议 · 恋活一站式工具箱</h1>
+
+<p align="center"><strong>OnionProtocol</strong> · All-in-One Koikatsu Toolkit for Windows</p>
 
 <p align="center">
-  在 Windows 上整理恋活（Koikatsu）和恋活 Sunshine 的角色卡、服装卡、场景卡与 Mod。<br>
-  导入前检查缺失依赖，确认后再补齐。整理好的卡片和依赖可以打成分享包。<br>
-  也能管理 BepInEx 插件，处理普通压缩包、分卷和洋葱包。<br>
+  <strong>简体中文</strong> · <a href="README.en-US.md">English</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ru-RU.md">Русский</a>
+</p>
+
+<p align="center">
+  为恋活（KK / Koikatsu）和恋活Sunshine（KKS / Koikatsu Sunshine）提供角色卡管理、人物卡编辑和 Mod 缺失补全。<br>
+  可以在导入前批量检查缺失的 ZipMod，也能用独立 3D 预览换装、调整材质和播放 MMD 动作。<br>
   <sub>项目维护者 · <a href="https://github.com/hazyshore">@hazyshore</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/hazyshore/OnionProtocol/releases"><strong>下载与版本记录</strong></a> ·
+  <strong><a href="https://github.com/hazyshore/OnionProtocol/releases/tag/v3.0.0-pre.4">V3.0.0-pre.4 预览版</a></strong> ·
+  <a href="https://github.com/hazyshore/OnionProtocol/releases/download/v3.0.0-pre.4/OnionProtocol.V3.Setup-3.0.0-pre.4.exe">安装版 EXE</a> ·
+  <a href="https://github.com/hazyshore/OnionProtocol/releases/download/v3.0.0-pre.4/OnionProtocol.V3.0.0-pre.4-win-x64.zip">免安装 ZIP</a> ·
+  <a href="https://github.com/hazyshore/OnionProtocol/releases/download/v3.0.0-pre.4/SHA256SUMS.txt">SHA-256</a><br>
+  <a href="https://github.com/hazyshore/OnionProtocol/releases/tag/v2.3.0">V2.3.0 稳定版</a> ·
+  <a href="https://github.com/hazyshore/OnionProtocol/releases">全部版本与更新记录</a>
+</p>
+
+<p align="center">
   <a href="#quick-start"><strong>快速开始</strong></a> ·
-  <a href="#features">功能一览</a> ·
+  <a href="#features">功能与教程</a> ·
+  <a href="guides/faq.md">常见问题</a> ·
+  <a href="guides/compare.md">工具对比</a> ·
   <a href="#build">从源码构建</a> ·
-  <a href="https://github.com/hazyshore/OnionProtocol/issues/new/choose">问题反馈</a> ·
-  <a href="CONTRIBUTING.md">参与贡献</a> ·
-  <a href="CODE_OF_CONDUCT.md">行为准则</a> ·
-  <a href="#license">许可</a>
+  <a href="https://github.com/hazyshore/OnionProtocol/issues/new/choose">问题反馈</a>
 </p>
 
 <p align="center">
@@ -27,6 +39,12 @@
   <a href="#quick-start"><img src="https://img.shields.io/badge/版本-V3%20Preview-426EA0" alt="V3 试用版" height="20"></a>
   <a href="#build"><img src="https://img.shields.io/badge/桌面端-Go%20%2B%20Wails-007D9C" alt="Go + Wails" height="20"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/许可-MITNC--1.1-666666" alt="MITNC-1.1" height="20"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hazyshore/OnionProtocol/actions/workflows/tests.yml"><img src="https://github.com/hazyshore/OnionProtocol/actions/workflows/tests.yml/badge.svg?branch=main" alt="自动测试"></a>
+  <a href="https://github.com/hazyshore/OnionProtocol/actions/workflows/windows-build.yml"><img src="https://github.com/hazyshore/OnionProtocol/actions/workflows/windows-build.yml/badge.svg?branch=main" alt="Windows x64 构建"></a>
+  <a href="https://github.com/hazyshore/OnionProtocol/actions/workflows/security.yml"><img src="https://github.com/hazyshore/OnionProtocol/actions/workflows/security.yml/badge.svg?branch=main" alt="密钥与依赖检查"></a>
 </p>
 
 <p align="center">
@@ -81,16 +99,18 @@
 
 <a name="features"></a>
 
-## 什么情况下值得用洋葱协议？
+## 恋活工具箱能做什么？
 
 | 我想做什么 | 可以怎么做 |
 | --- | --- |
 | 想改分辨率、启动工作室，或查哪个插件占用了快捷键？ | 打开「游戏启动台」，选择 KK 或 KKS，在「启动与设置」调整画面，或在「游戏快捷键」点击键盘查看绑定。 |
-| 卡片散在不同文件夹，怎么一起找？ | 在「卡片浏览器」添加多个目录，按游戏、卡片类型或标签筛选。要整理时，可预览批量改名、查重和导入游戏。 |
-| 想先看看角色换装后的效果？ | 在完整预览版中配置游戏目录，从「卡片浏览器」打开角色卡，就能切换衣装、动作和光照，无需启动游戏。 |
-| 打开卡片发现缺 Mod，怎么查？ | 将卡片送到「Mod 缺失补全」，查看识别到的 GUID 和依赖。先从本地仓库补齐，需要时再查询云端候选。 |
-| 同一个 Mod 存了几份，哪份该留？ | 在「Mod 仓库」按 GUID 或作者查找，比较版本与内容，确认后归档重复项。 |
-| 想查看场景里的角色，或修改一张角色卡？ | 在「场景卡工具」查对象树并提取内嵌角色。在「角色卡编辑」核对字段差异，替换预览图或批量转换 KK/KKS 卡片。 |
+| [卡片散在不同文件夹，怎么一起找？](guides/card-manager.md) | 在「卡片浏览器」添加多个目录，按游戏、卡片类型或标签筛选。要整理时，可预览批量改名、查重和导入游戏。 |
+| [如何不启动游戏就预览角色和试穿衣装？](guides/3d-preview.md) | 在完整预览版中配置游戏目录，从「卡片浏览器」打开角色卡，就能切换衣装、动作和光照，无需启动游戏。 |
+| [恋活人物卡缺 Mod，怎么查？](guides/missing-mods.md) | 在「Mod 缺失补全」中检查卡片，区分已安装、仓库可补和仍然缺失的依赖。 |
+| [很多卡都缺 Mod，怎么批量补齐？](guides/batch-mods.md) | 添加文件夹，按 Mod 汇总结果，优先从本地仓库补齐。云端补全需要会员 Key，受收录范围和额度限制。 |
+| [怎么整理重复和未使用的 Mod？](guides/mod-cleanup.md) | 在「Mod 仓库」按 GUID 或作者查找，比较版本与内容，确认后归档重复项。 |
+| [如何从 Studio 场景卡提取人物？](guides/scene-extraction.md) | 在「场景卡工具」查看内嵌角色，选中需要的角色单独保存，再检查依赖。 |
+| [如何在 KK 和 KKS 之间转换角色卡？](guides/card-conversion.md) | 在「角色卡编辑」转换单张卡片，或从编辑队列批量转换并核对结果。 |
 | 分享给别人时，怎么把依赖带齐？ | 用「分享整理导入」找出卡片所需的 Mod，预览清单后按角色或分类导出。收到分享包后，可预览并导入游戏目录。 |
 | 插件换版以后出了问题，怎么恢复？ | 「插件管理器」可预览安装、检查依赖和目标冲突，也可禁用、归档或恢复已有批次。 |
 | 下载的压缩包有分卷，能一起解吗？ | 把任一分卷加入「解包 / 打包」。软件会查找同组文件，也支持用 7-Zip 打包及配置媒体素材池。 |
@@ -100,7 +120,11 @@
 
 ## 快速开始
 
-洋葱协议 V3 预览版适用于 Windows x64。启动后默认打开「卡片浏览器」。如需自行编译，请参阅[从源码构建](#build)。
+**第一次使用 V3**，从 [预览版发布页](https://github.com/hazyshore/OnionProtocol/releases/tag/v3.0.0-pre.4) 选择安装版 EXE 或免安装 ZIP。使用 ZIP 时请完整解压到新文件夹，再运行 `OnionProtocol.V3.exe`。保留同目录的 `tools` 和 `unity-preview`。两个版本共用本机 V3 设置和数据。
+
+需要 Windows x64 和 Microsoft Edge WebView2 Runtime。Pre.4 未签名，下载后可对照 [SHA-256 清单](https://github.com/hazyshore/OnionProtocol/releases/download/v3.0.0-pre.4/SHA256SUMS.txt) 核验文件。软件不附带游戏、卡片、Mod 或游戏插件。3D 预览需要本机游戏资源。
+
+本文同时介绍主分支的开发功能，界面可能与发布版不同。想运行源码请参阅[构建步骤](#build)。
 
 1. **配置游戏目录。** 打开「游戏启动台」或「软件设置」。未配置时会自动检查注册表和常用安装位置，找到游戏后点「使用此目录」。也可手动选择安装位置，软件会识别对应的 Mods、BepInEx 和卡片目录。
 2. **添加卡片文件夹。** 打开「卡片浏览器」，添加已有的角色卡、服装卡或场景卡目录。可以同时浏览多个目录。
@@ -129,6 +153,8 @@
 卡片目录及其顺序保存在 `%LOCALAPPDATA%\OnionProtocol\CardBrowser`。卡片扫描结果按根目录分别存入同一个 `card-index-v3.sqlite3` 索引库。默认位置为 `%LOCALAPPDATA%\OnionProtocol\CardBrowser\cache`。可在「软件设置 → 索引与性能」指定其他统一缓存目录，留空恢复默认。停止扫描或读取目录失败时，仍可使用上一次完成的索引。
 
 可预览并执行卡片导入、复制、移动、重命名与回收站删除。卡片可通过 Windows 文件剪贴板和原生拖放转交给资源管理器。目录变动会触发后台扫描，扫描沿用上次索引。右键菜单提供文件夹收藏、颜色标记、最近位置和新建同级目录。批量重命名支持模板编号、查找替换、前后缀及大小写，发现同名冲突会在预览前提示。游戏导入可选择先检查缺失 Mod。查重按文件大小和 SHA-256 分组，删除前会重新校验原件和副本。最近操作可撤销已校验的复制、移动或改名，并重试失败项。
+
+**主分支功能 · 卡片关联网络**　在卡片大图中打开「关联网络」，查看当前列表里有哪些卡片用到了相同的 Mod。点选一个 Mod 可以筛选关联卡片。扫描未完成时，结果只涵盖已读取的卡片。
 
 ### 角色预览
 
@@ -178,7 +204,9 @@ Go 后端支持解析 KK / KKS 角色卡、校验字段差异、另存或备份�
 
 - 分享包支持按角色分组或集中分类。依赖从共用的全局 Mod 索引查找，支持 G 大整合基准和账本接收方排除。
 - 导入支持 ZIP 和分类文件夹。确认预览后，可复制到自选文件夹或已配置的 KK/KKS 目录。已有文件会跳过。
-- 仓库整理和下载目录整理从预览清单执行。整理默认复制。启用移动时，修复后的 ZIPMOD 和重新打包的 Mod 目录也会在通过内容校验后移除原件。下载整理首次使用时选择固定输出目录，后续记住该位置，直接按分类保存。每次整理的清单、报告和断点日志单独存放在 `%LOCALAPPDATA%\OnionProtocol\cleanup_tasks`，可从清单恢复任务。
+- 仓库整理和下载目录整理会按软件设置并行解析卡片。同一次运行中，重复扫描会复用未变化卡片的解析结果。预览和执行结果每页显示 500 项，确认执行会处理清单中所有可整理的项目。
+- 整理默认复制。启用移动时，修复后的 ZIPMOD 和重新打包的 Mod 目录也会在通过内容校验后移除原件。
+- 下载目录整理会记住首次选择的输出目录。KK 和 KKS 的角色卡按卡内性别分别存入「角色卡」下的「男性」「女性」或「性别未识别」目录。每次整理的清单、报告和断点日志单独存放在 `%LOCALAPPDATA%\OnionProtocol\cleanup_tasks`，可从清单恢复任务。
 - 离线对账按持有人和仓库标识合并 `.opledger` 快照，支持按持有人展开差异，并预览和导出补齐项。
 
 ### Mod 缺失补全
@@ -187,7 +215,7 @@ Go 后端支持解析 KK / KKS 角色卡、校验字段差异、另存或备份�
 
 本地补齐按全部或选中行处理。场景本体的 Mod 写入 `ForStudioScenesLoading`，内嵌角色、普通卡片和 Shader 提供者写入 `ForCharactersLoading`。按作者分组，同名文件跳过。缺失 GUID 清单可导出为 JSON 文件。
 
-云端查询会核对 GUID、分类、槽位和 Shader。可为一条依赖勾选多个候选，最多同时下载三个文件。确认下载时可选择「游戏 Mods」「Mod 仓库」或「卡片所在位置」，并预览实际目录、文件数和预计大小。游戏 Mods 按卡片所属的 KK 或 KKS 分别保存。选择卡片位置时，文件分别保存到每张卡所在的目录，同一目录内相同文件只下载一次。不可用的选项会禁用，不提供任意文件夹选择。下载时会校验 SHA-256、GUID 或 Shader。保存到游戏 Mods 或仓库时会更新共用索引。
+云端补全需要在设置中启用并填写有效会员 Key，下载受额度和资源收录范围限制。云端查询会核对 GUID、分类、槽位和 Shader。可为一条依赖勾选多个候选，最多同时下载三个文件。确认下载时可选择「游戏 Mods」「Mod 仓库」或「卡片所在位置」，并预览实际目录、文件数和预计大小。游戏 Mods 按卡片所属的 KK 或 KKS 分别保存。选择卡片位置时，文件分别保存到每张卡所在的目录，同一目录内相同文件只下载一次。不可用的选项会禁用，不提供任意文件夹选择。下载时会校验 SHA-256、GUID 或 Shader。保存到游戏 Mods 或仓库时会更新共用索引。
 
 ### Mod 升级
 
@@ -197,7 +225,7 @@ Go 后端支持解析 KK / KKS 角色卡、校验字段差异、另存或备份�
 
 检查时会核对当前目标的全局 Mod 索引。跨目录已确认内容相同的文件会跳过。只有文件名和大小相同、或文件名提示本地版本较新时，项目标为「待核对」，不随批量选择勾选，可单独选择验证。官方清单通常不含每个文件的 Mod GUID，首次可能需要下载到暂存区才能核对 manifest.xml，之后在本机复用已核对的版本记录。唯一同 GUID 的数字版本较新时在原路径升级，保留目录和禁用状态。同版本、本地较新、版本不明或本地多份冲突时保留原文件。可从更新记录查看跳过原因。
 
-升级会先校验整包所选文件，再写入所选目录。通常安装的游戏在游戏根目录保存 `OnionProtocol_Backups/ModUpdates`，独立 Mods 目录和仓库在各自根目录保存备份。切换到对应目标后，可在「更新记录」恢复备份、继续提交或清理该批次。更新完成后刷新相应目录的共用 Mod 索引。
+升级时，同一 Modpack 中通过校验和索引核对的 ZipMod 可独立安装。通常安装的游戏在游戏根目录保存 `OnionProtocol_Backups/ModUpdates`，独立 Mods 目录和仓库在各自根目录保存备份。切换到对应目标后，可在「更新记录」恢复备份、继续提交或清理该批次。更新完成后刷新相应目录的共用 Mod 索引。
 
 升级后点「查看本次下载」，或在「更新记录」里选一个批次，按文件名、作者、Mod GUID 或路径搜索。右键文件或点「定位」可在资源管理器中选中它。可跨页勾选已安装的 Mod，确认后移入 Windows 回收站。覆盖更新的文件可点「恢复旧版」，清单外备份可单独恢复。新增文件没有旧版，移入回收站后可从 Windows 还原。操作前会核对文件内容，避免覆盖或移走后来修改的版本。
 
@@ -205,11 +233,11 @@ Go 后端支持解析 KK / KKS 角色卡、校验字段差异、另存或备份�
 
 检查时会交叉比对各来源的文件列表。仅部分来源列出的文件也会保留。遇到版本冲突时，能根据修改时间区分新旧的文件使用较新版本，无法判断的文件会跳过并提示。官方 FTP 不支持递归列目录时会改为逐目录读取，并停用该包的清单外清理。
 
-开始升级前会检查游戏所在磁盘的可用空间，估算暂存、备份和下载缓存的占用。可用的服务器会分担不同文件的下载，同一台官方 FTP 服务器一次传输一个文件。ZipMod 会检查压缩包结构、内部 CRC 和 manifest.xml 中的 GUID。单个文件下载或校验失败后会尝试其他匹配来源，其他文件和 Modpack 会继续处理。每个 Modpack 所选文件全部校验通过后才写入游戏。
+开始升级前会检查游戏所在磁盘的可用空间，估算暂存、备份和下载缓存的占用。可用的服务器会分担不同文件的下载，同一台官方 FTP 服务器一次传输一个文件。ZipMod 会检查压缩包结构、内部 CRC 和 manifest.xml 中的 GUID。单个文件下载或校验失败后会尝试其他匹配来源，其他文件和 Modpack 会继续处理。同包部分下载失败时，会保留失败项的本地原件和清单外文件，成组的非 ZipMod 文件等整包通过后再提交。
 
-点击「重试失败项」时，已暂存的文件会先在本地复核。官方 FTP 下载中断后，重启软件并重新检查更新、选择相同文件即可尝试续传。程序会核对已保存部分的 SHA-256，并检查同一来源的远端校验值或修改时间。无法确认版本、缓存损坏或服务器不支持续传时会重新下载。
+点击「重试失败项」时会排除已安装和已跳过的文件。可用的暂存文件会在原地复核后移入新批次，避免每次重试都留下整套副本。官方 FTP 下载中断后，重启软件并重新检查更新、选择相同文件即可尝试续传。程序会核对已保存部分的 SHA-256，并检查同一来源的远端校验值或修改时间。无法确认版本、缓存损坏或服务器不支持续传时会重新下载。
 
-切换节点后请重新检查更新。新清单有 SHA-256 或 CRC 校验值时可复核之前的暂存文件。仅提供大小的 ZipMod 需要官方清单和文件列表一致才能跨检查复用。升级成功后自动复查。下载暂存文件超过保留期限后会自动清理，正式备份由用户从批次中清理。
+切换节点后请重新检查更新。新清单有 SHA-256 或 CRC 校验值时可复核之前的暂存文件。仅提供大小的 ZipMod 需要官方清单和文件列表一致才能跨检查复用。升级成功后自动复查。旧版本积累了大量暂存时，建议先检查更新并安装需要的文件，再用「更新记录 → 清理下载暂存」清理当前游戏与下载目标下已结束批次的暂存。此操作跳过可继续提交和正在做种的批次，保留更新记录、已安装文件和回滚备份。「清理备份」会删除所选批次的恢复数据和记录。
 
 ### 插件管理器
 
@@ -243,7 +271,11 @@ Go 后端支持解析 KK / KKS 角色卡、校验字段差异、另存或备份�
 
 关于页、软件设置和归档任务共用 WinRAR、7-Zip 检测结果。7-Zip 优先读取命令行版本，WinRAR 使用 Windows 文件版本资源。手动工具版本偏旧时，可暂用检测到的合适版本。赞助、领取、开发者主页和 QQ 群链接会在系统浏览器打开。
 
-V3 更新源独立配置在 `%LOCALAPPDATA%\OnionProtocol\V3\update-check.json` 中。`manifest_url` 填写 V3 发布使用的 HTTPS 清单，`fallback_urls` 可提供备用源。默认在启动时静默检查，有新版时提示窗口标题栏。手动检查会显示结果弹窗。可用 `auto_check: false` 仅保留手动检查，或用 `enabled: false` 关闭检查。忽略非必要版本后，标题栏停止提醒该版本，手动检查仍会显示详情。
+「关于」页可选择更新渠道和更新方式。预览版渠道接收预览版和正式版，正式版渠道只接收正式版。例如，`3.0.0-pre.4` 可直接升级至 `3.0.0`。切换渠道不会降级。
+
+开发版、预览版和正式版的 `OnionProtocol.V3.exe` 默认在启动时检查 GitHub Releases。选择自动下载后，启动检查和点击「检查更新」都会在软件内下载符合条件的安装包，校验大小和 SHA-256。默认点击「重启更新」并确认后安装，也可选择「自动下载，退出时安装」。忽略的版本不会自动下载。「发布页」在浏览器中打开。通过 `go run` 启动的临时程序无法原地更新。
+
+V3 更新设置保存在 `%LOCALAPPDATA%\OnionProtocol\V3\update-check.json`。独立的 HTTPS 清单可通过 `manifest_url` 和 `fallback_urls` 配置，仅提供手动下载链接。可用 `auto_check: false` 仅保留手动检查，或用 `enabled: false` 关闭检查。
 
 开发构建显示 `3.0.0-dev`。发布脚本通过 Go 链接参数设置 `onionprotocol-desktop/internal/desktop` 包中的版本、通道、日期和默认更新源。
 
@@ -294,6 +326,10 @@ if (!$bin) { $bin = Join-Path (go env GOPATH) 'bin' }
 
 安装包、免安装 ZIP 和 SHA-256 校验文件输出到 `build/pre2-release/`。每次重建请换用新的 `-Batch` 名称。可通过 `-Aria2Archive` 指定固定版本的本地归档。脚本只在本地构建，不上传文件。游戏资源、角色卡和用户安装的插件不随包分发。
 
+向 `main` 推送代码或提交 PR 时，[GitHub Actions](https://github.com/hazyshore/OnionProtocol/actions) 会运行自动测试、Windows x64 编译和安全检查。也可以在各工作流页面手动运行。完整 Unity 预览版和安装包仍在本地构建。
+
+安全检查会扫描提交历史中的凭据，并在任务摘要列出依赖安全公告。PR 引入新的依赖与公告组合时，检查会失败。
+
 以下检查无需启动游戏。
 
 ```powershell
@@ -316,11 +352,15 @@ Unity 解码器已随 Go 构建嵌入。修改解码器时，在 `internal/deskt
 
 便携版的组件放在 EXE 同级的 `tools` 目录。`tools/monotorrent_host` 项目输出的 Windows x64 MonoTorrent Host 放入 `tools/monotorrent`。aria2 和 7-Zip 分别从 `tools/aria2` 和 `tools/7zip` 加载。MEGAcmd 可放入 `tools/megacmd`，也可使用本机已安装的版本。`tools/plugin_metadata_host` 项目输出的插件元数据解析器放入 `tools/plugin_metadata`。
 
+## 参与项目
+
+[提交问题或建议](https://github.com/hazyshore/OnionProtocol/issues/new/choose) · [贡献指南](CONTRIBUTING.md) · [社区行为准则](CODE_OF_CONDUCT.md)
+
 <a name="license"></a>
 
 ## 许可
 
-洋葱协议桌面客户端的原创代码和文档采用 [MIT + No Capture（MITNC-1.1）](LICENSE) 许可，属于**源码公开（source-available）**项目。许可证第 2 节根据 AI 模型训练、研究限制和访问权限等方面的行为界定排除对象，并列明例外和权利恢复条件。
+洋葱协议桌面客户端的原创代码和文档采用 [MIT + No Capture（MITNC-1.1）](LICENSE) 许可，属于**源码公开**（source-available）项目。许可证第 2 节根据 AI 模型训练、研究限制和访问权限等方面的行为界定排除对象，并列明例外和权利恢复条件。
 
 此前按 MITNC-1.0 或 AFL 3.0 发布的版本仍适用发布时随附的许可证。
 

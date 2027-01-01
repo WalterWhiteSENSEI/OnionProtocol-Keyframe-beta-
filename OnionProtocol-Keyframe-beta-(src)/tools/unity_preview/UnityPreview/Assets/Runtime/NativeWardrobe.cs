@@ -18,7 +18,7 @@ internal sealed partial class NativeWardrobe:IDisposable {
     sealed class Pair {
         public Renderer renderer;
         public int slot;
-        public bool custom,recovered,az;
+        public bool custom,recovered,profiled,skin;
         public Material original,stock,coverage,contactDepth;
         public Texture raw;
         public float spec;
@@ -99,15 +99,17 @@ internal sealed partial class NativeWardrobe:IDisposable {
         }
         return coverageCommands;
     }
-    readonly Dictionary<Texture,RenderTexture> gradedMaps=new Dictionary<Texture,RenderTexture>();
+    readonly Dictionary<(Texture,bool,bool),RenderTexture> gradedMaps=new Dictionary<(Texture,bool,bool),RenderTexture>();
+    readonly Dictionary<(int,int,int,bool),Texture> skinMaps=new Dictionary<(int,int,int,bool),Texture>();
     public int Count=>pairs.Count;
     public bool NeedsOpaqueCoverage{get;private set;}
     public int Overrides=>pairs.Count(x=>x.custom);
+    public bool HasWardrobeOverride=>pairs.Any(x=>x.custom&&!x.skin);
     public int Requested{get;private set;}
     public bool Vanilla=>pairs.Any(x=>x.custom&&x.stock.shader.name.StartsWith("xukmi/",StringComparison.Ordinal));
     public int Properties{get;private set;}
     public static int Bundles=>pool.Count;
-    Pair First=>pairs.OrderByDescending(x=>x.renderer.name.Contains("jacket"))
+    Pair First=>pairs.Where(x=>!x.skin).OrderByDescending(x=>x.renderer.name.Contains("jacket"))
         .ThenByDescending(x=>x.stock.shader.name.EndsWith("ItemPlus",StringComparison.Ordinal))
         .ThenByDescending(x=>!x.stock.shader.name.Contains("alpha")).ThenByDescending(x=>x.raw.width*x.raw.height).FirstOrDefault();
     public Material Primary=>First?.stock;
@@ -155,7 +157,7 @@ internal sealed partial class NativeWardrobe:IDisposable {
            original.mask>=0||original.copied||original.over>=0||original.under>=0||
            original.replacement.fabric||spec.props?.Length>128)return null;
         if(spec.shader!="KKUTS"&&spec.shader!="KKUSS"&&spec.shader!="KKUTSalpha"&&spec.shader!="KKUSSalpha")return null;
-        var pair=pairs.Find(x=>x.stock==source&&x.custom&&!x.az);
+        var pair=pairs.Find(x=>x.stock==source&&x.custom&&!x.profiled);
         if(pair==null||!pair.raw||!pair.adjusted)return null;
         Material m=null;
         try{
@@ -176,14 +178,19 @@ internal sealed partial class NativeWardrobe:IDisposable {
             return null;
         }finally{if(m)Obj.Destroy(m);}
     }
-    void OverrideSlot(Actor actor,SkinnedMeshRenderer r,int slot,Surface surface,PluginLab plugins,Material dye){
+    void OverrideSlot(Actor actor,SkinnedMeshRenderer r,int slot,Surface surface,PluginLab plugins,Material dye,Part part){
         var spec=surface.replacement;
-        if(spec?.shader?.StartsWith("Az/",StringComparison.Ordinal)==true){
-            ApplyAz(actor,r,slot,surface,plugins);
+        if(WardrobeShaders.Profiled(spec?.shader)){
+            ApplyProfile(actor,r,slot,surface,plugins);
             return;
         }
-        if(spec==null||string.IsNullOrEmpty(spec.shader)||surface.copied||surface.over>=0||surface.under>=0)return;
-        var shader=plugins?.wardrobeShaders?.Resolve(spec.shader);
+        if(spec==null||string.IsNullOrEmpty(spec.shader)||surface.copied)return;
+        bool bodyPatch=part.role=="clothes"&&(surface.name=="DoNotEdit_cf_m_body"||surface.name=="DoNotEdit_cm_m_body");
+        bool skin=(part.role=="body"||bodyPatch)&&surface.kind==2&&!surface.face&&spec.shader=="KKUTS"&&
+            !surface.blend&&surface.depthWrite&&surface.opacity==1&&actor.portrait!=null;
+        if(part.role=="body"&&!skin)return;
+        if(!skin&&(surface.over>=0||surface.under>=0))return;
+        var shader=plugins?.wardrobeShaders?.Resolve(spec.shader,skin);
         if(!shader||!shader.isSupported)return;
         Shader coverage=null;
         if(spec.restoreAlpha){
@@ -194,7 +201,14 @@ internal sealed partial class NativeWardrobe:IDisposable {
             if(!coverage||!coverage.isSupported)return;
         }
         var original=r.sharedMaterials[slot];
-        var raw=actor.Albedo(surface.main,surface.aligned?.linearMain==true);
+        // Skin overlays belong on the base atlas. The shader's own _overtex
+        // layers are independent ME inputs and must remain separate.
+        bool linear=surface.aligned?.linearMain==true;
+        Texture raw;
+        if(skin){
+            var atlas=(surface.main,surface.under,surface.over,linear);
+            if(!skinMaps.TryGetValue(atlas,out raw))skinMaps[atlas]=raw=actor.portrait.FaceMap(actor,surface);
+        }else raw=actor.Albedo(surface.main,linear);
         // The stock item shader defaults to a white albedo; many tint-only
         // accessories intentionally supply only a three-channel colour mask.
         if(!raw&&spec.maskDye&&surface.main<0&&surface.aligned?.itemMask==true&&
@@ -216,17 +230,34 @@ internal sealed partial class NativeWardrobe:IDisposable {
             SetAlbedo(m,surface,spec,raw);
             int written=plugins.SetWardrobeValues(m,spec.props);
             spec.ApplyKeywords(m);
+            if(skin){
+                // The portrait compositor owns the atlas. Never run skin
+                // through the cloth dye curve or release it with the garment.
+                pairs.Add(new Pair{renderer=r,slot=slot,original=original,stock=m,raw=raw,custom=true,skin=true});
+                Properties+=written;
+                Debug.Log($"WARDROBE skin {r.name}[{slot}] {spec.shader} {original.name} values={written}");
+                m=null;
+                return;
+            }
             if(spec.maskDye&&(!m.HasProperty("_ColorMask")||!m.GetTexture("_ColorMask")))return;
-            if(!gradedMaps.TryGetValue(raw,out var graded)){
+            bool footwear=actor.data.game=="kk"&&part.role=="clothes"&&(part.slot==7||part.slot==8)&&
+                spec.shader=="xukmi/MainOpaquePlus"&&surface.edits==0;
+            bool legacy=spec.legacyAtlas&&actor.data.game=="kk"&&QualitySettings.activeColorSpace==ColorSpace.Linear;
+            var key=(raw,footwear,legacy);
+            if(!gradedMaps.TryGetValue(key,out var graded)){
                 graded=new RenderTexture(raw.width,raw.height,0,RenderTextureFormat.ARGB32){useMipMap=true,autoGenerateMips=true,wrapMode=raw.wrapMode};
                 var old=RenderTexture.active;
                 try{
                     if(!graded.Create())return;
-                    dye.SetFloat("_Blend",QualitySettings.activeColorSpace==ColorSpace.Linear?0:.22f);Graphics.Blit(raw,graded,dye);
-                    gradedMaps.Add(raw,graded);
+                    dye.SetFloat("_Footwear",footwear?1:0);
+                    dye.SetFloat("_LegacyAtlas",legacy?1:0);
+                    dye.SetFloat("_Blend",QualitySettings.activeColorSpace==ColorSpace.Linear?0:.22f);
+                    Graphics.Blit(raw,graded,dye);
+                    gradedMaps.Add(key,graded);
                 }finally{
+                    dye.SetFloat("_Footwear",0);dye.SetFloat("_LegacyAtlas",0);
                     RenderTexture.active=old;dye.SetFloat("_Blend",1);
-                    if(!gradedMaps.ContainsKey(raw))Obj.Destroy(graded);
+                    if(!gradedMaps.ContainsKey(key))Obj.Destroy(graded);
                 }
             }
             // Imported UTS fabric supplies both dye and a tangent-space map.
@@ -235,8 +266,9 @@ internal sealed partial class NativeWardrobe:IDisposable {
             if(spec.fabric){
                 graded.anisoLevel=4;
                 graded.mipMapBias=-.8f;
-                if(m.HasProperty("_BaseMap")&&m.GetTexture("_BaseMap")==raw)m.SetTexture("_BaseMap",graded);
             }
+            if((spec.fabric||legacy)&&m.HasProperty("_BaseMap")&&m.GetTexture("_BaseMap")==raw&&
+                (!legacy||spec.maps?.Any(x=>x.name=="_BaseMap")!=true))m.SetTexture("_BaseMap",graded);
             var entry=new Pair{renderer=r,slot=slot,original=original,stock=m,raw=raw,adjusted=graded,custom=true};
             if(coverage){
                 var pass=new Material(coverage){mainTexture=graded,mainTextureScale=m.mainTextureScale,mainTextureOffset=m.mainTextureOffset};
@@ -312,7 +344,7 @@ internal sealed partial class NativeWardrobe:IDisposable {
                     if(string.IsNullOrEmpty(candidate.replacement?.shader))continue;
                     overridden=true;
                     Requested++;
-                    try{OverrideSlot(actor,r,j,candidate,plugins,dye);}
+                    try{OverrideSlot(actor,r,j,candidate,plugins,dye,part);}
                     catch(Exception ex){Debug.LogWarning("WARDROBE slot fallback "+ex.Message);}
                 }
                 if(overridden)continue;
@@ -350,7 +382,7 @@ internal sealed partial class NativeWardrobe:IDisposable {
     }
     public void Apply(){
         foreach(var pair in pairs){
-            if(!pair.az)pair.stock.SetTexture("_MainTex",pair.adjusted);
+            if(!pair.profiled&&pair.adjusted)pair.stock.SetTexture("_MainTex",pair.adjusted);
             if(pair.spec>0)pair.stock.SetFloat("_SpecularPower",0);
             if(pair.spec>0&&pair.stock.HasProperty("_SpecularColor"))
                 pair.stock.SetColor("_SpecularColor",Color.black);
@@ -374,7 +406,7 @@ internal sealed partial class NativeWardrobe:IDisposable {
         contactPairs.Clear();contactCommands?.Release();contactCommands=null;
         coveragePairs.Clear();liveSlots.Clear();coverageCommands?.Release();coverageCommands=null;
         foreach(var map in gradedMaps.Values)if(map){map.Release();Obj.Destroy(map);}
-        gradedMaps.Clear();
+        gradedMaps.Clear();skinMaps.Clear();
         pairs.Clear();
         foreach(var obj in extras)if(obj){if(obj is RenderTexture rt)rt.Release();Obj.Destroy(obj);}
         recovered.Clear();stockMasks.Clear();

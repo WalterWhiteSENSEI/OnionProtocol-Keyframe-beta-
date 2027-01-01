@@ -688,8 +688,9 @@ export function createShading(images, info, globals, useEdits=true, maxAnisotrop
   }
 
   async function material(input, part, meshName="", live=false) {
-    const family=shaderFamily(input.shader);
-    const hair=(part.role==="hair"&&!input.hairDecoration) || /kk(?:uts|uss)hair|main.hair|hair\w*plus|hair_main_sun/i.test(input.shader);
+    const family=shaderFamily(input.shader,info.game);
+    const hair=(part.role==="hair"&&!input.hairDecoration) || /kk(?:uts|uss)hair|main.hair|hair\w*plus|hair_main_sun/i.test(input.shader) ||
+      family==="KKLT"&&/^KKLT\/Hair(?:Front)?$/.test(input.shader);
     const accessory=hair && part.role==="accessory" ? info.hairAccessories?.[part.partIndex] : null;
     if (accessory) hairSlots.add(part.partIndex);
     const irisMaterial=/hitomi|^legacy-eye$/i.test(input.name) || input.sourceProfile==="legacy-eye" || /eyeplus|^kkutseye$/i.test(input.shader);
@@ -889,7 +890,18 @@ export function createShading(images, info, globals, useEdits=true, maxAnisotrop
       mat.defines.OP_NATIVE_BODY=1;
       if(plusBody)mat.defines.OP_PLUS_BODY=1;
       u.opSkinShadowGain=opSkinShadowGain;
-      u.opSkinShadow=value(color(input.colors?._skinshadow,[1,.82,.76]));
+      // Both stock skin programs can carry a stale _skinshadow value in
+      // the prefab. Do not multiply it into the controller's own ramp.
+      const sunshine=input.shader==="Koikano/main_skin"&&info.game==="kks";
+      const kkExtent=info.game==="kk"&&input.shader==="Shader Forge/main_skin"&&
+        changed("_ShadowExtend")&&!changed("_rampshift");
+      const controllerRamp=sunshine?1:kkExtent?Math.max(0,u.opThreshold.value)/.55:0;
+      const skinTint=color(input.colors?._skinshadow,[1,.82,.76]);
+      if(controllerRamp&&!changed("_skinshadow"))skinTint.lerp(color([1,1,1]),controllerRamp);
+      u.opSkinShadow=value(skinTint);
+      // Both renderers add .35 for the skin ramp. Avoid shifting the
+      // terminator again when the controller already supplied its extent.
+      if(Number.isFinite(input.floats?._ShadowExtend))u.opThreshold.value-=.35*controllerRamp;
       u.opSkinGloss=value(color(input.colors?._SpecularColor,[.88,.88,.88]));
       u.opSkinPower=value(Math.max(0,Math.min(1,input.floats?._SpecularPower??.2)));
       u.opSkinHeight=value(Math.max(.5,Math.min(.9999,input.floats?._SpeclarHeight??.985)));
@@ -1046,11 +1058,19 @@ export function createShading(images, info, globals, useEdits=true, maxAnisotrop
         mat.polygonOffsetUnits=2;
       }
     }
+    // Stock skin exposes both a prefab normal and the controller's packed
+    // _NormalMask. An explicit mask replaces the prefab, not a second ME edit.
+    const maskSlot=slot("_NormalMask");
+    const maskNormal=body&&changed("_NormalMask")&&!changed("_NormalMap")&&!changed("_BumpMap")&&
+      (maskSlot?.texture?.startsWith("me:")||maskSlot?.draft?.bitmap);
     const normal=[slot("_NormalMap"),slot("_BumpMap"),slot("_NormalMap2")].find(t=>t?.texture);
     if (body || (!skin && !hair && !eye) || changed("_NormalMap") || changed("_BumpMap") || changed("_NormalMapDetail") || changed("_DetailNormalMapScale")) {
-      const custom=normal?.texture?.startsWith("me:");
-      mat.normalMap=await texture(normal?.texture,false,normal);
+      const mask=maskNormal&&await texture(maskSlot.texture,true,maskSlot);
+      const packed=mask&&!failed.has(maskSlot.texture);
+      const custom=!packed&&normal?.texture?.startsWith("me:");
+      mat.normalMap=packed?mask:await texture(normal?.texture,false,normal);
       if (mat.normalMap) {
+        if(packed&&mat.normalMap.colorSpace===T.SRGBColorSpace)mat.defines.OP_SRGB_NORMAL=1;
         // Unity's packed DXT5nm normals store X in alpha and Y in green.
         const intensity=Math.max(-3,Math.min(3,input.floats?._NormalScale??input.floats?._NormalMapScale??
           (cloth ? input.floats?._BumpScale??1 : body && !custom ? .68 : family==="KKUTS" && !skin && !eye && !hair && custom && input.floats?._Is_NormalMapToBase>1 ? input.floats._Is_NormalMapToBase : .32)));
@@ -1075,7 +1095,7 @@ export function createShading(images, info, globals, useEdits=true, maxAnisotrop
     }
     // A late queue and alpha blending do not imply ZWrite Off. Keep the
     // prefab's depth-writing pass for overlapping panels on the same atlas.
-    if(info.game==="kk"&&part.guid&&(cloth||part.role==="accessory")&&
+    if((info.game==="kk"&&(cloth||part.role==="accessory")||info.game==="kks"&&cloth&&replaced)&&part.guid&&
        mat.transparent&&!mat.depthWrite&&mat.opacity===1&&!input.copied&&!mat.defines.OP_SHEER&&
        /^Shader Forge\/main_(?:alpha|item_studio_alpha)$/.test(input.shader)&&
        !["_ZWrite","_AlphaOptionZWrite","_SrcBlend","_DstBlend"].some(changed)&&

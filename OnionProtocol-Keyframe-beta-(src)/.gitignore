@@ -45,6 +45,8 @@ build_logs/wtf_dll_inspect_tmp/
 !/tools/plugin_metadata_host/OnionProtocol.PluginMetadataHost.csproj
 !/tools/plugin_metadata_host/LICENSE-Mono.Cecil.txt
 !/tools/model-*.test.mjs
+!/tools/check_locales.py
+!/tools/v3_locale_sources.cjs
 !/tools/unity_preview/
 /tools/unity_preview/*
 !/tools/unity_preview/CHAINLOADER.md
@@ -63,6 +65,7 @@ build_logs/wtf_dll_inspect_tmp/
 /tools/unity_preview/offline/*
 !/tools/unity_preview/offline/bindings.py
 !/tools/unity_preview/offline/core_audit.py
+!/tools/unity_preview/offline/kklt_profiles.py
 !/tools/unity_preview/offline/build-bindings.ps1
 !/tools/unity_preview/offline/index_image_calls.ps1
 !/tools/unity_preview/offline/LiveRigProbe.cs

@@ -13,7 +13,7 @@ using Obj=UnityEngine.Object;
 [Serializable] internal class WardrobeMap {public string name; public float[] uv; public int index; public bool linear;}
 [Serializable] internal class WardrobeKeyword {public string name; public bool on;}
 [Serializable] internal class WardrobeOverride {
-    public bool oldHair,fabric,contour,faceEdge,restoreAlpha,maskDye,cutout;
+    public bool oldHair,fabric,contour,faceEdge,restoreAlpha,maskDye,cutout,legacyAtlas;
     public string shader;
     public WardrobeProperty[] @base;
     public string[] initialKeywords;
@@ -54,9 +54,9 @@ using Obj=UnityEngine.Object;
             int index=material.shader.FindPropertyIndex(entry.name);
             if(index<0||material.shader.GetPropertyType(index)!=UnityEngine.Rendering.ShaderPropertyType.Texture||
                material.shader.GetPropertyTextureDimension(index)!=UnityEngine.Rendering.TextureDimension.Tex2D)continue;
-            var map=shader.StartsWith("Az/",StringComparison.Ordinal)&&NativeWardrobe.AzColour(entry.name)?
+            var map=NativeWardrobe.ProfileColour(shader,entry.name)?
                 actor.Albedo(entry.index,entry.linear):NativeWardrobe.NativeMap(actor,entry);
-            if(shader.StartsWith("Az/",StringComparison.Ordinal))map=actor.AzNormal(entry.name,map,false);
+            if(WardrobeShaders.Profiled(shader))map=actor.PackedNormal(entry.name,map,false);
             if(!map)continue;
             material.SetTexture(entry.name,map);
             if(entry.uv?.Length!=4)continue;
@@ -79,6 +79,12 @@ using Obj=UnityEngine.Object;
 // Per-player shader sources. Never use a card value as a file path, assembly
 // name or shader source. Each shader must also match its actual Unity name.
 internal sealed partial class WardrobeShaders : IDisposable {
+    // NightOwlZzz.KKLT 1.6.4 is a KK shader pack. No executable shader
+    // data or arbitrary bundle path is ever taken from a character card.
+    const string KkltBundle="shader/kklt/kklt.unity3d";
+    const string KkltDigest="91fa44f1f3f3759e1a1f80a2573487c637f87c534c82e26cb34a67b21e163c76";
+    const string KkltManifest="683e33dd8ceb933e734b6b11054232f3723e93d4be3c11dcb28e3debb74cafca";
+    public static bool Profiled(string name)=>name!=null&&(name.StartsWith("Az/",StringComparison.Ordinal)||name.StartsWith("KKLT/",StringComparison.Ordinal));
     readonly string root,game;
     string alternate;
     readonly Assembly editor;
@@ -117,6 +123,8 @@ internal sealed partial class WardrobeShaders : IDisposable {
         new Source("KK","KKUTSitem_Tess","Sideloader Modpack - KK_MaterialEditor/[Pizdatyi] KKUTS 2.5.1B.zipmod","chara/kkutsitemtess.unity3d","23d4da5b178d3cb3cf250a3cd2d7e30f11b6ec7b207aee7d7d80f13afa9d4c3a"),
         new Source("KK","KKUTSalpha_Tess","Sideloader Modpack - KK_MaterialEditor/[Pizdatyi] KKUTS 2.5.1B.zipmod","chara/kkutsalphatess.unity3d","68f0fa2d27fef8663ac91c26cb50a7acacd4ad4d5ba0da87d9bd455a5a4fff46"),
         new Source("KK","KKUTShair_Tess","Sideloader Modpack - KK_MaterialEditor/[Pizdatyi] KKUTS 2.5.1B.zipmod","chara/kkutshairtess.unity3d","db0a589205db8432728fbba556c8d1612819e5928d00296539f1b90434e1030d"),
+        new Source("KKS","KKUTS","ForCharactersLoading/nHaruka/[nHaruka] KKSUTS v2.2.zipmod","chara/kkuts.unity3d","3e9e9f1767f0b5fa363bdab49765ca4f721b44e982acf0bb85a001ec13265129"),
+        new Source("KKS","KKUTS","ForCharactersLoading/nHaruka/KKSUTS.zipmod","chara/kkuts.unity3d","cf3b1f3ab1fe60d7231ea86e66500edbe90ceffee9c610247833ea61d95e1607"),
         new Source("KKS","KKUTSitem","ForCharactersLoading/nHaruka/[nHaruka] KKSUTS v2.2.zipmod","chara/kkutsitem.unity3d","f3c6befe54ca4a392fb7bcdc1985579085be4a827c394a8aa1dac6a0bc51afc3"),
         new Source("KKS","KKUTSalpha","ForCharactersLoading/nHaruka/[nHaruka] KKSUTS v2.2.zipmod","chara/kkutsalpha.unity3d","522c798aa71547262ab6171b4cba57ae195804df77fd3ecbf04f1b9d3552a257"),
         new Source("KKS","KKUTShair","ForCharactersLoading/nHaruka/[nHaruka] KKSUTS v2.2.zipmod","chara/kkutshair.unity3d","646228092db2244fa6d86ce7ffa5435ea16b9758b9925d9ca17264fbc096527c"),
@@ -144,10 +152,19 @@ internal sealed partial class WardrobeShaders : IDisposable {
         using(var input=(zip.GetEntry("abdata/"+name)??throw new InvalidDataException("Shader asset absent")).Open()){
             byte[] data=Read(input,8<<20);
             if(CardDigest.Hex(data)!=digest)throw new InvalidDataException(key+" version mismatch");
-            Register(key,Read(xml,2<<20),data,name);
+            var manifest=Read(xml,2<<20);
+            if(key=="KKLT"&&CardDigest.Hex(manifest)!=KkltManifest)throw new InvalidDataException("KKLT manifest mismatch");
+            Register(key,manifest,data,name);
         }
     }
     public void Probe(){
+        if(game=="KK"){
+            OpenPackage("KKLT",KkltBundle,KkltDigest);
+            foreach(var id in names.Keys.Where(k=>k.StartsWith("KKLT|",StringComparison.Ordinal)).ToArray()){
+                var name=id.Substring(5);
+                Debug.Log("PROBE shader "+name+" supported="+(Resolve(name)!=null));
+            }
+        }
         foreach(var name in sources.Where(s=>s.game==game).Select(s=>s.target).Distinct()
             .Concat(azPackages.Where(s=>s.game==game).SelectMany(s=>s.targets))
             .Concat(new[]{"xukmi/HairPlus","xukmi/EyePlus","Shader Forge/main_opaque","Shader Forge/main_alpha"})){
@@ -214,8 +231,11 @@ internal sealed partial class WardrobeShaders : IDisposable {
             }
         }catch(Exception ex){Debug.LogWarning("WARDROBE unavailable "+key+" "+ex.Message);}
     }
-    public Shader Resolve(string target){
+    public Shader Resolve(string target,bool body=false){
         if(string.IsNullOrEmpty(target))return null;
+        // KKSUTS has different defaults from KKUTS. The KKS skin adapter
+        // supplies those defaults. Keep unrelated face and fabric passes intact.
+        if(game=="KKS"&&target=="KKUTS"&&!body)return null;
         if(shaders.TryGetValue(target,out var cached))return cached;
         string key;
         switch(target){
@@ -248,7 +268,10 @@ internal sealed partial class WardrobeShaders : IDisposable {
                     var pack=AzSource(target);
                     if(pack==null)return null;
                     key=pack.key;
-                    OpenAz(pack);
+                    OpenPackage(pack.key,pack.bundle,pack.hash,pack);
+                }else if(game=="KK"&&target.StartsWith("KKLT/",StringComparison.Ordinal)){
+                    key="KKLT";
+                    OpenPackage(key,KkltBundle,KkltDigest);
                 }else{
                     if(!sources.Any(s=>s.target==target&&s.game==game))return null;
                     key=target;

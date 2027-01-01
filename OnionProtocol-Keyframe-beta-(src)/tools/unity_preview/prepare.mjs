@@ -1,5 +1,5 @@
-import {unityMaterial,liningSurface,alignedReason,nativeSurfacePlan,resolveBodyCopyQueue} from "../../frontend/model-unity-material.js";
-import {azProfile} from "../../frontend/model-az-profiles.js";
+import {unityMaterial,liningSurface,alignedReason,nativeSurfacePlan,resolveBodyCopyQueue,
+  nativeBodyLayers,inheritBodyLayers,plusGarmentAtlas,duplicateDetail,legacyUtsAtlas} from "../../frontend/model-unity-material.js";
 // Build a Unity-readable scene from the same card packet used by the V3 viewer.
 // This step runs under Node, without a browser or GPU. All offsets are bytes.
 import fs from "node:fs";
@@ -16,7 +16,7 @@ import {faceShapes,restoreEyeMaterials} from "../../frontend/model-expression.js
 import {planCharacter} from "../../frontend/model-character.js";
 import {applyObjImport} from "../../frontend/model-objimport.js";
 import {createPoseEffects} from "../../frontend/model-compat.js";
-import {deferredTopEdits,faceMaterial,useTessellatedFabric} from "../../frontend/model-materials.js";
+import {deferredTopEdits,faceMaterial,useTessellatedFabric,packageProfile} from "../../frontend/model-materials.js";
 
 const dir=path.resolve(process.argv[2]);
 // Cold launches can import the renderer while the card reader is running.
@@ -114,11 +114,11 @@ const faces=faceShapes((mesh,groups)=>deltas.set(mesh,groups),items,packet.chara
 if(hierarchy)rig.nodes.forEach(boneID);
 // MaterialEditor replaces the prefab shader after the card's slot is resolved.
 // Only serialize data here. The player decides which local bundles to open.
-function materialOverride(item,source,portrait=false,plan=null) {
+function materialOverride(item,source,portrait=false,plan=null,body=false) {
   const part=item.previewPart;
-  const az=azProfile(source.shader,info.game);
-  if(az&&portrait)return null;
-  if(!part||!az&&(item.objImport||source.copied||source.insideFringe))return null;
+  const profile=packageProfile(source.shader,info.game);
+  if(profile&&portrait)return null;
+  if(!part||!profile&&(item.objImport||source.copied||source.insideFringe))return null;
   // Only switch a surface set to native fabric when the author requests
   // amplified normal shading. Keep metallic trim and stones on the same
   // renderer in that lighting model, including shared submesh materials.
@@ -140,7 +140,7 @@ function materialOverride(item,source,portrait=false,plan=null) {
     source.sourceProfile==="main-alpha"&&!source.edited?.has("shader")&&source.edited?.has("_MainTex")&&
     source.textures.some(t=>t.property==="_MainTex"&&t.texture)&&!source.textures.some(t=>t.property==="_AlphaMask"&&t.texture)&&
     !["_ZWrite","_ZTest","_Cull","_SrcBlend","_DstBlend","_alpha","_Cutoff"].some(k=>source.edited.has(k));
-  if(!az&&!portrait&&!fabric&&!atlas&&!plan&&(!["clothes","clothesPart"].includes(part.role)||
+  if(!profile&&!portrait&&!fabric&&!atlas&&!body&&!plan&&(!["clothes","clothesPart"].includes(part.role)||
     !source.edited?.has("shader")||[107,108].includes(part.categoryNo)))return null;
   const props=[],maps=[],base=[];
   const validProperty=name=>/^_[a-zA-Z0-9_]{1,80}$/.test(name);
@@ -154,6 +154,19 @@ function materialOverride(item,source,portrait=false,plan=null) {
       if(validProperty(name)&&color?.length===4&&color.every(Number.isFinite)&&!source.edited?.has(name))base.push({name,color});
   }
   const keys=new Set([...(source.shaderDefaults||[]),...(source.edited||[])]);
+  for(const name of profile?.inherited||[]){
+    const color=source.colors?.[name];
+    if(!inherited&&!keys.has(name)&&color?.length===4&&color.every(Number.isFinite))base.push({name,color});
+  }
+  if(body)for(const k of ["_overcolor1","_overcolor2","_overcolor3","_tex1mask","_nip","_nipsize"])keys.add(k);
+  if(info.game==="kks"&&body&&!inherited){
+    for(const [name,scalar] of Object.entries({_DetailMaskScale:0,_Use_BaseAs1st:1,_Use_1stAs2nd:1,
+      _SpecularPower:0,_DetailNormalMapScale:0,_Unlit_Intensity:1,_Is_SpecularToHighColor:.1}))base.push({name,scalar});
+  }
+  const plusAtlas=plusGarmentAtlas(info.game,part,source);
+  if(plusAtlas){
+    for(const k of ["_ShadowExtend","_SpecularPower"])keys.add(k);
+  }
   const face=portrait&&item.name==="cf_O_face"&&/^(?:Shader Forge\/main_skin|xukmi\/SkinPlus)/.test(source.shader);
   if(face)for(const k of ["_overcolor1","_overcolor3","_linetexon","_alpha_a","_alpha_b"])keys.add(k);
   if(source.faceBlushRate!=null)keys.add("_overcolor2");
@@ -167,7 +180,7 @@ function materialOverride(item,source,portrait=false,plan=null) {
   }
   for(const t of source.textures){
     if(!t.texture||!validProperty(t.property))continue;
-    if(az&&!az.textures.includes(t.property))continue;
+    if(profile&&!profile.textures.includes(t.property))continue;
     const entry=images.get(t.texture);
     const img=entry?.imageRef?images.get(entry.imageRef):entry;
     if(!img)continue;
@@ -177,12 +190,17 @@ function materialOverride(item,source,portrait=false,plan=null) {
     }catch(e){console.warn("Optional texture",t.property,e.message);}
   }
   const shader=/^toon_eyew?_lod0$/.test(source.shader)?"Shader Forge/"+source.shader:source.shader;
+  if(plusAtlas){
+    const detail=duplicateDetail(source,maps);
+    if(detail>=0)maps.splice(detail,1);
+  }
   const keywords=Object.entries(source.keywordEdits||{}).filter(([name])=>/^_[a-zA-Z0-9_]{1,80}$/.test(name))
     .slice(0,128).map(([name,on])=>({name,on}));
   const initialKeywords=inherited?String(source.keywords||"").split(/\s+/).filter(validProperty).slice(0,128):[];
   if(plan?.maskDye&&!maps.some(m=>m.name==="_ColorMask"))return null;
   if((atlas||(plan&&!plan.maskDye))&&!maps.some(m=>m.name==="_MainTex"))return null;
   return {shader,fabric,base,initialKeywords,props,maps,keywords,queue:source.queue??-1,
+    legacyAtlas:legacyUtsAtlas(info.game,part,source)&&maps.some(m=>m.name==="_MainTex"&&!m.linear),
     cutout:!!plan?.cutout,maskDye:!!plan?.maskDye,contour:!!plan?.contour,restoreAlpha:!!plan?.restoreAlpha,
     oldHair:portrait&&String(source.keywords).includes("_OLDHAIR_ON")};
 }
@@ -207,7 +225,8 @@ function materialID(mat,item,source,repeated) {
   data.alignedReason=alignedReason(info.game,item.previewPart,source,data);
   const route=nativeSurfacePlan(info.game,item.previewPart,source,data,data.alignedReason,repeated);
   const keepAligned=data.alignedReason&&!route;
-  data.replacement=keepAligned||route?.contour||route?.cutout||mat.defines.OP_GARMENT_LAYER&&!azProfile(source.shader,info.game)?null:materialOverride(item,source,false,route);
+  data.replacement=keepAligned||route?.contour||route?.cutout||mat.defines.OP_GARMENT_LAYER&&!packageProfile(source.shader,info.game)?null:
+    materialOverride(item,source,false,route,nativeBodyLayers(item.previewPart,source,data));
   if(auditMaterials)data.audit={
     shader:source.shader,edited:[...(source.edited||[])],keywords:source.keywords||"",
     switches:source.keywordEdits||{},maps:source.textures.filter(t=>t.texture).map(t=>t.property),
@@ -230,11 +249,15 @@ for await(const {mesh,item,mats} of renderers){
   geometry.push({item,mesh,ids});
 }
 
-if(info.game==="kk"){
+{
   const body=geometry.find(({item})=>item.previewPart?.role==="body");
   if(body)for(const {item,ids} of geometry){
     if(item.previewPart?.role!=="clothes"||item.objImport)continue;
-    ids.forEach((id,i)=>resolveBodyCopyQueue(materials[body.ids[0]],materials[id],sources.get(item.materials[i])));
+    ids.forEach((id,i)=>{
+      const skin=materials[body.ids[0]],patch=materials[id],source=sources.get(item.materials[i]);
+      inheritBodyLayers(skin,patch,source);
+      if(info.game==="kk")resolveBodyCopyQueue(skin,patch,source);
+    });
   }
 }
 
@@ -304,7 +327,12 @@ for(const {mesh,item,ids} of geometry){
       eyeChannels=(channel(3)?.[1]===a.position.count*8?[1,2,3]:[1,2]).map(n=>write(new Float32Array(geo,channel(n)[0],a.position.count*2)));
     }
   }
-  meshes.push({instance:item.instance,slots:groups.map(group=>group.sourceSlot),tangent:attribute("tangent"),
+  const skinChannels=!item.objImport&&ids.some(i=>materials[i].kind===2&&!materials[i].face&&
+    ["KKUTS","KKLT/Skin"].includes(materials[i].replacement?.shader))?[2,3].map(n=>{
+      const channel=item.geometry.uv?.[n];
+      return channel?.[1]===a.position.count*8?write(new Float32Array(geo,channel[0],a.position.count*2)):-1;
+    }):undefined;
+  meshes.push({instance:item.instance,slots:groups.map(group=>group.sourceSlot),tangent:attribute("tangent"),skinChannels,
     eyeLayer:item.eyeLayer||0,eyeChannels,cast:item.shadowCastingMode!==0,receive:item.receiveShadows!==false,name:item.name,shapes,role:part?.role,slot:part?.partIndex??-1,bundle:stock?part.bundle:null,prefab:stock?part.asset:null,bones,bind,groups,count:a.position.count,position:attribute("position"),normal:attribute("normal"),
     uv:attribute("uv"),uv2:attribute(a.opHairUV?"opHairUV":"uv1"),skin:sk?attribute("skinIndex"):-1,weight:sk?attribute("skinWeight"):-1,
     indices:write(g.index.array),indexCount:g.index.count});

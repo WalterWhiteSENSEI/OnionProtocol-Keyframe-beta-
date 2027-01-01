@@ -48,6 +48,66 @@ export function unityDrawState(draw,source,eye){
   return Number.isInteger(queue)&&queue>=1000&&queue<=5000?{...draw,queue}:draw;
 }
 
+// Body overlays are independent of the controller's composited skin atlas.
+// Keep the aligned surface for ordinary skin, split passes and custom depth.
+export function nativeBodyLayers(part,source,surface){
+  return part?.role==="body"&&source.shader==="KKUTS"&&!source.copied&&surface.kind===2&&
+    !surface.face&&!surface.eye&&!surface.blend&&surface.depthWrite&&surface.opacity===1&&
+    surface.main>=0&&surface.draw?.zTest===4&&surface.draw.comp===8&&!surface.draw.write&&
+    source.textures.some(t=>t.texture?.startsWith("me:")&&source.edited?.has(t.property)&&
+      ["_Set_HighColorMask","_Outline_Sampler","_NormalMask","_overtex1","_overtex2","_overtex3"].includes(t.property));
+}
+
+// KKS Plus swaps keep the controller's shadow and specular settings. A
+// packed prefab normal sometimes occupies both texture slots. Do not also
+// use it as a colour mask unless the card assigned it or changed its UV.
+export function plusGarmentAtlas(game,part,source){
+  return game==="kks"&&["clothes","clothesPart"].includes(part?.role)&&
+    /^xukmi\/MainOpaquePlus(?:Tess)?$/.test(source.shader)&&source.edited?.has("shader")&&
+    source.edited.has("_MainTex")&&source.textures.some(t=>t.property==="_MainTex"&&t.texture?.startsWith("me:"));
+}
+
+// KK's MaterialEditor uploads replacement PNGs through a colour render
+// texture. Only its clothing albedo needs that extra transfer. Controller
+// dyes, data masks and the KKS upload path retain their original encoding.
+export function legacyUtsAtlas(game,part,source){
+  return game==="kk"&&["clothes","clothesPart"].includes(part?.role)&&
+    /^KKUTS(?:alpha)?(?:_Tess)?$/.test(source.shader)&&!source.copied&&
+    !!source.edited?.has("_MainTex")&&source.textures.some(t=>t.property==="_MainTex"&&t.texture?.startsWith("me:"));
+}
+export function duplicateDetail(source,maps){
+  if(source.edited?.has("_DetailMask")||source.edited?.has("_NormalMap"))return -1;
+  const normal=maps.find(m=>m.name==="_NormalMap");
+  if(!normal)return -1;
+  return maps.findIndex(m=>m.name==="_DetailMask"&&m.index===normal.index&&
+    m.uv.every((v,i)=>v===normal.uv[i]));
+}
+
+// A skin patch on tight clothing can share triangles with the body.
+// Keep the same coverage and diffuse layers across their boundary.
+export function inheritBodyLayers(body,patch,source){
+  if(body?.replacement?.shader!=="KKUTS"||!/^c[fm]_m_body$/.test(body.name)||
+     patch.name!=="DoNotEdit_"+body.name||patch.kind!==2||patch.copied||patch.replacement||
+     patch.blend||!patch.depthWrite||patch.opacity!==1||patch.draw?.zTest!==4||patch.draw.comp!==8||patch.draw.write||
+     !["main","under","over","mask","garmentBit"].every(k=>patch[k]===body[k])||
+     !["Shader Forge/main_skin","Koikano/main_skin"].includes(source?.shader)||
+     source.explicitQueue||source.makerQueue!=null)return;
+  const props=[];
+  for(const name of source.edited||[]){
+    // Preserve independent scalar edits, but never replace an authored map,
+    // colour, program or render state with the body's binding.
+    if(!["_rimV","_rimpower","_SpecularPower"].includes(name)||!Number.isFinite(source.floats?.[name]))return;
+    props.push({name,scalar:source.floats[name]});
+  }
+  // ChaCopyBodyMaterial copies the controller skin before ME applies the
+  // body's extra KKUTS highlight. Repeating that highlight on the patch
+  // creates a bright streak which stops abruptly at the garment edge.
+  const spec=body.replacement;
+  const inherited=spec.maps.some(m=>m.name==="_Set_HighColorMask")?
+    [...spec.props.filter(p=>p.name!=="_HighColor"),{name:"_HighColor",color:[0,0,0,1]}]:spec.props;
+  patch.replacement={...spec,props:[...inherited,...props]};
+}
+
 // ChaCopyBodyMaterial adds a second patch of skin to some garments.
 // At equal depth Unity can draw it over the body or under it depending
 // on allocation order. Give the original body the last equal-depth pass.
@@ -137,6 +197,13 @@ export function nativeSurfacePlan(game,part,source,surface,reason,repeated=false
   if(reason==="cutoutHair"&&!repeated&&surface.depthWrite&&shader==="Shader Forge/main_hair"&&
      surface.main>=0&&!changed("shader"))return {cutout:true};
   if(reason==="cutoutHair"||surface.kind===1||!["clothes","clothesPart","accessory"].includes(part.role))return;
+  // The clothing controller has already baked the dye mask into MainTex.
+  // Keep the original leather reflection and normal response on footwear.
+  if(game==="kk"&&part.role==="clothes"&&part.categoryNo===112&&shader==="xukmi/MainOpaquePlus"&&
+     source.runtimeClothes?.useColor&&!reason&&!changed("shader")&&!changed("_MainTex")&&
+     surface.opacity===1&&surface.depthWrite&&surface.main>=0&&surface.draw?.zTest===4&&
+     surface.draw.queue<=2500&&!surface.aligned?.sheer&&!surface.aligned?.depthFirst&&
+     mapped("_MainTex")&&mapped("_NormalMap")&&!mapped("_AlphaMask"))return {direct:true};
   if(surface.opacity!==1||!surface.depthWrite||surface.aligned?.depthFirst||surface.aligned?.sheer||
      surface.draw?.zTest!==4||source.runtimeClothes?.useColor)return;
   if(part.role==="accessory"&&!surface.blend&&shader==="Shader Forge/main_item"&&surface.aligned?.itemMask&&
@@ -199,7 +266,7 @@ export function unityMaterial(mat,source,eye,tex){
     ramp:tex(get("opRamp")),trimRamp:tex(get("opTrimRamp")),lines:tex(get("opLines")),normal:tex(mat.normalMap),
     detailST:st(get(kind===1?"opDetail":"opClothDetail")),linesST:st(get("opLines")),normalST:st(mat.normalMap),
     gradientST:st(get("opColourMask")),glossST:st(get("opGloss")),
-    normalScale:mat.normalScale?.x??0,customNormal:!!flags.OP_ME_NORMAL,
+    normalScale:mat.normalScale?.x??0,customNormal:!!flags.OP_ME_NORMAL,srgbNormal:!!flags.OP_SRGB_NORMAL,
     native:!!(flags.OP_NATIVE_HAIR||flags.OP_NATIVE_BODY||flags.OP_NATIVE_FACE),
     balance:!!flags.OP_BALANCE_SHADE,unlit:!!flags.OP_UNLIT,sheer:!!flags.OP_SHEER,linearMain:!!flags.OP_LINEAR_MAIN,
     paintedCloth:!!flags.OP_PAINTED_CLOTH,itemMask:!!flags.OP_ITEM_MASK,
@@ -241,7 +308,8 @@ export function unityMaterial(mat,source,eye,tex){
   };
   const expression=source.textures?.find(t=>t.property==="_expression");
   const expressionST=expression?[...(expression.scale||[1,1]),...(expression.offset||[0,0])]:null;
-  const data={aligned,irisProfile,expressionST,sourceCull:!!mat.userData.sourceCull,tilt:source.floats?._rotation??0,
+  const meAlbedo=!!source.edited?.has("_MainTex")&&!!source.textures?.some(t=>t.property==="_MainTex"&&t.texture?.startsWith("me:"));
+  const data={aligned,irisProfile,expressionST,meAlbedo,sourceCull:!!mat.userData.sourceCull,tilt:source.floats?._rotation??0,
     highlightA:irisProfile?eyeColor(1):null,highlightB:irisProfile?eyeColor(2):null,
     draw:unityDrawState(mat.userData.draw,source,eye),kind,eye,name:source.name,main:tex(mat.map),detail:tex(get(kind===1?"opDetail":"opClothDetail")),
     edits:["_Color","_ShadowColor","_alpha"].reduce((v,k,i)=>source.edited?.has(k)?v|(1<<i):v,0),

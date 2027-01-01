@@ -55,7 +55,7 @@ using Obj=UnityEngine.Object;
     public float alphaReduction;
     public bool insideFringe,depthFirst;
     public float fringeAlpha;
-    public bool clothOverride,linearAlpha,srgbDetail;
+    public bool clothOverride,linearAlpha,srgbDetail,srgbNormal;
     public float[] captureMaskST,utsCapture;
     public int[] highMaps;
     public float[] highST,highMaskST;
@@ -78,7 +78,7 @@ using Obj=UnityEngine.Object;
     public int edits;
     public int kind,eye,main,detail,mask,garmentBit,under,over,gradient,gloss,glintA,glintB;
     public float opacity,cutoff,order,amount,trim;
-    public bool blend,depthWrite,face,iris,copied,sourceCull;
+    public bool blend,depthWrite,face,iris,copied,sourceCull,meAlbedo;
     public string name,alignedReason;
     public float[] color,shadow,channels,uv,root,tip,glintColorA,glintColorB;
     public int gazeSide,irisProfile;
@@ -94,7 +94,7 @@ using Obj=UnityEngine.Object;
     public ShapeData[] shapes;
     public string name,bundle,prefab,role,instance;
     public int slot,eyeLayer;
-    public int[] bones,eyeChannels;
+    public int[] bones,eyeChannels,skinChannels;
     public Sub[] groups;
     public int bind,count,position,normal,uv,uv2,skin,weight,indices,indexCount,tangent;
 }
@@ -506,6 +506,7 @@ internal sealed partial class Actor: IDisposable {
         m.SetTexture("_TrimRamp",Texture(a.trimRamp,Texture2D.whiteTexture));
         m.SetTexture("_Lines",Texture(a.lines,Texture2D.blackTexture));
         m.SetTexture("_NormalTex",Texture(a.normal,Texture2D.normalTexture));
+        m.SetFloat("_SrgbNormal",a.srgbNormal?1:0);
         MapUV("_NormalTex",a.normalST);MapUV("_Detail",a.detailST);MapUV("_Lines",a.linesST);
         MapUV("_Gradient",a.gradientST);MapUV("_Gloss",a.glossST);
         m.SetVector("_Band",Vec(a.band));
@@ -570,6 +571,12 @@ internal sealed partial class Actor: IDisposable {
         mesh.vertices=Positions(p.position);
         if(p.normal>=0)mesh.normals=Positions(p.normal);
         mesh.uv=UV(p.uv);if(p.uv2>=0)mesh.uv2=UV(p.uv2);
+        if(p.skinChannels?.Length==2){
+            // Skin detail maps use local UV islands. A copied garment
+            // patch with no nail UV must not implicitly sample its atlas.
+            if(p.uv2<0)mesh.uv2=UV(-1);
+            mesh.uv3=UV(p.skinChannels[0]);mesh.uv4=UV(p.skinChannels[1]);
+        }
         if(p.eyeChannels!=null&&p.eyeChannels.Length>=2){
             mesh.uv2=UV(p.eyeChannels[0]);mesh.uv3=UV(p.eyeChannels[1]);
         }else if(Array.Exists(p.groups,g=>data.materials[g.material].irisProfile>0)){
@@ -670,7 +677,7 @@ internal sealed partial class Actor: IDisposable {
                 }
                 if(s.eye!=0){
                     azEyes.Add((parts[i],j,s));
-                    if(s.replacement?.shader?.StartsWith("Az/",StringComparison.Ordinal)==true)hasAzEye=true;
+                    if(WardrobeShaders.Profiled(s.replacement?.shader))hasAzEye=true;
                 }
                 if(p.eyeLayer>0){
                     var mat=surfaces[p.groups[j].material];

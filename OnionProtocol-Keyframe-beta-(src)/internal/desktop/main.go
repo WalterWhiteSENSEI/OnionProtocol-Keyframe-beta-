@@ -76,12 +76,12 @@ func Run() {
 		repository: newModRepository(filepath.Join(profile, "V3"), filepath.Join(profile, "cache"), legacyModConfig(profile)),
 		archive:    archiveState{file: filepath.Join(profile, "V3", "archive.json"), legacy: legacyConfigFiles(profile)},
 		software:   softwareState{file: filepath.Join(profile, "V3", "software-settings.json"), legacy: legacyConfigFiles(profile)},
-		about:      aboutState{file: filepath.Join(profile, "V3", "update-check.json")},
+		about:      aboutState{file: filepath.Join(profile, "V3", "update-check.json"), manualOnly: updateProgramDir() == ""},
 		ready:      make(chan struct{}),
 	}
 	app.library.logs, app.repository.logs, app.share.logs = &app.logs, &app.logs, &app.logs
 	preferences, _ := app.software.preferences()
-	app.software.startLanguage = preferences.Language
+	app.software.startLanguage = resolveLanguage(preferences.Language, systemLanguage())
 	app.library.configureScan(preferences.BrowserCache, preferences.ScanWorkers)
 	mux := http.NewServeMux()
 	mux.Handle("/media/", app.library)

@@ -471,6 +471,27 @@ test("hair accessory with a replaced shader uses its own palette and respects ex
   const manual=await shading.material({...src,id:"override",edited:new Set(["_Color"])},part);
   assert.deepEqual(manual.color.toArray(),other.color.toArray());
 });
+test("KKS painted alpha garments keep the authored depth pass without overriding explicit ME edits",async t=>{
+  const {images,input,part}=garment(t);
+  images.set("me:1",{id:"me:1",blob:new Blob()});
+  const sh=createShading(images,{game:"kks"},{},true);
+  t.after(()=>sh.dispose());
+  let id=0;
+  async function check(patch={},piece={...part,guid:"mod"}){
+    const src={...input,id:String(id++),game:"kks",sourceProfile:"main-alpha",shader:"Shader Forge/main_alpha",
+      textures:[{property:"_MainTex",texture:"me:1"}],queue:3040,passState:{write:1,src:5,dst:10},
+      edited:new Set(["_MainTex"]),...patch};
+    const m=await sh.material(src,piece);
+    assert.equal(m.transparent,true);
+    return unityMaterial(m,src,0,()=>0).depthWrite;
+  }
+  assert.equal(await check(),true);
+  for(const patch of [{passState:{write:0}},{passState:null},{copied:true},{edited:new Set()},
+    {edited:new Set(["_MainTex","_ZWrite"]),floats:{_ZWrite:0}},{textures:[{property:"_MainTex",texture:"absent"}]}])
+    assert.equal(await check(patch),false);
+  assert.equal(await check({},part),false);
+});
+
 test("late KK outfit atlases keep the serialized ZWrite when a card changes the map",async t=>{
   const {images,input,part}=garment(t);
   const shading=createShading(images,{game:"kk"},{},true);
@@ -645,6 +666,32 @@ test("KK and KKS skin bind the game ramp, masks and packed detail normal even on
   }
 });
 
+test("ME body NormalMask uses packed AG, its own UV and colour space, and falls back to the prefab",async t=>{
+  const {input,images}=fixture(t);
+  for(const game of ["kk","kks"]){
+    for(const id of ["me:good","me:linear","me:bad"])images.set(id,{id,textureId:id});
+    const sh=createShading(images,{game},{},true,1,async img=>img.id==="me:bad"?null:
+      {index:img.id,linear:img.id==="me:linear",close(){}});
+    t.after(()=>sh.dispose());
+    const read=async (id,role="body",extra=[])=>{
+      const src={...input,game,id:id+role+extra,shader:game==="kk"?input.shader:"Koikano/main_skin",
+        textures:[...input.textures,{property:"_NormalMask",texture:id,scale:[2,3],offset:[.1,.2]}],
+        edited:new Set(["_NormalMask",...extra])};
+      const mat=await sh.material(src,{role});
+      return unityMaterial(mat,src,0,m=>m?.image?.index??-1).aligned;
+    };
+    const good=await read("me:good");
+    assert.equal(good.normal,"me:good");
+    assert.equal(good.customNormal,false);
+    assert.equal(good.srgbNormal,true);
+    assert.deepEqual(good.normalST,[2,3,.1,.2]);
+    assert.equal((await read("me:linear")).srgbNormal,false);
+    assert.equal((await read("me:bad")).normal,"_NormalMap");
+    assert.equal((await read("me:good","body",["_NormalMap"])).normal,"_NormalMap");
+    assert.notEqual((await read("me:good","head")).normal,"me:good");
+  }
+});
+
 test("missing skin maps leave the fallback usable and are identified separately from unused slots",async t=>{
   const {images,shading,input}=fixture(t);
   images.delete("_NormalMap");
@@ -655,6 +702,43 @@ test("missing skin maps leave the fallback usable and are identified separately 
   assert.equal(mat.normalMap,null);
   assert.equal(mat.userData.textureSlots.get("_DetailMask").status,"贴图不可用");
   assert.ok(!mat.userData.textureSlots.has("_NormalMapDetail"));
+});
+
+test("Koikano skin avoids the inherited KK tint and preserves a deliberate shadow edit",async t=>{
+  const {input,images}=fixture(t);
+  const sh=createShading(images,{game:"kks"},{},true);
+  t.after(()=>sh.dispose());
+  const read=async(id,shader,keys=[])=>{
+    const src={...input,id,shader,game:"kks",floats:{_ShadowExtend:.3},edited:new Set(keys)};
+    const mat=await sh.material(src,{role:"body"});
+    return unityMaterial(mat,src,0,()=>0).aligned;
+  };
+  const stock=await read("base","Koikano/main_skin");
+  const edited=await read("edit","Koikano/main_skin",["_skinshadow"]);
+  const legacy=await read("legacy","Shader Forge/main_skin");
+  assert.deepEqual(stock.skinShadow,[1,1,1]);
+  assert.notDeepEqual(stock.skinShadow,edited.skinShadow);
+  assert.deepEqual(edited.skinShadow,legacy.skinShadow);
+  assert.ok(Math.abs(stock.band[0]+.35-legacy.band[0])<1e-6);
+});
+
+test("KK body shadow control preserves custom ramp shifts and explicit skin colours",async t=>{
+  const {input,images}=fixture(t);
+  const sh=createShading(images,{game:"kk"},{},true);
+  t.after(()=>sh.dispose());
+  const read=async(id,extent,keys)=>{
+    const src={...input,id,game:"kk",floats:{_ShadowExtend:extent},edited:new Set(keys)};
+    return unityMaterial(await sh.material(src,{role:"body"}),src,0,()=>0).aligned;
+  };
+  const base=await read("original",.3,[]);
+  const narrow=await read("narrow",.3,["_ShadowExtend"]);
+  const tinted=await read("tinted",.3,["_ShadowExtend","_skinshadow"]);
+  const shifted=await read("shifted",.3,["_ShadowExtend","_rampshift"]);
+  const broad=await read("broad",.9,["_ShadowExtend"]);
+  assert.ok(narrow.band[0]<base.band[0]);
+  assert.deepEqual(narrow.skinShadow,[1,1,1]);
+  assert.deepEqual(shifted.band,base.band);
+  for(const s of [shifted,tinted,broad])assert.deepEqual(s.skinShadow,base.skinShadow);
 });
 
 test("skin cast shadows are adjustable independently of ramp depth and gloss",async t=>{
